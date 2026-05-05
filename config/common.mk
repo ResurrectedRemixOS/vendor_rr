@@ -285,9 +285,10 @@ PRODUCT_ARTIFACT_PATH_REQUIREMENT_ALLOWED_LIST += \
 endif
 endif
 
-# SystemUI, and Settings with Remixer inside it
+# SystemUI, Game Space, and Settings with Remixer inside it
 PRODUCT_DEXPREOPT_SPEED_APPS += \
     CarSystemUI \
+    GameSpace \
     Settings \
     SystemUI
 
