@@ -280,9 +280,10 @@ PRODUCT_ARTIFACT_PATH_REQUIREMENT_ALLOWED_LIST += \
 endif
 endif
 
-# SystemUI
+# SystemUI, and Settings with Remixer inside it
 PRODUCT_DEXPREOPT_SPEED_APPS += \
     CarSystemUI \
+    Settings \
     SystemUI
 
 PRODUCT_PRODUCT_PROPERTIES += \
