@@ -1,0 +1,9 @@
+//
+// SPDX-FileCopyrightText: The Resurrected Remix Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+runtime_resource_overlay {
+    name: "RRWifiOverlay",
+    product_specific: true,
+}
