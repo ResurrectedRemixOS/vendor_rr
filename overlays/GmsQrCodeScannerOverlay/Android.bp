@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "GmsQrCodeScannerOverlay",
+    product_specific: true,
+}

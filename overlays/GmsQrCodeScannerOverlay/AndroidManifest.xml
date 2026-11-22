@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.resurrection.overlay.qrcodescanner">
+    <overlay android:targetPackage="android"
+                   android:isStatic="true"/>
+</manifest>
