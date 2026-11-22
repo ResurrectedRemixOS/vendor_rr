@@ -36,4 +36,5 @@ PRODUCT_PRODUCT_PROPERTIES += ro.setupwizard.rotation_locked=true
 endif
 
 PRODUCT_PACKAGES += \
+    GmsQrCodeScannerOverlay \
     PixelSetupWizardOverlayExpressive
