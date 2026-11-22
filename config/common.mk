@@ -309,7 +309,8 @@ PRODUCT_PACKAGE_OVERLAYS += \
 PRODUCT_PACKAGES += \
     DocumentsUIOverlay \
     NetworkStackOverlay \
-    PermissionControllerOverlay
+    PermissionControllerOverlay \
+    RRWifiOverlay
 
 # Translations
 CUSTOM_LOCALES += \
