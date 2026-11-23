@@ -4,13 +4,15 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 # Writes <device>_changelog.txt in AlphaDroid's layout: a block per day, then each repo's commits.
-# RR's repos are standalone checkouts (a real .git directory; repo-managed ones use a symlink), so
-# .repo/project.list would miss them. Commits on top of refs/remotes/m/* count when a repo still
-# has that ref, so upstream history is skipped.
+# Oscar's repos are standalone checkouts, so .repo/project.list would miss them; every .git
+# directory is read. On a LineageOS or AOSP repo only the commits on top of refs/remotes/m/* count,
+# so upstream history is skipped. RR's forks, device trees and blobs count in full: a maintainer's
+# `repo sync` leaves them exactly at m, so the commits on top of m are none of RR's.
 #
 # With --device, other devices' repos are left out. A repo is a device's when its path names the
-# device or its platform (device/oneplus/sm8550-common names sm8550), or when that device's trees
-# point at it (hardware/oplus, vendor/oneplus/dolby). The rest is ROM source and every device keeps it.
+# device or a platform (device/oneplus/sm8550-common, hardware/qcom-caf/sm8750), or when that
+# device's trees point at it (hardware/oplus, vendor/oneplus/dolby). The rest is ROM source and
+# every device keeps it.
 
 import argparse
 import os
@@ -24,6 +26,8 @@ SKIP_TOP = {'.repo', 'out', 'prebuilts'}
 SKIP_PROJECTS = {'vendor/OTA'}
 MAX_DEPTH = 6
 REF = re.compile(r'(?<![\w.-])(?:device|kernel|vendor|hardware)/[\w.+/-]+')
+UPSTREAM = re.compile(r'github\.com[:/]LineageOS/|googlesource\.com|lineageos\.org', re.I)
+PLATFORM = re.compile(r'(?:sm|sdm|msm|mt)\d{3,4}')
 
 
 def standalone_projects(top='.', depth=0):
@@ -51,13 +55,16 @@ def git(path, *args):
     return result.stdout if result.returncode == 0 else ''
 
 
-def manifest_ref(path):
+def upstream_ref(path):
+    """refs/remotes/m/* of a LineageOS or AOSP repo, None for RR's own and device repos."""
+    if not UPSTREAM.search(git(path, 'config', '--get-regexp', r'^remote\..*\.url$')):
+        return None
     refs = git(path, 'for-each-ref', '--format=%(refname)', 'refs/remotes/m').split()
     return refs[0] if refs else None
 
 
 def commits(path, since):
-    base = manifest_ref(path)
+    base = upstream_ref(path)
     revs = f'{base}..HEAD' if base else 'HEAD'
     log = git(path, 'log', '--no-merges', f'--since=@{since}', '--format=%ct %h %s', revs)
     out = []
@@ -73,8 +80,9 @@ def words(path):
 
 
 def tree_names(projects):
-    """The first word of every device/<oem>/<name> tree: dodge, sm8750 from sm8750-common, zumapro."""
-    names = set()
+    """The first word of every device/<oem>/<name> tree (dodge, sm8750 from sm8750-common, zumapro),
+    and every platform a path names, so a tree no device here builds (sm8750 HALs on sm7635) goes."""
+    names = {w for path in projects for w in words(path) if PLATFORM.fullmatch(w)}
     for path in projects:
         parts = path.split('/')
         if len(parts) == 3 and parts[0] == 'device' and any(
