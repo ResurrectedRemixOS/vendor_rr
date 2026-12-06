@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.display.feature.flags"
+  name: "minmode_cap_brightness_enabled"
+  state: ENABLED
+  permission: READ_ONLY
+}
