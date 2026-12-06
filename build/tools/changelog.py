@@ -37,7 +37,8 @@ def standalone_projects(top='.', depth=0):
     except OSError:
         return found
     for entry in entries:
-        if entry.name == '.git' and entry.is_dir(follow_symlinks=False):
+        # repo sync makes .git a link into .repo/projects; a standalone clone has a folder
+        if entry.name == '.git' and (entry.is_dir() or entry.is_file()):
             found.append(os.path.relpath(top))
     if depth >= MAX_DEPTH:
         return found
