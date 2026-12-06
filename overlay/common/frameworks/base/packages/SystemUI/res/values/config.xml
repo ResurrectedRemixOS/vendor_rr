@@ -43,4 +43,7 @@
 
     <!-- Configuration to swipe to open glanceable hub -->
     <bool name="config_swipeToOpenGlanceableHub">true</bool>
+
+    <!-- Whether AOD MinMode (e.g., Google Maps AOD power saving mode) is enabled -->
+    <bool name="config_minmode_enabled">true</bool>
 </resources>
