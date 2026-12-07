@@ -28,11 +28,10 @@ public final class CloudSearchEnabler {
     // The stub's launcher entry, off by default. It opens ASI's history.
     private static final ComponentName STUB_HISTORY = new ComponentName(NOW_PLAYING,
             NOW_PLAYING + ".history.NowPlayingHistoryActivity");
-    // ASI hands its history to the full app once Astrea is this new. Without the app it
-    // shows a Play Store prompt instead, and both buttons close the history.
-    private static final String HISTORY_REDIRECT = "NowPlaying__redirect_astrea_min_version";
-    private static final String NO_REDIRECT = String.valueOf(Long.MAX_VALUE);
     private static final String HISTORY_ENTRY_MARKER = "rr_now_playing_history_entry";
+    // The previous build set this to Long.MAX_VALUE to keep the history in ASI, which ASI
+    // already does off Pixels.
+    private static final String OLD_REDIRECT = "NowPlaying__redirect_astrea_min_version";
 
     private static final String[][] FLAGS = {
         {"NowPlaying__now_playing_allowed", "true"},
@@ -75,9 +74,24 @@ public final class CloudSearchEnabler {
             }
         }
         Log.i(TAG, "Applied Now Playing DeviceConfig flags");
-        keepHistoryInAsi(context);
+        clearOldRedirect();
+        setHistoryEntry(context);
         if (context.getSystemService(UserManager.class).isUserUnlocked()) {
             allowCallState(context);
+        }
+    }
+
+    private static void clearOldRedirect() {
+        String ours = String.valueOf(Long.MAX_VALUE);
+        try {
+            if (ours.equals(DeviceConfig.getProperty(NAMESPACE, OLD_REDIRECT))) {
+                DeviceConfig.clearLocalOverride(NAMESPACE, OLD_REDIRECT);
+                if (ours.equals(DeviceConfig.getProperty(NAMESPACE, OLD_REDIRECT))) {
+                    DeviceConfig.deleteProperty(NAMESPACE, OLD_REDIRECT);
+                }
+            }
+        } catch (Throwable t) {
+            Log.w(TAG, "Unable to clear the history redirect", t);
         }
     }
 
@@ -85,7 +99,7 @@ public final class CloudSearchEnabler {
      * Play swaps the stub for the full Now Playing app only on Pixels. Everywhere else ASI
      * keeps the history itself, and the stub's launcher entry opens it.
      */
-    private static void keepHistoryInAsi(Context context) {
+    private static void setHistoryEntry(Context context) {
         PackageManager pm = context.getPackageManager();
         boolean fullApp;
         try {
@@ -95,20 +109,6 @@ public final class CloudSearchEnabler {
             fullApp = true;
         } catch (PackageManager.NameNotFoundException e) {
             fullApp = false;
-        }
-        try {
-            if (fullApp) {
-                DeviceConfig.clearLocalOverride(NAMESPACE, HISTORY_REDIRECT);
-                if (NO_REDIRECT.equals(DeviceConfig.getProperty(NAMESPACE, HISTORY_REDIRECT))) {
-                    DeviceConfig.deleteProperty(NAMESPACE, HISTORY_REDIRECT);
-                }
-            } else {
-                DeviceConfig.setProperty(NAMESPACE, HISTORY_REDIRECT, NO_REDIRECT,
-                        /* makeDefault */ true);
-                DeviceConfig.setLocalOverride(NAMESPACE, HISTORY_REDIRECT, NO_REDIRECT);
-            }
-        } catch (Throwable t) {
-            Log.w(TAG, "Unable to set the history redirect", t);
         }
         try {
             pm.getApplicationInfo(NOW_PLAYING, PackageManager.MATCH_DISABLED_COMPONENTS);
