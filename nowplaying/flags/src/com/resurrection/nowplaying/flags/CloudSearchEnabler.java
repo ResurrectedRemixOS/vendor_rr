@@ -1,6 +1,8 @@
 package com.resurrection.nowplaying.flags;
 
 import android.Manifest;
+import android.content.ComponentName;
+import android.content.ContentResolver;
 import android.content.Context;
 import android.content.pm.PackageManager;
 import android.os.UserHandle;
@@ -19,6 +21,18 @@ public final class CloudSearchEnabler {
     private static final String TAG = "NowPlayingFlags";
     private static final String NAMESPACE = "device_personalization_services";
     private static final String ASI = "com.google.android.as";
+    private static final String NOW_PLAYING = "com.google.android.apps.pixel.nowplaying";
+    // Only Play's full app has this; the ROM ships a stub.
+    private static final ComponentName NOW_PLAYING_MAIN = new ComponentName(NOW_PLAYING,
+            NOW_PLAYING + ".mainscreen.NowPlayingMainActivity");
+    // The stub's launcher entry, off by default. It opens ASI's history.
+    private static final ComponentName STUB_HISTORY = new ComponentName(NOW_PLAYING,
+            NOW_PLAYING + ".history.NowPlayingHistoryActivity");
+    // ASI hands its history to the full app once Astrea is this new. Without the app it
+    // shows a Play Store prompt instead, and both buttons close the history.
+    private static final String HISTORY_REDIRECT = "NowPlaying__redirect_astrea_min_version";
+    private static final String NO_REDIRECT = String.valueOf(Long.MAX_VALUE);
+    private static final String HISTORY_ENTRY_MARKER = "rr_now_playing_history_entry";
 
     private static final String[][] FLAGS = {
         {"NowPlaying__now_playing_allowed", "true"},
@@ -61,8 +75,64 @@ public final class CloudSearchEnabler {
             }
         }
         Log.i(TAG, "Applied Now Playing DeviceConfig flags");
+        keepHistoryInAsi(context);
         if (context.getSystemService(UserManager.class).isUserUnlocked()) {
             allowCallState(context);
+        }
+    }
+
+    /**
+     * Play swaps the stub for the full Now Playing app only on Pixels. Everywhere else ASI
+     * keeps the history itself, and the stub's launcher entry opens it.
+     */
+    private static void keepHistoryInAsi(Context context) {
+        PackageManager pm = context.getPackageManager();
+        boolean fullApp;
+        try {
+            pm.getActivityInfo(NOW_PLAYING_MAIN, PackageManager.MATCH_DISABLED_COMPONENTS
+                    | PackageManager.MATCH_DIRECT_BOOT_AWARE
+                    | PackageManager.MATCH_DIRECT_BOOT_UNAWARE);
+            fullApp = true;
+        } catch (PackageManager.NameNotFoundException e) {
+            fullApp = false;
+        }
+        try {
+            if (fullApp) {
+                DeviceConfig.clearLocalOverride(NAMESPACE, HISTORY_REDIRECT);
+                if (NO_REDIRECT.equals(DeviceConfig.getProperty(NAMESPACE, HISTORY_REDIRECT))) {
+                    DeviceConfig.deleteProperty(NAMESPACE, HISTORY_REDIRECT);
+                }
+            } else {
+                DeviceConfig.setProperty(NAMESPACE, HISTORY_REDIRECT, NO_REDIRECT,
+                        /* makeDefault */ true);
+                DeviceConfig.setLocalOverride(NAMESPACE, HISTORY_REDIRECT, NO_REDIRECT);
+            }
+        } catch (Throwable t) {
+            Log.w(TAG, "Unable to set the history redirect", t);
+        }
+        try {
+            pm.getApplicationInfo(NOW_PLAYING, PackageManager.MATCH_DISABLED_COMPONENTS);
+        } catch (PackageManager.NameNotFoundException e) {
+            return;
+        }
+        ContentResolver cr = context.getContentResolver();
+        try {
+            if (!fullApp) {
+                if (pm.getComponentEnabledSetting(STUB_HISTORY)
+                        == PackageManager.COMPONENT_ENABLED_STATE_DEFAULT) {
+                    pm.setComponentEnabledSetting(STUB_HISTORY,
+                            PackageManager.COMPONENT_ENABLED_STATE_ENABLED,
+                            PackageManager.DONT_KILL_APP);
+                    Settings.Secure.putInt(cr, HISTORY_ENTRY_MARKER, 1);
+                }
+            } else if (Settings.Secure.getInt(cr, HISTORY_ENTRY_MARKER, 0) == 1) {
+                Settings.Secure.putInt(cr, HISTORY_ENTRY_MARKER, 0);
+                pm.setComponentEnabledSetting(STUB_HISTORY,
+                        PackageManager.COMPONENT_ENABLED_STATE_DEFAULT,
+                        PackageManager.DONT_KILL_APP);
+            }
+        } catch (Throwable t) {
+            Log.w(TAG, "Unable to set the Now Playing launcher entry", t);
         }
     }
 

@@ -3,5 +3,6 @@
     <privapp-permissions package="com.resurrection.nowplaying.flags">
         <permission name="android.permission.WRITE_SECURE_SETTINGS"/>
         <permission name="android.permission.WRITE_DEVICE_CONFIG"/>
+        <permission name="android.permission.CHANGE_COMPONENT_ENABLED_STATE"/>
     </privapp-permissions>
 </permissions>
