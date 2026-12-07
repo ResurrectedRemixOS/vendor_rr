@@ -8,10 +8,11 @@ else
 endif
 
 # RR's signing keys: vendor/rr-priv/keys, or where an older checkout keeps them, as long as
-# they hold RR's own platform certificate (sha256 of platform.x509.pem).
-RR_PLATFORM_CERT_SHA256 := 455a00b5fbcde0f8b42b707a2c6a23d3ab89aa5d89b26c621e47c93a1d12f832
+# they hold RR's own platform private key (sha256 of its public key, taken from platform.pk8).
+RR_PLATFORM_KEY_SHA256 := cb2212f7f515d8261ce81377552709ba2022c10afd3ab26994e9da777b4d3642
 RR_KEYS := $(firstword $(foreach d,vendor/rr-priv/keys vendor/lineage-priv/keys,$(if \
-    $(filter $(RR_PLATFORM_CERT_SHA256),$(firstword $(shell sha256sum $(d)/platform.x509.pem 2>/dev/null))),$(d))))
+    $(filter $(RR_PLATFORM_KEY_SHA256),$(firstword $(shell openssl pkey -inform DER -in $(d)/platform.pk8 \
+        -pubout -outform DER 2>/dev/null | sha256sum 2>/dev/null))),$(d))))
 
 # Set LINEAGE_BUILDTYPE from the env RELEASE_TYPE, for jenkins compat
 
@@ -34,9 +35,9 @@ ifeq ($(filter OFFICIAL RELEASE NIGHTLY SNAPSHOT EXPERIMENTAL,$(LINEAGE_BUILDTYP
     LINEAGE_EXTRAVERSION :=
 endif
 
-ifeq ($(LINEAGE_BUILDTYPE),OFFICIAL)
+ifneq ($(LINEAGE_BUILDTYPE),UNOFFICIAL)
     ifeq ($(RR_KEYS),)
-        $(error Official builds need RR's signing keys in vendor/rr-priv/keys)
+        $(error $(LINEAGE_BUILDTYPE) builds need RR's signing keys in vendor/rr-priv/keys, and openssl)
     endif
 endif
 
