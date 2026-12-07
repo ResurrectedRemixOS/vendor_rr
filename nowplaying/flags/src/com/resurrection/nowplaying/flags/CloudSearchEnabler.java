@@ -53,6 +53,9 @@ public final class CloudSearchEnabler {
         for (String[] flag : FLAGS) {
             try {
                 DeviceConfig.setProperty(NAMESPACE, flag[0], flag[1], /* makeDefault */ true);
+                // Where Play services writes this namespace it replaces it whole;
+                // an override keeps our value.
+                DeviceConfig.setLocalOverride(NAMESPACE, flag[0], flag[1]);
             } catch (Throwable t) {
                 Log.w(TAG, "Unable to set DeviceConfig " + flag[0], t);
             }
