@@ -10,7 +10,12 @@ public class BootReceiver extends BroadcastReceiver {
 
     @Override
     public void onReceive(Context context, Intent intent) {
-        Log.i(TAG, "Boot event " + (intent != null ? intent.getAction() : null));
+        String action = intent != null ? intent.getAction() : null;
+        if (CloudSearchEnabler.ACTION_TURN_ON.equals(action)) {
+            CloudSearchEnabler.turnOn(context);
+            return;
+        }
+        Log.i(TAG, "Boot event " + action);
         CloudSearchEnabler.apply(context);
     }
 }
