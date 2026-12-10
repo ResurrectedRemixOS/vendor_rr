@@ -86,10 +86,11 @@ def tree_names(projects):
     names = {w for path in projects for w in words(path) if PLATFORM.fullmatch(w)}
     for path in projects:
         parts = path.split('/')
-        if len(parts) == 3 and parts[0] == 'device' and any(
+        # device/generic/common is AOSP's, not a phone: as a name, "common" pulls in every *-common tree
+        if len(parts) == 3 and parts[0] == 'device' and parts[1] != 'generic' and any(
                 n.startswith('BoardConfig') or n == 'AndroidProducts.mk' for n in os.listdir(path)):
             names.add(re.split(r'[_-]', parts[2].lower())[0])
-    return names
+    return names - {'common'}
 
 
 def device_side(path):
