@@ -50,9 +50,10 @@ public final class CloudSearchEnabler {
     private static final ComponentName STUB_HISTORY = new ComponentName(NOW_PLAYING,
             NOW_PLAYING + ".history.NowPlayingHistoryActivity");
     private static final String HISTORY_ENTRY_MARKER = "rr_now_playing_history_entry";
-    // The previous build set this to Long.MAX_VALUE to keep the history in ASI, which ASI
-    // already does off Pixels.
-    private static final String OLD_REDIRECT = "NowPlaying__redirect_astrea_min_version";
+    private static final String REDIRECT = "NowPlaying__redirect_astrea_min_version";
+    private static final String SYSTEMUI = "systemui";
+    private static final String EXTENDED =
+            "com.google.android.systemui.now_playing_lockscreen_extended_interaction";
 
     private static final String[][] FLAGS = {
         {"NowPlaying__now_playing_allowed", "true"},
@@ -95,25 +96,53 @@ public final class CloudSearchEnabler {
             }
         }
         Log.i(TAG, "Applied Now Playing DeviceConfig flags");
-        clearOldRedirect();
-        setHistoryEntry(context);
+        boolean fullApp = hasFullApp(context.getPackageManager());
+        if (setRedirect(fullApp)) {
+            setExtended();
+        }
+        setHistoryEntry(context, fullApp);
         if (context.getSystemService(UserManager.class).isUserUnlocked()) {
             allowCallState(context);
             turnOnLater(context, TURN_ON_DELAY_MS);
         }
     }
 
-    private static void clearOldRedirect() {
+    private static boolean hasFullApp(PackageManager pm) {
+        try {
+            pm.getActivityInfo(NOW_PLAYING_MAIN, PackageManager.MATCH_DISABLED_COMPONENTS
+                    | PackageManager.MATCH_DIRECT_BOOT_AWARE
+                    | PackageManager.MATCH_DIRECT_BOOT_UNAWARE);
+            return true;
+        } catch (PackageManager.NameNotFoundException e) {
+            return false;
+        }
+    }
+
+    private static boolean setRedirect(boolean fullApp) {
         String ours = String.valueOf(Long.MAX_VALUE);
         try {
-            if (ours.equals(DeviceConfig.getProperty(NAMESPACE, OLD_REDIRECT))) {
-                DeviceConfig.clearLocalOverride(NAMESPACE, OLD_REDIRECT);
-                if (ours.equals(DeviceConfig.getProperty(NAMESPACE, OLD_REDIRECT))) {
-                    DeviceConfig.deleteProperty(NAMESPACE, OLD_REDIRECT);
+            if (!fullApp) {
+                DeviceConfig.setProperty(NAMESPACE, REDIRECT, ours, true);
+                DeviceConfig.setLocalOverride(NAMESPACE, REDIRECT, ours);
+            } else if (ours.equals(DeviceConfig.getProperty(NAMESPACE, REDIRECT))) {
+                DeviceConfig.clearLocalOverride(NAMESPACE, REDIRECT);
+                if (ours.equals(DeviceConfig.getProperty(NAMESPACE, REDIRECT))) {
+                    DeviceConfig.deleteProperty(NAMESPACE, REDIRECT);
                 }
             }
+            return true;
         } catch (Throwable t) {
-            Log.w(TAG, "Unable to clear the history redirect", t);
+            Log.w(TAG, "Unable to set the history redirect", t);
+            return false;
+        }
+    }
+
+    private static void setExtended() {
+        try {
+            DeviceConfig.setProperty(SYSTEMUI, EXTENDED, "true", true);
+            DeviceConfig.setLocalOverride(SYSTEMUI, EXTENDED, "true");
+        } catch (Throwable t) {
+            Log.w(TAG, "Unable to set DeviceConfig " + EXTENDED, t);
         }
     }
 
@@ -121,17 +150,8 @@ public final class CloudSearchEnabler {
      * Play swaps the stub for the full Now Playing app only on Pixels. Everywhere else ASI
      * keeps the history itself, and the stub's launcher entry opens it.
      */
-    private static void setHistoryEntry(Context context) {
+    private static void setHistoryEntry(Context context, boolean fullApp) {
         PackageManager pm = context.getPackageManager();
-        boolean fullApp;
-        try {
-            pm.getActivityInfo(NOW_PLAYING_MAIN, PackageManager.MATCH_DISABLED_COMPONENTS
-                    | PackageManager.MATCH_DIRECT_BOOT_AWARE
-                    | PackageManager.MATCH_DIRECT_BOOT_UNAWARE);
-            fullApp = true;
-        } catch (PackageManager.NameNotFoundException e) {
-            fullApp = false;
-        }
         try {
             pm.getApplicationInfo(NOW_PLAYING, PackageManager.MATCH_DISABLED_COMPONENTS);
         } catch (PackageManager.NameNotFoundException e) {
