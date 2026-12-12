@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Verbesserung der Videobewegung</string>
+    <string name="memc_summary">Die MEMC-basierte Zwischenbildberechnung macht Animationen flüssiger.</string>
+    <string name="memc_supported_apps">Unterstützte Apps</string>
+    <string name="memc_effect">Optimierungseffekt</string>
+    <string name="memc_effect_60">Auf 60 fps erhöhen</string>
+    <string name="memc_effect_120">Auf 120 fps erhöhen</string>
+    <string name="memc_effect_120_summary">Flüssigere Anzeige, aber höherer Stromverbrauch</string>
+    <string name="memc_apps_empty">Apps werden hier angezeigt, nachdem die Verbesserung der Videobewegung beim Abspielen eines Videos in ihnen aktiviert wurde.</string>
+    <string name="memc_starting">Bewegungsglättung wird aktiviert</string>
+    <string name="memc_starting_120">Hyper-Bewegungsglättung wird aktiviert</string>
+    <string name="memc_footer">Funktioniert beim Abspielen von Videos im Vollbild im Querformat. Der Akkuverbrauch steigt.</string>
+</resources>

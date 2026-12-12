@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="enable_split_keyboard_summary">இயற்கைத் திசையில் மட்டும்</string>
-    <string name="split_keyboard_duplicate_keys">நகல் மையச் விசைகள்</string>
-    <string name="split_keyboard_duplicate_keys_summary">இரு பகுதிகளிலும் நடுவில் அருகிலுள்ள விசைகளைக் காட்டு</string>
+    <string name="swipe_down_for_digits">எண்களுக்குக் கீழே ஸ்வைப் செய்</string>
+    <string name="swipe_down_for_digits_summary">ஒரு விசையில் கீழே ஸ்வைப் செய்து அதில் காட்டப்படும் எண்ணை உள்ளிடு</string>
+    <string name="show_clipboard_suggestions">கிளிப்போர்டு பரிந்துரைகள்</string>
+    <string name="show_clipboard_suggestions_summary">சமீபத்தில் நகலெடுக்கப்பட்ட உரை மற்றும் சரிபார்ப்புக் குறியீடுகளைப் பரிந்துரை</string>
+    <string name="clipboard_suggestion_description"><xliff:g id="text" example="482913">%s</xliff:g> ஒட்டு</string>
+    <string name="clipboard_suggestion_sensitive_description">நகலெடுக்கப்பட்ட உரையை ஒட்டு</string>
+    <string name="enable_split_keyboard_summary">கிடைமட்டத்தில் மட்டும்</string>
+    <string name="split_keyboard_duplicate_keys">நடுவில் உள்ள விசைகளை நகல் எடு</string>
+    <string name="split_keyboard_duplicate_keys_summary">இரண்டு பக்கங்களிலும் நடுவுக்கு அருகில் உள்ள விசைகளைக் காட்டு</string>
     <string name="spoken_description_split_keyboard">பிளவுபட்ட விசைப்பலகை</string>
     <string name="spoken_description_merge_keyboard">விசைப்பலகையை இணை</string>
     <string name="spoken_description_float_keyboard">மிதக்கும் விசைப்பலகை</string>

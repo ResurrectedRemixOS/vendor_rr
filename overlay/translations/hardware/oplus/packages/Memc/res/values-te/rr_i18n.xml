@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">వీడియో మోషన్ మెరుగుదల</string>
+    <string name="memc_summary">MEMC ఆధారిత వీడియో ఫ్రేమ్ ఇంటర్‌పోలేషన్ టెక్నాలజీ యానిమేషన్‌ను మరింత సున్నితంగా చేస్తుంది.</string>
+    <string name="memc_supported_apps">మద్దతు ఉన్న యాప్‌లు</string>
+    <string name="memc_effect">ఆప్టిమైజేషన్ ప్రభావం</string>
+    <string name="memc_effect_60">60 fps కు పెంచు</string>
+    <string name="memc_effect_120">120 fps కు పెంచు</string>
+    <string name="memc_effect_120_summary">మరింత సున్నితమైన డిస్‌ప్లే, కానీ ఎక్కువ పవర్ వినియోగం</string>
+    <string name="memc_apps_empty">ఆ యాప్‌లో వీడియో ప్లే చేస్తున్నప్పుడు వీడియో మోషన్ మెరుగుదల ఆన్ చేసిన తర్వాత యాప్‌లు ఇక్కడ కనిపిస్తాయి.</string>
+    <string name="memc_starting">మోషన్ గ్రాఫిక్స్ స్మూతింగ్ ఆన్ చేస్తోంది</string>
+    <string name="memc_starting_120">హైపర్ మోషన్ స్మూతింగ్ ఆన్ చేస్తోంది</string>
+    <string name="memc_footer">ఫుల్ స్క్రీన్ ల్యాండ్‌స్కేప్‌లో వీడియోలు ప్లే చేస్తున్నప్పుడు పనిచేస్తుంది. బ్యాటరీ వినియోగం పెరుగుతుంది.</string>
+</resources>

@@ -4,4 +4,10 @@
     <string name="number_row_password_summary">ყოველთვის აჩვენე ციფრების რიგი ყველა განლაგებაზე, რომელსაც პაროლის შეყვანისთვის ოთხი რიგი კლავიშები აქვს</string>
     <string name="backspace_trackpad">backspace კლავიშის სენსორული პანელი</string>
     <string name="backspace_trackpad_summary">გადაფურცლეთ backspace კლავიშზე სიტყვების წასაშლელად</string>
+    <string name="swipe_down_for_digits">ჩამოსწიეთ ციფრებისთვის</string>
+    <string name="swipe_down_for_digits_summary">კლავიშზე ჩამოსწიეთ, რომ აკრიფოთ მასზე ნაჩვენები ციფრი</string>
+    <string name="show_clipboard_suggestions">ბუფერის შემოთავაზებები</string>
+    <string name="show_clipboard_suggestions_summary">შემოგვთავაზეთ ბოლოს კოპირებული ტექსტი და დადასტურების კოდები</string>
+    <string name="clipboard_suggestion_description">ჩასმა: <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">კოპირებული ტექსტის ჩასმა</string>
 </resources>

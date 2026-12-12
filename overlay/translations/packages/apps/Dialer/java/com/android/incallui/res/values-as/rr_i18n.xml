@@ -7,4 +7,51 @@
     <string name="onscreenStopCallRecordText">"ৰেকৰ্ডিং বন্ধ কৰক"</string>
     <string name="recording_warning_title">কল ৰেকৰ্ডিং সক্ষম কৰিবনে?</string>
     <string name="recording_warning_text">টোকা: কল ৰেকৰ্ডিং কাৰ্যকাৰিতা আৰু সেই ৰেকৰ্ডিংৰ ব্যৱহাৰ বা বিতৰণৰ ক্ষেত্ৰত প্ৰযোজ্য আইন, বিধি আৰু নিয়মাৱলী মানি চলাৰ দায়িত্ব আপোনাৰ।</string>
+    <string name="wait_prompt_str">"নিম্নোক্ত ট\'নকেইটা প্ৰেৰণ কৰেনে?\n"</string>
+    <string name="pause_prompt_yes">"হয়"</string>
+    <string name="pause_prompt_no">"নহয়"</string>
+    <string name="notification_dialing">"ডায়েল কৰা হৈছে"</string>
+    <string name="notification_ongoing_call">"চলি থকা কল"</string>
+    <string name="notification_ongoing_video_call">চলি থকা ভিডিঅ\' কল</string>
+    <string name="notification_ongoing_paused_video_call">চলি থকা ভিডিঅ\' কল ‑ ভিডিঅ\' বিৰতি দিয়া হৈছে</string>
+    <string name="notification_ongoing_work_call">চলি থকা কৰ্মস্থানৰ কল</string>
+    <string name="notification_ongoing_call_wifi_template">চলি থকা <xliff:g id="brand_name">%1$s</xliff:g></string>
+    <string name="notification_incoming_call_wifi_template">আগত থকা <xliff:g id="brand_name">%1$s</xliff:g></string>
+    <string name="notification_call_wifi_brand">Wi‑Fi কল</string>
+    <string name="notification_call_wifi_work_brand">Wi‑Fi কৰ্মস্থানৰ কল</string>
+    <string name="notification_on_hold">"হ\'ল্ডত আছে"</string>
+    <string name="notification_incoming_call">"অন্তৰ্গামী কল"</string>
+    <string name="notification_incoming_video_call">আগন্তুক ভিডিঅ\' কল</string>
+    <string name="notification_incoming_call_mutli_sim"><xliff:g id="sim_label" example="SIM 1">%1$s</xliff:g>ৰ যোগেদি আগত থকা কল</string>
+    <string name="notification_incoming_work_call">আগত থকা কৰ্মস্থানৰ কল</string>
+    <string name="notification_incoming_spam_call">আগত থকা সন্দেহজনক স্পেম কল</string>
+    <string name="notification_requesting_video_call">আগত থকা ভিডিঅ\' অনুৰোধ</string>
+    <string name="notification_action_answer">"উত্তৰ দিয়ক"</string>
+    <string name="notification_action_end_call">"কলটো কাটি দিয়ক"</string>
+    <string name="notification_action_answer_video">ভিডিঅ\'</string>
+    <string name="notification_action_accept">"গ্ৰহণ কৰক"</string>
+    <string name="notification_action_dismiss">"প্ৰত্যাখ্যান কৰক"</string>
+    <string name="notification_action_speaker_on">স্পীকাৰ অন কৰক</string>
+    <string name="notification_action_speaker_off">স্পীকাৰ অফ কৰক</string>
+    <string name="notification_external_call">অন্য ডিভাইচত চলি থকা কল</string>
+    <string name="notification_external_video_call">অন্য ডিভাইচত চলি থকা ভিডিঅ\' কল</string>
+    <string name="notification_take_call">কল উত্তৰ দিয়ক</string>
+    <string name="notification_take_video_call">ভিডিঅ\' কল উত্তৰ দিয়ক</string>
+    <string name="incall_error_supp_service_unknown">সেৱা সমৰ্থিত নহয়।</string>
+    <string name="goPrivate">"গোপন কৰক"</string>
+    <string name="manageConferenceLabel">"কনফাৰেঞ্চ কল পৰিচালনা কৰক"</string>
+    <string name="child_number"><xliff:g example="650-555-1212" id="child_number">%s</xliff:g>ৰ যোগেদি</string>
+    <string name="callFailed_simError">"কোনো ছিম নাই বা ছিমত আসোঁৱাহ আছে"</string>
+    <string name="conference_caller_disconnect_content_description">"কল সমাপ্ত কৰক"</string>
+    <string name="conference_call_name">"কনফাৰেঞ্চ কল"</string>
+    <string name="generic_conference_call_name">"কল চলি আছে"</string>
+    <string name="video_call_wifi_to_lte_handover_toast">মবাইল ডেটা ব্যৱহাৰ কৰি কল অব্যাহত ৰখা হৈছে…</string>
+    <string name="video_call_lte_to_wifi_failed_title">Wi‑Fi নেটৱৰ্কলৈ সলনি কৰিব পৰা নগ’ল</string>
+    <string name="video_call_lte_to_wifi_failed_message">ভিডিঅ\' কল মবাইল নেটৱৰ্কতে থাকিব। সাধাৰণ ডেটা মাচুল প্ৰযোজ্য হ’ব পাৰে।</string>
+    <string name="video_call_lte_to_wifi_failed_do_not_show">এইটো পুনৰ নেদেখুৱাব</string>
+    <string name="rtt_request_dialog_title">RTT কলত যোগ দিবনে?</string>
+    <string name="rtt_request_dialog_details"><xliff:g id="caller">%1$s</xliff:g>এ আপোনাৰ ভইচ কলৰ ভিতৰত বাৰ্তা আদান-প্ৰদান ব্যৱহাৰ কৰিব বিচাৰে।</string>
+    <string name="rtt_request_dialog_more_information">RTT সেই কলাৰসকলক সহায় কৰে যিসকল বধিৰ, শ্ৰৱণ প্ৰতিবন্ধী, কথা কোৱাৰ প্ৰতিবন্ধকতা আছে, বা কেৱল ভইচতকৈ বেছি কিছুৰ প্ৰয়োজন।</string>
+    <string name="rtt_button_decline_request">"নালাগে, ধন্যবাদ"</string>
+    <string name="rtt_button_accept_request">RTTত যোগ দিয়ক</string>
 </resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="nearby_places">ନିକଟସ୍ଥ ସ୍ଥାନ</string>
+    <string name="search_location_permission">ନିକଟସ୍ଥ ସ୍ଥାନଗୁଡ଼ିକର କଣ୍ଟାକ୍ଟ ସୂଚନା ପାଇଁ ଆପଣଙ୍କ ଲୋକେସନ ଆକ୍ସେସ ଦିଅନ୍ତୁ।</string>
+    <string name="nearby_places_allow">"ଅନୁମତି ଦିଅନ୍ତୁ"</string>
+    <string name="nearby_places_dismiss">"ଖାରଜ କରନ୍ତୁ"</string>
+</resources>

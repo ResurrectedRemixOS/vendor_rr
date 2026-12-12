@@ -12,7 +12,7 @@
     <string name="record_again">Ta opp igjen</string>
     <string name="confirm_result_title">Bruke opptak?</string>
     <string name="confirm_result_message">Vil du bruke det siste opptaket?</string>
-    <string name="sound_recording_title_paused">"Satt på pause"</string>
+    <string name="sound_recording_title_paused">Satt på pause</string>
     <string name="sound_channel_title">Lydopptak</string>
     <string name="sound_channel_desc">Vedvarende varsel under lydopptak og varsel når opptaket er ferdig</string>
     <string name="settings_title">"Innstillinger"</string>

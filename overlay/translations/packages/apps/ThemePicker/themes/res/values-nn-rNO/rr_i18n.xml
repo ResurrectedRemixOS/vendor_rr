@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="bue_color_name">Lavendel</string>
+    <string name="red_color_name">Bær</string>
     <string name="wht_color_name">Skodde</string>
+    <string name="fruit1_color_name">Gul og raud tofargepalett</string>
+    <string name="fruit2_color_name">Grøn og oransje tofargepalett</string>
+    <string name="fruit3_color_name">Blå og grøn tofargepalett</string>
+    <string name="fruit4_color_name">Lyselilla og blå tofargepalett</string>
+    <string name="fruit5_color_name">Rosa og indigo tofargepalett</string>
 </resources>

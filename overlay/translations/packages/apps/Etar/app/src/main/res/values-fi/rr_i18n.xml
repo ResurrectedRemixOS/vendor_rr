@@ -4,7 +4,7 @@
     <string name="foreground_notification_title">Ajoitetaan uusia muistutuksia…</string>
     <string name="duplicate_label">Kaksoiskappale</string>
     <string name="preferences_real_event_colors">Käytä tapahtumien oikeita värejä</string>
-    <string name="week_start_locale_default">Järjestelmän oletus</string>
+    <string name="week_start_locale_default">"Oletussijainti"</string>
     <string name="preferences_staggered_display_title">Porrastettu näyttö</string>
     <string name="preferences_staggered_display_summary">Näytä päällekkäiset tapahtumat porrastetussa asettelussa</string>
     <string name="cal_export_error">Tapahtuman vieminen epäonnistui</string>

@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="nearby_places">Vietas blakus</string>
     <string name="lookup_settings_label">Tālruņa numura meklēšana</string>
     <string name="enable_forward_lookup_title">Tiešā meklēšana</string>
     <string name="enable_forward_lookup_summary">Rādīt tuvumā esošās vietas, meklējot tālrunī</string>

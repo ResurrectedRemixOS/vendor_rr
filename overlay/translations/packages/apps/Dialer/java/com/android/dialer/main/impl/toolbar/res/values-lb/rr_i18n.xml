@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="action_menu_overflow_description">Méi Optiounen</string>
+    <string name="dialer_hint_find_contact">Kontakter duerchsichen</string>
+    <string name="settings">Astellungen</string>
+</resources>

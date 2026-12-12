@@ -163,6 +163,8 @@
     <string name="hardware_keys_action_last_app">Posljednja aplikacija</string>
     <string name="hardware_keys_action_split_screen">"Podijeljeni ekran"</string>
     <string name="hardware_keys_action_kill_app">Zatvori aktivnu aplikaciju</string>
+    <string name="hardware_keys_action_partial_screenshot">Djelimičan snimak ekrana</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Promijeni način zvona</string>
     <string name="camera_sleep_on_release_title">Pregled ekrana</string>
     <string name="camera_sleep_on_release_summary">Polovično pritisnuto dugme održava ekran uključenim samo dok je pritisnuto</string>
     <string name="camera_launch_title">Pokreni kameru</string>
@@ -389,8 +391,8 @@
     <string name="network_traffic_mode_down">Samo preuzimanje</string>
     <string name="network_traffic_mode_all">Slanje i preuzimanje</string>
     <string name="network_traffic_position_title">Položaj</string>
-    <string name="network_traffic_autohide">Automatsko skrivanje</string>
-    <string name="network_traffic_autohide_summary">Sakrij praćenje saobraćaja kada nema aktivnosti</string>
+    <string name="network_traffic_autohide">Sakrij kada miruje</string>
+    <string name="network_traffic_autohide_summary">Ispod brzine postavljene ovdje</string>
     <string name="network_traffic_hide_arrows">Sakrij strelice</string>
     <string name="network_traffic_hide_arrows_summary">Sakrij strelice smjera slanja i preuzimanja</string>
     <string name="network_traffic_units_title">Jedinice mjerenja saobraćaja</string>

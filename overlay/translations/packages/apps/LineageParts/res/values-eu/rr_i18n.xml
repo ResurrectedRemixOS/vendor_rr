@@ -25,6 +25,8 @@
     <string name="live_display_anti_flicker_summary">Eten ugariak galarazi eta begien nekea murriztu argi gutxiko egoeretan. Kolore-zehaztasuna murritz dezake eta elementu batzuk bestela bistaratzeko moduari eragin.</string>
     <string name="live_display_color_profile_preview">"Kolorearen aurrebista"</string>
     <string name="hardware_keys_action_kill_app">Hondoko aplikazioa geldiarazi</string>
+    <string name="hardware_keys_action_partial_screenshot">Pantaila-argazki partziala</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Txandakatu tonu-modua</string>
     <string name="volume_panel_position_title">Bolumen-panelaren posizioa</string>
     <string name="click_partial_screenshot_title">Sakatu pantaila-argazki partziala egiteko</string>
     <string name="click_partial_screenshot_summary">Klik laburra Bolumen behera eta Botoia botoiekin pantaila-argazki partziala egiteko</string>

@@ -3,5 +3,12 @@
     <string name="esim_settings_title">eSIM सेटिङहरू</string>
     <string name="esim_toggle_title">eSIM</string>
     <string name="esim_toggle_summary">भर्चुअल SIM कार्ड प्रयोग गर्न अपरेटर प्रोफाइल डाउनलोड गरी सक्रिय गर्नुहोस्</string>
+    <string name="esim_toggle_enabling">eSIM सक्षम गर्दै…</string>
+    <string name="esim_toggle_disabling">eSIM निष्क्रिय गर्दै…</string>
+    <string name="esim_enable_warning_single">eSIM सक्षम गर्दा SIM %1$d बन्द हुनेछ। जारी राख्ने हो?</string>
+    <string name="esim_enable_warning_multiple">यी eSIM सक्षम गर्दा सबै भौतिक SIM बन्द हुनेछन्। जारी राख्ने हो?</string>
+    <string name="esim_enable_warning_unknown">eSIM सक्षम गर्दा भौतिक SIM बन्द हुन सक्छ। जारी राख्ने हो?</string>
+    <string name="esim_switch_failed">SIM बदल्न सकिएन। फेरि प्रयास गर्नुहोस्।</string>
     <string name="esim_toggle_dialog_cancel">"रद्द गर्नुहोस्"</string>
+    <string name="esim_toggle_dialog_continue">"ठिक छ"</string>
 </resources>

@@ -1,17 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <plurals name="hour">
-        <item quantity="other">%d گھنٹے</item>
-    </plurals>
-    <plurals name="minute">
-        <item quantity="other">%d منٹ</item>
-    </plurals>
-    <plurals name="second">
-        <item quantity="other">%d سیکنڈ</item>
-    </plurals>
-    <plurals name="call">
-        <item quantity="other">%d کالز</item>
-    </plurals>
     <string name="call_stats_detail_title">رابطے کی شماریات کی تفصیلات</string>
     <string name="call_stats_incoming">آنے والی: <xliff:g id="value">%s</xliff:g></string>
     <string name="call_stats_outgoing">جانے والی: <xliff:g id="value">%s</xliff:g></string>
@@ -40,4 +28,13 @@
     <string name="call_stats_title_count">کالز کی تعداد</string>
     <string name="call_stats_title_average_duration">اوسط کال کا دورانیہ</string>
     <string name="recent_calls_no_items_in_range">آپ کے کال لاگ میں منتخب وقت کی حد میں کوئی کال نہیں ہے۔</string>
+    <plurals name="hour">
+        <item quantity="other">%d گھنٹے</item>
+    </plurals>
+    <plurals name="minute">
+        <item quantity="other">%d منٹ</item>
+    </plurals>
+    <plurals name="second">
+        <item quantity="other">%d سیکنڈ</item>
+    </plurals>
 </resources>

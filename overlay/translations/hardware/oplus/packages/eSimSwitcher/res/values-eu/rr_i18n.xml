@@ -3,5 +3,12 @@
     <string name="esim_settings_title">eSIM ezarpenak</string>
     <string name="esim_toggle_title">"eSIMa"</string>
     <string name="esim_toggle_summary">Deskargatu eta aktibatu operadore-profil bat SIM txartel birtual bat erabiltzeko</string>
+    <string name="esim_toggle_enabling">eSIM aktibatzen…</string>
+    <string name="esim_toggle_disabling">eSIM desaktibatzen…</string>
+    <string name="esim_enable_warning_single">eSIM aktibatzeak %1$d SIM desaktibatuko du. Jarraitu nahi duzu?</string>
+    <string name="esim_enable_warning_multiple">eSIM horiek aktibatzeak SIM fisiko guztiak desaktibatuko ditu. Jarraitu nahi duzu?</string>
+    <string name="esim_enable_warning_unknown">eSIM aktibatzeak SIM fisikoak desaktiba ditzake. Jarraitu nahi duzu?</string>
+    <string name="esim_switch_failed">Ezin izan da SIMez aldatu. Saiatu berriro.</string>
     <string name="esim_toggle_dialog_cancel">"Utzi"</string>
+    <string name="esim_toggle_dialog_continue">"Ados"</string>
 </resources>

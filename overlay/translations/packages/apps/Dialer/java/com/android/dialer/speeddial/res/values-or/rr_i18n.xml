@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="favorites_header">"ପସନ୍ଦ"</string>
+    <string name="suggestions_header">ବାରମ୍ବାର</string>
+    <string name="speed_dial_add_button_text">ଯୋଡ଼ନ୍ତୁ</string>
+    <string name="speed_dial_remember_this_choice">ଏହି ପସନ୍ଦ ମନେରଖନ୍ତୁ</string>
+    <string name="speed_dial_disambig_dialog_title">କଲ ପ୍ରକାର ବାଛନ୍ତୁ</string>
+    <string name="disambig_option_video_call">"ଭିଡିଓ କଲ୍ କରନ୍ତୁ"</string>
+    <string name="disambig_option_voice_call">କଲ</string>
+    <string name="contact_menu_voice_call">ଭଏସ କଲ</string>
+    <string name="contact_menu_video_call">ଭିଡିଓ କଲ</string>
+    <string name="contact_menu_message">"ମେସେଜ୍‍ ଦିଅନ୍ତୁ"</string>
+    <string name="contact_menu_remove">କାଢ଼ନ୍ତୁ</string>
+    <string name="contact_menu_contact_info">କଣ୍ଟାକ୍ଟ ସୂଚନା</string>
+    <string name="suggested_contact_bottom_sheet_add_favorite_option">"ପସନ୍ଦ ଯୋଗ କରନ୍ତୁ"</string>
+    <string name="speed_dial_contacts_permission_description">ସ୍ପିଡ ଡାଏଲ ସକ୍ଷମ କରିବାକୁ କଣ୍ଟାକ୍ଟ ଅନୁମତି ଚାଲୁ କରନ୍ତୁ।</string>
+    <string name="speed_dial_turn_on_contacts_permission">"ଚାଲୁ କରନ୍ତୁ"</string>
+    <string name="speed_dial_no_contacts_description">ଆପଣ ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଫେଭରିଟ ଯୋଡ଼ିନାହାଁନ୍ତି</string>
+    <string name="speed_dial_no_contacts_action_text">"ପସନ୍ଦ ଯୋଗ କରନ୍ତୁ"</string>
+    <string name="speed_dial_remove_favorites">"ପସନ୍ଦଦାର୍‌ରୁ କାଢ଼ିଦିଅନ୍ତୁ"</string>
+</resources>

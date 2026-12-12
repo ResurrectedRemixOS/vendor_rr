@@ -4,7 +4,7 @@
     <string name="ambient_display_gestures_title">অ্যাম্বিয়েন্ট ডিসপ্লের আকৃতি</string>
     <string name="ambient_display_gestures_summary">স্ক্রিন জাগানোর অতিরিক্ত আকৃতি</string>
     <string name="pickup_sensor_title">পিকআপ সেন্সর</string>
-    <string name="hand_wave_gesture_flat_summary">ফোনটি সমতল পৃষ্ঠে উপুড় না থাকলে শুধু স্পন্দিত হবে</string>
+    <string name="hand_wave_gesture_flat_summary">ফোনটি সমতল পৃষ্ঠে উপুড় হয়ে না থাকলে শুধু পালস করুন</string>
     <string name="proximity_wake_title">প্রক্সিমিটি দিয়ে জাগান</string>
     <string name="proximity_wake_enable_title">প্রক্সিমিটি দিয়ে জাগান</string>
     <string name="device_gestures_panel_summary">বিশেষ ডিভাইসের আকৃতি</string>
@@ -30,7 +30,7 @@
     <string name="none">"কোনওটিই নয়"</string>
     <string name="button_panel_title">অতিরিক্ত বোতামসমূহ</string>
     <string name="button_swap_title">বাটন অদলবদল</string>
-    <string name="button_swap_summary">পুনঃসাম্প্রতিক ও ব্যাক বোতামের ক্রম বদলান</string>
+    <string name="button_swap_summary">সাম্প্রতিক এবং পিছনের বোতামগুলির ক্রম অদলবদল করুন</string>
     <string name="fingerprint_as_home_title">হোম হিসেবে ফিঙ্গারপ্রিন্ট</string>
     <string name="fingerprint_as_home_summary">ফিঙ্গারপ্রিন্ট সেন্সরকে হোম বাটন হিসেবে ব্যবহার করুন</string>
     <string name="fingerprint_wakeup_title">ফিঙ্গারপ্রিন্ট দিয়ে জাগানো</string>
@@ -44,8 +44,8 @@
     <string name="quick_charge_summary">কুইক চার্জ চালু বা বন্ধ করুন। এই সেটিং বদলানোর পর চার্জার খুলে আবার লাগান</string>
     <string name="camera_focus_fix_title">ক্যামেরা ফোকাস ফিক্স</string>
     <string name="camera_focus_fix_summary">ক্যামেরা ফোকাস না হলে এটি চালু করুন</string>
-    <string name="wake_on_gesture_title">আকৃতিতে ডিভাইস জাগান</string>
-    <string name="wake_on_gesture_summary">আকৃতি শনাক্ত হলে বিজ্ঞপ্তি পালস না করে ডিভাইস জাগান</string>
+    <string name="wake_on_gesture_title">অঙ্গভঙ্গিতে জাগান</string>
+    <string name="wake_on_gesture_summary">অঙ্গভঙ্গির ইভেন্টে বিজ্ঞপ্তি পালস না করে ডিভাইস জাগান</string>
     <string name="stylus_panel_title">"স্টাইলাস"</string>
     <string name="stylus_panel_summary">স্টাইলাস আচরণ নিয়ন্ত্রণ</string>
     <string name="stylus_removed_category_title">স্টাইলাস খুলে নেওয়া হয়েছে</string>

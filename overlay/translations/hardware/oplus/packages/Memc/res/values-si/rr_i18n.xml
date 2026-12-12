@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">වීඩියෝ චලන වැඩිදියුණු කිරීම</string>
+    <string name="memc_summary">MEMC මත පදනම් වූ වීඩියෝ ෆ්‍රේම් අතුරු-ගණනය තාක්ෂණය සජීවිකරණය වඩාත් සුමට කරයි.</string>
+    <string name="memc_supported_apps">සහාය දක්වන යෙදුම්</string>
+    <string name="memc_effect">ප්‍රශස්තකරණ බලපෑම</string>
+    <string name="memc_effect_60">තත්පරට fps 60 දක්වා වැඩි කරන්න</string>
+    <string name="memc_effect_120">තත්පරට fps 120 දක්වා වැඩි කරන්න</string>
+    <string name="memc_effect_120_summary">වඩා සුමට සංදර්ශකයක් නමුත් වැඩි බල පරිභෝජනයක්</string>
+    <string name="memc_apps_empty">වීඩියෝවක් වාදනය කරන අතරතුර වීඩියෝ චලන වැඩිදියුණු කිරීම ක්‍රියා කළ පසු යෙදුම් මෙහි දිස් වේ.</string>
+    <string name="memc_starting">චලන ප්‍රස්ථාර සුමටනය ක්‍රියාත්මක කරමින්</string>
+    <string name="memc_starting_120">Hyper චලන සුමටනය ක්‍රියාත්මක කරමින්</string>
+    <string name="memc_footer">පූර්ණ තිර තිරස් වීඩියෝ වාදනය කරන විට ක්‍රියා කරයි. බැටරි භාවිතය වැඩි වනු ඇත.</string>
+</resources>

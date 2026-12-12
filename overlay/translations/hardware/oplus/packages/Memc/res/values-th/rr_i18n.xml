@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">การปรับปรุงการเคลื่อนไหววิดีโอ</string>
+    <string name="memc_summary">เทคโนโลยีการแทรกเฟรมวิดีโอแบบ MEMC ทำให้แอนิเมชันลื่นไหลยิ่งขึ้น</string>
+    <string name="memc_supported_apps">แอปที่รองรับ</string>
+    <string name="memc_effect">เอฟเฟกต์การปรับปรุง</string>
+    <string name="memc_effect_60">เพิ่มเป็น 60 fps</string>
+    <string name="memc_effect_120">เพิ่มเป็น 120 fps</string>
+    <string name="memc_effect_120_summary">การแสดงผลลื่นขึ้นแต่ใช้พลังงานมากขึ้น</string>
+    <string name="memc_apps_empty">แอปจะแสดงที่นี่หลังจากเปิดการปรับปรุงการเคลื่อนไหววิดีโอและเล่นวิดีโอในแอปนั้น</string>
+    <string name="memc_starting">กำลังเปิดการทำให้การเคลื่อนไหวกราฟิกลื่นขึ้น</string>
+    <string name="memc_starting_120">กำลังเปิดการทำให้การเคลื่อนไหวแบบ Hyper ลื่นขึ้น</string>
+    <string name="memc_footer">ทำงานขณะเล่นวิดีโอในโหมดเต็มหน้าจอแนวนอน จะใช้แบตเตอรี่เพิ่มขึ้น</string>
+</resources>

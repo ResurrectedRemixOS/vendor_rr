@@ -5,7 +5,7 @@
     <string name="delete_selected">Izbriši odabrano</string>
     <string name="confirm">"Potvrdi"</string>
     <string name="discard">"Odbaci"</string>
-    <string name="record_again">Snimi ponovo</string>
+    <string name="record_again">Snimi ponovno</string>
     <string name="confirm_result_title">Upotrijebiti snimku?</string>
     <string name="confirm_result_message">Želite li upotrijebiti posljednju snimku?</string>
     <string name="dialog_permissions_notifications">Snimač treba dopuštenje za obavijesti kako bi prikazao upravljačke elemente snimanja</string>
@@ -15,5 +15,5 @@
     <string name="delete_all_title">Izbriši sve</string>
     <string name="delete_all_message">Želite li sigurno izbrisati sve snimke? Ova radnja se ne može poništiti</string>
     <string name="delete_selected_title">Izbriši odabrano</string>
-    <string name="delete_selected_message">Želite li sigurno izbrisati odabrane snimke? Ova radnja se ne može poništiti</string>
+    <string name="delete_selected_message">Jeste li sigurni da želite izbrisati odabrane snimke? Ovo se ne može poništiti</string>
 </resources>

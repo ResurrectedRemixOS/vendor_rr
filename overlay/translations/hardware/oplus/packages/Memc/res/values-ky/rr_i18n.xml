@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Видеонун кыймылын жакшыртуу</string>
+    <string name="memc_summary">MEMC негизиндеги видео кадрларды интерполяциялоо технологиясы анимацияны жылмакай кылат.</string>
+    <string name="memc_supported_apps">Колдоого алынган колдонмолор</string>
+    <string name="memc_effect">Оптималдаштыруунун натыйжасы</string>
+    <string name="memc_effect_60">60 fps чейин күчөтүү</string>
+    <string name="memc_effect_120">120 fps чейин күчөтүү</string>
+    <string name="memc_effect_120_summary">Экран жылмакай, бирок кубат көбүрөөк сарпталат</string>
+    <string name="memc_apps_empty">Колдонмодо видео ойнотулуп жатканда видеонун кыймылын жакшыртуу иштетилгенден кийин колдонмолор бул жерде көрүнөт.</string>
+    <string name="memc_starting">Кыймыл графикасын жылмакайлоо күйгүзүлүүдө</string>
+    <string name="memc_starting_120">Hyper кыймылды жылмакайлоо күйгүзүлүүдө</string>
+    <string name="memc_footer">Толук экрандагы горизонталдык видеолорду ойнотуканда иштейт. Батареянын сарпталышы көбөйөт.</string>
+</resources>

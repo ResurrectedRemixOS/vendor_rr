@@ -12,6 +12,12 @@
     <string name="space_trackpad_summary">Курсорду жылдыруу үчүн боштук баскычында сүрүңүз</string>
     <string name="backspace_trackpad">Артка баскычынын трекпады</string>
     <string name="backspace_trackpad_summary">Өчүрүү баскычын сүрүп сөздөрдү өчүрүү</string>
+    <string name="swipe_down_for_digits">Сандар үчүн ылдый сүрүү</string>
+    <string name="swipe_down_for_digits_summary">Баскычты ылдый сүрүп, анда көрсөтүлгөн санды терүү</string>
+    <string name="show_clipboard_suggestions">Буферден сунуштар</string>
+    <string name="show_clipboard_suggestions_summary">Жакында көчүрүлгөн текстти жана тастыктоо коддорун сунуштоо</string>
+    <string name="clipboard_suggestion_description"><xliff:g id="text" example="482913">%s</xliff:g> чаптоо</string>
+    <string name="clipboard_suggestion_sensitive_description">Көчүрүлгөн текстти чаптоо</string>
     <string name="show_longpress_hints">Узак басканда жардам көрсөтүү</string>
     <string name="show_longpress_hints_summary">Колдоого алынган баскычтар үчүн узак басуунун жардамын көрсөтөт</string>
     <string name="show_emoji_key">Эмодзи баскычын көрсөтүү</string>

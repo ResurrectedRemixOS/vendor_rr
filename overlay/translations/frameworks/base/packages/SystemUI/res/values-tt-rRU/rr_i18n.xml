@@ -53,6 +53,7 @@
     <string name="keyboard_shortcut_group_applications_contacts">Контактлар</string>
     <string name="keyboard_shortcut_group_applications_calendar">Календарь</string>
     <string name="save">Саклау</string>
+    <string name="reset">Ташлау</string>
     <string name="qs_edit_settings">Көйләүләр</string>
     <string name="qs_edit_menu_content_description">Көйләүләр</string>
     <string name="accessibility_quick_access_dialog_title">Махсус мөмкинлекләр</string>
@@ -81,6 +82,7 @@
     <string name="shortcut_helper_category_system">Система</string>
     <string name="shortcutHelper_category_accessibility">Махсус мөмкинлекләр</string>
     <string name="shortcut_helper_category_a11y">Махсус мөмкинлекләр</string>
+    <string name="shortcut_helper_reset_button_text">Ташлау</string>
     <string name="shortcut_helper_customize_dialog_cancel_button_label">Баш тарту</string>
     <string name="qs_edit_mode_category_accessibility">Махсус мөмкинлекләр</string>
     <string name="qs_edit_mode_category_privacy">Хосусыйлык</string>

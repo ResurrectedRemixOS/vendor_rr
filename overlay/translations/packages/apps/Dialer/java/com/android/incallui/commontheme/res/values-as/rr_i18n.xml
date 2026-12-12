@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="incall_content_description_end_call">"কল সমাপ্ত কৰক"</string>
+    <string name="incall_content_description_muted">নীৰৱ</string>
+    <string name="incall_content_description_unmuted">আনমিউট কৰা হ’ল</string>
+    <string name="incall_content_description_swap_calls">কল সলনি কৰক</string>
+    <string name="incall_content_description_swap_sim">SIM সলনি কৰক</string>
+    <string name="incall_content_description_merge_calls">"কল একেলগ কৰক"</string>
+    <string name="incall_content_description_earpiece">"হেণ্ডছেট ইয়েৰপিচ"</string>
+    <string name="incall_content_description_speaker">"স্পীকাৰ"</string>
+    <string name="incall_content_description_headset">"তাঁৰযুক্ত হেডছেট"</string>
+    <string name="incall_content_description_hold">কল হোল্ডত ৰাখক</string>
+    <string name="incall_content_description_unhold">কল পুনৰ আৰম্ভ কৰক</string>
+    <string name="incall_content_description_video_on">ভিডিঅ\' অন</string>
+    <string name="incall_content_description_video_off">ভিডিঅ\' অফ</string>
+    <string name="incall_content_description_swap_video">ভিডিঅ\' সলনি কৰক</string>
+    <string name="incall_label_speaker">"স্পীকাৰ"</string>
+</resources>

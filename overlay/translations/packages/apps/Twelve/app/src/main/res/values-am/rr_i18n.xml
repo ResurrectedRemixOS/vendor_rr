@@ -46,8 +46,8 @@
     <string name="audio_information">የኦዲዮ መረጃ</string>
     <string name="audio_effects">የኦዲዮ ውጤቶች</string>
     <string name="playback_speed">የመልሶ ማጫወት ፍጥነት</string>
-    <string name="playback_pitch_slider_description">የመልሶ ማጫወት ድምጸ-ከል</string>
-    <string name="playback_pitch_unlock">የድምጸ-ከል ለውጥን ይክፈቱ</string>
+    <string name="playback_pitch_slider_description">የማጫወቻ ድምፀት</string>
+    <string name="playback_pitch_unlock">የድምፀት ለውጥን ክፈት</string>
     <string name="playback_warning">የመልሶ ማጫወት ማራገፊያ ባህሪ ሲነቃ ፍጥነት እና ድምጸ-ከል በትክክል ላይሰሩ ይችላሉ። በመተግበሪያው ቅንብሮች ውስጥ ያጥፉት ወይም ያብሩት።</string>
     <string name="visualizer">ቪዥዋላይዘር</string>
     <string name="audio_potential_issues">ሊኖሩ የሚችሉ ችግሮች</string>
@@ -82,7 +82,7 @@
     <string name="audio_output_device_type_headphones">"የራስ ላይ ማዳመጫዎች"</string>
     <string name="audio_output_device_type_external_speakers">ውጫዊ ድምጽ ማጉያዎች</string>
     <string name="audio_output_device_type_hdmi">HDMI</string>
-    <string name="audio_output_device_type_remote">ርቀት</string>
+    <string name="audio_output_device_type_remote">የርቀት</string>
     <string name="audio_output_device_type_hearing_aid">የመስሚያ መሳሪያ</string>
     <string name="audio_format_compression_unknown">"ያልታወቀ"</string>
     <string name="audio_format_compression_lossy">ኪሳራ ያለው</string>

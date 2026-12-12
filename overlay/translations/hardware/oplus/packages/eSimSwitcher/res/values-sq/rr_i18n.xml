@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="esim_toggle_enabling">Po aktivizohet eSIM…</string>
+    <string name="esim_toggle_disabling">Po çaktivizohet eSIM…</string>
+    <string name="esim_enable_warning_single">Aktivizimi i eSIM do të çaktivizojë SIM %1$d. Vazhdo?</string>
+    <string name="esim_enable_warning_multiple">Aktivizimi i këtyre eSIM-ve do të çaktivizojë të gjitha kartat SIM fizike. Vazhdo?</string>
+    <string name="esim_enable_warning_unknown">Aktivizimi i eSIM mund të çaktivizojë kartat SIM fizike. Vazhdo?</string>
+    <string name="esim_switch_failed">Nuk u ndërruan kartat SIM. Provo përsëri.</string>
+    <string name="esim_toggle_dialog_continue">"Në rregull"</string>
+</resources>

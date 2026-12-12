@@ -15,5 +15,6 @@
     <string name="zen_mode_starred_contacts_empty_name">(Исемсез)</string>
     <string name="help_label">Ярдәм &amp; кайтаваз</string>
     <string name="user_nickname">Кушамат</string>
+    <string name="guest_reset_guest_confirm_button">Ташлау</string>
     <string name="guest_exit_save_data_button">Саклау</string>
 </resources>

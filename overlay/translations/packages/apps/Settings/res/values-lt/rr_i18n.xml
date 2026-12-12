@@ -61,23 +61,11 @@
     <string name="lock_settings_picker_pattern_size_message">Pasirinkite piešinio dydį</string>
     <string name="max_refresh_rate_title">Didžiausias atnaujinimo dažnis</string>
     <string name="min_refresh_rate_title">Mažiausias atnaujinimo dažnis</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Pirštų atspaudų jutiklis yra planšetinio kompiuterio priekyje.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Pirštų atspaudų jutiklis yra įrenginio priekyje.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">Pirštų atspaudų jutiklis yra telefono priekyje.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Pirštų atspaudų jutiklis yra planšetinio kompiuterio gale.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Pirštų atspaudų jutiklis yra įrenginio gale.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Pirštų atspaudų jutiklis yra telefono gale.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Pirštų atspaudų jutiklis yra planšetinio kompiuterio šone.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Pirštų atspaudų jutiklis yra įrenginio šone.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">Pirštų atspaudų jutiklis yra telefono šone.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Palieskite jutiklį planšetinio kompiuterio priekyje.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Palieskite jutiklį įrenginio priekyje.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Palieskite jutiklį telefono priekyje.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Palieskite jutiklį planšetinio kompiuterio gale.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Palieskite jutiklį įrenginio gale.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Palieskite jutiklį telefono gale.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Palieskite jutiklį planšetinio kompiuterio šone.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Palieskite jutiklį įrenginio šone.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Palieskite jutiklį telefono šone.</string>
     <string name="show_navbar_hint_title">Naršymo užuomina</string>
     <string name="show_navbar_hint_summary">Rodyti naršymo užuominos juostą ekrano apačioje</string>

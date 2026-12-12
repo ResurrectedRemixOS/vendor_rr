@@ -3,7 +3,7 @@
     <string name="clock">"Reloxo"</string>
     <string name="accessibility_adaptive_brightness">"Brillo intelixente"</string>
     <string name="status_bar_icons_title">Iconas da barra de estado</string>
-    <string name="status_bar_firewall">Cortalumes</string>
+    <string name="status_bar_firewall">Firewall</string>
     <string name="battery_notification_channel_tv">Aviso de batería</string>
     <string name="screenshot_delete_label">"Eliminar"</string>
     <string name="screenshot_delete_description">Eliminar captura de pantalla</string>

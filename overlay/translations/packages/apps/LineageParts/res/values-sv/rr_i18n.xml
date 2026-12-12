@@ -3,6 +3,8 @@
     <string name="pulse_length_blink">Blinka</string>
     <string name="charging_control_limit_summary">Aktuell gräns: %d %%</string>
     <string name="live_display_color_profile_preview">"Förhandsgranska färger"</string>
+    <string name="hardware_keys_action_partial_screenshot">Delvis skärmbild</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Växla ringlägesläge</string>
     <string name="volbtn_cursor_control_title">Kontroll över tangentbordsmarkören</string>
     <string name="volume_panel_position_title">Volympanelens position</string>
     <string name="navigation_bar_back_long_press_title">Åtgärd för långt tryck på Tillbaka</string>

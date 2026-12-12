@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sms_other">Tekst</string>
+    <string name="nameLabelsGroup">Namme</string>
+    <string name="full_name">Namme</string>
+    <string name="phoneLabelsGroup">Telefoan</string>
+    <string name="emailLabelsGroup">E-mail</string>
+    <string name="ghostData_title">Titel</string>
+    <string name="email_other">E-mail</string>
+    <string name="email">E-mail</string>
+    <string name="postal_country">Lân</string>
+</resources>

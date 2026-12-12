@@ -8,8 +8,8 @@
     <string name="device_line_out">లైన్ అవుట్</string>
     <string name="devices">"డివైజ్‌లు"</string>
     <string name="virtualizer">వర్చువలైజర్</string>
-    <string name="bass">బాస్</string>
+    <string name="bass">బాస్‌</string>
     <string name="rename">"పేరు మార్చండి"</string>
-    <string name="remove_custom_preset_warning_message">%1$s ను తీసివేయాలని మీరు ఖచ్చితంగా అనుకుంటున్నారా?</string>
+    <string name="remove_custom_preset_warning_message">%1$sను తీసివేయాలని మీరు ఖచ్చితంగా అనుకుంటున్నారా?</string>
     <string name="picker_title">మ్యూజిక్ ఎఫెక్ట్స్ కంట్రోల్ ప్యానెల్</string>
 </resources>

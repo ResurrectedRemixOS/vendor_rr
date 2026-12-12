@@ -32,7 +32,7 @@
     <string name="display_location">സ്ഥലം പ്രദർശിപ്പിക്കുക</string>
     <string name="maximum_number_of_lines">ഇവന്റിലെ പരമാവധി വരികളുടെ എണ്ണം</string>
     <string name="default_start_last">മുമ്പ് ഉപയോഗിച്ച കാഴ്ച</string>
-    <string name="week_start_locale_default">ലൊക്കെയിലിന്റെ സ്ഥിരം</string>
+    <string name="week_start_locale_default">സ്ഥിരമായ ലൊക്കേൽ</string>
     <string name="preferences_days_per_week_title">ആഴ്ചയിലെ ദിവസങ്ങൾ</string>
     <string name="preferences_days_per_week_dialog">ആഴ്ചയിലെ ദിവസങ്ങൾ</string>
     <string name="preferences_default_event_duration_title">സ്ഥിര ഇവന്റ് ദൈർഘ്യം</string>
@@ -44,7 +44,7 @@
     <string name="preferences_default_snooze_delay_dialog">സ്ഥിര നീട്ടിവെക്കൽ</string>
     <string name="preferences_staggered_display_title">സ്റ്റാഗ്ഡ് പ്രദർശനം</string>
     <string name="preferences_staggered_display_summary">ഓവർലാപ്പ് ചെയ്യുന്ന ഇവന്റുകൾ സ്റ്റാഗ്ഡ് ലേഔട്ടിൽ പ്രദർശിപ്പിക്കുക</string>
-    <string name="app_copyright">© 2015-<xliff:g>%1$s</xliff:g> The Etar Project. ചില ഭാഗങ്ങൾ © 2005-<xliff:g>%1$s</xliff:g> The Android Open Source Project.</string>
+    <string name="app_copyright">© 2015-<xliff:g>%1$s</xliff:g> The Etar Project. Portions © 2005-<xliff:g>%1$s</xliff:g> The Android Open Source Project.</string>
     <string name="authors">രചയിതാക്കൾ</string>
     <string name="changelog">മാറ്റങ്ങളുടെ പട്ടിക</string>
     <string name="license">"ലൈസന്‍സ്"</string>

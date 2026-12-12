@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="swipe_down_for_digits">向下滑动输入数字</string>
+    <string name="swipe_down_for_digits_summary">向下滑动按键即可输入按键上显示的数字</string>
+    <string name="show_clipboard_suggestions">根据剪切板内容给出的建议</string>
+    <string name="show_clipboard_suggestions_summary">建议最近复制的文本和验证码</string>
+    <string name="clipboard_suggestion_description">粘贴 <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">粘贴已复制的文本</string>
+</resources>

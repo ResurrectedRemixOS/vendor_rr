@@ -15,7 +15,7 @@
     <string name="menu_fav_add">"मनपर्नेहरूमा थप्नुहोस्"</string>
     <string name="menu_share">"सेयर गर्नुहोस्"</string>
     <string name="menu_favorites">"मन पर्ने कुराहरू"</string>
-    <string name="menu_history">"इतिहास"</string>
+    <string name="menu_history">इतिहास</string>
     <string name="menu_downloads">"डाउनलोडहरू"</string>
     <string name="menu_shortcut">"सर्टकट हाल्नुहोस्"</string>
     <string name="menu_desktop_shortcuts">डेस्कटप सर्टकटहरू</string>
@@ -67,7 +67,7 @@
     <string name="pref_suggestions_provider">सुझाव प्रदायक</string>
     <string name="pref_reach_mode_title">रिच मोड</string>
     <string name="pref_reach_mode_summary">एक हातले सजिलै चलाउन इन्टरफेस तत्वहरू सार्नुहोस्</string>
-    <string name="history_title">"इतिहास"</string>
+    <string name="history_title">इतिहास</string>
     <string name="history_empty">यहाँ केही छैन, तपाईंको इतिहास यहाँ हेर्न इन्टरनेटमा ब्राउज गर्नुहोस्</string>
     <string name="history_date_format">EEEE MMMM dd yyyy, HH:mm</string>
     <string name="history_delete_title">"हिस्ट्री मेटाउनुहोस्"</string>
@@ -92,7 +92,7 @@
     <string name="auth_dialog_detail">%1$s लाई प्रयोगकर्ता नाम र पासवर्ड चाहिन्छ।</string>
     <string name="auth_dialog_login">लग इन गर्नुहोस्</string>
     <string name="shortcut_new_incognito_tab">नयाँ गोप्य ट्याब</string>
-    <string name="suggestions_provider_history">"इतिहास"</string>
+    <string name="suggestions_provider_history">इतिहास</string>
     <string name="suggestions_provider_none">"कुनै पनि होइन"</string>
     <string name="search_bar_hint">"खोज्नुहोस्"</string>
     <string name="ssl_cert_dialog_title">SSL प्रमाणपत्र विवरण</string>

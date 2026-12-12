@@ -126,7 +126,7 @@
     <string name="enable_offload">Washa offload</string>
     <string name="enable_offload_summary">Tumia njia ya sauti ya offload kwa uchezaji wa sauti. Kuizima kunaweza kuongeza matumizi ya nguvu, lakini kunaweza kusaidia ukikumbana na matatizo ya uchezaji wa sauti au uchakataji</string>
     <string name="enable_float_output">Washa utoaji wa 32-bit floating point</string>
-    <string name="enable_float_output_summary">Tumia utoaji wa 32-bit PCM floating point ubora wa sauti unapoweza kufaidika nao. Athari za sauti kama vidhibiti vya kasi na mwinuko zitaacha kufanya kazi katika hali hii. Kubadilisha chaguo hili kunahitaji programu kuanzishwa upya</string>
+    <string name="enable_float_output_summary">Tumia matokeo ya PCM ya biti 32 ya nukta-kelele pale ubora wa sauti unapofaidika nayo. Athari za sauti kama udhibiti wa kasi na sauti zitaacha kufanya kazi katika hali hii. Kubadilisha chaguo hili kunahitaji programu kuanzishwa upya</string>
     <string name="stop_playback_on_task_removed">Simamisha uchezaji programu inapoondolewa kwenye zilizotumika majuzi</string>
     <string name="stop_playback_on_task_removed_summary">Simamisha uchezaji programu inapofutwa kwenye zilizotumika majuzi</string>
     <string name="skip_silence">Ruka ukimya</string>
@@ -138,9 +138,9 @@
     <string name="reset_local_stats_success">Takwimu za uchezaji wa midia ya ndani zimewekwa upya</string>
     <string name="rescan_media_store">Anzisha kuchanganua upya hifadhidata ya MediaStore</string>
     <string name="rescan_media_store_confirm_title">Changanua upya hifadhidata ya MediaStore</string>
-    <string name="rescan_media_store_confirm_message">Je, ungependa kuanzisha kuchanganua upya hifadhidata ya MediaStore? Hii inaweza kurekebisha vipengee vya midia ya ndani vinavyokosekana</string>
+    <string name="rescan_media_store_confirm_message">Je, ungependa kuanzisha upya uchanganuzi wa hifadhidata ya MediaStore? Hii inaweza kurekebisha vipengee vya midia vinavyokosekana</string>
     <string name="rescan_media_store_confirm_positive">Changanua upya</string>
-    <string name="rescan_media_store_started">Kuchanganua upya MediaStore kumeanza</string>
+    <string name="rescan_media_store_started">Uchanganuzi wa MediaStore umeanza</string>
     <string name="split_local_devices">Gawanya vifaa vya ndani</string>
     <string name="split_local_devices_summary">Ikiwashwa, hifadhi ya ndani na vifaa vya nje (kadi za SD, vifaa vya USB, n.k.) vitaonekana chini ya watoa huduma tofauti</string>
     <string name="now_playing_widget_description">"Inacheza sasa hivi"</string>
@@ -152,8 +152,8 @@
     <string name="genre_audios_header">Sauti</string>
     <string name="queue">"Foleni"</string>
     <string name="sort_by_artist_name">Jina la msanii</string>
-    <string name="sort_by_creation_date">Imeundwa tarehe</string>
-    <string name="sort_by_last_modified">Imebadilishwa mara ya mwisho</string>
+    <string name="sort_by_creation_date">Iliundwa tarehe</string>
+    <string name="sort_by_last_modified">Ilibadilishwa mara ya mwisho</string>
     <string name="sort_by_last_activity">Shughuli ya mwisho</string>
     <string name="sort_by_name">"Jina"</string>
     <string name="sort_by_play_count">Idadi ya kucheza</string>
@@ -172,7 +172,7 @@
     <string name="content_description_play_pause">Cheza/sitisha</string>
     <string name="content_description_thumbnail">Picha ndogo</string>
     <string name="play_all">"Cheza zote"</string>
-    <string name="shuffle_play">Cheza kwa mpangilio wa nasibu</string>
+    <string name="shuffle_play">Cheza kwa kuchanganya</string>
     <string name="library_item_no_permissions">"Hakuna ruhusa"</string>
     <string name="library_item_no_permissions_description">Programu haina ruhusa zinazohitajika</string>
     <string name="library_item_albums">"Albamu"</string>
@@ -202,7 +202,7 @@
     <string name="provider">Mtoa huduma</string>
     <string name="create_playlist_error_empty_name">Jina halijabainishwa</string>
     <string name="shuffle_on">Washa kuchanganya</string>
-    <string name="shuffle_off">Shuffle off</string>
+    <string name="shuffle_off">Kuchanganya imezimwa</string>
     <string name="repeat_all">Rudia zote</string>
     <string name="repeat_one">Rudia moja</string>
     <string name="repeat_off">Zima kurudia</string>

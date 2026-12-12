@@ -3,15 +3,15 @@
     <string name="cancel">"Atcelt"</string>
     <string name="finish">Pabeigt</string>
     <string name="done">"Gatavs"</string>
-    <string name="setup_welcome_message">Laipni lūdzam ierīcē <xliff:g id="name" example="LineageOS">%1$s</xliff:g></string>
+    <string name="setup_welcome_message">Laipni lūdzam: <xliff:g id="name" example="LineageOS">%1$s</xliff:g></string>
     <string name="setup_managed_profile_welcome_message">Iestatiet darba profilu</string>
     <string name="accessibility_settings">"Pieejamības iestatījumi"</string>
     <string name="device_info">"Informācija par ierīci"</string>
     <string name="device_information">"Informācija par ierīci"</string>
     <string name="device_info_serial">"Sērijas numurs"</string>
     <string name="setup_locale">"Valoda"</string>
-    <string name="sim_locale_changed">Atrasta %1$s SIM karte</string>
-    <string name="setup_euicc">Iestatiet eSIM</string>
+    <string name="sim_locale_changed">Noteikta %1$s SIM karte</string>
+    <string name="setup_euicc">Iestatīt eSIM</string>
     <string name="esim_support_summary">Iestatiet eSIM vai ievietojiet SIM karti. Lai ievietotu SIM karti, izlasiet ierīces komplektā iekļautos norādījumus.</string>
     <string name="sim_missing_skip_title">Izlaist SIM iestatīšanu?</string>
     <string name="sim_missing_skip_message">Ja izlaidīsiet šo soli, nebūsiet savienots ar mobilo tīklu, līdz iestatījumos neiestatīsiet SIM karti.</string>

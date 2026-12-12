@@ -46,6 +46,7 @@
     <string name="private_dns_mode_off">تاقاق</string>
     <string name="adb_warning_title">USB سازلاشقا يول قويامدۇ؟</string>
     <string name="no_application">يوق</string>
+    <string name="debug_input_category">كىرگۈز</string>
     <string name="media_category">ۋاسىتە</string>
     <string name="debug_applications_category">ئەپلەر</string>
     <string name="loading_injected_setting_summary">يۈكلەۋاتىدۇ…</string>

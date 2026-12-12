@@ -32,7 +32,7 @@
     <string name="display_location">Onyesha eneo</string>
     <string name="maximum_number_of_lines">Idadi ya juu ya mistari katika tukio</string>
     <string name="default_start_last">Mwonekano uliotumika awali</string>
-    <string name="week_start_locale_default">Chaguo-msingi la lugha</string>
+    <string name="week_start_locale_default">"Eneo la kawaida"</string>
     <string name="preferences_days_per_week_title">Siku kwa wiki</string>
     <string name="preferences_days_per_week_dialog">Siku kwa wiki</string>
     <string name="preferences_default_event_duration_title">Muda chaguo-msingi wa tukio</string>

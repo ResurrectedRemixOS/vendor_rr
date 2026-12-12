@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="voice_call">ଭଏସ କଲ</string>
+    <string name="video_call">"ଭିଡିଓ କଲ୍ କରନ୍ତୁ"</string>
+    <string name="add_to_contacts">"କଣ୍ଟାକ୍ଟ ଯୋଗ କରନ୍ତୁ"</string>
+    <string name="send_a_message">"ମେସେଜ୍‍ ଦିଅନ୍ତୁ"</string>
+    <string name="not_spam">ସ୍ପାମ ନୁହେଁ</string>
+    <string name="block_number">"ବ୍ଲକ କରନ୍ତୁ"</string>
+    <string name="unblock_number">"ଅନବ୍ଲକ କରନ୍ତୁ"</string>
+    <string name="block_and_optionally_report_spam">ବ୍ଲକ/ସ୍ପାମ ରିପୋର୍ଟ</string>
+    <string name="copy_number">ନମ୍ବର କପି କରନ୍ତୁ</string>
+</resources>

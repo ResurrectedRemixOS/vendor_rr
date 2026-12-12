@@ -84,6 +84,8 @@
     <string name="hardware_keys_action_sleep">"Isključen ekran"</string>
     <string name="hardware_keys_action_split_screen">"Podeljeni ekran"</string>
     <string name="hardware_keys_action_kill_app">Zatvori aplikaciju u prvom planu</string>
+    <string name="hardware_keys_action_partial_screenshot">Delimičan snimak ekrana</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Promeni režim zvona</string>
     <string name="volbtn_cursor_control_off">"Onemogućeno"</string>
     <string name="power_end_call_title">Završite poziv</string>
     <string name="volume_panel_position_title">Položaj panela za jačinu zvuka</string>
@@ -188,7 +190,7 @@
     <string name="trust_feature_selinux_value_enforcing">"Strogi"</string>
     <string name="trust_feature_selinux_value_disabled">"Onemogućeno"</string>
     <string name="trust_feature_security_patches_value_new">Ažurno</string>
-    <string name="trust_feature_security_patches_value_medium">Uskoro će biti zastarelo</string>
+    <string name="trust_feature_security_patches_value_medium">Zastarelo pre nekoliko meseci</string>
     <string name="trust_feature_security_patches_value_old">Zastarelo</string>
     <string name="trust_feature_encryption">"Šifrovanje"</string>
     <string name="trust_feature_encryption_value_enabled">"Omogućeno"</string>

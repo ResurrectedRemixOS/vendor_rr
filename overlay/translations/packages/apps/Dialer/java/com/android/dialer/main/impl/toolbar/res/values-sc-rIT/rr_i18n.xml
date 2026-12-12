@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="description_clear_search">Cantzella sa chirca</string>
+    <string name="action_menu_overflow_description">Àteras optziones</string>
+    <string name="dialer_hint_find_contact">Chirca cuntatos</string>
+    <string name="settings">Cunfiguratziones</string>
+</resources>

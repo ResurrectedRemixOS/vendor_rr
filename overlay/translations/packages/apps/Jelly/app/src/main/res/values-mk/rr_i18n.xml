@@ -106,7 +106,7 @@
     <string name="ssl_cert_dialog_organization">Организација (O)</string>
     <string name="ssl_cert_dialog_organizational_unit">Организациска единица (UN)</string>
     <string name="ssl_cert_dialog_issued_on">Издадено на</string>
-    <string name="ssl_cert_dialog_expires_on">Istекува на</string>
+    <string name="ssl_cert_dialog_expires_on">Истекува на</string>
     <string name="ssl_cert_dialog_dismiss">"Отфрли"</string>
     <string name="ssl_error_untrusted">"Сертификатов не е од доверлив орган."</string>
     <string name="ssl_error_mismatch">"Името на сајтот не се совпаѓа со името на сертификатот."</string>

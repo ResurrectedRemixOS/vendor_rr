@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="current_voicemail_greeting_record_instruction">గ్రీటింగ్ రికార్డ్ చేయండి</string>
+    <string name="current_voicemail_greeting_recording_title">నా వాయిస్‌మెయిల్ గ్రీటింగ్</string>
+</resources>

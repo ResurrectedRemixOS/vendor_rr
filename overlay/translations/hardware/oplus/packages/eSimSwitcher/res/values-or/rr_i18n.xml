@@ -3,5 +3,12 @@
     <string name="esim_settings_title">eSIM ସେଟିଂସ</string>
     <string name="esim_toggle_title">eSIM</string>
     <string name="esim_toggle_summary">ଭର୍ଚୁଆଲ ସିମ କାର୍ଡ ବ୍ୟବହାର ପାଇଁ ଏକ ଅପରେଟର ପ୍ରୋଫାଇଲ ଡାଉନଲୋଡ ଓ ସକ୍ରିୟ କରନ୍ତୁ</string>
+    <string name="esim_toggle_enabling">eSIM ଚାଲୁ ହେଉଛି…</string>
+    <string name="esim_toggle_disabling">eSIM ବନ୍ଦ ହେଉଛି…</string>
+    <string name="esim_enable_warning_single">eSIM ଚାଲୁ କଲେ SIM %1$d ବନ୍ଦ ହୋଇଯିବ। ଜାରି ରଖିବେ?</string>
+    <string name="esim_enable_warning_multiple">ଏହି eSIM ଗୁଡ଼ିକ ଚାଲୁ କଲେ ସମସ୍ତ ଫିଜିକାଲ SIM ବନ୍ଦ ହୋଇଯିବ। ଜାରି ରଖିବେ?</string>
+    <string name="esim_enable_warning_unknown">eSIM ଚାଲୁ କଲେ ଫିଜିକାଲ SIM ବନ୍ଦ ହୋଇପାରେ। ଜାରି ରଖିବେ?</string>
+    <string name="esim_switch_failed">SIM ସ୍ୱିଚ କରିପାରିଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
     <string name="esim_toggle_dialog_cancel">"ବାତିଲ କରନ୍ତୁ"</string>
+    <string name="esim_toggle_dialog_continue">"ଠିକ ଅଛି"</string>
 </resources>

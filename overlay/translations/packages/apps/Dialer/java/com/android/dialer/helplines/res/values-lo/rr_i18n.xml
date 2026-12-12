@@ -1,26 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="helplines_name">ສາຍດ່ວນ</string>
-    <string name="helplines_loading">"ກຳລັງໂຫລດ…"</string>
-    <string name="helplines_empty">ບໍ່ພົບສາຍດ່ວນ.\nໃສ່ຊິມກາດ ແລະ ລອງໃໝ່</string>
-    <string name="helplines_help">"ຊ່ວຍເຫຼືອ"</string>
-    <string name="helplines_help_title">ໂທຫາເບີເຫຼົ່ານີ້ໄດ້ຢ່າງປອດໄພ</string>
-    <string name="helplines_help_message">ບໍ່ມີເບີໃດໃນນີ້ຢູ່ໃນປະຫວັດການໂທຂອງທ່ານ.\nທ່ານສາມາດກົດລາຍການໃດກໍໄດ້ເພື່ອເບິ່ງຂໍ້ມູນເພີ່ມເຕີມ</string>
-    <string name="helplines_help_more_message">ລາຍການສາຍດ່ວນຖືກເຕີມຂໍ້ມູນໂດຍຜູ້ປະກອບສ່ວນດ້ວຍຕົນເອງ. ຫາກທ່ານພົບຂໍ້ມູນທີ່ຂາດຫາຍ ຫຼື ບໍ່ຖືກຕ້ອງ, ກະລຸນາຕິດຕໍ່ພວກເຮົາທີ່ <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g></string>
-    <string name="helpline_button_more">"ເພີ່ມເຕີມ"</string>
-    <string name="unknown_helpline_name">ອົງກອນທີ່ບໍ່ຮູ້ຈັກ</string>
-    <string name="helpline_name">"ຊື່"</string>
-    <string name="helpline_org">"ອົງກອນ"</string>
-    <string name="helpline_categories">"ໝວດໝູ່"</string>
-    <string name="helpline_number">"ໝາຍເລກ"</string>
-    <string name="helpline_website">"ເວັບໄຊ"</string>
-    <string name="helpline_language_cree">ຄຣີ</string>
-    <string name="helpline_language_english">"ພາສາອັງກິດ"</string>
-    <string name="helpline_language_french">"ຝຣັ່ງ"</string>
-    <string name="helpline_language_german">"ເຢຍລະມັນ"</string>
-    <string name="helpline_language_inuktitut">ອິນຸກຕິຕຸດ</string>
-    <string name="helpline_language_ojibway">ໂອຈິບເວ</string>
-    <string name="helpline_language_turkish">"ເຕີກິສ"</string>
     <string name="helpline_category_abuse">ການລ່ວງລະເມີດ</string>
     <string name="helpline_category_acohol">ແອວກອຮໍ</string>
     <string name="helpline_category_addiction">ການຕິດ</string>
@@ -69,4 +48,25 @@
     <string name="helpline_category_war">ສົງຄາມ</string>
     <string name="helpline_category_women">ແມ່ຍິງ</string>
     <string name="helpline_category_youth">ເຍົາວະຊົນ</string>
+    <string name="helplines_name">ສາຍດ່ວນ</string>
+    <string name="helplines_loading">"ກຳລັງໂຫລດ…"</string>
+    <string name="helplines_empty">ບໍ່ພົບສາຍດ່ວນ.\nໃສ່ຊິມກາດ ແລະ ລອງໃໝ່</string>
+    <string name="helplines_help">"ຊ່ວຍເຫຼືອ"</string>
+    <string name="helplines_help_title">ໂທຫາເບີເຫຼົ່ານີ້ໄດ້ຢ່າງປອດໄພ</string>
+    <string name="helplines_help_message">ບໍ່ມີເບີໃດໃນນີ້ຢູ່ໃນປະຫວັດການໂທຂອງທ່ານ.\nທ່ານສາມາດກົດລາຍການໃດກໍໄດ້ເພື່ອເບິ່ງຂໍ້ມູນເພີ່ມເຕີມ</string>
+    <string name="helplines_help_more_message">ລາຍການສາຍດ່ວນຖືກເຕີມຂໍ້ມູນໂດຍຜູ້ປະກອບສ່ວນດ້ວຍຕົນເອງ. ຫາກທ່ານພົບຂໍ້ມູນທີ່ຂາດຫາຍ ຫຼື ບໍ່ຖືກຕ້ອງ, ກະລຸນາຕິດຕໍ່ພວກເຮົາທີ່ <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g></string>
+    <string name="helpline_button_more">"ເພີ່ມເຕີມ"</string>
+    <string name="unknown_helpline_name">ອົງກອນທີ່ບໍ່ຮູ້ຈັກ</string>
+    <string name="helpline_name">"ຊື່"</string>
+    <string name="helpline_org">"ອົງກອນ"</string>
+    <string name="helpline_categories">"ໝວດໝູ່"</string>
+    <string name="helpline_number">"ໝາຍເລກ"</string>
+    <string name="helpline_website">"ເວັບໄຊ"</string>
+    <string name="helpline_language_cree">ຄຣີ</string>
+    <string name="helpline_language_english">"ພາສາອັງກິດ"</string>
+    <string name="helpline_language_french">"ຝຣັ່ງ"</string>
+    <string name="helpline_language_german">"ເຢຍລະມັນ"</string>
+    <string name="helpline_language_inuktitut">ອິນຸກຕິຕຸດ</string>
+    <string name="helpline_language_ojibway">ໂອຈິບເວ</string>
+    <string name="helpline_language_turkish">"ເຕີກິສ"</string>
 </resources>

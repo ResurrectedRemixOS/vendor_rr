@@ -3,5 +3,12 @@
     <string name="esim_settings_title">ການຕັ້ງຄ່າ eSIM</string>
     <string name="esim_toggle_title">eSIM</string>
     <string name="esim_toggle_summary">ດາວໂຫຼດ ແລະ ເປີດໃຊ້ໂປຣໄຟລ໌ຜູ້ໃຫ້ບໍລິການເພື່ອໃຊ້ຊິມກາດເສມືນ</string>
+    <string name="esim_toggle_enabling">ກຳລັງເປີດໃຊ້ eSIM…</string>
+    <string name="esim_toggle_disabling">ກຳລັງປິດໃຊ້ eSIM…</string>
+    <string name="esim_enable_warning_single">ການເປີດໃຊ້ eSIM ຈະປິດ SIM %1$d. ດຳເນີນການຕໍ່ບໍ?</string>
+    <string name="esim_enable_warning_multiple">ການເປີດໃຊ້ eSIM ເຫຼົ່ານີ້ຈະປິດ SIM ທາງກາຍະພາບທັງໝົດ. ດຳເນີນການຕໍ່ບໍ?</string>
+    <string name="esim_enable_warning_unknown">ການເປີດໃຊ້ eSIM ອາດຈະປິດ SIM ທາງກາຍະພາບ. ດຳເນີນການຕໍ່ບໍ?</string>
+    <string name="esim_switch_failed">ບໍ່ສາມາດສະຫຼັບ SIM ໄດ້. ກະລຸນາລອງໃໝ່.</string>
     <string name="esim_toggle_dialog_cancel">"ຍົກເລີກ"</string>
+    <string name="esim_toggle_dialog_continue">"ຕົກລົງ"</string>
 </resources>

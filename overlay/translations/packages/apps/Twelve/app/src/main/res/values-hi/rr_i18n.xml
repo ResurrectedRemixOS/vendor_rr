@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name">"संगीत"</string>
-    <string name="app_permissions_toast">उपयोगकर्ता ने अनुमतियां नहीं दी हैं।</string>
+    <string name="app_permissions_toast">उपयोगकर्ता द्वारा अनुमतियां नहीं दी गईं।</string>
     <string name="visualizer_permissions_toast">विज़ुअलाइज़र के लिए ऑडियो रिकॉर्ड करने की अनुमति चाहिए।</string>
     <string name="main_fragment_section_activity">"गतिविधि"</string>
     <string name="main_fragment_section_search">"खोजें"</string>

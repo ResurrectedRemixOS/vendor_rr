@@ -61,23 +61,11 @@
     <string name="lock_settings_picker_pattern_size_message">আৰ্হিৰ আকাৰ বাছক</string>
     <string name="max_refresh_rate_title">সৰ্বোচ্চ ৰিফ্ৰেচ হাৰ</string>
     <string name="min_refresh_rate_title">নূন্যতম ৰিফ্ৰেচ হাৰ</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">আপোনাৰ টেবলেটৰ সন্মুখ ভাগত থকা ফিংগাৰপ্ৰিণ্ট চেন্সৰ বিচাৰক।</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">আপোনাৰ ডিভাইচৰ সন্মুখ ভাগত থকা ফিংগাৰপ্ৰিণ্ট চেন্সৰ বিচাৰক।</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">আপোনাৰ ফোনৰ সন্মুখ ভাগত থকা ফিংগাৰপ্ৰিণ্ট চেন্সৰ বিচাৰক।</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">আপোনাৰ টেবলেটৰ পিছফালে থকা ফিংগাৰপ্ৰিণ্ট চেন্সৰ বিচাৰক।</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">আপোনাৰ ডিভাইচৰ পিছফালে থকা ফিংগাৰপ্ৰিণ্ট চেন্সৰ বিচাৰক।</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">আপোনাৰ ফোনৰ পিছফালে থকা ফিংগাৰপ্ৰিণ্ট চেন্সৰ বিচাৰক।</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">আপোনাৰ টেবলেটৰ কাষত থকা ফিংগাৰপ্ৰিণ্ট চেন্সৰ বিচাৰক।</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">আপোনাৰ ডিভাইচৰ কাষত থকা ফিংগাৰপ্ৰিণ্ট চেন্সৰ বিচাৰক।</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">আপোনাৰ ফোনৰ কাষত থকা ফিংগাৰপ্ৰিণ্ট চেন্সৰ বিচাৰক।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">আপোনাৰ টেবলেটৰ সন্মুখ ভাগত থকা চেন্সৰ স্পৰ্শ কৰক।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">আপোনাৰ ডিভাইচৰ সন্মুখ ভাগত থকা চেন্সৰ স্পৰ্শ কৰক।</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">আপোনাৰ ফোনৰ সন্মুখ ভাগত থকা চেন্সৰ স্পৰ্শ কৰক।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">আপোনাৰ টেবলেটৰ পিছফালে থকা চেন্সৰ স্পৰ্শ কৰক।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">আপোনাৰ ডিভাইচৰ পিছফালে থকা চেন্সৰ স্পৰ্শ কৰক।</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">আপোনাৰ ফোনৰ পিছফালে থকা চেন্সৰ স্পৰ্শ কৰক।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">আপোনাৰ টেবলেটৰ কাষত থকা চেন্সৰ স্পৰ্শ কৰক।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">আপোনাৰ ডিভাইচৰ কাষত থকা চেন্সৰ স্পৰ্শ কৰক।</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">আপোনাৰ ফোনৰ কাষত থকা চেন্সৰ স্পৰ্শ কৰক।</string>
     <string name="show_navbar_hint_title">নেভিগেশ্বন ইংগিত</string>
     <string name="show_navbar_hint_summary">স্ক্ৰীনৰ তলত নেভিগেশ্বন ইংগিত দণ্ড দেখুওৱা হওক</string>

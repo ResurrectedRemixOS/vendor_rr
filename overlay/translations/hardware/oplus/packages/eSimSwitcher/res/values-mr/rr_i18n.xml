@@ -3,5 +3,12 @@
     <string name="esim_settings_title">eSIM सेटिंग्ज</string>
     <string name="esim_toggle_title">eSIM</string>
     <string name="esim_toggle_summary">व्हर्च्युअल SIM कार्ड वापरण्यासाठी ऑपरेटर प्रोफाइल डाउनलोड करा आणि सक्रिय करा</string>
+    <string name="esim_toggle_enabling">eSIM सुरू करत आहे…</string>
+    <string name="esim_toggle_disabling">eSIM बंद करत आहे…</string>
+    <string name="esim_enable_warning_single">eSIM सुरू केल्यास SIM %1$d बंद होईल. सुरू ठेवायचे?</string>
+    <string name="esim_enable_warning_multiple">हे eSIM सुरू केल्यास सर्व फिजिकल SIM बंद होतील. सुरू ठेवायचे?</string>
+    <string name="esim_enable_warning_unknown">eSIM सुरू केल्यास फिजिकल SIM बंद होऊ शकतात. सुरू ठेवायचे?</string>
+    <string name="esim_switch_failed">SIM बदलता आले नाहीत. पुन्हा प्रयत्न करा.</string>
     <string name="esim_toggle_dialog_cancel">"रद्द करा"</string>
+    <string name="esim_toggle_dialog_continue">"ओके"</string>
 </resources>

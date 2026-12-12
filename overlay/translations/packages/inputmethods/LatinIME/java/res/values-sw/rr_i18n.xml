@@ -1,17 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="subtype_no_language_bepo">Alfabeti (Bépo)</string>
-    <string name="subtype_hu_ZZ">Kihungaria (QWERTY)</string>
+    <string name="subtype_hu_ZZ">Kihungari (QWERTY)</string>
     <string name="keyboard_theme_material_follow_system">Material - fuata mipangilio ya mfumo</string>
-    <string name="prefs_keyboard_height_scale">Ukubwa wa urefu wa kibodi</string>
+    <string name="prefs_keyboard_height_scale">Kipimo cha urefu wa kibodi</string>
     <string name="number_row">Safu ya namba</string>
     <string name="number_row_summary">Onyesha kila mara safu ya namba kwa mipangilio yote yenye safu 4 za herufi</string>
-    <string name="number_row_password">Safu ya namba kwa nywila</string>
-    <string name="number_row_password_summary">Onyesha kila mara safu ya namba kwa mipangilio yote yenye safu 4 za herufi unapoandika nywila</string>
+    <string name="number_row_password">Safu ya namba kwa manenosiri</string>
+    <string name="number_row_password_summary">Onyesha kila wakati safu ya namba kwa mipangilio yote yenye safu 4 za vitufe kwa ajili ya kuweka nenosiri</string>
     <string name="space_trackpad">Pedi ya kuelekeza upau wa nafasi</string>
     <string name="space_trackpad_summary">Telezesha kwenye upau wa nafasi ili kusogeza kishale</string>
     <string name="backspace_trackpad">Pedi ya kuelekeza kitufe cha kufuta</string>
     <string name="backspace_trackpad_summary">Telezesha kwenye kitufe cha kufuta ili kufuta maneno</string>
+    <string name="swipe_down_for_digits">Telezesha chini kwa namba</string>
+    <string name="swipe_down_for_digits_summary">Telezesha chini kwenye kitufe ili kuandika namba inayoonekana juu yake</string>
+    <string name="show_clipboard_suggestions">Mapendekezo ya ubao wa kunakili</string>
+    <string name="show_clipboard_suggestions_summary">Pendekeza maandishi yaliyonakiliwa hivi karibuni na misimbo ya uthibitishaji</string>
+    <string name="clipboard_suggestion_description">Bandika <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Bandika maandishi yaliyonakiliwa</string>
     <string name="show_longpress_hints">Onyesha vidokezo vya kubonyeza kwa muda mrefu</string>
     <string name="show_longpress_hints_summary">Huonyesha vidokezo vya kubonyeza kwa muda mrefu kwa vitufe vinavyotumika</string>
     <string name="show_emoji_key">Onyesha kitufe cha emoji</string>

@@ -2,4 +2,31 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="allow">Erlaben</string>
     <string name="deny">Verweigeren</string>
+    <string name="applicationLabel">Telefon</string>
+    <string name="notification_missedCallTitle">Verpassten Uruff</string>
+    <string name="notification_missedCallsTitle">Verpasst Uriff</string>
+    <string name="notification_missedCall_call_back">Zréckruffen</string>
+    <string name="notification_missedCall_message">Message schécken</string>
+    <string name="notification_voicemail_text_format"><xliff:g id="voicemail_number">%s</xliff:g> uruffen</string>
+    <string name="notification_voicemail_no_vm_number">Mailbox-Nummer onbekannt</string>
+    <string name="action_menu_overflow_description">Méi Optiounen</string>
+    <string name="dialer_settings_label">Astellungen</string>
+    <string name="voicemail">Sproochopnam</string>
+    <string name="voicemailMultiSelectDeleteConfirm">Läschen</string>
+    <string name="voicemailMultiSelectDeleteCancel">Ofbriechen</string>
+    <string name="dialer_hint_find_contact">Kontakter duerchsichen</string>
+    <string name="tab_all_contacts">Kontakter</string>
+    <string name="search_shortcut_create_new_contact">Neie Kontakt erstellen</string>
+    <string name="select_all">All auswielen</string>
+    <string name="call_log_action_video_call">Videouruff</string>
+    <string name="call_log_header_today">Haut</string>
+    <string name="call_log_header_other">Méi al</string>
+    <string name="display_options_title">Uweisoptiounen</string>
+    <string name="accessibility_settings_title">Accessibilitéit</string>
+    <string name="ringtone_title">Schelltoun</string>
+    <string name="respond_via_sms_setting_title">Séier Äntwerten</string>
+    <string name="call_settings_label">Uriff</string>
+    <string name="voicemail_settings_label">Sproochopnam</string>
+    <string name="phone_account_settings_label">Uruffkonten</string>
+    <string name="blocked_number_call_log_label">Blockéiert</string>
 </resources>

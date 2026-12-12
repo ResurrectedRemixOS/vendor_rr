@@ -1,26 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="helplines_name">ഹെൽപ്‌ലൈനുകൾ</string>
-    <string name="helplines_loading">"ലോഡ് ചെയ്യുന്നു…"</string>
-    <string name="helplines_empty">ഹെൽപ്‌ലൈനുകളൊന്നും കണ്ടെത്തിയില്ല.\nഒരു SIM കാർഡ് ഇട്ട് വീണ്ടും ശ്രമിക്കുക</string>
-    <string name="helplines_help">"സഹായം"</string>
-    <string name="helplines_help_title">ഇവയിലേക്ക് വിളിക്കുന്നത് സുരക്ഷിതമാണ്</string>
-    <string name="helplines_help_message">ഈ നമ്പറുകളൊന്നും നിങ്ങളുടെ കോൾ ചരിത്രത്തിലില്ല.\nകൂടുതൽ വിവരങ്ങൾക്ക് ഏതെങ്കിലും ഇനത്തിൽ ക്ലിക്ക് ചെയ്യാം</string>
-    <string name="helplines_help_more_message">ഹെൽപ്‌ലൈനുകളുടെ പട്ടിക സംഭാവകർ മാനുവലായി അപ്‌ഡേറ്റ് ചെയ്യുന്ന വിവരങ്ങൾ ഉൾക്കൊള്ളുന്നു. വിവരങ്ങൾ കാണാതിരിക്കുകയോ തെറ്റായിരിക്കുകയോ ചെയ്താൽ <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g> എന്ന വിലാസത്തിൽ ഞങ്ങളെ ബന്ധപ്പെടുക</string>
-    <string name="helpline_button_more">"കൂടുതൽ"</string>
-    <string name="unknown_helpline_name">അജ്ഞാത സ്ഥാപനം</string>
-    <string name="helpline_name">"പേര്"</string>
-    <string name="helpline_org">"ഓര്‍ഗനൈസേഷന്‍"</string>
-    <string name="helpline_categories">"വിഭാഗങ്ങള്‍"</string>
-    <string name="helpline_number">"അക്കം"</string>
-    <string name="helpline_website">"വെബ്‌സൈറ്റ്"</string>
-    <string name="helpline_language_cree">ക്രീ</string>
-    <string name="helpline_language_english">"ഇംഗ്ലീഷ്"</string>
-    <string name="helpline_language_french">"ഫ്രഞ്ച്"</string>
-    <string name="helpline_language_german">"ജര്‍‌മ്മന്‍‌"</string>
-    <string name="helpline_language_inuktitut">ഇനുക്റ്റിറ്റുട്ട്</string>
-    <string name="helpline_language_ojibway">ഒജിബ്‌വേ</string>
-    <string name="helpline_language_turkish">"ടർക്കിഷ്"</string>
     <string name="helpline_category_abuse">ദുരുപയോഗം</string>
     <string name="helpline_category_acohol">മദ്യം</string>
     <string name="helpline_category_addiction">ആസക്തി</string>
@@ -69,4 +48,25 @@
     <string name="helpline_category_war">യുദ്ധം</string>
     <string name="helpline_category_women">സ്ത്രീകൾ</string>
     <string name="helpline_category_youth">യുവജനങ്ങൾ</string>
+    <string name="helplines_name">ഹെൽപ്‌ലൈനുകൾ</string>
+    <string name="helplines_loading">"ലോഡ് ചെയ്യുന്നു…"</string>
+    <string name="helplines_empty">ഹെൽപ്‌ലൈനുകളൊന്നും കണ്ടെത്തിയില്ല.\nഒരു SIM കാർഡ് ഇട്ട് വീണ്ടും ശ്രമിക്കുക</string>
+    <string name="helplines_help">"സഹായം"</string>
+    <string name="helplines_help_title">ഇവയിലേക്ക് വിളിക്കുന്നത് സുരക്ഷിതമാണ്</string>
+    <string name="helplines_help_message">ഈ നമ്പറുകളൊന്നും നിങ്ങളുടെ കോൾ ചരിത്രത്തിലില്ല.\nകൂടുതൽ വിവരങ്ങൾക്ക് ഏതെങ്കിലും ഇനത്തിൽ ക്ലിക്ക് ചെയ്യാം</string>
+    <string name="helplines_help_more_message">ഹെൽപ്‌ലൈനുകളുടെ പട്ടിക സംഭാവകർ മാനുവലായി അപ്‌ഡേറ്റ് ചെയ്യുന്ന വിവരങ്ങൾ ഉൾക്കൊള്ളുന്നു. വിവരങ്ങൾ കാണാതിരിക്കുകയോ തെറ്റായിരിക്കുകയോ ചെയ്താൽ <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g> എന്ന വിലാസത്തിൽ ഞങ്ങളെ ബന്ധപ്പെടുക</string>
+    <string name="helpline_button_more">"കൂടുതൽ"</string>
+    <string name="unknown_helpline_name">അജ്ഞാത സ്ഥാപനം</string>
+    <string name="helpline_name">"പേര്"</string>
+    <string name="helpline_org">"ഓര്‍ഗനൈസേഷന്‍"</string>
+    <string name="helpline_categories">"വിഭാഗങ്ങള്‍"</string>
+    <string name="helpline_number">"അക്കം"</string>
+    <string name="helpline_website">"വെബ്‌സൈറ്റ്"</string>
+    <string name="helpline_language_cree">ക്രീ</string>
+    <string name="helpline_language_english">"ഇംഗ്ലീഷ്"</string>
+    <string name="helpline_language_french">"ഫ്രഞ്ച്"</string>
+    <string name="helpline_language_german">"ജര്‍‌മ്മന്‍‌"</string>
+    <string name="helpline_language_inuktitut">ഇനുക്റ്റിറ്റുട്ട്</string>
+    <string name="helpline_language_ojibway">ഒജിബ്‌വേ</string>
+    <string name="helpline_language_turkish">"ടർക്കിഷ്"</string>
 </resources>

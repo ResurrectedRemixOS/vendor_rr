@@ -209,8 +209,8 @@
     <string name="playlist_name">"नाम"</string>
     <string name="provider">प्रदायक</string>
     <string name="create_playlist_error_empty_name">कुनै नाम दिइएको छैन</string>
-    <string name="shuffle_on">सफल खोज्नुहोस् सक्रिय</string>
-    <string name="shuffle_off">सफल खोज्नुहोस् निष्क्रिय</string>
+    <string name="shuffle_on">सफल्ले मिलाउनु सक्रिय</string>
+    <string name="shuffle_off">सफल्ले मिलाउनु निष्क्रिय</string>
     <string name="repeat_all">सबै दोहोर्याउनुहोस्</string>
     <string name="repeat_one">एउटा दोहोर्याउनुहोस्</string>
     <string name="repeat_off">दोहोर्याउन बन्द</string>

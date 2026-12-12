@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="video_call">Asiwel s tvidyut</string>
+    <string name="add_to_contacts">Rnu anermis</string>
+    <string name="send_a_message">Izen</string>
+    <string name="not_spam">Ulac ispamen</string>
+    <string name="block_number">Sewḥel</string>
+    <string name="unblock_number">Eks asewḥel</string>
+    <string name="copy_number">Nɣel uṭṭun</string>
+</resources>

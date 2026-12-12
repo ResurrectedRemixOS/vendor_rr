@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="incall_calling_via_template">"<xliff:g id="PROVIDER_NAME">%s</xliff:g>ৰ জৰিয়তে কল কৰক"</string>
+    <string name="incall_calling_on_same_carrier_template">একে কেৰিয়াৰত কল কৰা হৈছে <xliff:g id="provider_name">%s</xliff:g></string>
+    <string name="incall_calling_on_recent_choice_template">শেহতীয়া পছন্দ অনুসৰি কল কৰা হৈছে <xliff:g id="provider_name">%s</xliff:g></string>
+    <string name="incall_connecting">কল কৰা হৈছে…</string>
+    <string name="incall_connecting_assited_dialed">+<xliff:g example="1" id="ad_country_code">%1$s</xliff:g> (<xliff:g example="1" id="ad_user_home_locale">%2$s</xliff:g>) ব্যৱহাৰ কৰি কল কৰা হৈছে…</string>
+    <string name="incall_connecting_assited_dialed_component">+<xliff:g example="1" id="ad_country_code">%1$s</xliff:g> (<xliff:g example="1" id="ad_user_home_locale">%2$s</xliff:g>) ব্যৱহাৰ কৰা হৈছে…</string>
+    <string name="incall_transferring">স্থানান্তৰ কৰা হৈছে…</string>
+    <string name="incall_video_call_requesting">কেৰিয়াৰ ভিডিঅ\' কল কৰা হৈছে…</string>
+    <string name="incall_wifi_video_call_requesting">Wi‑Fi কেৰিয়াৰ ভিডিঅ\' কল কৰা হৈছে…</string>
+    <string name="incall_video_call_upgrade_request">কেৰিয়াৰ ভিডিঅ\'লৈ সলনি কৰা হৈছে…</string>
+    <string name="incall_video_call_request_failed">সংযোগ কৰিব পৰা নগ’ল</string>
+    <string name="incall_video_call_request_rejected">কল প্ৰত্যাখ্যান কৰা হ’ল</string>
+    <string name="incall_video_call_request_timed_out">কলৰ সময় শেষ হ’ল</string>
+    <string name="incall_video_call_operation_failed">চলাব পৰা নগ’ল</string>
+    <string name="incall_hanging_up">"কল সমাপ্ত কৰি থকা হৈছে"</string>
+    <string name="incall_call_ended">"কল শেষ হ’ল"</string>
+    <string name="incall_remotely_held">"হ\'ল্ডত আছে"</string>
+    <string name="contact_grid_incoming_video_call">কেৰিয়াৰ ভিডিঅ\' কল, পৰা</string>
+    <string name="contact_grid_incoming_wifi_video_call">Wi‑Fi কেৰিয়াৰ ভিডিঅ\' কল, পৰা</string>
+    <string name="contact_grid_incoming_voice_call">কল, পৰা</string>
+    <string name="contact_grid_incoming_work_call">কৰ্মস্থানৰ কল, পৰা</string>
+    <string name="contact_grid_incoming_via_template"><xliff:g id="provider_name">%s</xliff:g>ৰ যোগেদি কল, পৰা</string>
+    <string name="contact_grid_incoming_suspected_spam">সন্দেহজনক স্পেম কলাৰ</string>
+    <string name="contact_grid_callback_number">এই ফ’নৰ নম্বৰ: <xliff:g id="light_number">%1$s</xliff:g></string>
+</resources>

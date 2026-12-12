@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="assisted_dialing_setting_title">ସହାୟକ ଡାଏଲିଂ</string>
+    <string name="assisted_dialing_setting_summary">ବିଦେଶ ଭ୍ରମଣ ସମୟରେ କଲ କଲାବେଳେ ଦେଶ କୋଡ ଅନୁମାନ କରି ଯୋଡ଼ନ୍ତୁ</string>
+    <string name="assisted_dialing_setting_cc_default_summary">ସ୍ୱୟଂଚାଳିତ ଭାବେ ଚିହ୍ନଟ ହେଲା • <xliff:g example="United Kingdom (+44)" id="ad_country_code_info">%1$s</xliff:g></string>
+    <string name="assisted_dialing_setting_cc_default_summary_fallback">ସ୍ୱୟଂଚାଳିତ ଭାବେ ଚିହ୍ନଟ ହେଲା</string>
+    <string name="assisted_dialing_setting_cc_category_title">ଘରର ଦେଶ</string>
+    <string name="assisted_dialing_setting_cc_title">ଡିଫଲ୍ଟ ଘରର ଦେଶ</string>
+</resources>

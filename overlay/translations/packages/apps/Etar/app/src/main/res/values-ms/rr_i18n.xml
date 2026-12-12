@@ -27,19 +27,19 @@
     <string name="display_location">Papar lokasi</string>
     <string name="maximum_number_of_lines">Bilangan baris maksimum dalam acara</string>
     <string name="default_start_last">Paparan yang digunakan sebelum ini</string>
-    <string name="week_start_locale_default">Lalai tempatan</string>
+    <string name="week_start_locale_default">"Lalai tempat peristiwa"</string>
     <string name="preferences_days_per_week_title">Hari setiap minggu</string>
     <string name="preferences_days_per_week_dialog">Hari setiap minggu</string>
     <string name="preferences_default_event_duration_title">Tempoh acara lalai</string>
-    <string name="preferences_alerts_custom_snooze_delay_title">Tanya kelewatan tunda peringatan</string>
+    <string name="preferences_alerts_custom_snooze_delay_title">Tanya kelewatan tangguh peringatan</string>
     <string name="preferences_alerts_custom_snooze_delay_summary_on">Tanya kelewatan tunda setiap kali peringatan ditunda</string>
     <string name="preferences_alerts_custom_snooze_delay_summary_off">Sentiasa guna kelewatan tunda lalai</string>
     <string name="snooze_delay_dialog_title">Tetapkan kelewatan tunda</string>
     <string name="preferences_default_snooze_delay_title">Masa kelewatan tunda lalai</string>
-    <string name="preferences_default_snooze_delay_dialog">Kelewatan tunda lalai</string>
+    <string name="preferences_default_snooze_delay_dialog">Kelewatan tangguh lalai</string>
     <string name="preferences_staggered_display_title">Paparan berperingkat</string>
     <string name="preferences_staggered_display_summary">Papar acara bertindih dalam susun atur berperingkat</string>
-    <string name="app_copyright">© 2015-<xliff:g>%1$s</xliff:g> Projek Etar. Sebahagian © 2005-<xliff:g>%1$s</xliff:g> Projek Sumber Terbuka Android.</string>
+    <string name="app_copyright">© 2015-<xliff:g>%1$s</xliff:g> The Etar Project. Sebahagian © 2005-<xliff:g>%1$s</xliff:g> The Android Open Source Project.</string>
     <string name="authors">Pengarang</string>
     <string name="changelog">Senarai perubahan</string>
     <string name="license">"Lesen"</string>
@@ -62,7 +62,7 @@
     <string name="cal_import_error_time_zone_msg">Tidak dapat memahami zon masa yang diberikan: %s</string>
     <string name="cal_import_error_date_msg">Tidak dapat memahami tarikh yang diberikan: %s</string>
     <string name="cal_pick_ics">Pilih fail untuk diimport</string>
-    <string name="show_time_no">Jangan papar masa</string>
+    <string name="show_time_no">Jangan tunjukkan masa</string>
     <string name="show_time_start_end_below">Masa mula dan tamat di bawah acara</string>
     <string name="preferences_calendar_no_display_name">Kalendar tanpa nama</string>
     <string name="preferences_calendar_account">Akaun %1$s</string>
@@ -92,5 +92,5 @@
     <string name="preferences_do_not_check_battery_optimization">Jangan semak pengoptimuman bateri</string>
     <string name="preferences_do_not_check_battery_optimization_summary">Guna atas risiko anda sendiri! Pemberitahuan tidak lagi berfungsi, widget tidak lagi dikemas kini dan perkhidmatan latar belakang akan ranap. Tetapi anda tidak akan ditanya lagi jika mahu mengaktifkan perkhidmatan latar belakang.</string>
     <string name="calendars">Kalendar</string>
-    <string name="discard_event_changes">Adakah anda mahu membuang perubahan?</string>
+    <string name="discard_event_changes">Buang perubahan?</string>
 </resources>

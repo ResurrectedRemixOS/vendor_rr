@@ -65,23 +65,11 @@
     <string name="lockpattern_settings_enable_dots_title">රටා තිත් පෙන්වන්න</string>
     <string name="max_refresh_rate_title">උච්චතම නැවුම් වේගය</string>
     <string name="min_refresh_rate_title">අවම නැවුම් වේගය</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">ඔබේ ටැබ්ලටයේ ඉදිරිපස ඇති ඇඟිලි සලකුණු සංවේදකය සොයා ගන්න.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">ඔබේ උපාංගයේ ඉදිරිපස ඇති ඇඟිලි සලකුණු සංවේදකය සොයා ගන්න.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">ඔබේ දුරකථනයේ ඉදිරිපස ඇති ඇඟිලි සලකුණු සංවේදකය සොයා ගන්න.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">ඔබේ ටැබ්ලටයේ පිටුපස ඇති ඇඟිලි සලකුණු සංවේදකය සොයා ගන්න.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">ඔබේ උපාංගයේ පිටුපස ඇති ඇඟිලි සලකුණු සංවේදකය සොයා ගන්න.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">ඔබේ දුරකථනයේ පිටුපස ඇති ඇඟිලි සලකුණු සංවේදකය සොයා ගන්න.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">ඔබේ ටැබ්ලටයේ පැත්තේ ඇති ඇඟිලි සලකුණු සංවේදකය සොයා ගන්න.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">ඔබේ උපාංගයේ පැත්තේ ඇති ඇඟිලි සලකුණු සංවේදකය සොයා ගන්න.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">ඔබේ දුරකථනයේ පැත්තේ ඇති ඇඟිලි සලකුණු සංවේදකය සොයා ගන්න.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">ඔබේ ටැබ්ලටයේ ඉදිරිපස ඇති සංවේදකය ස්පර්ශ කරන්න.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">ඔබේ උපාංගයේ ඉදිරිපස ඇති සංවේදකය ස්පර්ශ කරන්න.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">ඔබේ දුරකථනයේ ඉදිරිපස ඇති සංවේදකය ස්පර්ශ කරන්න.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">ඔබේ ටැබ්ලටයේ පිටුපස ඇති සංවේදකය ස්පර්ශ කරන්න.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">ඔබේ උපාංගයේ පිටුපස ඇති සංවේදකය ස්පර්ශ කරන්න.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">ඔබේ දුරකථනයේ පිටුපස ඇති සංවේදකය ස්පර්ශ කරන්න.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">ඔබේ ටැබ්ලටයේ පැත්තේ ඇති සංවේදකය ස්පර්ශ කරන්න.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">ඔබේ උපාංගයේ පැත්තේ ඇති සංවේදකය ස්පර්ශ කරන්න.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">ඔබේ දුරකථනයේ පැත්තේ ඇති සංවේදකය ස්පර්ශ කරන්න.</string>
     <string name="show_navbar_hint_title">සංචලන ඉඟිය</string>
     <string name="show_navbar_hint_summary">තිරයේ පහළින් සංචලන ඉඟි තීරුව පෙන්වන්න</string>

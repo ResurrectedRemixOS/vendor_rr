@@ -22,7 +22,13 @@
     </string-array>
     <string name="screensaver_preview">Virschau</string>
     <string name="screensaver_change_settings">Astellungen</string>
+    <string name="alarm_sound">Weckertoun</string>
     <string name="loading_widget">Gëtt gelueden\u2026</string>
+    <string-array name="week_start_entries">
+        <item>Samschdeg</item>
+        <item>Sonndeg</item>
+        <item>Méindeg</item>
+    </string-array>
     <string name="unknown_ringtone_title">Onbekannt</string>
     <string name="change_setting_action">Änneren</string>
 </resources>

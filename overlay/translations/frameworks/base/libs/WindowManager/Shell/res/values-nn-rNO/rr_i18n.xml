@@ -28,6 +28,7 @@
     <string name="manage_windows_text">Styr vindauge</string>
     <string name="change_aspect_ratio_text">Endra storleiksforhold</string>
     <string name="desktop_mode_layout_menu_snap_text">Endra storleik</string>
+    <string name="desktop_mode_layout_menu_immersive_button_text">Omsluttande</string>
     <string name="desktop_mode_layout_menu_immersive_restore_button_text">Gjenopprett</string>
     <string name="desktop_mode_layout_menu_maximize_button_text">Maksimer</string>
     <string name="desktop_mode_layout_menu_restore_button_text">Gjenopprett</string>

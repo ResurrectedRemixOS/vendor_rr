@@ -1,26 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="helplines_name">លេខទូរស័ព្ទជំនួយ</string>
-    <string name="helplines_loading">"កំពុងផ្ទុក…"</string>
-    <string name="helplines_empty">រកមិនឃើញលេខទូរស័ព្ទជំនួយទេ។\nសូមបញ្ចូលស៊ីមការ៍ត ហើយព្យាយាមម្តងទៀត</string>
-    <string name="helplines_help">"ជំនួយ"</string>
-    <string name="helplines_help_title">ទាំងនេះជាលេខដែលអាចហៅបានដោយសុវត្ថិភាព</string>
-    <string name="helplines_help_message">លេខទាំងនេះមិនមានក្នុងប្រវត្តិការហៅរបស់អ្នកទេ។\nអ្នកអាចចុចលើធាតុណាមួយដើម្បីទទួលបានព័ត៌មានបន្ថែម</string>
-    <string name="helplines_help_more_message">បញ្ជីលេខទូរស័ព្ទជំនួយត្រូវបានបំពេញដោយព័ត៌មានដែលអ្នកចូលរួមធ្វើបច្ចុប្បន្នភាពដោយដៃ។ ប្រសិនបើអ្នកឃើញព័ត៌មានបាត់ ឬខុស សូមទាក់ទងមកយើងតាម <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g></string>
-    <string name="helpline_button_more">"ច្រើនទៀត"</string>
-    <string name="unknown_helpline_name">អង្គការមិនស្គាល់</string>
-    <string name="helpline_name">"ឈ្មោះ"</string>
-    <string name="helpline_org">"ស្ថាប័ន"</string>
-    <string name="helpline_categories">"ប្រភេទ"</string>
-    <string name="helpline_number">"លេខ"</string>
-    <string name="helpline_website">"គេហទំព័រ"</string>
-    <string name="helpline_language_cree">ក្រី</string>
-    <string name="helpline_language_english">"អង់គ្លេស"</string>
-    <string name="helpline_language_french">"បារាំង"</string>
-    <string name="helpline_language_german">"អាល្លឺម៉ង់"</string>
-    <string name="helpline_language_inuktitut">អ៊ីនុកទីធូត</string>
-    <string name="helpline_language_ojibway">អូជីបវ៉េ</string>
-    <string name="helpline_language_turkish">"តួកគី"</string>
     <string name="helpline_category_abuse">ការរំលោភបំពាន</string>
     <string name="helpline_category_acohol">គ្រឿងស្រវឹង</string>
     <string name="helpline_category_addiction">ការញៀន</string>
@@ -69,4 +48,25 @@
     <string name="helpline_category_war">សង្គ្រាម</string>
     <string name="helpline_category_women">ស្ត្រី</string>
     <string name="helpline_category_youth">យុវជន</string>
+    <string name="helplines_name">លេខទូរស័ព្ទជំនួយ</string>
+    <string name="helplines_loading">"កំពុងផ្ទុក…"</string>
+    <string name="helplines_empty">រកមិនឃើញលេខទូរស័ព្ទជំនួយទេ។\nសូមបញ្ចូលស៊ីមការ៍ត ហើយព្យាយាមម្តងទៀត</string>
+    <string name="helplines_help">"ជំនួយ"</string>
+    <string name="helplines_help_title">ទាំងនេះជាលេខដែលអាចហៅបានដោយសុវត្ថិភាព</string>
+    <string name="helplines_help_message">លេខទាំងនេះមិនមានក្នុងប្រវត្តិការហៅរបស់អ្នកទេ។\nអ្នកអាចចុចលើធាតុណាមួយដើម្បីទទួលបានព័ត៌មានបន្ថែម</string>
+    <string name="helplines_help_more_message">បញ្ជីលេខទូរស័ព្ទជំនួយត្រូវបានបំពេញដោយព័ត៌មានដែលអ្នកចូលរួមធ្វើបច្ចុប្បន្នភាពដោយដៃ។ ប្រសិនបើអ្នកឃើញព័ត៌មានបាត់ ឬខុស សូមទាក់ទងមកយើងតាម <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g></string>
+    <string name="helpline_button_more">"ច្រើនទៀត"</string>
+    <string name="unknown_helpline_name">អង្គការមិនស្គាល់</string>
+    <string name="helpline_name">"ឈ្មោះ"</string>
+    <string name="helpline_org">"ស្ថាប័ន"</string>
+    <string name="helpline_categories">"ប្រភេទ"</string>
+    <string name="helpline_number">"លេខ"</string>
+    <string name="helpline_website">"គេហទំព័រ"</string>
+    <string name="helpline_language_cree">ក្រី</string>
+    <string name="helpline_language_english">"អង់គ្លេស"</string>
+    <string name="helpline_language_french">"បារាំង"</string>
+    <string name="helpline_language_german">"អាល្លឺម៉ង់"</string>
+    <string name="helpline_language_inuktitut">អ៊ីនុកទីធូត</string>
+    <string name="helpline_language_ojibway">អូជីបវ៉េ</string>
+    <string name="helpline_language_turkish">"តួកគី"</string>
 </resources>

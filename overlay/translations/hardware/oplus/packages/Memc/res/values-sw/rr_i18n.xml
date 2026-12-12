@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Uboreshaji wa mwendo wa video</string>
+    <string name="memc_summary">Teknolojia ya kuingiza fremu za video kwa kutumia MEMC hufanya uhuishaji uwe laini zaidi.</string>
+    <string name="memc_supported_apps">Programu zinazotumika</string>
+    <string name="memc_effect">Athari ya uboreshaji</string>
+    <string name="memc_effect_60">Ongeza hadi 60 fps</string>
+    <string name="memc_effect_120">Ongeza hadi 120 fps</string>
+    <string name="memc_effect_120_summary">Skrini laini zaidi lakini matumizi ya nguvu ni makubwa zaidi</string>
+    <string name="memc_apps_empty">Programu zitaonekana hapa baada ya uboreshaji wa mwendo wa video kuwashwa wakati wa kucheza video ndani yake.</string>
+    <string name="memc_starting">Inawasha ulainishaji wa michoro ya mwendo</string>
+    <string name="memc_starting_120">Inawasha ulainishaji wa mwendo wa hali ya juu</string>
+    <string name="memc_footer">Hufanya kazi wakati wa kucheza video kwenye skrini nzima ya mlalo. Matumizi ya betri yataongezeka.</string>
+</resources>

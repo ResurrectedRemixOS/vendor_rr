@@ -9,6 +9,12 @@
     <string name="space_trackpad_summary">Potiahnutím po medzerníku presuniete kurzor</string>
     <string name="backspace_trackpad">Dotyková plocha na klávese Backspace</string>
     <string name="backspace_trackpad_summary">Potiahnutím po klávese Backspace mažete slová</string>
+    <string name="swipe_down_for_digits">Potiahnutím nadol pre čísla</string>
+    <string name="swipe_down_for_digits_summary">Potiahnutím nadol na klávese napíšete číslo na ňom zobrazené</string>
+    <string name="show_clipboard_suggestions">Návrhy schránky</string>
+    <string name="show_clipboard_suggestions_summary">Navrhovať nedávno skopírovaný text a overovacie kódy</string>
+    <string name="clipboard_suggestion_description">Prilepiť <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Prilepiť skopírovaný text</string>
     <string name="show_longpress_hints">Zobraziť nápovedy pri dlhom stlačení</string>
     <string name="show_longpress_hints_summary">Zobrazuje nápovedy pri dlhom stlačení podporovaných klávesov</string>
     <string name="show_emoji_key">Zobraziť kláves emoji</string>

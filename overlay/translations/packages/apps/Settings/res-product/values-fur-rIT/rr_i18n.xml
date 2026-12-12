@@ -36,16 +36,11 @@
     <string name="unlock_disable_frp_warning_content_password_fingerprint" product="default">"Une password e protêç il to telefon se tu lu pierdis o al ven robât.<xliff:g id="empty_line">\n\n</xliff:g>Cheste operazion e elimine ancje il model di impront archiviât sul to dispositîf. No tu rivarâs a doprâ l'impront pe autenticazion tes aplicazions."</string>
     <string name="unlock_disable_frp_warning_content_password_face" product="default">"Une password e protêç il to telefon se tu lu pierdis o al ven robât.<xliff:g id="empty_line">\n\n</xliff:g>Al vignarà eliminât in mût permanent e sigûr ancje il model de to muse. No tu rivarâs a doprâ la muse pe autenticazion tes aplicazions."</string>
     <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="default">"Une password e protêç il to telefon se tu lu pierdis o al ven robât.<xliff:g id="empty_line">\n\n</xliff:g>Cheste operazion e elimine il model di impront archiviât sul dispositîf. Al vignarà eliminât in mût permanent e sigûr ancje il model de to muse. No tu rivarâs a doprâ la muse o l'impront pe autenticazion tes aplicazions."</string>
-    <string name="security_settings_sfps_enroll_find_sensor_message" product="tablet">Il sensôr di impront al è sul boton par impiâ. Al è il boton plac dongje dal boton rialçât dal volum, sul flanc dal tablet.</string>
-    <string name="security_settings_sfps_enroll_find_sensor_message" product="device">Il sensôr di impront al è sul boton par impiâ. Al è il boton plac dongje dal boton rialçât dal volum, sul flanc dal dispositîf.</string>
     <string name="security_settings_sfps_enroll_find_sensor_message" product="default">Il sensôr di impront al è sul boton par impiâ. Al è il boton plac dongje dal boton rialçât dal volum, sul flanc dal telefon.</string>
     <string name="suggested_lock_settings_title" product="default">Protêç il to telefon</string>
     <string name="wifi_hidden_network_warning" product="default">Se il router nol sta trasmetint un ID di rêt ma un doman tu desideris conetiti a lui, tu puedis meti la rêt tant che platade.\n\nChest al pues creâ un risi di sigurece parcè che il telefon al trasmetarà in mût regolâr il so segnâl par cjatâ la rêt.\n\nMetint cheste rêt come platade nol cambiarà lis impostazions dal router.</string>
     <string name="status_number" product="default">Numar di telefon</string>
-    <string name="storage_wizard_init_v2_internal_action" product="tablet">Formate</string>
     <string name="storage_wizard_init_v2_internal_action" product="default">Formate</string>
-    <string name="storage_wizard_init_v2_internal_action" product="desktop">Formate</string>
-    <string name="main_clear_button_text" product="tablet">Scancele ducj i dâts</string>
     <string name="main_clear_button_text" product="default">Scancele ducj i dâts</string>
     <string name="private_space_fingerprint_enroll_introduction_footer_message" product="default">Al è pussibil sblocâ il to spazi privât cuant che no tu intindis fâlu, par esempli se cualchidun ti met il telefon dongje dal dêt.</string>
     <string name="private_space_face_enroll_introduction_info_looking" product="default">Cjalant il telefon tu puedis sblocâ il spazi privât ancje cuant che no tu intindis fâlu. Al è pussibil ancje che cualchidun che ti somee al sblochi il to spazi privât, come par esempli un fradi o une sûr identics, opûr che cualchidun lu sblochi metint il dispositîf denant de tô muse.</string>
@@ -55,8 +50,7 @@
     <string name="style_suggestion_title" product="default">Personalize il to telefon</string>
     <string name="storage_os_detail_dialog_system" product="default">Chest al inclût il to sisteme operatîf e i files che a coventin par fâ funzionâ ben il to telefon. Par protezi la lôr integritât, nol è pussibil acedi a chescj files.</string>
     <string name="activity_not_found" product="default">La aplicazion no je instalade sul to telefon.</string>
-    <string name="notification_listener_security_warning_summary" product="default">
-        La aplicazion <xliff:g id="notification_listener_name">%1$s</xliff:g> e rivarà a lei dutis lis notifichis,
+    <string name="notification_listener_security_warning_summary" product="default">        La aplicazion <xliff:g id="notification_listener_name">%1$s</xliff:g> e rivarà a lei dutis lis notifichis,
         includudis informazions personâls come nons di contat, fotos e i tescj di messaçs che tu ricevis.
         Cheste aplicazion e rivarà ancje a posticipâ o scartâ lis notifichis o fâ azions sui botons des notifichis, includût rispuindi aes clamadis telefonichis.
         \n\nChest al darà ae aplicazion la pussibilitât di ativâ o disativâ il No Sta Disturbâ e cambiâ lis relativis impostazions.
@@ -67,8 +61,7 @@
     <string name="disabled_by_policy_parental_consent" product="default">Da il telefon al to gjenitôr par permeti la modifiche di cheste impostazion.</string>
     <string name="condition_zen_summary_phone_muted" product="default">Telefon cidinât</string>
     <string name="disabled_feature_reason_slow_down_phone" product="default">Cheste funzion e je stade disativade parcè che e moreste il telefon</string>
-    <string name="mobile_data_settings_summary_auto_switch" product="default">
-        Il telefon al passarà in automatic a chest operadôr se al cjape la sô rêt
+    <string name="mobile_data_settings_summary_auto_switch" product="default">        Il telefon al passarà in automatic a chest operadôr se al cjape la sô rêt
     </string>
     <string name="thread_network_settings_footer_title" product="default">Thread ti jude a conetiti ai tiei dispositîfs smart pe cjase, a miorâ la eficience e lis prestazions.\n\nSe ativât, chest dispositîf al varà i recuisîts par jentrâ intune rêt Thread, permetint il control cun chest telefon dai dispositîfs che a supuartin Matter.</string>
     <string name="bluetooth_connect_access_dialog_content" product="default"><xliff:g id="device_name" example="My device">%1$s</xliff:g> al vûl conetisi a chest telefon.\n\nIl dispositîf <xliff:g id="device_name" example="My device">%2$s</xliff:g> nol è mai stât colegât prime.</string>
@@ -77,10 +70,8 @@
     <string name="audio_sharing_comfirm_dialog_content" product="default">Par inviâ la condivision audio, prime conet lis scufis LE Audio al to telefon</string>
     <string name="dream_setup_description" product="default">Sielç ce che tu viodarâs sul schermi cuant che il tablet al sarà colegât ae base. Il dispositîf al podarès consumâ plui energjie se al ven doprât un salve schermi.</string>
     <string name="sound_settings" product="default">Sunarie e vibrazion</string>
-    <string name="sound_settings" product="desktop">Sun</string>
     <string name="security_settings_face_enroll_consent_introduction_title" product="default">Permet il sbloc cu la muse</string>
     <string name="security_settings_face_enroll_introduction_title" product="default">Sbloche cu la tô muse</string>
-    <string name="security_settings_face_enroll_introduction_title" product="desktop">Sbloche cu la tô muse</string>
     <string name="security_settings_face_preference_title" product="default">Sbloc cu la muse</string>
     <string name="security_settings_face_profile_preference_title" product="default">Sbloc cu la muse par lavôr</string>
     <string name="security_settings_face_enroll_education_title" product="default">Cemût configurâ il sbloc cu la muse</string>

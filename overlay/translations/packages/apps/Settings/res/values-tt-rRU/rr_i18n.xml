@@ -130,6 +130,7 @@
     <string name="menu_save">Саклау</string>
     <string name="menu_cancel">Баш тарту</string>
     <string name="reset_dashboard_title">Көйләүләрне ташлату</string>
+    <string name="reset_bluetooth_wifi_button_text">Ташлау</string>
     <string name="reset_network_button_text">Көйләүләрне ташлату</string>
     <string name="reset_network_final_button_text">Көйләүләрне ташлату</string>
     <string name="reset_network_confirm_title">Ташлатыргамы?</string>
@@ -168,9 +169,11 @@
     <string name="keyboard_a11y_category">Махсус мөмкинлекләр</string>
     <string name="mouse_keys_reset_button_label">Көйләүләрне ташлату</string>
     <string name="keyboard_default_layout">Гадәти</string>
+    <string name="game_controller_reset_dialog_button">Ташлау</string>
     <string name="pointer_stroke_style_name_black">Кара</string>
     <string name="modifier_keys_default_summary">Гадәти</string>
     <string name="modifier_keys_cancel">Баш тарту</string>
+    <string name="modifier_keys_reset">Ташлау</string>
     <string name="user_dict_settings_add_dialog_more_options">Күбрәк көйләүләр</string>
     <string name="accessibility_settings">Махсус мөмкинлекләр</string>
     <string name="screen_reader_category_title">Экраннан укучы</string>
@@ -178,12 +181,15 @@
     <string name="accessibility_captioning_title">Субтитр көйләүләре</string>
     <string name="accessibility_magnification_triple_tap_warning_negative_button">Баш тарту</string>
     <string name="accessibility_text_reading_reset_button_title">Көйләүләрне ташлату</string>
+    <string name="accessibility_text_reading_confirm_dialog_reset_button">Ташлау</string>
     <string name="accessibility_screen_option">Көйләүләр</string>
     <string name="accessibility_tutorial_dialog_configure_software_shortcut_type">Күбрәк көйләүләр</string>
     <string name="accessibility_button_location_title">Урнашу урыны</string>
     <string name="dark_theme_version_category">Көйләүләр</string>
+    <string name="accessibility_text_cursor_blink_rate_reset_button_label">Ташлау</string>
     <string name="accessibility_timeout_default">Гадәти</string>
     <string name="autoclick_cursor_area_size_dialog_option_default">Гадәти</string>
+    <string name="accessibility_vibration_settings_title">Тибрәнү һәм тактиль эффектлар</string>
     <string name="accessibility_captioning_primary_switch_title">Субтитрларны күрсәтү</string>
     <string name="captioning_appearance_title">Субтитр зурлыгы һәм стиле</string>
     <string name="captioning_more_options_title">Күбрәк көйләүләр</string>
@@ -210,6 +216,7 @@
     <string name="menu_hide_system">Системаныкын яшерү</string>
     <string name="tts_engine_preference_title">Сайланган движок</string>
     <string name="tts_install_voices_cancel">Баш тарту</string>
+    <string name="tts_reset">Ташлау</string>
     <string name="credentials_reset_summary">Барлык сертификатларны бетерү</string>
     <string name="ca_certificate">CA сертификаты</string>
     <string name="wifi_certificate">Wi\u2011Fi сертификаты</string>
@@ -239,6 +246,7 @@
     <string name="dashboard_title">Көйләүләр</string>
     <string name="app_default_dashboard_title">Гадәти кушымталар</string>
     <string name="separate_ring_volume_option_title">Шалтырау тавышы көче</string>
+    <string name="sim_ringtone_title">Рингтон</string>
     <string name="ringtone_title">Рингтон</string>
     <string name="notification_ringtone_title">Искәртүнең гадәти тавышы</string>
     <string name="notification_sound_default">Искәртүнең гадәти тавышы</string>
@@ -319,6 +327,7 @@
     <string name="request_manage_bluetooth_permission_dont_allow">Рөхсәт итмәү</string>
     <string name="virtual_device_disconnected">Өзелде</string>
     <string name="bluetooth_details_audio_device_type_speaker">Динамик</string>
+    <string name="bluetooth_details_audio_device_type_headphones">Колакчыннар</string>
     <string name="find_broadcast_password_dialog_title">Серсүзне кертегез</string>
     <string name="background_install_uninstall_button_description">Кушымтаны бетерү</string>
     <string name="color_selector_dialog_save">Саклау</string>

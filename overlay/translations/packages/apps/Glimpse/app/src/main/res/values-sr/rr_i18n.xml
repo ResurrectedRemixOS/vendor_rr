@@ -11,6 +11,16 @@
     <string name="album_reels">Reels</string>
     <string name="album_photos">"Слике"</string>
     <string name="album_videos">"Видеи"</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d ставка</item>
+        <item quantity="few">%d ставке</item>
+        <item quantity="other">%d ставки</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">Јесте ли сигурни да желите да вратите %d датотеку из корпе?</item>
+        <item quantity="few">Јесте ли сигурни да желите да вратите %d датотеке из корпе?</item>
+        <item quantity="other">Јесте ли сигурни да желите да вратите %d датотека из корпе?</item>
+    </plurals>
     <string name="manage_media_permission_title">Управљај дозволом за медије</string>
     <string name="manage_media_permission_message">Да бисте лакше управљали сликама и видео снимцима, дозволите апликацији да управља вашим медијским фајловима</string>
     <string name="media_info_unknown">"Непознато"</string>

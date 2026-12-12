@@ -10,5 +10,5 @@
     <string name="download_paused_percent">Pristabdyta, %d%%</string>
     <string name="button_resume_download">"Tęsti"</string>
     <string name="button_pause_download">Pristabdyti</string>
-    <string name="notif_summary_paused">Pristabdyta: %d</string>
+    <string name="notif_summary_paused">[plural]Pristabdyta: %d</string>
 </resources>

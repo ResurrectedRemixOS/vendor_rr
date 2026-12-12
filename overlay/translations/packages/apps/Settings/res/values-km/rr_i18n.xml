@@ -10,23 +10,23 @@
     </string-array>
     <string-array name="temperature_units">
         <item>"លំនាំដើម"</item>
-        <item>ចេលស៊ីយ៉ុស</item>
-        <item>ហ្វារិនហៃ</item>
+        <item>សេលស៊ីស</item>
+        <item>ហ្វារេនហៃ</item>
     </string-array>
     <string-array name="first_day_of_week">
         <item>"លំនាំដើម"</item>
-        <item>អាទិត្យ</item>
+        <item>ថ្ងៃអាទិត្យ</item>
         <item>ច័ន្ទ</item>
         <item>អង្គារ</item>
         <item>ពុធ</item>
         <item>ព្រហស្បតិ៍</item>
         <item>សុក្រ</item>
-        <item>សៅរ៍</item>
+        <item>ថ្ងៃសៅរ៍</item>
     </string-array>
     <string-array name="measurement_system">
         <item>"លំនាំដើម"</item>
         <item>មេទ្រិក</item>
-        <item>ប្រព័ន្ធអាមេរិក</item>
+        <item>ussystem</item>
         <item>ប្រព័ន្ធអង់គ្លេស</item>
     </string-array>
     <string-array name="terms_of_address">
@@ -36,27 +36,28 @@
         <item>"ប្រុស"</item>
     </string-array>
     <string-array name="terms_of_address_supported_languages">
-        <item>ហ្វ្រង់ស្វ័រ</item>
+        <item>fr</item>
         <item>អេស្ប៉ាញ</item>
         <item>អ៊ីតាលី</item>
-        <item>អាល្លឺម៉ង់</item>
+        <item>de</item>
     </string-array>
     <string name="keyboard_extras_title">ផ្សេងៗ</string>
     <string name="advanced_keyboard_settings_title">"ការ​កំណត់​កម្រិត​ខ្ពស់"</string>
     <string name="adb_enable_root">ការ debug ដែល root</string>
     <string name="adb_enable_summary_root">អនុញ្ញាតឱ្យដំណើរការការ debug របស់ Android ជា root</string>
     <string name="backup_transport_setting_label">ផ្លាស់ប្តូរអ្នកផ្តល់បម្រុងទុក</string>
-    <string name="backup_transport_title">ជ្រើសរើសអ្នកផ្តល់បម្រុងទុក</string>
+    <string name="backup_transport_title">ជ្រើសរើសអ្នកផ្តល់សេវាបម្រុងទុក</string>
     <string name="berry_black_theme_title">ខ្មៅសុទ្ធ</string>
     <string name="berry_black_theme_summary">ផ្ទៃខាងក្រោយខ្មៅសុទ្ធសម្រាប់ទម្រង់ងងឹត</string>
     <string name="lineagelicense_title">ច្បាប់ LineageOS</string>
+    <string name="show_dev_countdown_cm">{count, plural, one {នៅសល់ # ជំហានទៀតទើបអាចបើកការកំណត់អ្នកអភិវឌ្ឍន៍។} other {នៅសល់ # ជំហានទៀតទើបអាចបើកការកំណត់អ្នកអភិវឌ្ឍន៍។} }</string>
     <string name="show_dev_on_cm">អ្នកបានបើកការកំណត់អ្នកអភិវឌ្ឍន៍!</string>
     <string name="show_dev_already_cm">មិនចាំបាច់ទេ អ្នកបានបើកការកំណត់អ្នកអភិវឌ្ឍន៍រួចហើយ។</string>
-    <string name="status_bar_double_tap_to_sleep_title">ចុចដើម្បីដេក</string>
-    <string name="status_bar_double_tap_to_sleep_summary">ចុចទ្វេដងលើរបារស្ថានភាព ឬអេក្រង់ចាក់សោ ដើម្បីបិទផ្ទាំងបង្ហាញ</string>
+    <string name="status_bar_double_tap_to_sleep_title">ប៉ះដើម្បីដេក</string>
+    <string name="status_bar_double_tap_to_sleep_summary">ប៉ះពីរដងលើរបារស្ថានភាព ឬអេក្រង់ចាក់សោ ដើម្បីបិទផ្ទាំងបង្ហាញ</string>
     <string name="high_touch_polling_rate_title">អត្រាស្ទង់ការប៉ះខ្ពស់</string>
     <string name="high_touch_polling_rate_summary">បង្កើនអត្រាស្ទង់ផ្ទាំងប៉ះ</string>
-    <string name="heads_up_notifications_enabled_title">ការជូនដំណឹងលោត</string>
+    <string name="heads_up_notifications_enabled_title">Heads-up</string>
     <string name="heads_up_notifications_enabled_summary">បង្ហាញការជូនដំណឹងអាទិភាពក្នុងបង្អួចអណ្តែតតូច</string>
     <string name="high_touch_sensitivity_title">ភាពប៉ះប្រតិកម្មខ្ពស់</string>
     <string name="high_touch_sensitivity_summary">បង្កើនភាពប្រកដនៃផ្ទាំងប៉ះ ដើម្បីអាចប្រើពេលពាក់ស្រោមដៃ</string>
@@ -65,25 +66,13 @@
     <string name="lock_settings_picker_pattern_size_message">ជ្រើសរើសទំហំលំនាំ</string>
     <string name="lockpattern_settings_enable_error_path_title">បង្ហាញកំហុសលំនាំ</string>
     <string name="lockpattern_settings_enable_dots_title">បង្ហាញចំណុចលំនាំ</string>
-    <string name="max_refresh_rate_title">អត្រាផ្ទុកអេក្រង់កំពូល</string>
-    <string name="min_refresh_rate_title">អត្រាផ្ទុកអេក្រង់ទាបបំផុត</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">ស្វែងរកឧបករណ៍ស្កេនស្នាមម្រាមដៃនៅផ្នែកខាងមុខនៃថេប្លេតរបស់អ្នក។</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">ស្វែងរកឧបករណ៍ស្កេនស្នាមម្រាមដៃនៅផ្នែកខាងមុខនៃឧបករណ៍របស់អ្នក។</string>
+    <string name="max_refresh_rate_title">អត្រាធ្វើឱ្យស្រស់អេក្រង់កម្ពស់បំផុត</string>
+    <string name="min_refresh_rate_title">ចំនួនអប្បបរមានៃអត្រាធ្វើឱ្យស្រស់</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">ស្វែងរកឧបករណ៍ស្កេនស្នាមម្រាមដៃនៅផ្នែកខាងមុខនៃទូរស័ព្ទរបស់អ្នក។</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">ស្វែងរកឧបករណ៍ស្កេនស្នាមម្រាមដៃនៅផ្នែកខាងក្រោយនៃថេប្លេតរបស់អ្នក។</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">ស្វែងរកឧបករណ៍ស្កេនស្នាមម្រាមដៃនៅផ្នែកខាងក្រោយនៃឧបករណ៍របស់អ្នក។</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">ស្វែងរកឧបករណ៍ស្កេនស្នាមម្រាមដៃនៅផ្នែកខាងក្រោយនៃទូរស័ព្ទរបស់អ្នក។</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">ស្វែងរកឧបករណ៍ស្កេនស្នាមម្រាមដៃនៅផ្នែកចំហៀងនៃថេប្លេតរបស់អ្នក។</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">ស្វែងរកឧបករណ៍ស្កេនស្នាមម្រាមដៃនៅផ្នែកចំហៀងនៃឧបករណ៍របស់អ្នក។</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="default">ស្វែងរកឧបករណ៍ស្កេនស្នាមម្រាមដៃនៅផ្នែកចំហៀងនៃទូរស័ព្ទរបស់អ្នក។</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">ប៉ះឧបករណ៍ចាប់នៅផ្នែកខាងមុខនៃថេប្លេតរបស់អ្នក។</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">ប៉ះឧបករណ៍ចាប់នៅផ្នែកខាងមុខនៃឧបករណ៍របស់អ្នក។</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="default">ប៉ះឧបករណ៍ចាប់នៅផ្នែកខាងមុខនៃទូរស័ព្ទរបស់អ្នក។</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">ប៉ះឧបករណ៍ចាប់នៅផ្នែកខាងក្រោយនៃថេប្លេតរបស់អ្នក។</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">ប៉ះឧបករណ៍ចាប់នៅផ្នែកខាងក្រោយនៃឧបករណ៍របស់អ្នក។</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="default">ស្វែងរកឧបករណ៍ចាប់ស្នាមម្រាមដៃនៅផ្នែកចំហៀងទូរស័ព្ទរបស់អ្នក។</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="default">ប៉ះឧបករណ៍ចាប់នៅផ្នែកខាងមុខទូរស័ព្ទរបស់អ្នក។</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">ប៉ះឧបករណ៍ចាប់នៅផ្នែកខាងក្រោយនៃទូរស័ព្ទរបស់អ្នក។</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">ប៉ះឧបករណ៍ចាប់នៅផ្នែកចំហៀងនៃថេប្លេតរបស់អ្នក។</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">ប៉ះឧបករណ៍ចាប់នៅផ្នែកចំហៀងនៃឧបករណ៍របស់អ្នក។</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">ប៉ះឧបករណ៍ចាប់នៅផ្នែកចំហៀងនៃទូរស័ព្ទរបស់អ្នក។</string>
     <string name="show_navbar_hint_title">ការណែនាំការរុករក</string>
     <string name="show_navbar_hint_summary">បង្ហាញរបារណែនាំការរុករកនៅផ្នែកខាងក្រោមនៃអេក្រង់</string>
@@ -118,7 +107,7 @@
     <string name="battery_health_cold">"ត្រជាក់"</string>
     <string name="battery_health_unknown">"មិនស្គាល់"</string>
     <string name="battery_temperature">"សីតុណ្ហភាព"</string>
-    <string name="battery_voltage">វ៉ុលតage</string>
+    <string name="battery_voltage">វ៉ុលតាស</string>
     <string name="battery_charge_counter_summary">%1$d mAh</string>
     <string name="battery_design_capacity">សមត្ថភាពរចនា</string>
     <string name="battery_design_capacity_summary">%1$d mAh</string>

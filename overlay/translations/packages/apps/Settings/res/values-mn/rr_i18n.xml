@@ -25,9 +25,9 @@
     </string-array>
     <string-array name="measurement_system">
         <item>"өгөгдмөл"</item>
-        <item>Метр</item>
+        <item>Метрик</item>
         <item>АНУ систем</item>
-        <item>Их Британи систем</item>
+        <item>Британи систем</item>
     </string-array>
     <string-array name="terms_of_address">
         <item>"Заагаагүй"</item>
@@ -36,55 +36,43 @@
         <item>"Эр үг"</item>
     </string-array>
     <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
+        <item>FR</item>
+        <item>ES</item>
+        <item>IT</item>
+        <item>DE</item>
     </string-array>
     <string name="keyboard_extras_title">Нэмэлт</string>
     <string name="advanced_keyboard_settings_title">"Дэлгэрэнгүй тохиргоо"</string>
     <string name="adb_enable_root">Root-оор дебаг хийх</string>
-    <string name="adb_enable_summary_root">Android дебагийг root эрхээр ажиллуулахыг зөвшөөрөх</string>
+    <string name="adb_enable_summary_root">Android debugging-ийг root эрхээр ажиллуулахыг зөвшөөрөх</string>
     <string name="backup_transport_setting_label">Нөөцлөх үйлчилгээ солих</string>
     <string name="backup_transport_title">Нөөцлөх үйлчилгээ сонгох</string>
     <string name="berry_black_theme_title">Цэвэр хар</string>
     <string name="berry_black_theme_summary">Харанхуй загварт цэвэр хар дэвсгэр</string>
-    <string name="lineagelicense_title">LineageOS эрх зүй</string>
-    <string name="show_dev_countdown_cm">{count, plural, =1 {Та хөгжүүлэгчийн тохиргоог асаахад # алхам үлдлээ.} other {Та хөгжүүлэгчийн тохиргоог асаахад # алхам үлдлээ.} }</string>
+    <string name="lineagelicense_title">LineageOS хууль эрх зүй</string>
+    <string name="show_dev_countdown_cm">{count, plural, =1 {Та хөгжүүлэгчийн тохиргоог идэвхжүүлэхэд # алхам үлдлээ.} other {Та хөгжүүлэгчийн тохиргоог идэвхжүүлэхэд # алхам үлдлээ.} }</string>
     <string name="show_dev_on_cm">Та хөгжүүлэгчийн тохиргоог асаалаа!</string>
-    <string name="show_dev_already_cm">Шаардлагагүй, та хөгжүүлэгчийн тохиргоог аль хэдийн асаасан байна.</string>
-    <string name="status_bar_double_tap_to_sleep_title">Унтраахын тулд товшино уу</string>
-    <string name="status_bar_double_tap_to_sleep_summary">Дэлгэцийг унтраахын тулд статус самбар эсвэл түгжээтэй дэлгэц дээр хоёр удаа товшино уу</string>
-    <string name="high_touch_polling_rate_title">Өндөр хурдтай товшилтын түвшин</string>
-    <string name="high_touch_polling_rate_summary">Дэлгэцийн мэдрэгчийн санал авах хурдыг нэмэх</string>
+    <string name="show_dev_already_cm">Шаардлагагүй, та хөгжүүлэгчийн тохиргоог аль хэдийн идэвхжүүлсэн байна.</string>
+    <string name="status_bar_double_tap_to_sleep_title">Унтахын тулд товшино уу</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Статус самбар эсвэл түгжээтэй дэлгэц дээр хоёр удаа товшвол дэлгэц унтарна</string>
+    <string name="high_touch_polling_rate_title">Өндөр тач polling хурд</string>
+    <string name="high_touch_polling_rate_summary">Тач дэлгэцийн polling хурдыг нэмэгдүүлэх</string>
     <string name="heads_up_notifications_enabled_title">Heads-up</string>
     <string name="heads_up_notifications_enabled_summary">Чухал мэдэгдлийг жижиг хөвөх цонхонд харуулах</string>
     <string name="high_touch_sensitivity_title">Өндөр мэдрэмжтэй товшилт</string>
     <string name="high_touch_sensitivity_summary">Бээлий өмссөн үед ашиглах боломжтойгоор дэлгэцийн мэдрэмжийг нэмэх</string>
     <string name="tethering_allow_vpn_upstreams_title">Холбогдсон төхөөрөмжүүдэд VPN ашиглах</string>
-    <string name="tethering_allow_vpn_upstreams_summary">Энэ төхөөрөмж VPN ашиглаж байх үед хот цэгт холбогдсон бүх төхөөрөмж ижил VPN-ийг ашиглана</string>
+    <string name="tethering_allow_vpn_upstreams_summary">Энэ төхөөрөмж VPN ашиглаж байх үед хотспотод холбогдсон бүх төхөөрөмж ижил VPN-ийг ашиглана</string>
     <string name="lock_settings_picker_pattern_size_message">Хээний хэмжээг сонгох</string>
     <string name="lockpattern_settings_enable_error_path_title">Хээний алдааг харуулах</string>
     <string name="lockpattern_settings_enable_dots_title">Хээний цэгүүдийг харуулах</string>
-    <string name="max_refresh_rate_title">Хамгийн их сэргээлтийн хурд</string>
-    <string name="min_refresh_rate_title">Хамгийн бага сэргээлтийн хурд</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Таблетынхаа урд талд байгаа хурууны хээний мэдрэгчийг олно уу.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Төхөөрөмжийнхөө урд талд байгаа хурууны хээний мэдрэгчийг олно уу.</string>
+    <string name="max_refresh_rate_title">Дээд хэмжээний сэргээх хурд</string>
+    <string name="min_refresh_rate_title">Хамгийн бага сэргээх давтамж</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">Утасныхаа урд талд байгаа хурууны хээний мэдрэгчийг олно уу.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Таблетынхаа ард байгаа хурууны хээний мэдрэгчийг олно уу.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Төхөөрөмжийнхөө ард байгаа хурууны хээний мэдрэгчийг олно уу.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Утасныхаа ард байгаа хурууны хээний мэдрэгчийг олно уу.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Таблетынхаа хажуу талд байгаа хурууны хээний мэдрэгчийг олно уу.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Төхөөрөмжийнхөө хажуу талд байгаа хурууны хээний мэдрэгчийг олно уу.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">Утасныхаа хажуу талд байгаа хурууны хээний мэдрэгчийг олно уу.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Таблетынхаа урд талд байгаа мэдрэгчид хүрнэ үү.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Төхөөрөмжийнхөө урд талд байгаа мэдрэгчид хүрнэ үү.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Утасныхаа урд талд байгаа мэдрэгчид хүрнэ үү.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Таблетынхаа ард байгаа мэдрэгчид хүрнэ үү.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Төхөөрөмжийнхөө ард байгаа мэдрэгчид хүрнэ үү.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Утасныхаа ард байгаа мэдрэгчид хүрнэ үү.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Таблетынхаа хажуу талд байгаа мэдрэгчид хүрнэ үү.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Төхөөрөмжийнхөө хажуу талд байгаа мэдрэгчид хүрнэ үү.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Утасныхаа хажуу талд байгаа мэдрэгчид хүрнэ үү.</string>
     <string name="show_navbar_hint_title">Навигацын зөвлөмж</string>
     <string name="show_navbar_hint_summary">Дэлгэцийн доод талд навигацын зөвлөмжийн самбарыг харуулах</string>

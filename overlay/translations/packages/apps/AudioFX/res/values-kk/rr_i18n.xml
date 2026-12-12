@@ -17,7 +17,7 @@
     <string name="custom_n">Теңшелетін <xliff:g id="preset_num">%1$d</xliff:g></string>
     <string name="effect_unavalable_for_speaker">Әсер динамик режимінде қолжетімді емес.</string>
     <string name="device_headset">"Құлақаспап жинағы"</string>
-    <string name="device_speaker">"Динамик"</string>
+    <string name="device_speaker">Динамик</string>
     <string name="device_line_out">Сызықтық шығыс</string>
     <string name="reverb">Реверберация</string>
     <string name="devices">"Құрылғылар"</string>

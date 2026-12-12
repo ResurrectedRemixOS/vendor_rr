@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="content_description_overflow">"ଅଧିକ ବିକଳ୍ପ"</string>
+    <string name="snackbar_undo">ପୂର୍ବବତ୍</string>
+    <string name="ok_got_it">ଠିକ ଅଛି, ବୁଝିଗଲି</string>
+</resources>

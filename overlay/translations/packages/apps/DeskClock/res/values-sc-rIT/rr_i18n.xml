@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="alarm_sound">Sonu de s\'isvèllia</string>
     <string name="loading_widget">Carrighende\u2026</string>
     <string name="unknown_ringtone_title">Disconnotu</string>
     <string name="change_setting_action">Muda</string>

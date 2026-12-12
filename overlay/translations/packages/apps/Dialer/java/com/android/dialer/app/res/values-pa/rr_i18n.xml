@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="incall_category_title">In-call</string>
+    <string name="incall_category_title">ਕਾਲ ਦੌਰਾਨ</string>
     <string name="incall_enable_dnd_title">ਕਾਲਾਂ ਦੌਰਾਨ ਪਰੇਸ਼ਾਨ ਨਾ ਕਰੋ ਚਾਲੂ ਕਰੋ</string>
-    <string name="incall_vibrate_outgoing_title">Vibrate on answer</string>
-    <string name="incall_vibrate_call_waiting_title">Vibrate on call waiting</string>
-    <string name="incall_vibrate_hangup_title">Vibrate on hang up</string>
-    <string name="incall_vibrate_45_title">Vibrate every minute</string>
+    <string name="incall_vibrate_outgoing_title">ਜਵਾਬ ਦੇਣ \'ਤੇ ਵਾਈਬ੍ਰੇਟ ਕਰੋ</string>
+    <string name="incall_vibrate_call_waiting_title">ਕਾਲ ਉਡੀਕ \'ਤੇ ਵਾਈਬ੍ਰੇਟ ਕਰੋ</string>
+    <string name="incall_vibrate_hangup_title">ਕਾਲ ਕੱਟਣ \'ਤੇ ਵਾਈਬ੍ਰੇਟ ਕਰੋ</string>
+    <string name="incall_vibrate_45_title">ਹਰ ਮਿੰਟ ਵਾਈਬ੍ਰੇਟ ਕਰੋ</string>
     <string name="incall_vibrate_45_summary">ਹਰ ਮਿੰਟ ਦੇ 45ਵੇਂ ਸਕਿੰਟ ’ਤੇ ਬਾਹਰ ਜਾਣ ਵਾਲੀਆਂ ਕਾਲਾਂ ਦੌਰਾਨ ਵਾਈਬ੍ਰੇਟ ਕਰਦਾ ਹੈ</string>
     <string name="incall_dnd_dialog_message">ਪਰੇਸ਼ਾਨ ਨਾ ਕਰੋ ਚਾਲੂ ਕਰਨ ਲਈ, ਫੋਨ ਐਪ ਨੂੰ ਇਸਦੀ ਸਥਿਤੀ ਕੰਟਰੋਲ ਕਰਨ ਦੀ ਇਜਾਜ਼ਤ ਦੇਣੀ ਪਵੇਗੀ।\nਕਿਰਪਾ ਕਰਕੇ ਇਸਦੀ ਇਜਾਜ਼ਤ ਦਿਓ।</string>
     <string name="allow">"ਆਗਿਆ ਦਿਓ"</string>

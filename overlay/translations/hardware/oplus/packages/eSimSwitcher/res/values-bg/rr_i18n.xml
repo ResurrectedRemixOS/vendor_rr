@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="esim_toggle_enabling">Включване на eSIM…</string>
+    <string name="esim_toggle_disabling">Изключване на eSIM…</string>
+    <string name="esim_enable_warning_single">Включването на eSIM ще изключи SIM %1$d. Да продължим?</string>
+    <string name="esim_enable_warning_multiple">Включването на тези eSIM ще изключи всички физически SIM карти. Да продължим?</string>
+    <string name="esim_enable_warning_unknown">Включването на eSIM може да изключи физическите SIM карти. Да продължим?</string>
+    <string name="esim_switch_failed">SIM картите не можаха да се превключат. Опитайте отново.</string>
+    <string name="esim_toggle_dialog_continue">ОК</string>
+</resources>

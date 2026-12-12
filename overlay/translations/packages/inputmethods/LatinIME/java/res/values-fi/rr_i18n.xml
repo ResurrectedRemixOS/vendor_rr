@@ -7,6 +7,12 @@
     <string name="space_trackpad_summary">Pyyhkäise välilyöntinäppäintä siirtääksesi kohdistinta</string>
     <string name="backspace_trackpad">Askelpalautusnäppäimen kosketuslevy</string>
     <string name="backspace_trackpad_summary">Pyyhkäise askelpalautusnäppäintä poistaaksesi sanoja</string>
+    <string name="swipe_down_for_digits">Pyyhkäise alas numeroille</string>
+    <string name="swipe_down_for_digits_summary">Pyyhkäise näppäintä alas kirjoittaaksesi sen numeron</string>
+    <string name="show_clipboard_suggestions">Leikepöydän ehdotukset</string>
+    <string name="show_clipboard_suggestions_summary">Ehdota äskettäin kopioitua tekstiä ja vahvistuskoodeja</string>
+    <string name="clipboard_suggestion_description">Liitä <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Liitä kopioitu teksti</string>
     <string name="show_longpress_hints">Näytä pitkän painalluksen vihjeet</string>
     <string name="show_longpress_hints_summary">Näyttää pitkän painalluksen vihjeet tuetuille näppäimille</string>
     <string name="show_emoji_key_summary">Näytä aina hymiönäppäin. Kun tämä on käytössä, kielenvaihtonäppäintä ei voi näyttää</string>

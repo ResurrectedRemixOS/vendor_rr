@@ -4,6 +4,12 @@
     <string name="number_row_password_summary">Винаги показване на ред с цифри за всички оформления с 4 реда клавиши за въвеждане на парола.</string>
     <string name="backspace_trackpad">Тъчпад на клавиша за изтриване</string>
     <string name="backspace_trackpad_summary">Плъзгане по клавиша за изтриване, за да изтривате думи</string>
+    <string name="swipe_down_for_digits">Плъзнете надолу за цифри</string>
+    <string name="swipe_down_for_digits_summary">Плъзнете надолу върху клавиш, за да въведете показаната на него цифра</string>
+    <string name="show_clipboard_suggestions">Предложения от буферната памет</string>
+    <string name="show_clipboard_suggestions_summary">Предлагане на наскоро копиран текст и кодове за потвърждение</string>
+    <string name="clipboard_suggestion_description">Поставяне на <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Поставяне на копирания текст</string>
     <string name="enable_split_keyboard_summary">Само в хоризонтален режим</string>
     <string name="split_keyboard_duplicate_keys">Дублиране на централните клавиши</string>
     <string name="split_keyboard_duplicate_keys_summary">Показване на клавишите близо до средата от двете половини</string>

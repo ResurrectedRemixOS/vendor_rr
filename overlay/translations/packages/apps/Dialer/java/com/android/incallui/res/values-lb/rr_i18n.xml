@@ -1,4 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="onscreenStopCallRecordText">Opnam stoppen</string>
+    <string name="wait_prompt_str">Dës Téin schécken?\n</string>
+    <string name="pause_prompt_yes">Jo</string>
+    <string name="pause_prompt_no">Nee</string>
+    <string name="notification_dialing">Gëtt gewielt</string>
+    <string name="notification_on_hold">Gehalenen Uruff</string>
+    <string name="notification_incoming_call">Erakommenden Uruff</string>
+    <string name="notification_action_accept">Acceptéieren</string>
+    <string name="notification_action_dismiss">Refuséieren</string>
+    <string name="goPrivate">privat schwätzen</string>
+    <string name="manageConferenceLabel">Telefonskonferenz verwalten</string>
+    <string name="callFailed_simError">Keng SIM-Kaart oder SIM-Feeler</string>
+    <string name="conference_call_name">Konferenzuruff</string>
+    <string name="generic_conference_call_name">An engem Gespréich</string>
+    <string name="rtt_button_decline_request">Nee Merci</string>
 </resources>

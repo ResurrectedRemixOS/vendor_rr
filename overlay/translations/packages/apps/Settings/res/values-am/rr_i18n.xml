@@ -68,23 +68,11 @@
     <string name="lockpattern_settings_enable_dots_title">የስርዓተ-ጥለት ነጥቦችን አሳይ</string>
     <string name="max_refresh_rate_title">ከፍተኛ የማደስ ፍጥነት</string>
     <string name="min_refresh_rate_title">ዝቅተኛ የማደስ ፍጥነት</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">የጣት አሻራ ዳሳሹን በጡባዊዎ ፊት ላይ ያግኙ።</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">የጣት አሻራ ዳሳሹን በመሣሪያዎ ፊት ላይ ያግኙ።</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">የጣት አሻራ ዳሳሹን በስልክዎ ፊት ላይ ያግኙ።</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">የጣት አሻራ ዳሳሹን በጡባዊዎ ጀርባ ላይ ያግኙ።</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">የጣት አሻራ ዳሳሹን በመሣሪያዎ ጀርባ ላይ ያግኙ።</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">የጣት አሻራ ዳሳሹን በስልክዎ ጀርባ ላይ ያግኙ።</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">የጣት አሻራ ዳሳሹን በጡባዊዎ ጎን ላይ ያግኙ።</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">የጣት አሻራ ዳሳሹን በመሣሪያዎ ጎን ላይ ያግኙ።</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">የጣት አሻራ ዳሳሹን በስልክዎ ጎን ላይ ያግኙ።</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">በጡባዊዎ ፊት ላይ ያለውን ዳሳሽ ይንኩ።</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">በመሣሪያዎ ፊት ላይ ያለውን ዳሳሽ ይንኩ።</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">በስልክዎ ፊት ላይ ያለውን ዳሳሽ ይንኩ።</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">በጡባዊዎ ጀርባ ላይ ያለውን ዳሳሽ ይንኩ።</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">በመሣሪያዎ ጀርባ ላይ ያለውን ዳሳሽ ይንኩ።</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">በስልክዎ ጀርባ ላይ ያለውን ዳሳሽ ይንኩ።</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">በጡባዊዎ ጎን ላይ ያለውን ዳሳሽ ይንኩ።</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">በመሣሪያዎ ጎን ላይ ያለውን ዳሳሽ ይንኩ።</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">በስልክዎ ጎን ላይ ያለውን ዳሳሽ ይንኩ።</string>
     <string name="show_navbar_hint_title">የአሰሳ ፍንጭ</string>
     <string name="show_navbar_hint_summary">በማያ ገጹ ግርጌ የአሰሳ ፍንጭ አሞሌን አሳይ</string>

@@ -122,12 +122,12 @@
     <string name="general_header">"Vispārīgi"</string>
     <string name="experimental_header">"Eksperimentāla"</string>
     <string name="fullscreen_mode">Pilnekrāna režīms</string>
-    <string name="fullscreen_mode_summary">Iespējot pilnekrāna režīmu. Tas paslēps navigācijas joslu un statusa joslu, bet joprojām nodrošinās, ka neviens pieskaramais saturs nepārklājas ar displeja izgriezumiem</string>
+    <string name="fullscreen_mode_summary">Iespējot pilnekrāna režīmu. Tas paslēps navigācijas joslu un statusa joslu, bet nodrošinās, ka neviens pieskaramais saturs nepārklājas ar displeja izgriezumiem</string>
     <string name="enable_offload">Iespējot izkraušanu</string>
     <string name="enable_offload_summary">Izmantot audio izkraušanas ceļu audio atskaņošanai. Šīs funkcijas atspējošana var palielināt enerģijas patēriņu, bet var būt noderīga, ja rodas problēmas ar audio atskaņošanu vai pēcapstrādi</string>
     <string name="enable_float_output">Iespējot 32 bitu peldošā komata izvadi</string>
-    <string name="enable_float_output_summary">Izmantot 32 bitu PCM peldošā komata izvadi, ja audio kvalitāte no tā var gūt labumu. Audio efekti, piemēram, ātruma un augstuma vadība, šajā režīmā pārtrauks darboties. Šīs opcijas pārslēgšanai nepieciešama lietotnes restartēšana</string>
-    <string name="stop_playback_on_task_removed">Apturēt atskaņošanu, noņemot lietotni no nesenajiem</string>
+    <string name="enable_float_output_summary">Izmantot 32 bitu PCM peldošā komata izvadi, ja tas uzlabo audio kvalitāti. Šajā režīmā audio efekti, piemēram, ātruma un augstuma vadība, pārtrauks darboties. Šīs opcijas pārslēgšanai nepieciešama lietotnes restartēšana</string>
+    <string name="stop_playback_on_task_removed">Apturēt atskaņošanu, kad lietotne tiek noņemta no nesenajiem</string>
     <string name="stop_playback_on_task_removed_summary">Apturēt atskaņošanu, kad lietotne tiek notīrīta no nesenajiem</string>
     <string name="skip_silence">Izlaist klusumu</string>
     <string name="skip_silence_summary">Izlaist klusumu atskaņojot audio</string>

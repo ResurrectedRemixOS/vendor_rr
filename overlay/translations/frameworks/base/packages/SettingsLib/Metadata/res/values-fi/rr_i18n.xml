@@ -11,6 +11,6 @@
     <string name="time_of_day_type_description">Vuorokaudenaika 24 tunnin muodossa HH:mm.</string>
     <string name="time_duration_type_description">Kestoaika kokonaislukuna sekunnin tarkkuudella.</string>
     <string name="sim_slot_id_type_description">Kelvollinen SIM-paikan tunnus.</string>
-    <string name="subscription_id_type_description">Kelvollinen tilauksen tunnus.</string>
+    <string name="subscription_id_type_description">Kelvollinen tilaustunnus.</string>
     <string name="wifi_ssid_type_description">Wi-Fi-verkon SSID.</string>
 </resources>

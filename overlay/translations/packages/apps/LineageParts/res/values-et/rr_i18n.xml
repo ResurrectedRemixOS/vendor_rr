@@ -21,6 +21,8 @@
     <string name="notification_light_enable_title">Luba märguandetuli</string>
     <string name="notification_light_add_apps_empty_summary">Rakendusepõhise juhtimise lisamiseks aktiveeri \"%1$s\" ning vajuta \"Lisa\"</string>
     <string name="live_display_color_profile_preview">"Värvi eelvaade"</string>
+    <string name="hardware_keys_action_partial_screenshot">Osaline ekraanipilt</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Vaheta helinarežiimi</string>
     <string name="volume_panel_position_title">Helitugevuspaneeli asukoht</string>
     <string name="power_menu_items_title">Toitemenüü üksused</string>
     <string name="power_menu_bug_report_devoptions_unavailable">Veateate esitamine on keelatud, kuna arendaja seadeid ei ole lubatud</string>

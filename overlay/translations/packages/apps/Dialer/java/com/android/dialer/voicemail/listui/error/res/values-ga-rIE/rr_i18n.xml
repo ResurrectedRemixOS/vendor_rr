@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="voicemail_error_activation_failed_title">Ní féidir glórphost amhairc a ghníomhachtú</string>
+    <string name="voicemail_action_retry">Bain Triail Arís</string>
+    <string name="voicemail_action_turn_archive_on">Cas air</string>
+    <string name="voicemail_action_dimiss">Ní raibh maith agat</string>
+    <string name="voicemail_action_sync">Sionc</string>
+    <string name="vvm3_error_vms_no_cellular_title">Ní féidir ceangal le do bhosca gutha</string>
+    <string name="vvm3_error_vmg_no_cellular_title">Ní féidir ceangal le do bhosca gutha</string>
+    <string name="vvm3_error_spg_no_cellular_title">Ní féidir ceangal le do bhosca gutha</string>
+    <string name="verizon_terms_and_conditions_title">Cuir glórphost amhairc ar siúl</string>
+</resources>

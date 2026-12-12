@@ -10,6 +10,7 @@
     <string name="profile_entries_off">Pareum</string>
     <string name="profile_airplanemode_title">Modeu pasawat</string>
     <string name="toggleLocation">Lokasi</string>
+    <string name="incoming_call_volume_title">Nada dering</string>
     <string name="status_bar_quick_qs_pulldown_off">Pareum</string>
     <string name="network_traffic_show_units_off">Pareum</string>
 </resources>

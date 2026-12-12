@@ -158,6 +158,8 @@
     <string name="hardware_keys_action_last_app">Oxirgi ilova</string>
     <string name="hardware_keys_action_split_screen">"Ekranni ikkiga ajratish"</string>
     <string name="hardware_keys_action_kill_app">Old plandagi ilovani yopish</string>
+    <string name="hardware_keys_action_partial_screenshot">Qisman skrinshot</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Qo‘ng‘iroq rejimini almashtirish</string>
     <string name="camera_sleep_on_release_title">Ekranga qarash</string>
     <string name="camera_sleep_on_release_summary">Yarim bosish tugma bosib turilgandagina ekranni yoqilgan holda saqlaydi</string>
     <string name="camera_launch_title">Kamerani ishga tushirish</string>
@@ -256,7 +258,7 @@
     <string name="profile_settings_title">Profil</string>
     <string name="profile_empty_list_profiles_off">Tizim profillarini sozlash va ishlatish uchun profillarni yoqing.</string>
     <string name="profile_settings_summary_off">Profillar o‘chirilgan</string>
-    <string name="profile_trigger_configure">NFC tegini sozlash</string>
+    <string name="profile_trigger_configure">Trigger sozlash</string>
     <string name="profile_write_nfc_tag">NFC tegiga yozish</string>
     <string name="profile_write_touch_tag">Yozish uchun tegga teging</string>
     <string name="profile_write_success">Teg muvaffaqiyatli yozildi</string>
@@ -384,8 +386,8 @@
     <string name="network_traffic_mode_down">Faqat yuklab olish</string>
     <string name="network_traffic_mode_all">Yuklash va yuklab olish</string>
     <string name="network_traffic_position_title">Joylashuv</string>
-    <string name="network_traffic_autohide">Avtomatik yashirish</string>
-    <string name="network_traffic_autohide_summary">Faollik bo‘lmasa, trafik monitorini yashirish</string>
+    <string name="network_traffic_autohide">Bo‘sh turganda yashirish</string>
+    <string name="network_traffic_autohide_summary">Bu yerda belgilangan tezlikdan past bo‘lsa</string>
     <string name="network_traffic_hide_arrows">Strelkalarni yashirish</string>
     <string name="network_traffic_hide_arrows_summary">Yuklash va yuklab olish yo‘nalish strelkalarini yashirish</string>
     <string name="network_traffic_units_title">Trafik o‘lchov birliklari</string>

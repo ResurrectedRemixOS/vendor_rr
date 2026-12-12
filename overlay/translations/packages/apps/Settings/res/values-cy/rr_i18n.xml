@@ -135,7 +135,7 @@ other {Rwyt nawr # cam i ffwrdd o fod yn ddatblygwr.}
     <string name="spatial_audio_multi_toggle_on">Sefydlog</string>
     <string name="spatial_audio_multi_toggle_head_tracking_on">Tracio Pen</string>
     <string name="zen_mode_disabled_by_user">Wedi\'i analluogi</string>
-    <string name="mode_display_options_section">Gweld manylion</string>
+    <string name="mode_display_options_section">Dewisiadau dangos</string>
     <string name="notification_channel_summary_default">Gall ganu neu ddirgrynu yn dibynnu ar osodiadau\u2019r ddyfais</string>
     <string name="notification_listener_security_warning_title">Caniatáu i <xliff:g id="service" example="NotificationReader">%1$s</xliff:g> gael mynediad at hysbysiadau?</string>
     <string name="notification_bundle_expand_auto_title">Awtomatig</string>
@@ -168,13 +168,11 @@ other {Rwyt nawr # cam i ffwrdd o fod yn ddatblygwr.}
             other {# caniatâd ychwanegol}
         }
     </string>
-    <string name="unused_apps_summary">
-        {count, plural,
-            zero {}
-            =1    {# ap heb ei ddefnyddio}
-            other {# ap heb eu defnyddio}
-        }
-    </string>
+    <string name="unused_apps_summary">{count, plural,
+        zero {# apiau heb eu defnyddio}
+=1      {# ap heb ei ddefnyddio}
+        other   {# ap heb eu defnyddio}
+    }</string>
     <string name="usb_use_uvc_webcam">Gwe-camera</string>
     <string name="media_routing_control_title">Newid allbwn cyfryngau</string>
     <string name="computer_control_automation_always_allow">Caniatáu Bob Tro</string>

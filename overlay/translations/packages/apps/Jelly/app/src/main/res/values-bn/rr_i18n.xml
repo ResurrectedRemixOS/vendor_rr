@@ -49,7 +49,7 @@
     <string name="pref_start_page_dialog_reset">"রিসেট করুন"</string>
     <string name="pref_privacy_security">গোপনীয়তা ও নিরাপত্তা</string>
     <string name="pref_looklock_title">LookLock</string>
-    <string name="pref_looklock_summary">ব্রাউজারের কনটেন্ট অন্য অ্যাপ পড়তে পারবে না</string>
+    <string name="pref_looklock_summary">অন্য অ্যাপ Browser-এর কনটেন্ট পড়তে পারবে না</string>
     <string name="pref_dynamic_popup_title">ডায়নামিক পপআপ</string>
     <string name="pref_dynamic_popup_summary">ব্যবহারকারীর কোনো ইন্টারঅ্যাকশন ছাড়াই JavaScript-কে পপআপ খুলতে অনুমতি দিন</string>
     <string name="pref_js_title">"জাভাস্ক্রিপ্ট"</string>

@@ -31,6 +31,8 @@
     <string name="live_display_reading_mode_title">Lesemodus</string>
     <string name="live_display_reading_mode_summary">Gråtonemodus for lang lesing</string>
     <string name="hardware_keys_action_kill_app">Avslutt app i forgrunnen</string>
+    <string name="hardware_keys_action_partial_screenshot">Delvis skjermbilde</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Bytt ringemodus</string>
     <string name="volume_panel_position_title">Plassering av lydstyrkepanel</string>
     <string name="extras_title">Ekstra</string>
     <string name="additional_buttons_title">Flere knapper</string>
@@ -75,8 +77,8 @@
     <string name="network_traffic_mode_down">Kun nedlasting</string>
     <string name="network_traffic_mode_all">Opplasting og nedlasting</string>
     <string name="network_traffic_position_title">Posisjon</string>
-    <string name="network_traffic_autohide">Skjul automatisk</string>
-    <string name="network_traffic_autohide_summary">Skjul trafikkmåleren når det ikke er aktivitet</string>
+    <string name="network_traffic_autohide">Skjul når inaktiv</string>
+    <string name="network_traffic_autohide_summary">Under hastigheten angitt her</string>
     <string name="network_traffic_hide_arrows">Skjul piler</string>
     <string name="network_traffic_hide_arrows_summary">Skjul piler for opplasting og nedlasting</string>
     <string name="network_traffic_units_title">Enheter for trafikkmåling</string>

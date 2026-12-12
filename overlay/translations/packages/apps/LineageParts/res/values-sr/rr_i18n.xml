@@ -19,12 +19,14 @@
     <string name="charging_control_limit_summary">Тренутно ограничење: %d%%</string>
     <string name="battery_light_enable_title">Омогући светло батерије</string>
     <string name="battery_light_full_charge_disabled_title">Isključi kada je baterija napunjena</string>
-    <string name="notification_light_enable_title">Омогући лампицу за обавештења</string>
-    <string name="notification_light_add_apps_empty_summary">Да бисте додали контролу по апликацији, укључите \'%1$s\' и притисните \'Додај\'</string>
+    <string name="notification_light_enable_title">Омогућите светло обавештења</string>
+    <string name="notification_light_add_apps_empty_summary">Да бисте додали контролу по апликацији, активирајте \\\'%1$s\\\' и притисните \\\'Додај\\\'</string>
     <string name="live_display_anti_flicker_title">Заштита од треперења</string>
     <string name="live_display_anti_flicker_summary">Спречава јако треперење и смањује напрезање очију при слабом осветљењу. Може умањити тачност боја и утицати на приказ неких ставки.</string>
     <string name="live_display_color_profile_preview">"Преглед боје"</string>
     <string name="hardware_keys_action_kill_app">Затвори апликацију у првом плану</string>
+    <string name="hardware_keys_action_partial_screenshot">Делимичан снимак екрана</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Промени режим звона</string>
     <string name="volume_panel_position_title">Положај панела за јачину звука</string>
     <string name="click_partial_screenshot_title">Napravi delimični skrinšot</string>
     <string name="click_partial_screenshot_summary">Kratko pritisnite Volume Down i Power da biste snimili delimičan skrinšot</string>
@@ -69,7 +71,7 @@
     <string name="touchscreen_gesture_single_tap_title">Један додир</string>
     <string name="touchscreen_gesture_action_ambient_display">Прикажи амбијентални приказ</string>
     <string name="trust_feature_security_patches_value_new">Ажурно</string>
-    <string name="trust_feature_security_patches_value_medium">Ускоро ће бити застарело</string>
+    <string name="trust_feature_security_patches_value_medium">Застарело пре неколико месеци</string>
     <string name="trust_feature_security_patches_value_old">Застарело</string>
     <string name="trust_restrict_usb_title">Ограничи USB</string>
     <string name="trust_restrict_usb_summary">Контролишите подршку за USB везе као што су слушалице, уређаји за складиштење, уређаји за унос (мишеви, тастатуре, џојстици) и ADB</string>

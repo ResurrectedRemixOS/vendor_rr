@@ -12,6 +12,12 @@
     <string name="space_trackpad_summary">کرسر منتقل کرنے کے لیے اسپیس بار پر سوائپ کریں</string>
     <string name="backspace_trackpad">بیک اسپیس کی ٹریک پیڈ</string>
     <string name="backspace_trackpad_summary">لفظ حذف کرنے کے لیے بیک اسپیس کی پر سوائپ کریں</string>
+    <string name="swipe_down_for_digits">نمبرز کے لیے نیچے سوائپ کریں</string>
+    <string name="swipe_down_for_digits_summary">کسی کی پر نیچے سوائپ کریں تاکہ اس پر دکھایا گیا نمبر ٹائپ ہو</string>
+    <string name="show_clipboard_suggestions">کلپ بورڈ تجاویز</string>
+    <string name="show_clipboard_suggestions_summary">حال ہی میں کاپی کیا گیا متن اور تصدیقی کوڈ تجویز کریں</string>
+    <string name="clipboard_suggestion_description"><xliff:g id="text" example="482913">%s</xliff:g> پیسٹ کریں</string>
+    <string name="clipboard_suggestion_sensitive_description">کاپی کیا گیا متن چسپاں کریں</string>
     <string name="show_longpress_hints">لانگ پریس کے اشارے دکھائیں</string>
     <string name="show_longpress_hints_summary">معاون کیز کے لیے لانگ پریس کے اشارے دکھاتا ہے</string>
     <string name="show_emoji_key">ایموجی کی دکھائیں</string>

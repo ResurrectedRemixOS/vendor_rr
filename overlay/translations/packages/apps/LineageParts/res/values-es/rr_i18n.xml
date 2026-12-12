@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="live_display_color_profile_preview">"Vista previa de color"</string>
+    <string name="hardware_keys_action_partial_screenshot">Captura parcial</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Alternar modo de sonido</string>
 </resources>

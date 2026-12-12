@@ -15,7 +15,7 @@
     <string name="global_action_users">"Хэрэглэгчид"</string>
     <string name="clock">"Цаг"</string>
     <string name="accessibility_adaptive_brightness">"Орчинтой зохицох гэрэлтүүлэг"</string>
-    <string name="status_bar_icons_title">Статус самбарын дүрс тэмдгүүд</string>
+    <string name="status_bar_icons_title">Статус самбарын дүрсүүд</string>
     <string name="quick_settings_ambient_display_label">"Идэвхгүй дэлгэц"</string>
     <string name="accessibility_quick_settings_ambient_display_off">Ambient дэлгэц унтраалттай.</string>
     <string name="accessibility_quick_settings_ambient_display_on">Ambient дэлгэц асаалттай.</string>
@@ -52,11 +52,11 @@
     <string name="screenshot_delete_label">"Устгах"</string>
     <string name="screenshot_delete_description">Дэлгэцийн зураг устгах</string>
     <string name="screenrecord_lowquality_label">Бага чанар</string>
-    <string name="screenrecord_lowquality_summary">Файлын хэмжээ бага байхын тулд</string>
-    <string name="screenrecord_longer_timeout_switch_label">Файлын дээд хэмжээ их</string>
+    <string name="screenrecord_lowquality_summary">Файлын хэмжээ бага байхад</string>
+    <string name="screenrecord_longer_timeout_switch_label">Файлын хэмжээний дээд хязгаар том</string>
     <string name="screenrecord_longer_timeout_switch_summary">Бичлэгийн хэмжээг 15 GB-аар хязгаарлах</string>
     <string name="screenrecord_skip_time_label">Алгасах таймер</string>
-    <string name="screenrecord_skip_time_summary">3 секундын хүлээлтийг арилгах</string>
+    <string name="screenrecord_skip_time_summary">3 секундын хүлээлтийг хасах</string>
     <string name="screenrecord_hevc_switch_label">HEVC кодлолт</string>
     <string name="screenrecord_hevc_switch_summary">Илүү үр ашигтай HEVC кодлогчийг ашиглах</string>
     <string name="zen_alarm_warning_indef">"Та сэрүүлгээ <xliff:g id="WHEN">%1$s</xliff:g>-с өмнө унтраагаагүй тохиолдолд дараагийн сэрүүлгээ тус хугацаанд сонсохгүй"</string>

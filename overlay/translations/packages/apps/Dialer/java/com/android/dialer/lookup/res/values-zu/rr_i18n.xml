@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="nearby_places">Izindawo eziseduze</string>
     <string name="lookup_settings_label">Ukubheka inombolo yefoni</string>
     <string name="enable_forward_lookup_title">Ukubheka phambili</string>
     <string name="enable_forward_lookup_summary">Bonisa izindawo eziseduze lapho usesha kwi-dialer</string>

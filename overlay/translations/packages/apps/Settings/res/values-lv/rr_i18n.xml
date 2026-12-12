@@ -65,23 +65,11 @@
     <string name="lockpattern_settings_enable_dots_title">Rādīt rakstu punktus</string>
     <string name="max_refresh_rate_title">Maksimālā atsvaidzes frekvence</string>
     <string name="min_refresh_rate_title">Minimālā atsvaidzes frekvence</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Pirksta nospieduma sensors atrodas planšetdatora priekšpusē.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Pirksta nospieduma sensors atrodas ierīces priekšpusē.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">Pirksta nospieduma sensors atrodas tālruņa priekšpusē.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Pirksta nospieduma sensors atrodas planšetdatora aizmugurē.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Pirksta nospieduma sensors atrodas ierīces aizmugurē.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Pirksta nospieduma sensors atrodas tālruņa aizmugurē.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Pirksta nospieduma sensors atrodas planšetdatora sānos.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Pirksta nospieduma sensors atrodas ierīces sānos.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">Pirksta nospieduma sensors atrodas tālruņa sānos.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Pieskaries sensoram planšetdatora priekšpusē.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Pieskaries sensoram ierīces priekšpusē.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Pieskaries sensoram tālruņa priekšpusē.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Pieskaries sensoram planšetdatora aizmugurē.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Pieskaries sensoram ierīces aizmugurē.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Pieskaries sensoram tālruņa aizmugurē.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Pieskaries sensoram planšetdatora sānos.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Pieskaries sensoram ierīces sānos.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Pieskaries sensoram tālruņa sānos.</string>
     <string name="show_navbar_hint_title">Navigācijas padoms</string>
     <string name="show_navbar_hint_summary">Rādīt navigācijas padomu joslu ekrāna apakšdaļā</string>

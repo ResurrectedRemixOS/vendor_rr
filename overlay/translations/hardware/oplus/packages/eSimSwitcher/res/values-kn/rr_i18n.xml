@@ -3,5 +3,12 @@
     <string name="esim_settings_title">eSIM ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
     <string name="esim_toggle_title">eSIM</string>
     <string name="esim_toggle_summary">ವರ್ಚುವಲ್ ಸಿಮ್ ಕಾರ್ಡ್ ಬಳಸಲು ಆಪರೇಟರ್ ಪ್ರೊಫೈಲ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ ಮತ್ತು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string name="esim_toggle_enabling">eSIM ಸಕ್ರಿಯಗೊಳಿಸಲಾಗುತ್ತಿದೆ…</string>
+    <string name="esim_toggle_disabling">eSIM ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗುತ್ತಿದೆ…</string>
+    <string name="esim_enable_warning_single">eSIM ಸಕ್ರಿಯಗೊಳಿಸಿದರೆ SIM %1$d ನಿಷ್ಕ್ರಿಯಗೊಳ್ಳುತ್ತದೆ. ಮುಂದುವರಿಸಬೇಕೇ?</string>
+    <string name="esim_enable_warning_multiple">ಈ eSIM ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿದರೆ ಎಲ್ಲಾ ಭೌತಿಕ SIM ಗಳು ನಿಷ್ಕ್ರಿಯಗೊಳ್ಳುತ್ತವೆ. ಮುಂದುವರಿಸಬೇಕೇ?</string>
+    <string name="esim_enable_warning_unknown">eSIM ಸಕ್ರಿಯಗೊಳಿಸಿದರೆ ಭೌತಿಕ SIM ಗಳು ನಿಷ್ಕ್ರಿಯಗೊಳ್ಳಬಹುದು. ಮುಂದುವರಿಸಬೇಕೇ?</string>
+    <string name="esim_switch_failed">SIM ಬದಲಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
     <string name="esim_toggle_dialog_cancel">"ರದ್ದುಮಾಡಿ"</string>
+    <string name="esim_toggle_dialog_continue">"ಸರಿ"</string>
 </resources>

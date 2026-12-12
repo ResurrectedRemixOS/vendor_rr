@@ -10,6 +10,12 @@
     <string name="space_trackpad_summary">Svep över mellanslagstangenten för att flytta markören</string>
     <string name="backspace_trackpad">Styrplatta på backstegstangenten</string>
     <string name="backspace_trackpad_summary">Svep över backstegstangenten för att ta bort ord</string>
+    <string name="swipe_down_for_digits">Svep nedåt för siffror</string>
+    <string name="swipe_down_for_digits_summary">Svep nedåt på en tangent för att skriva siffran som visas på den</string>
+    <string name="show_clipboard_suggestions">Urklippsförslag</string>
+    <string name="show_clipboard_suggestions_summary">Föreslå nyligen kopierad text och verifieringskoder</string>
+    <string name="clipboard_suggestion_description">Klistra in <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Klistra in kopierad text</string>
     <string name="show_longpress_hints">Visa tips för långtryckning på tangenter</string>
     <string name="show_longpress_hints_summary">Visar tips för långtryckning på tangenter som stöds</string>
     <string name="show_emoji_key">Visa emojitangent</string>

@@ -31,6 +31,8 @@
     <string name="live_display_reading_mode_title">Режим на читање</string>
     <string name="live_display_reading_mode_summary">Режим на сива скала за долго читање</string>
     <string name="hardware_keys_action_kill_app">Затвори ја апликацијата во прв план</string>
+    <string name="hardware_keys_action_partial_screenshot">Делумна слика од екранот</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Циклично менување режим на ѕвонење</string>
     <string name="volume_panel_position_title">Положба на панелот за јачина на звук</string>
     <string name="extras_title">Дополнително</string>
     <string name="additional_buttons_title">Дополнителни копчиња</string>
@@ -75,8 +77,8 @@
     <string name="network_traffic_mode_down">Само преземање</string>
     <string name="network_traffic_mode_all">Преземање и прегледување</string>
     <string name="network_traffic_position_title">Положба</string>
-    <string name="network_traffic_autohide">Автоматско скривање</string>
-    <string name="network_traffic_autohide_summary">Скриј го мониторот на сообраќај кога нема активност</string>
+    <string name="network_traffic_autohide">Сокриј кога е неактивно</string>
+    <string name="network_traffic_autohide_summary">Под брзината поставена овде</string>
     <string name="network_traffic_hide_arrows">Скриј стрелки</string>
     <string name="network_traffic_hide_arrows_summary">Скриј ги стрелките за насока на прегледување и преземање</string>
     <string name="network_traffic_units_title">Единици за мерење на сообраќајот</string>
@@ -116,7 +118,7 @@
     <string name="trust_feature_encryption_value_enabled">"Овозможено"</string>
     <string name="trust_feature_encryption_value_nolock">Потребен е безбеден заклучен екран</string>
     <string name="trust_feature_encryption_value_disabled">"Оневозможено"</string>
-    <string name="trust_feature_encryption_explain">Шифрирањето на уредот го спречува пристапот до вашите податоци кога телефонот не е вклучен во Android. Ова е особено важно ако телефонот е украден, бидејќи спречува луѓето да ги читаат вашите пораки, контакти и други приватни информации без вашата лозинка.\nЗа пократко шифрирањето да биде поефективно, треба да поставите безбедна лозинка за заклучениот екран.</string>
+    <string name="trust_feature_encryption_explain">Шифрирањето на уредот го спречува пристапот до вашите податоци кога телефонот не е вклучен во Android. Ова е особено важно ако телефонот е украден, бидејќи спречува другите да ги читаат вашите пораки, контакти и други приватни информации без вашата лозинка.\nЗа поефикасно шифрирање поставете безбедна лозинка за заклучен екран.</string>
     <string name="trust_category_tools">"Приватност"</string>
     <string name="trust_notification_alerts_title">Безбедносни предупредувања</string>
     <string name="trust_warnings_alerts_intro">Можете да изберете за кои безбедносни проблеми сакате да бидете предупредени. За ваша безбедност, се препорачува да ги овозможите сите предупредувања</string>

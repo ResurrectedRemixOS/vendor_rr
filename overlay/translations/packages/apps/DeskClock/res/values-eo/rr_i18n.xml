@@ -5,9 +5,13 @@
     <string name="clock_color_title">Koloro</string>
     <string name="screensaver_change_settings">Agordoj</string>
     <string name="alarm_vibrate">Vibri</string>
+    <string name="alarm_sound">Alarma sono</string>
     <string name="loading_widget">Ŝarĝado</string>
     <string name="unknown_ringtone_title">Nekonata</string>
+    <string name="ringtone_description">Sonoro</string>
     <string name="menu_clock">Horloĝo</string>
+    <string name="sw_reset_button">Restarigi</string>
+    <string name="timer_reset">Restarigi</string>
     <string name="clock_settings">Horloĝo</string>
     <string name="clock_style">Stilo</string>
     <string name="home_time_zone">Hejma horzono</string>

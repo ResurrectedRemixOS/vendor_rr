@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="nameLabelsGroup">Nomo</string>
+    <string name="full_name">Nomo</string>
+    <string name="phoneLabelsGroup">Telefono</string>
+    <string name="ghostData_title">Titolo</string>
+    <string name="websiteLabelsGroup">Retejo</string>
+    <string name="select_account_dialog_title">Konto</string>
+</resources>

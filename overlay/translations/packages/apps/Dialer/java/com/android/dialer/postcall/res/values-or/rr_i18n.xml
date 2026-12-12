@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="post_call_message">ଆପଣ କାହିଁକି କଲ କରିଥିଲେ କହନ୍ତୁ</string>
+    <string name="post_call_message_1">ଏହା ଜରୁରୀ। ମୋତେ ଫେରସ୍ତ କଲ କରନ୍ତୁ।</string>
+    <string name="post_call_message_2">ସମୟ ପାଇଲେ ମୋତେ ଫେରସ୍ତ କଲ କରନ୍ତୁ।</string>
+    <string name="post_call_message_3">ଜରୁରୀ ନୁହେଁ, ପରେ କଥା ହେବା।</string>
+    <string name="post_call_send_message">"ମେସେଜ ପଠାନ୍ତୁ"</string>
+    <string name="post_call_message_sent">ମେସେଜ ପଠାଯାଇଛି</string>
+    <string name="view">"ଭ୍ୟୁ କରନ୍ତୁ"</string>
+</resources>

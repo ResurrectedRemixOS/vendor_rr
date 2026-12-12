@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="user_rejected_calendar_write_permission_lineage">ক্যালেন্ডার সঠিকভাবে কাজ করতে ক্যালেন্ডার পড়া ও লেখার অনুমতি দরকার। অনুগ্রহ করে আবার চেষ্টা করুন।</string>
+    <string name="user_rejected_calendar_write_permission_lineage">ক্যালেন্ডার সঠিকভাবে কাজ করতে ক্যালেন্ডার পড়া ও লেখার অনুমতি লাগবে। আবার চেষ্টা করুন।</string>
     <string name="preferences_menu_about_lineage">ক্যালেন্ডার সম্পর্কে</string>
     <string name="goto_date">যান…</string>
     <string name="menu_info">"তথ্য"</string>
     <string name="view_settings">সেটিংস দেখুন</string>
     <string name="hint_url">\"URL\"</string>
-    <string name="no_calendars_found">ইভেন্ট যোগ করার আগে আপনার ডিভাইসে অন্তত একটি ক্যালেন্ডার যোগ করতে হবে</string>
+    <string name="no_calendars_found">ইভেন্ট যোগ করার আগে ডিভাইসে অন্তত একটি ক্যালেন্ডার যোগ করতে হবে</string>
     <string name="add_calendar">ক্যালেন্ডার যোগ করুন</string>
     <string name="agenda_today">আজকে, <xliff:g id="date">%1$s</xliff:g></string>
     <string name="agenda_yesterday">গতকাল, <xliff:g id="date">%1$s</xliff:g></string>
     <string name="agenda_tomorrow">আগামীকাল, <xliff:g id="date">%1$s</xliff:g></string>
     <string name="duplicate_label">ডুপ্লিকেট</string>
-    <string name="preferences_month_view_portrait">মাস ভিউ লেআউট (পোর্ট্রেট)</string>
+    <string name="preferences_month_view_portrait">মাসের ভিউ লেআউট (পোর্ট্রেট)</string>
     <string name="preferences_month_view_landscape">মাস ভিউ লেআউট (ল্যান্ডস্কেপ)</string>
     <string name="preferences_theme">"থিম"</string>
     <string name="preferences_system_theme">"সিস্টেম ডিফল্ট"</string>
@@ -28,7 +28,7 @@
     <string name="display_location">অবস্থান দেখান</string>
     <string name="maximum_number_of_lines">ইভেন্টে সর্বোচ্চ লাইন সংখ্যা</string>
     <string name="default_start_last">আগে ব্যবহৃত ভিউ</string>
-    <string name="week_start_locale_default">লোকেল ডিফল্ট</string>
+    <string name="week_start_locale_default">স্থানীয় ডিফল্ট</string>
     <string name="preferences_days_per_week_title">সপ্তাহে কত দিন</string>
     <string name="preferences_days_per_week_dialog">সপ্তাহে কত দিন</string>
     <string name="preferences_default_event_duration_title">ডিফল্ট ইভেন্টের সময়কাল</string>
@@ -46,7 +46,7 @@
     <string name="license">"লাইসেন্স"</string>
     <string name="preferences_issues">সমস্যা জানান</string>
     <string name="source_code">উৎস</string>
-    <string name="user_rejected_calendar_write_permission">Etar সঠিকভাবে কাজ করতে ক্যালেন্ডার পড়া ও লেখার অনুমতি দরকার। অনুগ্রহ করে আবার চেষ্টা করুন।</string>
+    <string name="user_rejected_calendar_write_permission">Etar সঠিকভাবে কাজ করতে ক্যালেন্ডার পড়া ও লেখার অনুমতি লাগবে। আবার চেষ্টা করুন।</string>
     <string name="calendar_permission_not_granted">প্রয়োজনীয় অনুমতি দেওয়া হয়নি, ইভেন্ট সম্পাদনা করতে সেটিংস অ্যাপ থেকে অনুমতি চালু করুন</string>
     <string name="visibility_default">"ডিফল্ট"</string>
     <string name="visibility_confidential">গোপনীয়</string>
@@ -70,12 +70,12 @@
     <string name="cal_export_success">ইভেন্ট সফলভাবে এক্সপোর্ট হয়েছে</string>
     <string name="cal_export_error">ইভেন্ট এক্সপোর্ট করা যায়নি</string>
     <string name="cal_export_succ_msg">ইভেন্ট সফলভাবে এক্সপোর্ট হয়েছে</string>
-    <string name="cal_import_menu_title">ইভেন্ট ইম্পোর্ট করুন</string>
+    <string name="cal_import_menu_title">ইভেন্ট আমদানি করুন</string>
     <string name="cal_nothing_to_import">"আমদানি করার জন্য কিছুই নেই"</string>
-    <string name="cal_import_error_msg">ক্যালেন্ডারে ইম্পোর্ট ব্যর্থ হয়েছে</string>
+    <string name="cal_import_error_msg">ক্যালেন্ডারে আমদানি ব্যর্থ হয়েছে</string>
     <string name="cal_import_error_time_zone_msg">সময় অঞ্চল বোঝা যাচ্ছে না: %s</string>
     <string name="cal_import_error_date_msg">তারিখ বোঝা যাচ্ছে না: %s</string>
-    <string name="cal_pick_ics">ইম্পোর্ট করার ফাইল বেছে নিন</string>
+    <string name="cal_pick_ics">আমদানির জন্য ফাইল বেছে নিন</string>
     <string name="show_time_no">সময় দেখাবেন না</string>
     <string name="show_time_start">শুধু শুরুর সময়</string>
     <string name="show_time_start_end">শুরু ও শেষের সময়</string>
@@ -115,6 +115,6 @@
     <string name="preferences_do_not_check_battery_optimization">ব্যাটারি অপ্টিমাইজেশন পরীক্ষা করবেন না</string>
     <string name="preferences_do_not_check_battery_optimization_summary">নিজের ঝুঁকিতে ব্যবহার করুন! বিজ্ঞপ্তি আর কাজ করবে না, উইজেট আর আপডেট হবে না এবং ব্যাকগ্রাউন্ড সার্ভিস ক্র্যাশ করবে। তবে ব্যাকগ্রাউন্ড সার্ভিস চালু করতে আপনাকে আর জিজ্ঞেস করা হবে না।</string>
     <string name="calendars">ক্যালেন্ডার</string>
-    <string name="discard_event_changes">পরিবর্তনগুলো বাতিল করতে চান?</string>
+    <string name="discard_event_changes">পরিবর্তনগুলো বাতিল করবেন?</string>
     <string name="discard">"বাতিল করুন"</string>
 </resources>

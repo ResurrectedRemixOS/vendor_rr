@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="esim_toggle_enabling">Ενεργοποίηση eSIM…</string>
+    <string name="esim_toggle_disabling">Απενεργοποίηση eSIM…</string>
+    <string name="esim_enable_warning_single">Η ενεργοποίηση της eSIM θα απενεργοποιήσει την SIM %1$d. Να συνεχιστεί;</string>
+    <string name="esim_enable_warning_multiple">Η ενεργοποίηση αυτών των eSIM θα απενεργοποιήσει όλες τις φυσικές SIM. Να συνεχιστεί;</string>
+    <string name="esim_enable_warning_unknown">Η ενεργοποίηση της eSIM ενδέχεται να απενεργοποιήσει τις φυσικές SIM. Να συνεχιστεί;</string>
+    <string name="esim_switch_failed">Δεν ήταν δυνατή η εναλλαγή SIM. Δοκιμάστε ξανά.</string>
+    <string name="esim_toggle_dialog_continue">"ΟΚ"</string>
+</resources>

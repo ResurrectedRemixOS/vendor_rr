@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">ভিডিও মোশন উন্নতি</string>
+    <string name="memc_summary">MEMC-ভিত্তিক ভিডিও ফ্রেম ইন্টারপোলেশন প্রযুক্তি অ্যানিমেশনকে আরও মসৃণ করে।</string>
+    <string name="memc_supported_apps">সমর্থিত অ্যাপ</string>
+    <string name="memc_effect">অপটিমাইজেশনের প্রভাব</string>
+    <string name="memc_effect_60">৬০ fps-এ বাড়ান</string>
+    <string name="memc_effect_120">১২০ fps-এ বাড়ান</string>
+    <string name="memc_effect_120_summary">স্ক্রিন আরও মসৃণ হবে, তবে বেশি পাওয়ার খরচ হবে</string>
+    <string name="memc_apps_empty">কোনো অ্যাপে ভিডিও চালানোর সময় ভিডিও মোশন উন্নতি চালু থাকলে অ্যাপটি এখানে দেখা যাবে।</string>
+    <string name="memc_starting">মোশন গ্রাফিক্স মসৃণকরণ চালু হচ্ছে</string>
+    <string name="memc_starting_120">হাইপার মোশন মসৃণকরণ চালু হচ্ছে</string>
+    <string name="memc_footer">ফুল স্ক্রিন ল্যান্ডস্কেপে ভিডিও চালানোর সময় কাজ করে। ব্যাটারি ব্যবহার বেড়ে যাবে।</string>
+</resources>

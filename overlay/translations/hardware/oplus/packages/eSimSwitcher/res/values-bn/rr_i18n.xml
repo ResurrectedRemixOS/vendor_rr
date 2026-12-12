@@ -3,5 +3,12 @@
     <string name="esim_settings_title">eSIM সেটিংস</string>
     <string name="esim_toggle_title">"ই-সিম"</string>
     <string name="esim_toggle_summary">ভার্চুয়াল SIM কার্ড ব্যবহার করতে একটি অপারেটর প্রোফাইল ডাউনলোড ও সক্রিয় করুন</string>
+    <string name="esim_toggle_enabling">eSIM চালু হচ্ছে…</string>
+    <string name="esim_toggle_disabling">eSIM বন্ধ হচ্ছে…</string>
+    <string name="esim_enable_warning_single">eSIM চালু করলে SIM %1$d বন্ধ হয়ে যাবে। চালিয়ে যাবেন?</string>
+    <string name="esim_enable_warning_multiple">এই eSIMগুলো চালু করলে সব ফিজিক্যাল SIM বন্ধ হয়ে যাবে। চালিয়ে যাবেন?</string>
+    <string name="esim_enable_warning_unknown">eSIM চালু করলে ফিজিক্যাল SIM বন্ধ হতে পারে। চালিয়ে যাবেন?</string>
+    <string name="esim_switch_failed">SIM পরিবর্তন করা যায়নি। আবার চেষ্টা করুন।</string>
     <string name="esim_toggle_dialog_cancel">"বাতিল করুন"</string>
+    <string name="esim_toggle_dialog_continue">"ঠিক আছে"</string>
 </resources>

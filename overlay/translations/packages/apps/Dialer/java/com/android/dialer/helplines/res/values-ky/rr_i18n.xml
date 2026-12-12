@@ -1,26 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="helplines_name">Жардам линиялары</string>
-    <string name="helplines_loading">"Жүктөлүүдө…"</string>
-    <string name="helplines_empty">Жардам линиялары табылган жок.\nSIM картаны салып, кайра аракет кылыңыз.</string>
-    <string name="helplines_help">"Жардам"</string>
-    <string name="helplines_help_title">Аларга чалуу коопсуз</string>
-    <string name="helplines_help_message">Бул номерлердин бири да чалуу тарыхыңызда жок.\nКошумча маалымат үчүн каалаган элементти басыңыз.</string>
-    <string name="helplines_help_more_message">Жардам линияларынын тизмесиндеги маалымат катышуучулар тарабынан кол менен жаңыртылат. Эгер маалымат жетишпесе же туура эмес болсо, <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g> дарегине жазыңыз</string>
-    <string name="helpline_button_more">"Дагы"</string>
-    <string name="unknown_helpline_name">Белгисиз уюм</string>
-    <string name="helpline_name">"Аталышы"</string>
-    <string name="helpline_org">"Иштеген жери"</string>
-    <string name="helpline_categories">"Категориялар"</string>
-    <string name="helpline_number">"Номер"</string>
-    <string name="helpline_website">"Вебсайт"</string>
-    <string name="helpline_language_cree">Кри</string>
-    <string name="helpline_language_english">"Англисче"</string>
-    <string name="helpline_language_french">"Француз"</string>
-    <string name="helpline_language_german">"Немис"</string>
-    <string name="helpline_language_inuktitut">Инуктитут</string>
-    <string name="helpline_language_ojibway">Оджибве</string>
-    <string name="helpline_language_turkish">"түркчө"</string>
     <string name="helpline_category_abuse">Зордук-зомбулук</string>
     <string name="helpline_category_acohol">Алкоголь</string>
     <string name="helpline_category_addiction">Көнүмүш</string>
@@ -69,4 +48,25 @@
     <string name="helpline_category_war">Согуш</string>
     <string name="helpline_category_women">Аялдар</string>
     <string name="helpline_category_youth">Жаштар</string>
+    <string name="helplines_name">Жардам линиялары</string>
+    <string name="helplines_loading">"Жүктөлүүдө…"</string>
+    <string name="helplines_empty">Жардам линиялары табылган жок.\nSIM картаны салып, кайра аракет кылыңыз.</string>
+    <string name="helplines_help">"Жардам"</string>
+    <string name="helplines_help_title">Аларга чалуу коопсуз</string>
+    <string name="helplines_help_message">Бул номерлердин бири да чалуу тарыхыңызда жок.\nКошумча маалымат үчүн каалаган элементти басыңыз.</string>
+    <string name="helplines_help_more_message">Жардам линияларынын тизмесиндеги маалымат катышуучулар тарабынан кол менен жаңыртылат. Эгер маалымат жетишпесе же туура эмес болсо, <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g> дарегине жазыңыз</string>
+    <string name="helpline_button_more">"Дагы"</string>
+    <string name="unknown_helpline_name">Белгисиз уюм</string>
+    <string name="helpline_name">"Аталышы"</string>
+    <string name="helpline_org">"Иштеген жери"</string>
+    <string name="helpline_categories">"Категориялар"</string>
+    <string name="helpline_number">"Номер"</string>
+    <string name="helpline_website">"Вебсайт"</string>
+    <string name="helpline_language_cree">Кри</string>
+    <string name="helpline_language_english">"Англисче"</string>
+    <string name="helpline_language_french">"Француз"</string>
+    <string name="helpline_language_german">"Немис"</string>
+    <string name="helpline_language_inuktitut">Инуктитут</string>
+    <string name="helpline_language_ojibway">Оджибве</string>
+    <string name="helpline_language_turkish">"түркчө"</string>
 </resources>

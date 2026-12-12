@@ -353,7 +353,7 @@
     <string name="cal_import_menu_title">Uvezi događaj</string>
     <string name="cal_nothing_to_import">"Nema ništa za uvoz"</string>
     <string name="cal_import_error_msg">Uvoz u kalendar nije uspio</string>
-    <string name="cal_import_error_time_zone_msg">Nije moguće razumjeti navedenu vremensku zonu: %s</string>
+    <string name="cal_import_error_time_zone_msg">Nije moguće prepoznati zadanu vremensku zonu: %s</string>
     <string name="cal_import_error_date_msg">Nije moguće razumjeti navedeni datum: %s</string>
     <string name="cal_pick_ics">Odaberite datoteku za uvoz</string>
     <string name="show_time_no">Ne prikazuj vrijeme</string>
@@ -373,7 +373,7 @@
     <string name="preferences_manage_notifications">Upravljaj obavještenjima</string>
     <string name="preferences_calendar_synchronize">Sinhroniziraj ovaj kalendar</string>
     <string name="preferences_calendar_color_warning_title">"Upozorenje"</string>
-    <string name="preferences_calendar_color_warning_message">Promjena boje može biti poništena kada se kalendar ponovo sinhronizira.\n\nU aplikaciji DAVx⁵ možete onemogućiti „Upravljaj bojama kalendara“ da to spriječite.</string>
+    <string name="preferences_calendar_color_warning_message">Promjena boje može se poništiti kada se kalendar ponovo sinhronizira.\n\nU DAVx⁵ možeš onemogućiti „Upravljaj bojama kalendara” da to spriječiš.</string>
     <string name="preferences_calendar_color_warning_button">Razumijem</string>
     <string name="preferences_calendar_delete_message">Zaista želite obrisati ovaj kalendar?</string>
     <string name="preferences_calendar_delete_delete">Obriši kalendar</string>

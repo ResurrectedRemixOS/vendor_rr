@@ -10,7 +10,7 @@
     <string name="dialog_permissions_title">"Dopuštenja"</string>
     <string name="dialog_permissions_ask">Pitaj ponovno</string>
     <string name="dialog_permissions_settings">"Postavke"</string>
-    <string name="dialog_permissions_power_off_alarm">Bez ove dozvole uređaj se neće moći sam uključiti kako bi aktivirao alarm</string>
+    <string name="dialog_permissions_power_off_alarm">Bez ovog dopuštenja uređaj se neće moći sam uključiti da bi aktivirao alarm</string>
     <string name="dialog_permissions_no_permission">Potrebne dozvole su odbijene. Omogućite ih u aplikaciji Postavke.</string>
     <string name="dialog_permissions_post_notifications">Ova aplikacija ovisi o obavijestima. Bez njih se ne može pokrenuti!</string>
     <string name="selected">"Odabrano"</string>

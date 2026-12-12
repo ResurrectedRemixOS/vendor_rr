@@ -10,6 +10,12 @@
     <string name="space_trackpad_summary">Превуците по размакници да бисте померили курсор</string>
     <string name="backspace_trackpad">Tačpad na tasteru za brisanje</string>
     <string name="backspace_trackpad_summary">Prevucite po tasteru za brisanje da biste obrisali reči</string>
+    <string name="swipe_down_for_digits">Превуците наниже за бројеве</string>
+    <string name="swipe_down_for_digits_summary">Превуците наниже по тастеру да унесете број који је на њему приказан</string>
+    <string name="show_clipboard_suggestions">Предлози из клипборда</string>
+    <string name="show_clipboard_suggestions_summary">Предлаже недавно копиране текстове и кодове за верификацију</string>
+    <string name="clipboard_suggestion_description">Налепи <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Налепи копирани текст</string>
     <string name="show_longpress_hints">Prikaži savete za dugo pritiskanje tastera</string>
     <string name="show_longpress_hints_summary">Prikazuje savete za dugo pritiskanje za podržane tastere</string>
     <string name="show_emoji_key">Prikaži taster za emodži</string>

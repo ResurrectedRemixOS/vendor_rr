@@ -61,23 +61,11 @@
     <string name="lock_settings_picker_pattern_size_message">ప్యాటర్న్ సైజ్‌ను ఎంచుకోండి</string>
     <string name="max_refresh_rate_title">గరిష్ట రిఫ్రెష్ రేట్</string>
     <string name="min_refresh_rate_title">కనిష్ట రిఫ్రెష్ రేట్</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">మీ టాబ్లెట్ ముందు భాగంలో ఉన్న ఫింగర్‌ప్రింట్ సెన్సార్‌ను గుర్తించండి.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">మీ డివైస్ ముందు భాగంలో ఉన్న ఫింగర్‌ప్రింట్ సెన్సార్‌ను గుర్తించండి.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">మీ ఫోన్ ముందు భాగంలో ఉన్న ఫింగర్‌ప్రింట్ సెన్సార్‌ను గుర్తించండి.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">మీ టాబ్లెట్ వెనుక భాగంలో ఉన్న ఫింగర్‌ప్రింట్ సెన్సార్‌ను గుర్తించండి.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">మీ డివైస్ వెనుక భాగంలో ఉన్న ఫింగర్‌ప్రింట్ సెన్సార్‌ను గుర్తించండి.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">మీ ఫోన్ వెనుక భాగంలో ఉన్న ఫింగర్‌ప్రింట్ సెన్సార్‌ను గుర్తించండి.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">మీ టాబ్లెట్ పక్క భాగంలో ఉన్న ఫింగర్‌ప్రింట్ సెన్సార్‌ను గుర్తించండి.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">మీ డివైస్ పక్క భాగంలో ఉన్న ఫింగర్‌ప్రింట్ సెన్సార్‌ను గుర్తించండి.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">మీ ఫోన్ పక్క భాగంలో ఉన్న ఫింగర్‌ప్రింట్ సెన్సార్‌ను గుర్తించండి.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">మీ టాబ్లెట్ ముందు భాగంలో ఉన్న సెన్సార్‌ను తాకండి.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">మీ డివైస్ ముందు భాగంలో ఉన్న సెన్సార్‌ను తాకండి.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">మీ ఫోన్ ముందు భాగంలో ఉన్న సెన్సార్‌ను తాకండి.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">మీ టాబ్లెట్ వెనుక భాగంలో ఉన్న సెన్సార్‌ను తాకండి.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">మీ డివైస్ వెనుక భాగంలో ఉన్న సెన్సార్‌ను తాకండి.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">మీ ఫోన్ వెనుక భాగంలో ఉన్న సెన్సార్‌ను తాకండి.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">మీ టాబ్లెట్ పక్క భాగంలో ఉన్న సెన్సార్‌ను తాకండి.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">మీ డివైస్ పక్క భాగంలో ఉన్న సెన్సార్‌ను తాకండి.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">మీ ఫోన్ పక్క భాగంలో ఉన్న సెన్సార్‌ను తాకండి.</string>
     <string name="show_navbar_hint_title">నావిగేషన్ హింట్</string>
     <string name="show_navbar_hint_summary">స్క్రీన్ కింద నావిగేషన్ హింట్ బార్‌ను చూపండి</string>

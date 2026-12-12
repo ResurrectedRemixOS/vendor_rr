@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="non_spam_notification_title"><xliff:g id="number">%1$s</xliff:g>ଙ୍କୁ ଜାଣନ୍ତି କି?</string>
+    <string name="spam_notification_title"><xliff:g id="number">%1$s</xliff:g> ସ୍ପାମ କଲର ଥିଲେ କି?</string>
+    <string name="spam_notification_non_spam_call_expanded_text">ଏହି ନମ୍ବର ପ୍ରଥମ ଥର ଆପଣଙ୍କୁ କଲ କରିଛି। ଏହି କଲ ସ୍ପାମ ଥିଲେ, ଆପଣ ଏହି ନମ୍ବରକୁ ବ୍ଲକ କରି ରିପୋର୍ଟ କରିପାରିବେ।</string>
+    <string name="spam_notification_dialog_add_contact_action_text">"ଯୋଗାଯୋଗଗୁଡ଼ିକରେ ଯୋଗ କରନ୍ତୁ"</string>
+    <string name="spam_notification_dialog_block_report_spam_action_text">ବ୍ଲକ ଓ ସ୍ପାମ ରିପୋର୍ଟ କରନ୍ତୁ</string>
+    <string name="spam_notification_was_not_spam_action_text">ନା, ସ୍ପାମ ନୁହେଁ</string>
+    <string name="spam_notification_block_spam_action_text">ହଁ, ନମ୍ବର ବ୍ଲକ କରନ୍ତୁ</string>
+    <string name="spam_notification_action_dismiss">"ଖାରଜ କରନ୍ତୁ"</string>
+</resources>

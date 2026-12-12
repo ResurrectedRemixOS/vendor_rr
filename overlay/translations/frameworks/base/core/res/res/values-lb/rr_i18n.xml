@@ -62,4 +62,5 @@
     <string name="bg_user_sound_notification_button_switch_user">Benotzer wiesselen</string>
     <string name="keyboard_shortcut_group_applications_contacts">Kontakter</string>
     <string name="keyboard_shortcut_group_applications_email">E-Mail</string>
+    <string name="keyboard_shortcut_group_applications_music">Musek</string>
 </resources>

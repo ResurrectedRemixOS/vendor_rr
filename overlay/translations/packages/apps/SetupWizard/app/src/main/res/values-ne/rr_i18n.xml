@@ -21,7 +21,6 @@
     <string name="setup_euicc">eSIM सेट गर्नुहोस्</string>
     <string name="setup_sim_missing">SIM कार्ड छैन</string>
     <string name="esim_support_summary">eSIM सेट गर्नुहोस् वा SIM कार्ड हाल्नुहोस्। SIM कार्ड हाल्न तपाईंको उपकरणसँग आएको निर्देशन पढ्नुहोस्।</string>
-    <string name="sim_missing_summary" product="tablet">तपाईंको ट्याब्लेटमा SIM कार्ड पत्ता लागेन। SIM कार्ड हाल्न तपाईंको उपकरणसँग आएको निर्देशन पढ्नुहोस्।</string>
     <string name="sim_missing_summary" product="default">तपाईंको फोनमा SIM कार्ड पत्ता लागेन। SIM कार्ड हाल्न तपाईंको उपकरणसँग आएको निर्देशन पढ्नुहोस्।</string>
     <string name="sim_missing_skip_title">SIM सेटअप छोड्ने हो?</string>
     <string name="sim_missing_skip_message">यो चरण छोडेमा, सेटिङमा SIM सेटअप नगरेसम्म तपाईं मोबाइल नेटवर्कमा जडान हुनुहुने छैन।</string>

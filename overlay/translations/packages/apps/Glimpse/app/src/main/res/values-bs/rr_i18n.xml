@@ -31,7 +31,7 @@
     <string name="file_action_information">"Informacije"</string>
     <string name="file_action_move_to_trash">"Premjesti u otpad"</string>
     <string name="file_action_remove_from_favorites">Ukloni iz omiljenih</string>
-    <string name="file_action_restore_from_trash">Vrati iz smeća</string>
+    <string name="file_action_restore_from_trash">Vrati iz kante za smeće</string>
     <string name="file_action_share">"Dijeli"</string>
     <string name="file_action_use_as">Koristi kao</string>
     <string name="file_action_undo_action">"Poništi"</string>
@@ -56,9 +56,9 @@
     <string name="edge_tap_navigation_enabled_description">Dodirnite lijevu ili desnu ivicu ekrana za kretanje između medija</string>
     <string name="double_tap_to_seek_enabled_title">Omogući dvostruki dodir za premotavanje</string>
     <string name="double_tap_to_seek_enabled_description">Dvaput dodirnite lijevu ili desnu stranu videa za premotavanje unazad ili unaprijed</string>
-    <string name="double_tap_to_seek_seconds_title">Trajanje preskakanja pri dvostrukom dodiru</string>
+    <string name="double_tap_to_seek_seconds_title">Dvostruki dodir za trajanje preskoka</string>
     <string name="double_tap_to_seek_seconds_description">Sekunde za preskakanje pri dvostrukom dodiru videa</string>
-    <string name="hide_native_seek_buttons_title">Sakrij ugrađena dugmad za premotavanje</string>
+    <string name="hide_native_seek_buttons_title">Sakrij izvorna dugmad za premotavanje</string>
     <string name="hide_native_seek_buttons_description">Sakrij dugmad za vraćanje i brzo premotavanje u kontrolama video plejera</string>
     <string name="remember_video_playback_position_enabled_title">Zapamti poziciju reprodukcije</string>
     <string name="remember_video_playback_position_enabled_description">Nastavi videe s posljednjeg zaustavljenog mjesta</string>

@@ -18,4 +18,108 @@
     <string name="action_menu_helplines">সহায়ক হেল্পলাইন</string>
     <string name="default_dialer_text">ইয়াক ব্যৱহাৰ কৰিবলৈ ডায়েলাৰক আপোনাৰ মূল ফ’ন এপ্‌ হিচাপে ছেট কৰিব লাগিব।</string>
     <string name="default_dialer_action">"ডিফ’ল্ট হিচাপে ছেট কৰক"</string>
+    <string name="applicationLabel">"ফ’ন"</string>
+    <string name="callHistoryIconLabel">কলৰ ইতিহাস</string>
+    <string name="action_copy_number_text">নম্বৰ কপি কৰক</string>
+    <string name="action_edit_number_before_call">কল কৰাৰ আগে নম্বৰ সম্পাদনা কৰক</string>
+    <string name="call_log_delete_all">কলৰ ইতিহাস মচক</string>
+    <string name="call_log_trash_voicemail">ভইচমেইল মচক</string>
+    <string name="snackbar_voicemail_deleted">ভইচমেইল মচা হৈছে</string>
+    <string name="clearCallLogConfirmation_title">কলৰ ইতিহাস মচিবনে?</string>
+    <string name="clearCallLogConfirmation">ইয়ে আপোনাৰ ইতিহাসৰ সকলো কল মচি পেলাব</string>
+    <string name="clearCallLogProgress_title">কলৰ ইতিহাস মচি থকা হৈছে…</string>
+    <string name="notification_missedCallTitle">"মিছড্‌ কল"</string>
+    <string name="notification_missedWorkCallTitle">"মিছ কৰা কৰ্মস্থানৰ কল"</string>
+    <string name="notification_missedCallsTitle">"মিছ্ড কল"</string>
+    <string name="notification_missedCallsMsg"><xliff:g id="num_missed_calls">%d</xliff:g> টা অনুত্তৰিত কল</string>
+    <string name="notification_missedCall_call_back">"কলবেক কৰক"</string>
+    <string name="notification_missedCall_message">"বাৰ্তা"</string>
+    <string name="notification_voicemail_text_format">"ডায়েল <xliff:g id="VOICEMAIL_NUMBER">%s</xliff:g>"</string>
+    <string name="notification_voicemail_no_vm_number">"ভইচমেইলৰ নম্বৰ অজ্ঞাত"</string>
+    <string name="notification_new_voicemail_ticker"><xliff:g id="caller">%1$s</xliff:g>ৰ পৰা নতুন ভইচমেইল</string>
+    <string name="voicemail_playback_error">ভইচমেইল চলাব নোৱাৰি</string>
+    <string name="voicemail_fetching_content">ভইচমেইল লোড হৈ আছে…</string>
+    <string name="voicemail_fetching_timout">ভইচমেইল লোড কৰিব নোৱাৰি</string>
+    <string name="description_playback_speakerphone">স্পীকাৰফ\'ন অন বা অফ কৰক</string>
+    <string name="description_playback_seek">প্লেবেক স্থান সলনি কৰক</string>
+    <string name="action_menu_call_history_description">কলৰ ইতিহাস</string>
+    <string name="action_menu_overflow_description">"অধিক বিকল্প"</string>
+    <string name="dialer_settings_label">"ছেটিং"</string>
+    <string name="description_entering_bulk_action_mode">বিশাল কাৰ্যৰ মোড প্ৰৱেশ কৰি আছে</string>
+    <string name="description_leaving_bulk_action_mode">বিশাল কাৰ্যৰ মোডৰ পৰা ওলাই গৈছে</string>
+    <string name="description_selecting_bulk_action_mode"><xliff:g id="nameOrNumber">%1$s</xliff:g> বাছনি কৰা হৈছে</string>
+    <string name="description_unselecting_bulk_action_mode"><xliff:g id="nameOrNumber">%1$s</xliff:g> বাছনি বাতিল কৰা হৈছে</string>
+    <string name="description_contact_details"><xliff:g id="nameOrNumber">%1$s</xliff:g>ৰ সম্পৰ্কৰ বিৱৰণ</string>
+    <string name="description_spam_contact_details">সন্দেহজনক স্পেম কলাৰ <xliff:g id="nameOrNumber">%1$s</xliff:g>ৰ সম্পৰ্কৰ বিৱৰণ</string>
+    <string name="description_num_calls"><xliff:g id="numberOfCalls">%1$s</xliff:g> টা কল।</string>
+    <string name="description_video_call">ভিডিঅ\' কল।</string>
+    <string name="description_start_voice_search">কণ্ঠ সন্ধান আৰম্ভ কৰক</string>
+    <string name="voicemail">"ভইচমেইল"</string>
+    <string name="voicemailMultiSelectDeleteConfirm">"মচক"</string>
+    <string name="voicemailMultiSelectDeleteCancel">"বাতিল কৰক"</string>
+    <string name="voicemailMultiSelectActionBarTitle"><xliff:g id="number">%1$s</xliff:g> বাছনি কৰা হৈছে</string>
+    <string name="voicemailCallLogDateTimeFormat"><xliff:g example="Jul 25, 2014" id="date">%1$s</xliff:g>, <xliff:g example="2:49 PM" id="time">%2$s</xliff:g> ত</string>
+    <string name="voice_search_not_available">কণ্ঠ সন্ধান উপলব্ধ নহয়</string>
+    <string name="dialer_hint_find_contact">"সম্পৰ্কসূচীত সন্ধান কৰক"</string>
+    <string name="call_log_all_empty">আপোনাৰ কল ইতিহাস খালী</string>
+    <string name="call_log_all_empty_action">কল কৰক</string>
+    <string name="call_log_missed_empty">আপোনাৰ কোনো মিছড কল নাই।</string>
+    <string name="call_log_voicemail_empty">আপোনাৰ ভইচমেইল ইনবক্স খালী।</string>
+    <string name="call_log_activity_title">কল ইতিহাস</string>
+    <string name="call_log_all_title">"আটাইবোৰ"</string>
+    <string name="call_log_missed_title">মিছড</string>
+    <string name="tab_all_contacts">"সম্পর্কবোৰ"</string>
+    <string name="search_shortcut_create_new_contact">"নতুন সম্পৰ্ক সৃষ্টি কৰক"</string>
+    <string name="search_shortcut_add_to_contact">কন্টেক্টত যোগ কৰক</string>
+    <string name="search_shortcut_send_sms_message">SMS পঠিয়াওক</string>
+    <string name="search_shortcut_make_video_call">"ভিডিঅ\' কল কৰক"</string>
+    <string name="select_all">"আটাইবোৰ বাছনি কৰক"</string>
+    <string name="call_log_action_video_call">"ভিডিঅ\' কল"</string>
+    <string name="call_log_action_send_message">বাৰ্তা পঠিয়াওক</string>
+    <string name="call_log_action_details">কলৰ বিৱৰণ</string>
+    <string name="call_log_action_share_voicemail">পঠাওক &#8230;</string>
+    <string name="call_log_action_call"><xliff:g example="John Smith" id="nameOrNumber">^1</xliff:g>-ক কল কৰক</string>
+    <string name="description_incoming_missed_call"><xliff:g example="John Smith" id="nameOrNumber">^1</xliff:g>, <xliff:g example="Mobile" id="typeOrLocation">^2</xliff:g>, <xliff:g example="2 min ago" id="timeOfCall">^3</xliff:g>, <xliff:g example="on SIM 1" id="phoneAccount">^4</xliff:g>-ৰ পৰা মিছড কল।</string>
+    <string name="description_incoming_answered_call"><xliff:g example="John Smith" id="nameOrNumber">^1</xliff:g>, <xliff:g example="Mobile" id="typeOrLocation">^2</xliff:g>, <xliff:g example="2 min ago" id="timeOfCall">^3</xliff:g>, <xliff:g example="on SIM 1" id="phoneAccount">^4</xliff:g>-ৰ পৰা উত্তৰ দিয়া কল।</string>
+    <string name="description_unread_voicemail"><xliff:g example="John Smith" id="nameOrNumber">^1</xliff:g>, <xliff:g example="Mobile" id="typeOrLocation">^2</xliff:g>, <xliff:g example="2 min ago" id="timeOfCall">^3</xliff:g>, <xliff:g example="on SIM 1" id="phoneAccount">^4</xliff:g>-ৰ পৰা নপঢ়া ভইচমেইল।</string>
+    <string name="description_read_voicemail"><xliff:g example="John Smith" id="nameOrNumber">^1</xliff:g>, <xliff:g example="Mobile" id="typeOrLocation">^2</xliff:g>, <xliff:g example="2 min ago" id="timeOfCall">^3</xliff:g>, <xliff:g example="on SIM 1" id="phoneAccount">^4</xliff:g>-ৰ পৰা ভইচমেইল।</string>
+    <string name="description_outgoing_call"><xliff:g example="John Smith" id="nameOrNumber">^1</xliff:g>, <xliff:g example="Mobile" id="typeOrLocation">^2</xliff:g>, <xliff:g example="2 min ago" id="timeOfCall">^3</xliff:g>, <xliff:g example="on SIM 1" id="phoneAccount">^4</xliff:g>-লৈ কল।</string>
+    <string name="call_log_via_number"><xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g>ৰ যোগে</string>
+    <string name="call_log_via_number_phone_account"><xliff:g example="SIM 1" id="phoneAccount">%1$s</xliff:g> <xliff:g example="(555) 555-5555" id="number">%2$s</xliff:g>-ৰ জৰিয়তে</string>
+    <string name="description_call_action"><xliff:g example="John Smith" id="nameOrNumber">^1</xliff:g>-ক কল কৰক</string>
+    <string name="description_video_call_action">ভিডিঅ\' কল <xliff:g example="John Smith" id="nameOrNumber">^1</xliff:g>।</string>
+    <string name="description_voicemail_action"><xliff:g example="John Smith" id="nameOrNumber">^1</xliff:g>-ৰ ভইচমেইল শুনক</string>
+    <string name="description_create_new_contact_action"><xliff:g example="John Smith" id="nameOrNumber">^1</xliff:g>-ৰ বাবে কন্টেক্ট সৃষ্টি কৰক</string>
+    <string name="description_add_to_existing_contact_action">বিদ্যমান কন্টেক্টত <xliff:g example="John Smith" id="nameOrNumber">^1</xliff:g> যোগ কৰক</string>
+    <string name="description_details_action"><xliff:g example="John Smith" id="nameOrNumber">^1</xliff:g>-ৰ কলৰ বিৱৰণ</string>
+    <string name="call_log_header_today">"আজি"</string>
+    <string name="call_log_header_yesterday">"কালি"</string>
+    <string name="call_log_header_other">"পুৰণি"</string>
+    <string name="voicemail_speaker_on">স্পীকাৰ অন কৰক।</string>
+    <string name="voicemail_speaker_off">স্পীকাৰ অফ কৰক।</string>
+    <string name="voicemail_play_start_pause">প্লেবেক আৰম্ভ কৰক বা বিৰতি দিয়ক।</string>
+    <string name="display_options_title">"ডিছপ্লে’ৰ বিকল্পসমূহ"</string>
+    <string name="sounds_and_vibration_title">ধ্বনি আৰু কম্পন</string>
+    <string name="accessibility_settings_title">"সাধ্য সুবিধা"</string>
+    <string name="ringtone_title">"ফ\'নৰ ৰিংট\'ন"</string>
+    <string name="vibrate_on_ring_title">\"কলৰ সময়ত কম্পনও কৰক</string>
+    <string name="dtmf_tone_enable_title">কীপেড টোন</string>
+    <string name="dtmf_tone_length_title">কীপেড টোনৰ দৈৰ্ঘ্য</string>
+    <string-array name="dtmf_tone_length_entries">
+        <item>সাধাৰণ</item>
+        <item>দীঘল</item>
+    </string-array>
+    <string name="respond_via_sms_setting_title">"ক্ষীপ্ৰ উত্তৰসমূহ"</string>
+    <string name="call_settings_label">"কল"</string>
+    <string name="manage_blocked_numbers_label">"অৱৰোধ কৰা নম্বৰসমূহ"</string>
+    <string name="voicemail_settings_label">"ভইচমেইল"</string>
+    <string name="phone_account_settings_label">"কলিং একাউণ্ট"</string>
+    <string name="permission_no_calllog">আপোনাৰ কল লগ চাবলৈ, ফোন অনুমতি অন কৰক।</string>
+    <string name="toast_cannot_write_system_settings">ফোন এপ্‌টোৰ চিস্টেম ছেটিঙলৈ লিখিবলৈ অনুমতি নাই।</string>
+    <string name="blocked_number_call_log_label">"অৱৰোধিত"</string>
+    <string name="call_log_action_block_report_number">ব্লক/স্পেম ৰিপৰ্ট কৰক</string>
+    <string name="call_log_action_block_number">নম্বৰ ব্লক কৰক</string>
+    <string name="call_log_action_remove_spam">স্পেম নহয়</string>
+    <string name="call_log_action_unblock_number">নম্বৰ আনব্লক কৰক</string>
+    <string name="spam_number_call_log_label">স্পেম</string>
 </resources>

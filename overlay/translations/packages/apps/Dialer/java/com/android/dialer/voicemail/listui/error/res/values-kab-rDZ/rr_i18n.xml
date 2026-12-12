@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="voicemail_error_no_signal_title">ulac tuqna</string>
+    <string name="voicemail_action_retry">Eɛreḍ tikkelt-nniḍen</string>
+    <string name="voicemail_action_turn_archive_on">Rmed</string>
+    <string name="voicemail_action_sync">Amtawi</string>
+    <string name="vvm3_error_unknown_device_title">Izen aɣectan</string>
+    <string name="verizon_terms_and_conditions_decline_dialog_downgrade">Ssens</string>
+    <string name="dialer_terms_and_conditions_decline_dialog_downgrade">Ssens</string>
+</resources>

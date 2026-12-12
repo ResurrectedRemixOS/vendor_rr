@@ -9,7 +9,7 @@
     <string name="quick_charge_summary">Uključi ili isključi brzo punjenje. Nakon promjene ove postavke iskopčajte i ponovno priključite punjač</string>
     <string name="camera_focus_fix_title">Popravak fokusa kamere</string>
     <string name="camera_focus_fix_summary">Omogućite ako kamera ne fokusira ispravno</string>
-    <string name="wake_on_gesture_title">Probudi na geste</string>
+    <string name="wake_on_gesture_title">Probudi pri gestama</string>
     <string name="wake_on_gesture_summary">Probudi uređaj umjesto treptanja obavijesti pri događajima gesta</string>
     <string name="stylus_panel_title">"Olovka"</string>
     <string name="stylus_panel_summary">Upravljanje ponašanjem olovke</string>
@@ -18,11 +18,11 @@
     <string name="stylus_screen_on_when_removed_title">"Uključivanje zaslona"</string>
     <string name="stylus_screen_on_when_removed_summary">Uključi zaslon pri uklanjanju olovke</string>
     <string name="stylus_screen_off_when_inserted_title">"Isključi zaslon"</string>
-    <string name="stylus_screen_off_when_inserted_summary">Isključi zaslon pri umetanju olovke</string>
+    <string name="stylus_screen_off_when_inserted_summary">Isključi zaslon kada se olovka umetne</string>
     <string name="stylus_vibrate_title">"Vibriranje"</string>
-    <string name="stylus_vibrate_when_removed_summary">Vibriraj pri uklanjanju olovke</string>
+    <string name="stylus_vibrate_when_removed_summary">Vibriraj kada se olovka ukloni</string>
     <string name="stylus_vibrate_when_inserted_summary">Vibriraj pri umetanju olovke</string>
-    <string name="stylus_launch_app_title">Pokreni aplikaciju pri uklanjanju</string>
+    <string name="stylus_launch_app_title">Pokreni aplikaciju kada se ukloni</string>
     <string name="popup_title">Postavke prednje kamere</string>
     <string name="popup_calibration_title">"Kalibracija"</string>
     <string name="popup_calibration_summary">Kalibriraj motor skočne kamere</string>
@@ -44,7 +44,7 @@
     <string name="popup_sound_jijia">Mecha</string>
     <string name="popup_sound_chilun">Zupčanik</string>
     <string name="popup_sound_cangmen">Vrata kabine</string>
-    <string name="doze_brightness_title">Svjetlina uvijek uključena</string>
+    <string name="doze_brightness_title">Svjetlina u stanju uvijek uključenog zaslona</string>
     <string name="doze_brightness_summary">Način <xliff:g id="mode" example="Low brightness">%s</xliff:g> je omogućen</string>
     <string name="doze_brightness_low">Niska svjetlina</string>
     <string name="doze_brightness_high">Visoka svjetlina</string>
@@ -63,8 +63,8 @@
     <string name="alert_slider_mode_dnd_alarms_only">"Samo alarmi"</string>
     <string name="alert_slider_mode_torch_on">"Uključivanje svjetla"</string>
     <string name="alert_slider_mode_torch_off">"Isključivanje svjetla"</string>
-    <string name="alert_slider_mute_media_title">Isključi medije</string>
+    <string name="alert_slider_mute_media_title">Isključi zvuk medija</string>
     <string name="alert_slider_mute_media_summary">Isključi medije pri prebacivanju na tihi način rada</string>
-    <string name="alert_slider_notification_dialog_title">Prikaži dijaloški okvir klizača</string>
+    <string name="alert_slider_notification_dialog_title">Prikaži klizni dijaloški okvir</string>
     <string name="alert_slider_notification_dialog_summary">Prikaži dijaloški okvir kada se položaj klizača za upozorenja promijeni</string>
 </resources>

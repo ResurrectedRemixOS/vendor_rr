@@ -3,5 +3,6 @@
     <string name="pip_phone_settings">Agordoj</string>
     <string name="letterbox_restart_cancel">Nuligi</string>
     <string name="screenshot_text">Ekrankopio</string>
+    <string name="desktop_mode_layout_menu_immersive_button_text">Enmergiga</string>
     <string name="a11y_action_pip_move_done">Farite</string>
 </resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Video kustības uzlabošana</string>
+    <string name="memc_summary">Video kadru interpolācija, kas balstīta uz MEMC tehnoloģiju, padara animācijas plūstošākas.</string>
+    <string name="memc_supported_apps">Atbalstītās lietotnes</string>
+    <string name="memc_effect">Optimizācijas efekts</string>
+    <string name="memc_effect_60">Palielināt līdz 60 kadriem sekundē</string>
+    <string name="memc_effect_120">Palielināt līdz 120 kadriem sekundē</string>
+    <string name="memc_effect_120_summary">Plūstošāks attēls, bet lielāks enerģijas patēriņš</string>
+    <string name="memc_apps_empty">Lietotnes parādās šeit pēc tam, kad video kustības uzlabošana ir ieslēgta un video tajās tiek atskaņots.</string>
+    <string name="memc_starting">Notiek kustīgās grafikas izlīdzināšanas ieslēgšana</string>
+    <string name="memc_starting_120">Notiek Hyper kustības izlīdzināšanas ieslēgšana</string>
+    <string name="memc_footer">Darbojas, atskaņojot videoklipus pilnekrāna ainavas režīmā. Akumulatora patēriņš palielināsies.</string>
+</resources>

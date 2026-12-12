@@ -11,6 +11,12 @@
     <string name="space_trackpad_summary">ಕರ್ಸರ್ ಸರಿಸಲು ಸ್ಪೇಸ್ ಬಾರ್‌ನಲ್ಲಿ ಸ್ವೈಪ್ ಮಾಡಿ</string>
     <string name="backspace_trackpad">ಬ್ಯಾಕ್‌ಸ್ಪೇಸ್ ಕೀ ಟ್ರ್ಯಾಕ್‌ಪ್ಯಾಡ್</string>
     <string name="backspace_trackpad_summary">ಪದಗಳನ್ನು ಅಳಿಸಲು ಬ್ಯಾಕ್‌ಸ್ಪೇಸ್ ಕೀಯಲ್ಲಿ ಸ್ವೈಪ್ ಮಾಡಿ</string>
+    <string name="swipe_down_for_digits">ಸಂಖ್ಯೆಗಳಿಗಾಗಿ ಕೆಳಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ</string>
+    <string name="swipe_down_for_digits_summary">ಕೀ ಮೇಲೆ ಕೆಳಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ ಅದರಲ್ಲಿ ತೋರಿಸಿರುವ ಸಂಖ್ಯೆಯನ್ನು ಟೈಪ್ ಮಾಡಿ</string>
+    <string name="show_clipboard_suggestions">ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ಸಲಹೆಗಳು</string>
+    <string name="show_clipboard_suggestions_summary">ಇತ್ತೀಚೆಗೆ ನಕಲಿಸಿದ ಪಠ್ಯ ಮತ್ತು ಪರಿಶೀಲನಾ ಕೋಡ್‌ಗಳನ್ನು ಸೂಚಿಸಿ</string>
+    <string name="clipboard_suggestion_description"><xliff:g id="text" example="482913">%s</xliff:g> ಅಂಟಿಸಿ</string>
+    <string name="clipboard_suggestion_sensitive_description">ನಕಲಿಸಿದ ಪಠ್ಯವನ್ನು ಅಂಟಿಸಿ</string>
     <string name="show_longpress_hints">ದೀರ್ಘ ಒತ್ತುವಿಕೆ ಕೀ ಸುಳಿವುಗಳನ್ನು ತೋರಿಸಿ</string>
     <string name="show_longpress_hints_summary">ಬೆಂಬಲಿತ ಕೀಗಳಿಗೆ ದೀರ್ಘ ಒತ್ತುವಿಕೆ ಸುಳಿವುಗಳನ್ನು ತೋರಿಸುತ್ತದೆ</string>
     <string name="show_emoji_key">ಎಮೋಜಿ ಕೀ ತೋರಿಸಿ</string>

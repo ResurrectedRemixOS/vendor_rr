@@ -1,22 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="user_rejected_calendar_write_permission_lineage">Календару су потребне дозволе за читање и упис у календар да би правилно радио. Покушајте поново.</string>
+    <string name="user_rejected_calendar_write_permission_lineage">Календару су потребне дозволе за читање и уписивање у календар да би радио исправно. Пробајте поново.</string>
     <string name="preferences_menu_about_lineage">О апликацији Календар</string>
     <string name="no_snooze_label">"Ништа"</string>
+    <plurals name="Nweeks">
+        <item quantity="one"><xliff:g id="count">%d</xliff:g> недеља</item>
+        <item quantity="few"><xliff:g id="count">%d</xliff:g> недеље</item>
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> недеља</item>
+    </plurals>
     <string name="menu_info">"Информације"</string>
     <string name="hint_url">\"URL\"</string>
     <string name="foreground_notification_title">Заказивање нових подсетника…</string>
     <string name="foreground_notification_channel_name">Позадински задаци</string>
-    <string name="foreground_notification_channel_description">Обавештења су потребна за интерну синхронизацију. Овај канал можете безбедно сакрити.</string>
-    <string name="no_calendars_found">Пре него што додате догађај, морате да додате бар један календар на уређај</string>
+    <string name="foreground_notification_channel_description">Обавештења су потребна за интерну синхронизацију. Овај канал можете сигурно сакрити.</string>
+    <string name="no_calendars_found">Пре додавања догађаја морате на уређај додати бар један календар</string>
     <string name="add_calendar">Додај календар</string>
     <string name="duplicate_label">Дупликат</string>
     <string name="preferences_system_theme">"Подразумевано за систем"</string>
-    <string name="preferences_real_event_colors">Користи стварне боје догађаја</string>
+    <string name="preferences_real_event_colors">Користи праве боје догађаја</string>
     <string name="preferences_pure_black_night_mode">Режим ноћи са чисто црном бојом</string>
     <string name="maximum_number_of_lines">Највећи број редова у догађају</string>
     <string name="default_start_last">Претходно коришћени приказ</string>
-    <string name="week_start_locale_default">Подразумевано за локал</string>
+    <string name="week_start_locale_default">"Подразумевано за локалитет"</string>
     <string name="preferences_days_per_week_title">Дана по недељи</string>
     <string name="preferences_days_per_week_dialog">Дана по недељи</string>
     <string name="preferences_default_event_duration_title">Подразумевано трајање догађаја</string>
@@ -27,14 +32,14 @@
     <string name="preferences_default_snooze_delay_title">Подразумевано време одлагања</string>
     <string name="preferences_default_snooze_delay_dialog">Подразумевано одлагање</string>
     <string name="preferences_staggered_display_title">Наизменичан приказ</string>
-    <string name="preferences_staggered_display_summary">Приказуј преклапајуће догађаје у наизменичном распореду</string>
-    <string name="app_copyright">© 2015–<xliff:g>%1$s</xliff:g> Етар пројекат. Делови © 2005–<xliff:g>%1$s</xliff:g> Android Open Source Project.</string>
+    <string name="preferences_staggered_display_summary">Прикажи преклапајуће догађаје у наизменичном распореду</string>
+    <string name="app_copyright">© 2015–<xliff:g>%1$s</xliff:g> The Etar Project. Делови © 2005–<xliff:g>%1$s</xliff:g> The Android Open Source Project.</string>
     <string name="authors">Аутори</string>
     <string name="changelog">Историја измена</string>
     <string name="license">"Лиценца"</string>
     <string name="preferences_issues">Пријавите проблеме</string>
     <string name="source_code">Извор</string>
-    <string name="user_rejected_calendar_write_permission">Etar-u су потребне дозволе за читање и упис у календар да би правилно радио. Покушајте поново.</string>
+    <string name="user_rejected_calendar_write_permission">Etar-у су потребне дозволе за читање и уписивање у календар да би радио исправно. Пробајте поново.</string>
     <string name="calendar_permission_not_granted">Потребне дозволе су одбијене, омогућите их у апликацији Подешавања да бисте уређивали догађаје</string>
     <string name="visibility_confidential">Поверљиво</string>
     <string name="two_days">2 дана</string>
@@ -58,8 +63,8 @@
     <string name="cal_import_menu_title">Увези догађај</string>
     <string name="cal_nothing_to_import">"Нема ничега за увоз"</string>
     <string name="cal_import_error_msg">Увоз у календар није успео</string>
-    <string name="cal_import_error_time_zone_msg">Није могуће разумети дату временску зону: %s</string>
-    <string name="cal_import_error_date_msg">Није могуће разумети дати датум: %s</string>
+    <string name="cal_import_error_time_zone_msg">Није могуће разумети задату временску зону: %s</string>
+    <string name="cal_import_error_date_msg">Није могуће разумети задати датум: %s</string>
     <string name="cal_pick_ics">Изаберите датотеку за увоз</string>
     <string name="show_time_no">Не приказуј време</string>
     <string name="show_time_start">Само време почетка</string>
@@ -70,9 +75,9 @@
     <string name="preferences_calendar_account_local">Календар ван мреже</string>
     <string name="preferences_calendar_configure_account">Подеси календар у апликацији %1$s</string>
     <string name="preferences_calendar_number_of_events">%1$d догађаја</string>
-    <string name="preferences_calendar_delete">Обриши календар</string>
+    <string name="preferences_calendar_delete">Избриши календар</string>
     <string name="preferences_calendar_display_name">"Промени назив"</string>
-    <string name="preferences_calendar_info_category">Информације о календару</string>
+    <string name="preferences_calendar_info_category">Подаци о календару</string>
     <string name="preferences_calendar_color">"Боја"</string>
     <string name="preferences_calendar_visible">Прикажи догађаје</string>
     <string name="preferences_manage_notifications">Управљај обавештењима</string>
@@ -81,12 +86,12 @@
     <string name="preferences_calendar_color_warning_message">Промена боје може бити поништена када се календар поново синхронизује.\n\nУ DAVx⁵ можете онемогућити „Manage calendar colors” да бисте то спречили.</string>
     <string name="preferences_calendar_color_warning_button">Разумем</string>
     <string name="preferences_calendar_delete_message">Да ли заиста желите да избришете овај календар?</string>
-    <string name="preferences_calendar_delete_delete">Обриши календар</string>
+    <string name="preferences_calendar_delete_delete">Избриши календар</string>
     <string name="preferences_calendar_delete_cancel">"Откажи"</string>
     <string name="preferences_list_calendar_summary_sync_off">Није синхронизовано</string>
     <string name="preferences_list_calendar_summary_invisible">Догађаји се не приказују</string>
     <string name="preferences_list_general">"Општа подешавања"</string>
-    <string name="preferences_list_add_remote">Додајте CalDAV календар</string>
+    <string name="preferences_list_add_remote">Додај CalDAV календар</string>
     <string name="preferences_list_add_remote_etesync">Додајте EteSync календар</string>
     <string name="preferences_list_add_offline">Додајте календар ван мреже</string>
     <string name="preferences_list_add_offline_title">Додајте календар ван мреже</string>

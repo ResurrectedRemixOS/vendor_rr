@@ -41,6 +41,6 @@
     <string name="screensaver_preview_summary">Odmah pokreće čuvara ekrana</string>
     <string name="screensaver_change_settings">"Podešavanja"</string>
     <string name="screensaver_change_settings_summary">Otvara podešavanja čuvara ekrana u aplikaciji Sat</string>
-    <string name="screensaver_daydream_settings">Izaberite/omogućite čuvar ekrana</string>
+    <string name="screensaver_daydream_settings">Izaberite/uključite čuvar ekrana</string>
     <string name="screensaver_daydream_settings_summary">Otvara glavna podešavanja čuvara ekrana</string>
 </resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">تحسين حركة الفيديو</string>
+    <string name="memc_summary">تقنية MEMC لتحسين الإطارات في الفيديو تجعل الرسوم المتحركة أكثر سلاسة.</string>
+    <string name="memc_supported_apps">التطبيقات المدعومة</string>
+    <string name="memc_effect">تأثير التحسين</string>
+    <string name="memc_effect_60">الرفع إلى 60 إطارًا في الثانية</string>
+    <string name="memc_effect_120">الرفع إلى 120 إطارًا في الثانية</string>
+    <string name="memc_effect_120_summary">شاشة أكثر سلاسة لكن باستهلاك طاقة أعلى</string>
+    <string name="memc_apps_empty">ستظهر التطبيقات هنا بعد تفعيل تحسين حركة الفيديو أثناء تشغيل فيديو فيها.</string>
+    <string name="memc_starting">جارٍ تفعيل تنعيم الرسوم المتحركة</string>
+    <string name="memc_starting_120">جارٍ تفعيل تنعيم الحركة الفائق</string>
+    <string name="memc_footer">يعمل أثناء تشغيل الفيديو بملء الشاشة وبالوضع الأفقي. سيزداد استهلاك البطارية.</string>
+</resources>

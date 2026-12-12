@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="incall_content_description_end_call">Críochnaigh an glao</string>
+    <string name="incall_content_description_swap_sim">Athraigh SIM</string>
+    <string name="incall_content_description_merge_calls">Glaonna a chumasc</string>
+    <string name="incall_content_description_headset">Cluasáin sreangaithe</string>
+</resources>

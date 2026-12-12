@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_name">Musek</string>
     <string name="main_fragment_section_search">Sichen</string>
     <string name="library_fragment_menu_albums">Alben</string>
     <string name="create_playlist_confirm">Erstellen</string>

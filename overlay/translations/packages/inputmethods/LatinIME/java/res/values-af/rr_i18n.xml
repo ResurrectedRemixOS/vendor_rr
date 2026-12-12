@@ -10,6 +10,12 @@
     <string name="space_trackpad_summary">Swiep op die spasiebalk om die kursor te skuif</string>
     <string name="backspace_trackpad">Terugspoorsleutel-sleepbord</string>
     <string name="backspace_trackpad_summary">Swiep op die terugspoorsleutel om woorde uit te vee</string>
+    <string name="swipe_down_for_digits">Swiep af vir syfers</string>
+    <string name="swipe_down_for_digits_summary">Swiep af op \'n sleutel om die syfer wat daarop wys te tik</string>
+    <string name="show_clipboard_suggestions">Klembordvoorstelle</string>
+    <string name="show_clipboard_suggestions_summary">Stel onlangs gekopieerde teks en verifikasiekodes voor</string>
+    <string name="clipboard_suggestion_description">Plak <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Plak gekopieerde teks</string>
     <string name="show_longpress_hints">Wys lang-druk sleutelwenke</string>
     <string name="show_longpress_hints_summary">Wys lang-druk wenke vir ondersteunde sleutels</string>
     <string name="show_emoji_key">Wys emoji-sleutel</string>

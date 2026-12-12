@@ -164,7 +164,7 @@
     <string name="license_title">Ceadúnas</string>
     <string name="terms_title">Téarmaí agus coinníollacha</string>
     <string name="webview_license_title">Ceadúnas Radharc Gréasáin an Chórais</string>
-    <string name="lockpassword_invalid_pin">PIN mícheart</string>
+    <string name="lockpassword_invalid_pin">UAP mícheart</string>
     <string name="work_challenge_emergency_button_text">Éigeandála</string>
     <string name="lockpattern_settings_change_lock_pattern">Athraigh patrún díghlasála</string>
     <string name="manageapplications_settings_title">Bainistigh aipeanna</string>
@@ -251,6 +251,7 @@
     <string name="accessibility_timeout_30secs">30 soicind</string>
     <string name="accessibility_timeout_1min">1 nóiméad</string>
     <string name="accessibility_timeout_2mins">2 nóiméad</string>
+    <string name="accessibility_vibration_settings_title">Creathadh agus haptaic</string>
     <string name="accessibility_hearingaid_title">Gléasanna éisteachta</string>
     <string name="accessibility_hearing_device_pairing_title">Péireáil gléas nua</string>
     <string name="accessibility_hearing_device_connected_title">Gléasanna éisteachta</string>
@@ -334,7 +335,7 @@
     <string name="keywords_app_default">Oscail le</string>
     <string name="keywords_applications_settings">Feidhmchláir</string>
     <string name="separate_ring_volume_option_title">Toirt fáinne</string>
-    <string name="sim_ringtone_title">Glaoch fuaime</string>
+    <string name="sim_ringtone_title">Clingthon</string>
     <string name="spatial_audio_title">Fuaime Spásúlachta</string>
     <string name="sound_audio_category_title">Fuaim</string>
     <string name="spatial_audio_multi_toggle_title">Fuaime Spásúlachta</string>

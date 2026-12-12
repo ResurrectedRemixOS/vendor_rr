@@ -14,7 +14,6 @@
     <string name="setup_euicc">Наладзьце eSIM</string>
     <string name="setup_sim_missing">SIM-карта адсутнічае</string>
     <string name="esim_support_summary">Наладзьце eSIM або ўстаўце SIM-карту. Каб уставіць SIM-карту, прачытайце інструкцыю, што ідзе з прыладай.</string>
-    <string name="sim_missing_summary" product="tablet">SIM-карта ў планшэце не выяўлена. Каб уставіць SIM-карту, прачытайце інструкцыю, што ідзе з прыладай.</string>
     <string name="sim_missing_summary" product="default">SIM-карта ў тэлефоне не выяўлена. Каб уставіць SIM-карту, прачытайце інструкцыю, што ідзе з прыладай.</string>
     <string name="sim_missing_skip_title">Прапусціць налады SIM?</string>
     <string name="sim_missing_skip_message">Калі вы прапусціце гэты крок, вы не будзеце падключаны да мабільнай сеткі, пакуль не наладзіце SIM-карту ў наладах.</string>

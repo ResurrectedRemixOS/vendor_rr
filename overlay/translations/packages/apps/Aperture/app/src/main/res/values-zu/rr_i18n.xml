@@ -147,13 +147,13 @@
     <string name="hot_pixel_mode_high_quality">Ikhwalithi ephezulu</string>
     <string name="shortcut_selfie">Thatha isithombe sakho</string>
     <string name="shortcut_video">Thatha ividiyo</string>
-    <string name="shortcut_qr">Skena ibhakhodi</string>
-    <string name="location_permission_dialog_title">Engeza izindawo zesithombe nevidiyo</string>
+    <string name="shortcut_qr">Skena ikhodi yebha</string>
+    <string name="location_permission_dialog_title">Engeza izindawo zezithombe nevidiyo</string>
     <string name="location_permission_dialog_description">Hlela izinkumbulo zakho ngokufaka imininingwane yendawo kuwo wonke umthombo.</string>
     <string name="location_permission_dialog_later">"Kamuva"</string>
     <string name="location_permission_dialog_turn_on">"Vula"</string>
-    <string name="error_max_cameras_in_use">Inani eliphezulu lamakhamera avulekile sekufinyelelwe, zama ukuvala ezinye izinhlelo zokusebenza ezisebenzisa amakhamera edivayisi.</string>
-    <string name="error_camera_in_use">Le khamera isivele isetshenziswa, zama ukuvala uhlelo lokusebenza olusebenzisa lona.</string>
+    <string name="error_max_cameras_in_use">Inani eliphezulu lamakhamera avulekile selifinyelelwe, zama ukuvala ezinye izinhlelo zokusebenza ezisebenzisa amakhamera edivayisi.</string>
+    <string name="error_camera_in_use">Leli khamera lisasetshenziswa, zama ukuvala uhlelo lokusebenza olusisebenzisayo.</string>
     <string name="error_stream_config">Kube nephutha ngesikhathi silungiselela umsakazo. Sicela ubike lokhu kubathuthukisi.</string>
     <string name="error_other_recoverable_error">Kube nephutha ngesikhathi kusethwa isikhathi. Uhlelo lokusebenza luzozama ukubuyisa.</string>
     <string name="error_camera_disabled">Ikhamera ikhubazekile. Lokhu kungenzeka ngenxa yenqubomgomo yedivayisi.</string>

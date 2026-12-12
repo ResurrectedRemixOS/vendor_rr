@@ -24,10 +24,7 @@
     <string name="unlock_disable_frp_warning_content_password_face" product="default">"Cosnaíonn pasfhocal do ghuthán má chailltear nó má ghoidtear é.<xliff:g id="empty_line">\n\n</xliff:g>Scriosfar do mhúnla aghaidhe go buan agus go slán freisin. Ní bheidh tú in ann d'aghaidh a úsáid le haghaidh fíordheimhnithe in aipeanna."</string>
     <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="default">"Cosnaíonn pasfhocal do ghuthán má chailltear nó má ghoidtear é.<xliff:g id="empty_line">\n\n</xliff:g>Scriosann sé seo an tsamhail méarloirg atá stóráilte ar do ghléas. Scriosfar do mhúnla aghaidhe go buan agus go slán freisin. Ní bheidh tú in ann d’aghaidh ná do mhéarloirg a úsáid le haghaidh fíordheimhnithe in aipeanna."</string>
     <string name="status_number" product="default">Uimhir theileafóin</string>
-    <string name="storage_wizard_init_v2_internal_action" product="tablet">Formáid</string>
     <string name="storage_wizard_init_v2_internal_action" product="default">Formáid</string>
-    <string name="storage_wizard_init_v2_internal_action" product="desktop">Formáid</string>
-    <string name="main_clear_button_text" product="tablet">Scrios na sonraí go léir</string>
     <string name="main_clear_button_text" product="default">Scrios na sonraí go léir</string>
     <string name="top_intro_region_title" product="default">Bíonn tionchar ag an réigiún a roghnaíonn tú ar an gcaoi a dtaispeánann do ghuthán am, dátaí, teocht agus tuilleadh</string>
     <string name="private_space_fingerprint_enroll_introduction_footer_message" product="default">Is féidir do spás príobháideach a dhíghlasáil nuair nach bhfuil sé ar intinn agat, cosúil má choinníonn duine do ghuthán le do mhéar.</string>

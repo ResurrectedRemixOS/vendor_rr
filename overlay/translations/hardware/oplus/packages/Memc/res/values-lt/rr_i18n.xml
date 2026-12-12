@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Vaizdo judesio gerinimas</string>
+    <string name="memc_summary">MEMC pagrindu veikianti vaizdo kadrų interpoliacijos technologija daro animaciją plaukesnę.</string>
+    <string name="memc_supported_apps">Palaikomos programos</string>
+    <string name="memc_effect">Optimizavimo efektas</string>
+    <string name="memc_effect_60">Padidinti iki 60 kadrų/s</string>
+    <string name="memc_effect_120">Padidinti iki 120 kadrų/s</string>
+    <string name="memc_effect_120_summary">Sklandesnis vaizdas, bet didesnis energijos sąnaudas</string>
+    <string name="memc_apps_empty">Programos čia rodomos, kai vaizdo judesio gerinimas įjungiamas grojant vaizdo įrašą jose.</string>
+    <string name="memc_starting">Įjungiamas judesio grafikos glotninimas</string>
+    <string name="memc_starting_120">Įjungiamas hiper judesio glotninimas</string>
+    <string name="memc_footer">Veikia grojant vaizdo įrašus pilno ekrano horizontalioje padėtyje. Akumuliatorius sunaudojamas daugiau.</string>
+</resources>

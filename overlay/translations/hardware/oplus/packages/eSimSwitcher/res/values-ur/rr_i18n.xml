@@ -3,5 +3,12 @@
     <string name="esim_settings_title">eSIM کی ترتیبات</string>
     <string name="esim_toggle_title">eSIM</string>
     <string name="esim_toggle_summary">ورچوئل SIM کارڈ استعمال کرنے کے لیے آپریٹر پروفائل ڈاؤن لوڈ کر کے فعال کریں</string>
+    <string name="esim_toggle_enabling">eSIM فعال ہو رہا ہے…</string>
+    <string name="esim_toggle_disabling">eSIM غیر فعال ہو رہا ہے…</string>
+    <string name="esim_enable_warning_single">eSIM فعال کرنے سے SIM %1$d غیر فعال ہو جائے گا۔ جاری رکھیں؟</string>
+    <string name="esim_enable_warning_multiple">ان eSIMs کو فعال کرنے سے تمام فزیکل SIMs غیر فعال ہو جائیں گے۔ جاری رکھیں؟</string>
+    <string name="esim_enable_warning_unknown">eSIM فعال کرنے سے فزیکل SIMs غیر فعال ہو سکتے ہیں۔ جاری رکھیں؟</string>
+    <string name="esim_switch_failed">SIMs تبدیل نہیں ہو سکے۔ دوبارہ کوشش کریں۔</string>
     <string name="esim_toggle_dialog_cancel">"منسوخ کریں"</string>
+    <string name="esim_toggle_dialog_continue">"ٹھیک ہے"</string>
 </resources>

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="incall_category_title">कॉल दरम्यान</string>
-    <string name="incall_enable_dnd_title">कॉल दरम्यान व्यत्यय आणू नका सक्षम करा</string>
+    <string name="incall_category_title">कॉलदरम्यान</string>
+    <string name="incall_enable_dnd_title">कॉलदरम्यान व्यत्यय आणू नका सक्षम करा</string>
     <string name="incall_vibrate_outgoing_title">उत्तर देताना कंप</string>
     <string name="incall_vibrate_call_waiting_title">कॉल वेटिंगवर कंप</string>
     <string name="incall_vibrate_hangup_title">कॉल कट करताना कंप</string>
     <string name="incall_vibrate_45_title">कंपन दर मिनिटाला</string>
-    <string name="incall_vibrate_45_summary">आउटगोइंग कॉल दरम्यान प्रत्येक मिनिटाच्या ४५ व्या सेकंदाला कंपन होते</string>
+    <string name="incall_vibrate_45_summary">बाहेर जाणाऱ्या कॉलदरम्यान प्रत्येक मिनिटाच्या ४५ व्या सेकंदाला कंपन होते</string>
     <string name="incall_dnd_dialog_message">व्यत्यय आणू नका सक्षम करण्यासाठी, फोन ॲपला व्यत्यय आणू नका स्थिती नियंत्रित करण्याची परवानगी असणे आवश्यक आहे.\nकृपया ती परवानगी द्या.</string>
     <string name="allow">"अनुमती द्या"</string>
     <string name="deny">"नकार द्या"</string>

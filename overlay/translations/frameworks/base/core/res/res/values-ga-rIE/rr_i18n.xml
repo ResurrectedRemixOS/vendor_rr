@@ -225,7 +225,6 @@
     <string name="share_action_provider_share_with">Roinn le</string>
     <string name="activity_resolver_use_always">I gcónaí</string>
     <string name="activity_resolver_use_once">Uair amháin</string>
-    <string name="default_audio_route_name" product="tv">Teilifís</string>
     <string name="default_audio_route_name" product="default">Fón</string>
     <string name="default_audio_route_name_headphones">Cluasáin</string>
     <string name="default_audio_route_category_name">Córas</string>
@@ -235,7 +234,7 @@
     <string name="media_route_status_connecting">Ag ceangal...</string>
     <string name="media_route_status_available">Ar fáil</string>
     <string name="media_route_status_not_available">Níl sé ar fáil</string>
-    <string name="kg_wrong_pin">PIN mícheart</string>
+    <string name="kg_wrong_pin">UAP mícheart</string>
     <string name="kg_pin_instructions">Cuir isteach an PIN</string>
     <string name="kg_invalid_sim_pin_hint">Clóscríobh PIN atá 4 go 8 uimhir.</string>
     <string name="kg_login_password_hint">Pasfhocal</string>
@@ -366,7 +365,7 @@
     <string name="turn_on_magnification_settings_action">Cas air sna Socruithe</string>
     <string name="dismiss_action">Díbhe</string>
     <string name="sensor_privacy_start_use_dialog_turn_on_button">Díbhlocáil</string>
-    <string name="system_locale_title">Réamhshocrú an chórais</string>
+    <string name="system_locale_title">Réamhshocrú córais</string>
     <string name="device_state_notification_settings_button">Téigh go Socruithe</string>
     <string name="device_state_notification_turn_off_button">Múch</string>
     <string name="profile_label_private">Príobháideach</string>

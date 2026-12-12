@@ -28,7 +28,7 @@
     <string name="display_location">Паказваць месцазнаходжанне</string>
     <string name="maximum_number_of_lines">Максімум радкоў у падзеі</string>
     <string name="default_start_last">Ранейшы выгляд</string>
-    <string name="week_start_locale_default">Мова прылады па змаўчанні</string>
+    <string name="week_start_locale_default">"Рэгiянальная налада па змаўчанні"</string>
     <string name="preferences_alerts_custom_snooze_delay_title">Пытацца пра затрымку для адкладання нагадвання</string>
     <string name="preferences_alerts_custom_snooze_delay_summary_on">Пытацца пра затрымку пры кожным адкладанні нагадванняў</string>
     <string name="preferences_alerts_custom_snooze_delay_summary_off">Заўсёды выкарыстоўваць затрымку па змаўчанні</string>

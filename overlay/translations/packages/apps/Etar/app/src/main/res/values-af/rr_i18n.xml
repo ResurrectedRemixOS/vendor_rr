@@ -36,7 +36,7 @@
     <string name="display_location">Wys ligging</string>
     <string name="maximum_number_of_lines">Maksimum aantal lyne in gebeurtenis</string>
     <string name="default_start_last">Vorige gebruikte aansig</string>
-    <string name="week_start_locale_default">Streekstandaard</string>
+    <string name="week_start_locale_default">"Locale-verstek"</string>
     <string name="preferences_days_per_week_title">Dae per week</string>
     <string name="preferences_days_per_week_dialog">Dae per week</string>
     <string name="preferences_default_event_duration_title">Standaard gebeurtenisduur</string>

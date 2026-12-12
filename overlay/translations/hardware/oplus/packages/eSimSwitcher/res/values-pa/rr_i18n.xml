@@ -3,5 +3,12 @@
     <string name="esim_settings_title">eSIM ਸੈਟਿੰਗਾਂ</string>
     <string name="esim_toggle_title">"ਈ-ਸਿਮ"</string>
     <string name="esim_toggle_summary">ਵਰਚੁਅਲ SIM ਕਾਰਡ ਵਰਤਣ ਲਈ ਆਪਰੇਟਰ ਪ੍ਰੋਫ਼ਾਈਲ ਡਾਊਨਲੋਡ ਕਰੋ ਅਤੇ ਸਰਗਰਮ ਕਰੋ</string>
+    <string name="esim_toggle_enabling">eSIM ਚਾਲੂ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ…</string>
+    <string name="esim_toggle_disabling">eSIM ਬੰਦ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ…</string>
+    <string name="esim_enable_warning_single">eSIM ਚਾਲੂ ਕਰਨ ਨਾਲ SIM %1$d ਬੰਦ ਹੋ ਜਾਵੇਗੀ। ਜਾਰੀ ਰੱਖਣਾ ਹੈ?</string>
+    <string name="esim_enable_warning_multiple">ਇਹ eSIM ਚਾਲੂ ਕਰਨ ਨਾਲ ਸਾਰੀਆਂ ਭੌਤਿਕ SIM ਬੰਦ ਹੋ ਜਾਣਗੀਆਂ। ਜਾਰੀ ਰੱਖਣਾ ਹੈ?</string>
+    <string name="esim_enable_warning_unknown">eSIM ਚਾਲੂ ਕਰਨ ਨਾਲ ਭੌਤਿਕ SIM ਬੰਦ ਹੋ ਸਕਦੀਆਂ ਹਨ। ਜਾਰੀ ਰੱਖਣਾ ਹੈ?</string>
+    <string name="esim_switch_failed">SIM ਬਦਲੀ ਨਹੀਂ ਜਾ ਸਕੀ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
     <string name="esim_toggle_dialog_cancel">"ਰੱਦ ਕਰੋ"</string>
+    <string name="esim_toggle_dialog_continue">"ਠੀਕ ਹੈ"</string>
 </resources>

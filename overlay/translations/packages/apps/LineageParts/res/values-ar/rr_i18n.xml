@@ -22,6 +22,8 @@
     <string name="live_display_day">"يوم"</string>
     <string name="live_display_night">الليل</string>
     <string name="live_display_color_profile_preview">"معاينة اللون"</string>
+    <string name="hardware_keys_action_partial_screenshot">لقطة شاشة جزئية</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">تبديل وضع الرنين</string>
     <string name="volume_panel_position_title">موضع لوحة الصوت</string>
     <string name="navigation_bar_enable_taskbar_title">تفعيل شريط المهام</string>
     <string name="power_menu_items_title">عناصر قائمة زر التشغيل</string>

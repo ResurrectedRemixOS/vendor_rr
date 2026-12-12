@@ -5,13 +5,19 @@
     <string name="keyboard_theme_material_follow_system">Material — sekot sistēmas iestatījumiem</string>
     <string name="prefs_keyboard_height_scale">Tastatūras augstuma mērogs</string>
     <string name="number_row">Ciparu rinda</string>
-    <string name="number_row_summary">Vienmēr rādīt ciparu rindu visiem izkārtojumiem, kuriem ir 4 taustiņu rindas</string>
+    <string name="number_row_summary">Vienmēr rādīt ciparu rindu visos izkārtojumos ar 4 taustiņu rindām</string>
     <string name="number_row_password">Ciparu rinda parolēm</string>
-    <string name="number_row_password_summary">Vienmēr rādīt ciparu rindu visiem izkārtojumiem ar 4 taustiņu rindām paroļu ievadei</string>
+    <string name="number_row_password_summary">Vienmēr rādīt ciparu rindu visos izkārtojumos ar 4 taustiņu rindām paroles ievadei</string>
     <string name="space_trackpad">Atstarpes taustiņa skārienpaliktnis</string>
     <string name="space_trackpad_summary">Velciet pa atstarpes taustiņu, lai pārvietotu kursoru</string>
     <string name="backspace_trackpad">Atpakaļatkāpes taustiņa skārienpaliktnis</string>
-    <string name="backspace_trackpad_summary">Velciet pa atpakaļatkāpes taustiņu, lai dzēstu vārdus</string>
+    <string name="backspace_trackpad_summary">Vilkt pa atpakaļatkāpes taustiņu, lai dzēstu vārdus</string>
+    <string name="swipe_down_for_digits">Vilkt uz leju, lai ievadītu ciparus</string>
+    <string name="swipe_down_for_digits_summary">Vilkt uz leju taustiņā, lai ierakstītu uz tā redzamo ciparu</string>
+    <string name="show_clipboard_suggestions">Ieteikumi starpliktuvei</string>
+    <string name="show_clipboard_suggestions_summary">Ieteikt nesen kopētu tekstu un verifikācijas kodus</string>
+    <string name="clipboard_suggestion_description">Ielīmēt <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Ielīmēt kopēto tekstu</string>
     <string name="show_longpress_hints">Rādīt ilgi nospiežamo taustiņu padomus</string>
     <string name="show_longpress_hints_summary">Rāda padomus ilgi nospiežamiem taustiņiem, ja tie tiek atbalstīti</string>
     <string name="show_emoji_key">Rādīt emocijzīmju taustiņu</string>

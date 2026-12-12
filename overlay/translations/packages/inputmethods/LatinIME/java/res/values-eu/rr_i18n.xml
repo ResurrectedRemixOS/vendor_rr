@@ -10,6 +10,12 @@
     <string name="space_trackpad_summary">Irristatu espazio-barran kurtsorea mugitzeko</string>
     <string name="backspace_trackpad">Atzera-tekla trackpad</string>
     <string name="backspace_trackpad_summary">Irristatu atzera-teklan hitzak ezabatzeko</string>
+    <string name="swipe_down_for_digits">Irristatu behera zenbakiak ikusteko</string>
+    <string name="swipe_down_for_digits_summary">Irristatu behera tekla batean gainean agertzen den zenbakia idazteko</string>
+    <string name="show_clipboard_suggestions">Arbelaren iradokizunak</string>
+    <string name="show_clipboard_suggestions_summary">Iradoki berriki kopiatutako testua eta egiaztapen-kodeak</string>
+    <string name="clipboard_suggestion_description">Itsatsi <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Itsatsi kopiatutako testua</string>
     <string name="show_longpress_hints">Erakutsi sakatze luzeko teklen pistak</string>
     <string name="show_longpress_hints_summary">Sakatze luzeko pistak erakusten ditu onartzen diren teklentzat</string>
     <string name="show_emoji_key">Erakutsi emoji tekla</string>

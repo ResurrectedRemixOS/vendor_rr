@@ -1,13 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <plurals name="backlight_timeout_time">
-        <item quantity="one">[plural]<xliff:g id="seconds">%d</xliff:g> sekunde</item>
-        <item quantity="two">[plural]<xliff:g id="seconds">%d</xliff:g> sekunde</item>
-        <item quantity="few">[plural]<xliff:g id="seconds">%d</xliff:g> sekunde</item>
-        <item quantity="many">[plural]<xliff:g id="seconds">%d</xliff:g> sekunde</item>
-        <item quantity="zero">[plural]<xliff:g id="seconds">%d</xliff:g> sekunde</item>
-        <item quantity="other"><xliff:g id="seconds">%d</xliff:g> sekunde</item>
-    </plurals>
     <plurals name="app_ops_count">
         <item quantity="one">[plural]mara %d</item>
         <item quantity="two">[plural]mara %d</item>
@@ -174,6 +166,8 @@
     <string name="hardware_keys_action_last_app">Programu iliyotumika mwisho</string>
     <string name="hardware_keys_action_split_screen">"Gawa skrini"</string>
     <string name="hardware_keys_action_kill_app">Funga programu inayotumika mbele</string>
+    <string name="hardware_keys_action_partial_screenshot">Picha ya skrini kwa sehemu</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Badilisha hali ya mlio</string>
     <string name="camera_sleep_on_release_title">Kuchungulia skrini</string>
     <string name="camera_sleep_on_release_summary">Kubonyeza nusu kutaweka skrini ikiwa imewashwa tu wakati kitufe kimeshikiliwa</string>
     <string name="camera_launch_title">Zindua kamera</string>
@@ -196,7 +190,7 @@
     <string name="volume_answer_call_summary">Jibu simu zinazoingia kwa kubonyeza vitufe vya sauti</string>
     <string name="home_answer_call_title">Jibu simu</string>
     <string name="home_answer_call_summary">Jibu simu zinazoingia kwa kubonyeza kitufe cha skrini ya kwanza</string>
-    <string name="extras_title">Vionjo vya ziada</string>
+    <string name="extras_title">Ziada</string>
     <string name="additional_buttons_title">Vitufe vya ziada</string>
     <string name="click_partial_screenshot_title">Bofya ili kupiga picha ya sehemu ya skrini</string>
     <string name="click_partial_screenshot_summary">Bonyeza kwa kifupi Sauti chini na Kuwasha/Kuzima ili kupiga picha ya sehemu ya skrini</string>
@@ -278,14 +272,14 @@
     <string name="profile_write_success">Lebo imeandikwa kwa mafanikio</string>
     <string name="profile_write_failed">Uandishi wa lebo umeshindwa!</string>
     <string name="profile_selected">Wasifu uliochaguliwa: %1$s</string>
-    <string name="profile_nfc_text">Kuandika wasifu kwenye tagi ya NFC kunakuwezesha kuchagua wasifu kwa kugusa tagi. Kugusa mara ya pili kutachagua wasifu uliochaguliwa awali.</string>
+    <string name="profile_nfc_text">Kuandika wasifu kwenye lebo ya NFC kunaruhusu kugusa lebo ili kuchagua wasifu. Kugusa mara ya pili kutachagua wasifu uliochaguliwa awali.</string>
     <string name="profile_unknown_nfc_tag">Wasifu usiojulikana</string>
     <string name="profile_add_nfc_text">Tagi hii ya NFC inarejelea wasifu usiojulikana. Kuambatisha tagi hii ya NFC kwenye wasifu uliopo kutakuwezesha kuuchagua siku zijazo.</string>
     <string name="profile_select">Chagua wasifu</string>
     <string name="profile_remove_dialog_message">Ondoa wasifu %1$s?</string>
     <string name="profile_populate_profile_from_state">Sanidi wasifu ukitumia mipangilio ya kifaa cha sasa?</string>
-    <string name="profile_menu_fill_from_state">Leta mipangilio ya sasa ya kifaa</string>
-    <string name="profile_remove_current_profile">Haiwezekani kufuta wasifu wa sasa!</string>
+    <string name="profile_menu_fill_from_state">Leta mipangilio ya kifaa cha sasa</string>
+    <string name="profile_remove_current_profile">Haiwezi kufuta wasifu wa sasa!</string>
     <string name="profile_app_group_category_title">Ubatilishaji wa arifa</string>
     <string name="profile_app_group_item_instructions">Ongeza au ondoa vikundi</string>
     <string name="profile_app_group_item_instructions_summary">Ongeza au ondoa vikundi vya programu za ubatilishaji wa arifa kwenye wasifu huu</string>
@@ -298,7 +292,7 @@
     <string name="rename_dialog_message">Weka jina jipya</string>
     <string name="rename_dialog_hint">Weka jina la wasifu</string>
     <string name="profile_reset_title">"Weka upya"</string>
-    <string name="profile_reset_message">Ifute wasifu wote na vikundi vya programu vilivyoundwa na mtumiaji na uvirejeshe kuwa chaguo-msingi?</string>
+    <string name="profile_reset_message">Ufute wasifu na vikundi vya programu vilivyoundwa na mtumiaji na kurejesha vya awali?</string>
     <string name="profile_app_delete_confirm">"Ungependa kuondoa programu hii?"</string>
     <string name="profile_networkmode_4g">LTE</string>
     <string name="profile_networkmode_2g3g4g">2G/3G/LTE</string>
@@ -323,14 +317,14 @@
     <string name="profile_system_settings_title">Mipangilio ya mfumo</string>
     <string name="profile_lockmode_title">Hali ya skrini iliyofungwa</string>
     <string name="profile_lockmode_policy_disabled_summary">Chaguo hili la wasifu limezimwa na sera ya msimamizi wa kifaa</string>
-    <string name="profile_lockmode_insecure_summary">Usiombe PIN au nenosiri</string>
+    <string name="profile_lockmode_insecure_summary">Usiombe PIN wala nenosiri</string>
     <string name="profile_lockmode_disabled_summary">Zima skrini iliyofungwa</string>
     <string name="profile_airplanemode_title">"Hali ya ndegeni"</string>
     <string name="profile_brightness_title">Mwangaza wa skrini</string>
     <string name="profile_brightness_override_summary">Weka kuwa %1$d%%</string>
     <string name="profile_brightness_override_checkbox_label">Batilisha mwangaza</string>
     <string name="toggleWifi">"Wi-Fi"</string>
-    <string name="toggleWifiAp">Kipengele cha kusambaza Wi‑Fi</string>
+    <string name="toggleWifiAp">Hotspot ya Wi‑Fi inayobebeka</string>
     <string name="toggleLocation">"Eneo"</string>
     <string name="toggleData">Muunganisho wa data</string>
     <string name="toggleSync">Sawazisha data kiotomatiki</string>
@@ -361,7 +355,7 @@
     <string name="status_bar_clock_show_seconds_title">Onyesha sekunde</string>
     <string name="status_bar_clock_show_seconds_summary">"Onyesha saa, dakika na sekunde"</string>
     <string name="status_bar_clock_auto_hide_title">Ficha kiotomatiki</string>
-    <string name="status_bar_clock_auto_hide_summary">Ficha saa kizindua kikionekana</string>
+    <string name="status_bar_clock_auto_hide_summary">Ficha saa ikiwa kizindua kinaonekana</string>
     <string name="status_bar_clock_position_title">Nafasi ya saa</string>
     <string name="status_bar_clock_position_right">"Kulia"</string>
     <string name="status_bar_clock_position_left">"Kushoto"</string>
@@ -373,7 +367,7 @@
     <string name="status_bar_am_pm_hidden">"Imefichwa"</string>
     <string name="status_bar_battery_title">Kiashiria cha betri</string>
     <string name="status_bar_battery_style_title">Mtindo wa hali ya betri</string>
-    <string name="status_bar_battery_style_icon_landscape">Aikoni mlalo</string>
+    <string name="status_bar_battery_style_icon_landscape">Aikoni ya mlalo</string>
     <string name="status_bar_battery_style_circle">"Mduara"</string>
     <string name="status_bar_battery_style_dotted_circle">Duara yenye nukta</string>
     <string name="status_bar_battery_style_text">"SMS"</string>
@@ -387,7 +381,7 @@
     <string name="status_bar_brightness_slider_auto_title">Mwangaza otomatiki</string>
     <string name="status_bar_brightness_slider_auto_summary">Onyesha swichi ya mwangaza unaobadilika karibu na kitelezi</string>
     <string name="status_bar_brightness_slider_show_never">Usionyeshe kamwe</string>
-    <string name="status_bar_brightness_slider_show_expanded">Onyesha kikipanuliwa</string>
+    <string name="status_bar_brightness_slider_show_expanded">Onyesha inapopanuliwa</string>
     <string name="status_bar_brightness_slider_show_always">Onyesha kila wakati</string>
     <string name="status_bar_brightness_slider_position_title">Nafasi ya kitelezi cha mwangaza</string>
     <string name="status_bar_brightness_slider_position_top">Juu</string>
@@ -396,12 +390,12 @@
     <string name="network_traffic_settings_summary">Onyesha viwango vya sasa vya trafiki ya mtandao kwenye sehemu ya kuonyesha hali</string>
     <string name="network_traffic_mode_title">"Hali ya onyesho"</string>
     <string name="network_traffic_mode_disable">"Imezimwa"</string>
-    <string name="network_traffic_mode_up">Kupakia pekee</string>
-    <string name="network_traffic_mode_down">Kupakua pekee</string>
+    <string name="network_traffic_mode_up">Pakia pekee</string>
+    <string name="network_traffic_mode_down">Pakua pekee</string>
     <string name="network_traffic_mode_all">Kupakia na kupakua</string>
     <string name="network_traffic_position_title">Nafasi</string>
-    <string name="network_traffic_autohide">Ficha kiotomatiki</string>
-    <string name="network_traffic_autohide_summary">Ficha kifuatiliaji cha trafiki wakati hakuna shughuli</string>
+    <string name="network_traffic_autohide">Ficha wakati haitumiki</string>
+    <string name="network_traffic_autohide_summary">Chini ya kasi iliyowekwa hapa</string>
     <string name="network_traffic_hide_arrows">Ficha mishale</string>
     <string name="network_traffic_hide_arrows_summary">Ficha mishale ya mwelekeo wa kupakia na kupakua</string>
     <string name="network_traffic_units_title">Vipimo vya trafiki</string>
@@ -414,10 +408,10 @@
     <string name="network_traffic_show_units_off">"Imezimwa"</string>
     <string name="network_traffic_show_units_on">"Imewashwa"</string>
     <string name="network_traffic_show_units_compact">Fupi</string>
-    <string name="network_traffic_show_units_summary">Kama vipimo vya trafiki vionyeshwe kwenye sehemu ya kuonyesha hali</string>
+    <string name="network_traffic_show_units_summary">Kama kuonyesha vitengo vya kipimo cha trafiki kwenye sehemu ya kuonyesha hali</string>
     <string name="network_traffic_disabled_clock">Trafiki ya mtandao imezimwa kutokana na nafasi ya saa</string>
     <string name="protected_apps_manager_title">Programu zilizolindwa</string>
-    <string name="protected_apps_manager_summary">Dhibiti programu zipi zinafichwa nyuma ya kufuli salama</string>
+    <string name="protected_apps_manager_summary">Dhibiti programu zipi zifichwe nyuma ya kufuli salama</string>
     <string name="contributors_cloud_fragment_title">"Wachangiaji"</string>
     <string name="contributors_cloud_loading_message">Inapakia data ya wachangiaji…</string>
     <string name="contributors_cloud_failed_message">Imeshindwa kupakia data ya wachangiaji</string>
@@ -428,7 +422,7 @@
     <string name="anonymous_statistics_title">Takwimu za LineageOS</string>
     <string name="anonymous_statistics_summary">Saidia kuboresha LineageOS kwa kujiunga na kuripoti takwimu zisizojulisha utambulisho</string>
     <string name="anonymous_statistics_warning_title">"Kuhusu"</string>
-    <string name="anonymous_statistics_warning">Kujiunga na Takwimu za LineageOS kutaruhusu data isiyo ya kibinafsi kutumwa kwa wasanidi wa LineageOS ili kufuatilia usakinishaji wa kipekee kwenye vifaa mbalimbali. Taarifa zinazotumwa zinajumuisha kitambulisho cha kipekee, ambacho hakihatarishi faragha au data yako binafsi. Data hutumwa kila mara kifaa kinapowashwa.\n\nKwa mfano wa data inayotumwa, gusa Hakiki Data.</string>
+    <string name="anonymous_statistics_warning">Kujiunga na Takwimu za LineageOS kutaruhusu data isiyo ya kibinafsi kutumwa kwa wasanidi wa LineageOS ili kufuatilia usakinishaji wa kipekee kwenye vifaa mbalimbali. Taarifa iliyotumwa inajumuisha kitambulisho cha kipekee, ambacho hakihatarishi faragha yako wala data yako binafsi. Data hutumwa kila wakati kifaa kinapowashwa.\n\nKwa mfano wa data itakayotumwa, gusa Onyesha Data.</string>
     <string name="enable_reporting_title">Wezesha kuripoti</string>
     <string name="preview_data_title">Hakiki data</string>
     <string name="view_stats_title">Tazama takwimu</string>
@@ -442,8 +436,8 @@
     <string name="stats_collection_summary">Ruhusu takwimu za usakinishaji na za kifaa zikusanywe</string>
     <string name="accelerometer_title">"Skrini ijizungushe kiotomatiki"</string>
     <string name="display_rotation_title">Mipangilio ya mzunguko</string>
-    <string name="display_rotation_enabled">Mzunguko otomatiki umewashwa</string>
-    <string name="display_rotation_disabled">Mzunguko otomatiki umezimwa</string>
+    <string name="display_rotation_enabled">Mzunguko wa kiotomatiki umewashwa</string>
+    <string name="display_rotation_disabled">Mzunguko wa kiotomatiki umezimwa</string>
     <string name="display_rotation_unit">digrii</string>
     <string name="display_lockscreen_rotation_title">Funga mzunguko wa skrini iliyofungwa</string>
     <string name="display_rotation_category_title">Hali za mzunguko</string>
@@ -466,7 +460,7 @@
     <string name="touchscreen_gesture_settings_summary">Tekeleza miguso mbalimbali ya skrini ya kugusa kwa vitendo vya haraka</string>
     <string name="touchscreen_gestures_haptic_feedback_title">Mtetemo wa kugusa</string>
     <string name="touchscreen_gestures_haptic_feedback_summary">Tetema unapogundua mguso wa skrini ya kugusa</string>
-    <string name="touchscreen_gesture_two_fingers_down_swipe_title">Telezesha chini kwa vidole viwili</string>
+    <string name="touchscreen_gesture_two_fingers_down_swipe_title">Telezesha kidole chini kwa vidole viwili</string>
     <string name="touchscreen_gesture_one_finger_up_swipe_title">Telezesha juu kwa kidole kimoja</string>
     <string name="touchscreen_gesture_one_finger_up_swipe_home_title">Telezesha juu kutoka kitufe cha nyumbani</string>
     <string name="touchscreen_gesture_one_finger_down_swipe_title">Telezesha chini kwa kidole kimoja</string>
@@ -476,7 +470,7 @@
     <string name="touchscreen_gesture_up_arrow_title">Chora \"Λ\"</string>
     <string name="touchscreen_gesture_down_arrow_title">Chora \"V\"</string>
     <string name="touchscreen_gesture_left_arrow_title">Chora \"&lt;\"</string>
-    <string name="touchscreen_gesture_right_arrow_title">Chora \">\"</string>
+    <string name="touchscreen_gesture_right_arrow_title">Chora \"&gt;\"</string>
     <string name="touchscreen_gesture_letter_c_title">Chora herufi \"C\"</string>
     <string name="touchscreen_gesture_letter_e_title">Chora herufi \"e\"</string>
     <string name="touchscreen_gesture_letter_o_title">Chora herufi \"O\"</string>
@@ -486,11 +480,11 @@
     <string name="touchscreen_gesture_letter_w_title">Chora herufi \"W\"</string>
     <string name="touchscreen_gesture_letter_z_title">Chora herufi \"Z\"</string>
     <string name="touchscreen_gesture_swipe_up_stylus_title">Telezesha juu kwa kalamu ya stylus</string>
-    <string name="touchscreen_gesture_swipe_down_stylus_title">Telezesha chini kwa kalamu ya stylus</string>
+    <string name="touchscreen_gesture_swipe_down_stylus_title">Telezesha chini kwa kalamu ya kugusa</string>
     <string name="touchscreen_gesture_swipe_left_stylus_title">Telezesha kushoto kwa kalamu ya stylus</string>
     <string name="touchscreen_gesture_swipe_right_stylus_title">Telezesha kulia kwa kalamu ya stylus</string>
-    <string name="touchscreen_gesture_long_press_stylus_title">Bonyeza kwa muda mrefu kwa kalamu ya stylus</string>
-    <string name="touchscreen_gesture_action_dialog_title">Kitendo cha mguso</string>
+    <string name="touchscreen_gesture_long_press_stylus_title">Bonyeza kwa muda mrefu kwa kalamu ya kugusa</string>
+    <string name="touchscreen_gesture_action_dialog_title">Kitendo cha mwendo</string>
     <string name="touchscreen_gesture_action_do_nothing">Usifanye kitu</string>
     <string name="touchscreen_gesture_action_flashlight">Washa au zima tochi</string>
     <string name="touchscreen_gesture_action_camera">Fungua kamera</string>
@@ -539,4 +533,12 @@
     <string name="sms_security_check_limit_summary">Programu zinaweza kutuma ujumbe %s ndani ya dakika 1 kabla ya kuomba uthibitisho</string>
     <string name="sms_security_check_limit_summary_none">Programu haziruhusiwi kutuma ujumbe wowote bila uthibitisho</string>
     <string name="sms_security_check_limit_always_confirm">Thibitisha kila wakati</string>
+    <plurals name="backlight_timeout_time">
+        <item quantity="one">[plural]<xliff:g id="seconds">%d</xliff:g> sekunde</item>
+        <item quantity="two">[plural]<xliff:g id="seconds">%d</xliff:g> sekunde</item>
+        <item quantity="few">[plural]<xliff:g id="seconds">%d</xliff:g> sekunde</item>
+        <item quantity="many">[plural]<xliff:g id="seconds">%d</xliff:g> sekunde</item>
+        <item quantity="zero">[plural]<xliff:g id="seconds">%d</xliff:g> sekunde</item>
+        <item quantity="other"><xliff:g id="seconds">%d</xliff:g> sekunde</item>
+    </plurals>
 </resources>

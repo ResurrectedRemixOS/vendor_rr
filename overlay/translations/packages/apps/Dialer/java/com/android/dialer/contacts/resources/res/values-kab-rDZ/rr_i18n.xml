@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sms_other">Aḍris</string>
+    <string name="directory_search_label">Dossier</string>
+    <string name="nameLabelsGroup">Isem</string>
+    <string name="nicknameLabelsGroup">Meffer isem</string>
+    <string name="full_name">Isem</string>
+    <string name="name_given">Isem</string>
+    <string name="name_family">Isem n tmagit</string>
+    <string name="phoneLabelsGroup">Tiliɣri</string>
+    <string name="emailLabelsGroup">Imayl</string>
+    <string name="postalLabelsGroup">Tansa</string>
+    <string name="organizationLabelsGroup">Tuddsa</string>
+    <string name="relationLabelsGroup">Assaɣ</string>
+    <string name="postal_address">Tansa</string>
+    <string name="ghostData_company">Taṛmist</string>
+    <string name="ghostData_title">Azwel</string>
+    <string name="label_notes">Tizmilin</string>
+    <string name="websiteLabelsGroup">Asmel Web</string>
+    <string name="email_other">Imayl</string>
+    <string name="email">Imayl</string>
+    <string name="postal_street">Abrid</string>
+    <string name="postal_city">Tiɣremt</string>
+    <string name="postal_region">Aɣir</string>
+    <string name="postal_country">Tamurt</string>
+    <string name="chat">Asqerdec</string>
+    <string name="display_options_sort_list_by">Smizzwer s</string>
+    <string name="display_options_sort_by_given_name">Isem</string>
+    <string name="display_options_sort_by_family_name">Isem n tmagit</string>
+    <string name="description_clear_search">Sfeḍ a nadi</string>
+    <string name="select_account_dialog_title">Amiḍan</string>
+    <string name="description_search_video_call">Asiwel s tvidyut</string>
+</resources>

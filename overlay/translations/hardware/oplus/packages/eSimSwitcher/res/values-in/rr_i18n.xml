@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="esim_toggle_enabling">Mengaktifkan eSIM…</string>
+    <string name="esim_toggle_disabling">Menonaktifkan eSIM…</string>
+    <string name="esim_enable_warning_single">Mengaktifkan eSIM akan menonaktifkan SIM %1$d. Lanjutkan?</string>
+    <string name="esim_enable_warning_multiple">Mengaktifkan eSIM ini akan menonaktifkan semua SIM fisik. Lanjutkan?</string>
+    <string name="esim_enable_warning_unknown">Mengaktifkan eSIM dapat menonaktifkan SIM fisik. Lanjutkan?</string>
+    <string name="esim_switch_failed">Tidak dapat mengganti SIM. Coba lagi.</string>
+</resources>

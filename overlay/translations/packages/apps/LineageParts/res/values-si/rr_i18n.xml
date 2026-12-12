@@ -172,6 +172,8 @@
     <string name="hardware_keys_action_last_app">අවසාන යෙදුම</string>
     <string name="hardware_keys_action_split_screen">"බෙදුම් තිරය"</string>
     <string name="hardware_keys_action_kill_app">ඉදිරිපස යෙදුම නවතන්න</string>
+    <string name="hardware_keys_action_partial_screenshot">අර්ධ තිර රුව</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">නාද මාදිලිය චක්‍රගත කරන්න</string>
     <string name="camera_sleep_on_release_title">තිර නිරීක්ෂණය</string>
     <string name="camera_sleep_on_release_summary">බොත්තම අල්ලාගෙන සිටින තෙක් පමණක් අර්ධ ඔබීමෙන් තිරය දල්වා තබයි</string>
     <string name="camera_launch_title">කැමරාව දියත් කරන්න</string>
@@ -396,8 +398,8 @@
     <string name="network_traffic_mode_down">බාගැනීම පමණි</string>
     <string name="network_traffic_mode_all">උඩුගත කිරීම සහ බාගැනීම</string>
     <string name="network_traffic_position_title">පිහිටීම</string>
-    <string name="network_traffic_autohide">ස්වයංක්‍රීයව සඟවන්න</string>
-    <string name="network_traffic_autohide_summary">ක්‍රියාකාරකම් නොමැති විට තදබදය නිරීක්ෂකය සඟවන්න</string>
+    <string name="network_traffic_autohide">අක්‍රිය විට සඟවන්න</string>
+    <string name="network_traffic_autohide_summary">මෙහි සකසන වේගයට පහළින්</string>
     <string name="network_traffic_hide_arrows">ඊතල සඟවන්න</string>
     <string name="network_traffic_hide_arrows_summary">උඩුගත කිරීම සහ බාගැනීමේ දිශා ඊතල සඟවන්න</string>
     <string name="network_traffic_units_title">තදබදය මැනීමේ ඒකක</string>
@@ -467,7 +469,7 @@
     <string name="touchscreen_gesture_one_finger_down_swipe_title">ඇඟිල්ලකින් පහළට අතගාන්න</string>
     <string name="touchscreen_gesture_one_finger_left_swipe_title">ඇඟිල්ලකින් වමට අතගාන්න</string>
     <string name="touchscreen_gesture_one_finger_right_swipe_title">ඇඟිල්ලකින් දකුණට අතගාන්න</string>
-    <string name="touchscreen_gesture_single_tap_title">එක් වරක් තට්ටු කිරීම</string>
+    <string name="touchscreen_gesture_single_tap_title">තනි තට්ටුව</string>
     <string name="touchscreen_gesture_up_arrow_title">\"Λ\" අඳින්න</string>
     <string name="touchscreen_gesture_down_arrow_title">\"V\" අඳින්න</string>
     <string name="touchscreen_gesture_left_arrow_title">\"&lt;\" අඳින්න</string>
@@ -480,11 +482,11 @@
     <string name="touchscreen_gesture_letter_v_title">\"V\" අකුර අඳින්න</string>
     <string name="touchscreen_gesture_letter_w_title">\"W\" අකුර අඳින්න</string>
     <string name="touchscreen_gesture_letter_z_title">\"Z\" අකුර අඳින්න</string>
-    <string name="touchscreen_gesture_swipe_up_stylus_title">පෑන සමඟ ඉහළට අතගාන්න</string>
-    <string name="touchscreen_gesture_swipe_down_stylus_title">පෑන සමඟ පහළට අතගාන්න</string>
-    <string name="touchscreen_gesture_swipe_left_stylus_title">පෑන සමඟ වමට අතගාන්න</string>
-    <string name="touchscreen_gesture_swipe_right_stylus_title">පෑන සමඟ දකුණට අතගාන්න</string>
-    <string name="touchscreen_gesture_long_press_stylus_title">පෑන සමඟ දිගු ඔබීම</string>
+    <string name="touchscreen_gesture_swipe_up_stylus_title">පින්ගෝල සමඟ ඉහළට ස්වයිප් කරන්න</string>
+    <string name="touchscreen_gesture_swipe_down_stylus_title">පින්ගෝල සමඟ පහළට ස්වයිප් කරන්න</string>
+    <string name="touchscreen_gesture_swipe_left_stylus_title">පින්ගෝල සමඟ වමට ස්වයිප් කරන්න</string>
+    <string name="touchscreen_gesture_swipe_right_stylus_title">පින්ගෝල සමඟ දකුණට ස්වයිප් කරන්න</string>
+    <string name="touchscreen_gesture_long_press_stylus_title">පින්ගෝල සමඟ දිගු ස්පර්ශය</string>
     <string name="touchscreen_gesture_action_dialog_title">ඉංගිත ක්‍රියාව</string>
     <string name="touchscreen_gesture_action_do_nothing">කිසිවක් නොකරන්න</string>
     <string name="touchscreen_gesture_action_flashlight">සැණෙළි ආලෝකය මාරු කරන්න</string>
@@ -531,7 +533,7 @@
     <string name="trust_restrict_usb_disabled">USB සම්බන්ධතා සැමවිට ඉඩ දෙන්න</string>
     <string name="trust_summary">ඔබේ උපාංගය ආරක්ෂිතව තබා ගන්න සහ ඔබේ පෞද්ගලිකත්වය ආරක්ෂා කරන්න</string>
     <string name="sms_security_check_limit_title">SMS පණිවිඩ සීමාව</string>
-    <string name="sms_security_check_limit_summary">තහවුරු කිරීම අවශ්‍ය වීමට පෙර යෙදුම්වලට මිනිත්තු 1කදී පණිවිඩ %s ක් යැවිය හැක</string>
-    <string name="sms_security_check_limit_summary_none">තහවුරු කිරීමකින් තොරව යෙදුම්වලට කිසිදු පණිවිඩයක් යැවීමට ඉඩ නැත</string>
-    <string name="sms_security_check_limit_always_confirm">සැමවිට තහවුරු කරන්න</string>
+    <string name="sms_security_check_limit_summary">තත්පර 60ක් තුළ යෙදුම්වලට තහවුරු කිරීමට පෙර %s පණිවිඩ යැවිය හැක</string>
+    <string name="sms_security_check_limit_summary_none">තහවුරු කිරීමකින් තොරව යෙදුම්වලට කිසිදු පණිවිඩයක් යැවීමට ඉඩ නොදේ</string>
+    <string name="sms_security_check_limit_always_confirm">සැමවිටම තහවුරු කරන්න</string>
 </resources>

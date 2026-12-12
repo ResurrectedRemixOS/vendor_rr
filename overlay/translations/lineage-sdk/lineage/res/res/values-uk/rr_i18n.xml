@@ -17,8 +17,8 @@
     <string name="trust_notification_content_selinux">SELinux не в режимі примусового застосування, безпеку знижено</string>
     <string name="trust_notification_content_keys">Цю збірку підписано відкритими ключами</string>
     <string name="trust_notification_action_manage">Керувати сповіщеннями</string>
-    <string name="charging_control_notification_channel">Керування зарядкою</string>
-    <string name="charging_control_notification_title">Керування зарядкою</string>
+    <string name="charging_control_notification_channel">Контроль заряджання</string>
+    <string name="charging_control_notification_title">Контроль заряджання</string>
     <string name="charging_control_notification_cancel_once">"Скасувати"</string>
     <string name="charging_control_notification_content_limit">Заряд батареї буде доведено до %1$d%%</string>
     <string name="charging_control_notification_content_limit_reached">Батарею заряджено до %1$d%%</string>

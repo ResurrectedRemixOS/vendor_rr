@@ -19,6 +19,7 @@
     <string name="zen_mode_settings_summary_off">Neniam</string>
     <string name="tv_media_transfer_connected">Konektita</string>
     <string name="user_add_user_item_title">Uzanto</string>
+    <string name="guest_reset_guest_confirm_button">Restarigi</string>
     <string name="guest_exit_clear_data_button">Forigi</string>
     <string name="guest_exit_save_data_button">Konservi</string>
     <string name="cached_apps_freezer_disabled">Malŝaltita</string>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="voicemail_error_activating_title">ଭିଜୁଆଲ ଭଏସମେଲ ସକ୍ରିୟ ହେଉଛି</string>
+    <string name="voicemail_error_activating_message">ଭିଜୁଆଲ ଭଏସମେଲ ସମ୍ପୂର୍ଣ୍ଣ ସକ୍ରିୟ ନ ହେବା ପର୍ଯ୍ୟନ୍ତ ଆପଣ ଭଏସମେଲ ବିଜ୍ଞପ୍ତି ନ ପାଇପାରନ୍ତି। ସମ୍ପୂର୍ଣ୍ଣ ସକ୍ରିୟ ନ ହେବା ପର୍ଯ୍ୟନ୍ତ ନୂଆ ବାର୍ତ୍ତା ପାଇଁ ଭଏସମେଲକୁ କଲ କରନ୍ତୁ।</string>
+    <string name="voicemail_error_not_activate_no_signal_title">ଭିଜୁଆଲ ଭଏସମେଲ ସକ୍ରିୟ କରାଯାଇପାରିଲା ନାହିଁ</string>
+    <string name="voicemail_error_not_activate_no_signal_message">ଆପଣଙ୍କ ଫୋନରେ ମୋବାଇଲ ନେଟୱାର୍କ ସଂଯୋଗ ଅଛି କି ନାହିଁ ନିଶ୍ଚିତ କରନ୍ତୁ ଏବଂ ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="voicemail_error_not_activate_no_signal_airplane_mode_message">ଏରପ୍ଲେନ ମୋଡ ବନ୍ଦ କରି ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="voicemail_error_no_signal_title">"ସଂଯୋଗ ନାହିଁ"</string>
+    <string name="voicemail_error_no_signal_message">ନୂଆ ଭଏସମେଲ ପାଇଁ ଆପଣ ବିଜ୍ଞପ୍ତି ପାଇବେ ନାହିଁ। ଆପଣ Wi‑Fi ରେ ଥିଲେ, ବର୍ତ୍ତମାନ ସିଙ୍କ କରି ଭଏସମେଲ ଯାଞ୍ଚ କରିପାରିବେ।</string>
+    <string name="voicemail_error_no_signal_airplane_mode_message">ନୂଆ ଭଏସମେଲ ପାଇଁ ଆପଣ ବିଜ୍ଞପ୍ତି ପାଇବେ ନାହିଁ। ଭଏସମେଲ ସିଙ୍କ କରିବାକୁ ଏରପ୍ଲେନ ମୋଡ ବନ୍ଦ କରନ୍ତୁ।</string>
+    <string name="voicemail_error_no_signal_cellular_required_message">ଆପଣଙ୍କ ଫୋନକୁ ଭଏସମେଲ ଯାଞ୍ଚ କରିବା ପାଇଁ ମୋବାଇଲ ଡାଟା ସଂଯୋଗ ଦରକାର।</string>
+    <string name="voicemail_error_activation_failed_title">ଭିଜୁଆଲ ଭଏସମେଲ ସକ୍ରିୟ କରାଯାଇପାରିଲା ନାହିଁ</string>
+    <string name="voicemail_error_activation_failed_message">ଆପଣ ଏବେ ବି ଭଏସମେଲ ଯାଞ୍ଚ କରିବା ପାଇଁ କଲ କରିପାରିବେ।</string>
+    <string name="voicemail_error_no_data_title">ଭିଜୁଆଲ ଭଏସମେଲ ଅପଡେଟ କରାଯାଇପାରିଲା ନାହିଁ</string>
+    <string name="voicemail_error_no_data_message">ଯେତେବେଳେ ଆପଣଙ୍କ ୱାଇ‑ଫାଇ କିମ୍ବା ମୋବାଇଲ ଡାଟା ସଂଯୋଗ ଭଲ ହେବ, ସେତେବେଳେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ। ଆପଣ ଏବେ ବି ଭଏସମେଲ ଯାଞ୍ଚ କରିବା ପାଇଁ କଲ କରିପାରିବେ।</string>
+    <string name="voicemail_error_no_data_cellular_required_message">ଯେତେବେଳେ ଆପଣଙ୍କ ମୋବାଇଲ ଡାଟା ସଂଯୋଗ ଭଲ ହେବ, ସେତେବେଳେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ। ଆପଣ ଏବେ ବି ଭଏସମେଲ ଯାଞ୍ଚ କରିବା ପାଇଁ କଲ କରିପାରିବେ।</string>
+    <string name="voicemail_error_bad_config_title">ଭିଜୁଆଲ ଭଏସମେଲ ଅପଡେଟ କରାଯାଇପାରିଲା ନାହିଁ</string>
+    <string name="voicemail_error_bad_config_message">ଆପଣ ଏବେ ବି ଭଏସମେଲ ଯାଞ୍ଚ କରିବା ପାଇଁ କଲ କରିପାରିବେ।</string>
+    <string name="voicemail_error_communication_title">ଭିଜୁଆଲ ଭଏସମେଲ ଅପଡେଟ କରାଯାଇପାରିଲା ନାହିଁ</string>
+    <string name="voicemail_error_communication_message">ଆପଣ ଏବେ ବି ଭଏସମେଲ ଯାଞ୍ଚ କରିବା ପାଇଁ କଲ କରିପାରିବେ।</string>
+    <string name="voicemail_error_server_connection_title">ଭିଜୁଆଲ ଭଏସମେଲ ଅପଡେଟ କରାଯାଇପାରିଲା ନାହିଁ</string>
+    <string name="voicemail_error_server_connection_message">ଆପଣ ଏବେ ବି ଭଏସମେଲ ଯାଞ୍ଚ କରିବା ପାଇଁ କଲ କରିପାରିବେ।</string>
+    <string name="voicemail_error_server_title">ଭିଜୁଆଲ ଭଏସମେଲ ଅପଡେଟ କରାଯାଇପାରିଲା ନାହିଁ</string>
+    <string name="voicemail_error_server_message">ଆପଣ ଏବେ ବି ଭଏସମେଲ ଯାଞ୍ଚ କରିବା ପାଇଁ କଲ କରିପାରିବେ।</string>
+    <string name="voicemail_error_inbox_near_full_title">ଇନବକ୍ସ ପ୍ରାୟ ଭର୍ତ୍ତି</string>
+    <string name="voicemail_error_inbox_near_full_message">ଯଦି ଆପଣଙ୍କ ଇନବକ୍ସ ଭର୍ତ୍ତି ହୋଇଯାଏ, ତେବେ ଆପଣ ନୂଆ ଭଏସମେଲ ପାଇପାରିବେ ନାହିଁ।</string>
+    <string name="voicemail_error_inbox_full_title">ନୂଆ ଭଏସମେଲ ଗ୍ରହଣ କରାଯାଇପାରିବ ନାହିଁ</string>
+    <string name="voicemail_error_inbox_full_message">ଆପଣଙ୍କ ଇନବକ୍ସ ଭର୍ତ୍ତି ଅଛି। ନୂଆ ଭଏସମେଲ ପାଇବା ପାଇଁ କିଛି ମେସେଜ କାଢ଼ି ଦେଇ ଦେଖନ୍ତୁ।</string>
+    <string name="voicemail_error_inbox_full_turn_archive_on_title">ଅତିରିକ୍ତ ଷ୍ଟୋରେଜ ଏବଂ ବେକଅପ ଚାଲୁ କରନ୍ତୁ</string>
+    <string name="voicemail_error_inbox_full_turn_archive_on_message">ଆପଣଙ୍କ ମେଲବକ୍ସ ଭର୍ତ୍ତି ଅଛି। ସ୍ଥାନ ଖାଲି କରିବାକୁ, ଅତିରିକ୍ତ ଷ୍ଟୋରେଜ ଚାଲୁ କରନ୍ତୁ ଯାହାଫଳରେ Google ଆପଣଙ୍କ ଭଏସମେଲ ମେସେଜ ପରିଚାଳନା ଓ ବେକଅପ କରିପାରିବ।</string>
+    <string name="voicemail_error_inbox_almost_full_turn_archive_on_title">ଅତିରିକ୍ତ ଷ୍ଟୋରେଜ ଏବଂ ବେକଅପ ଚାଲୁ କରନ୍ତୁ</string>
+    <string name="voicemail_error_inbox_almost_full_turn_archive_on_message">ଆପଣଙ୍କ ମେଲବକ୍ସ ପ୍ରାୟ ଭର୍ତ୍ତି। ସ୍ଥାନ ଖାଲି କରିବାକୁ, ଅତିରିକ୍ତ ଷ୍ଟୋରେଜ ଚାଲୁ କରନ୍ତୁ ଯାହାଫଳରେ Google ଆପଣଙ୍କ ଭଏସମେଲ ମେସେଜ ପରିଚାଳନା ଓ ବେକଅପ କରିପାରିବ।</string>
+    <string name="voicemail_error_pin_not_set_title">ଆପଣଙ୍କ ଭଏସମେଲ PIN ସେଟ କରନ୍ତୁ</string>
+    <string name="voicemail_error_pin_not_set_message">ଆପଣଙ୍କ ଭଏସମେଲ ଦେଖିବା ପାଇଁ ଯେକୌଣସି ସମୟରେ କଲ କଲାବେଳେ ଭଏସମେଲ PIN ଦରକାର ହେବ।</string>
+    <string name="voicemail_action_turn_off_airplane_mode">ଏୟାରପ୍ଲେନ ମୋଡ ସେଟିଂସ</string>
+    <string name="voicemail_action_set_pin">"PIN ସେଟ୍ କରନ୍ତୁ"</string>
+    <string name="voicemail_action_retry">"ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ"</string>
+    <string name="voicemail_action_turn_archive_on">"ଚାଲୁ କରନ୍ତୁ"</string>
+    <string name="voicemail_action_dimiss">ନା ଧନ୍ୟବାଦ</string>
+    <string name="voicemail_action_sync">"ସିଙ୍କ୍"</string>
+    <string name="voicemail_action_call_voicemail">ଭଏସମେଲ କଲ କରନ୍ତୁ</string>
+    <string name="voicemail_action_call_customer_support">କଷ୍ଟୋମର ସପୋର୍ଟକୁ କଲ କରନ୍ତୁ</string>
+    <string name="vvm3_error_vms_dns_failure_title">କିଛି ଭୁଲ ହୋଇଗଲା</string>
+    <string name="vvm3_error_vms_dns_failure_message">ଦୁଃଖିତ, କିଛି ସମସ୍ୟା ହୋଇଛି। ଦୟାକରି ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ। ଯଦି ସମସ୍ୟା ରହେ, ତେବେ <xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g> ରେ କଷ୍ଟୋମର ସର୍ଭିସକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ ଏବଂ ସେମାନଙ୍କୁ କୁହନ୍ତୁ ଯେ ତ୍ରୁଟି କୋଡ଼ 9001।</string>
+    <string name="vvm3_error_vmg_dns_failure_title">କିଛି ଭୁଲ ହୋଇଗଲା</string>
+    <string name="vvm3_error_vmg_dns_failure_message">ଦୁଃଖିତ, କିଛି ସମସ୍ୟା ହୋଇଛି। ଦୟାକରି ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ। ଯଦି ସମସ୍ୟା ରହେ, ତେବେ <xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g> ରେ କଷ୍ଟୋମର ସର୍ଭିସକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ ଏବଂ ସେମାନଙ୍କୁ କୁହନ୍ତୁ ଯେ ତ୍ରୁଟି କୋଡ଼ 9002।</string>
+    <string name="vvm3_error_spg_dns_failure_title">କିଛି ଭୁଲ ହୋଇଗଲା</string>
+    <string name="vvm3_error_spg_dns_failure_message">ଦୁଃଖିତ, କିଛି ସମସ୍ୟା ହୋଇଛି। ଦୟାକରି ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ। ଯଦି ସମସ୍ୟା ରହେ, ତେବେ <xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g> ରେ କଷ୍ଟୋମର ସର୍ଭିସକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ ଏବଂ ସେମାନଙ୍କୁ କୁହନ୍ତୁ ଯେ ତ୍ରୁଟି କୋଡ଼ 9003।</string>
+    <string name="vvm3_error_vms_no_cellular_title">ଆପଣଙ୍କ ଭଏସ ମେଲବକ୍ସ ସହ ସଂଯୋଗ କରାଯାଇପାରିଲା ନାହିଁ</string>
+    <string name="vvm3_error_vms_no_cellular_message">ଦୁଃଖିତ, ଆପଣଙ୍କ ଭଏସ ମେଲବକ୍ସ ସହ ସଂଯୋଗ କରିବାରେ ସମସ୍ୟା ହେଉଛି। ଯଦି ଆପଣ କମ ସିଗନାଲ ଥିବା ଅଞ୍ଚଳରେ ଅଛନ୍ତି, ତେବେ ଭଲ ସିଗନାଲ ପାଇବା ପର୍ଯ୍ୟନ୍ତ ଅପେକ୍ଷା କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ। ଯଦି ସମସ୍ୟା ରହେ, ତେବେ <xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g> ରେ କଷ୍ଟୋମର ସର୍ଭିସକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ ଏବଂ ସେମାନଙ୍କୁ କୁହନ୍ତୁ ଯେ ତ୍ରୁଟି କୋଡ଼ 9004।</string>
+    <string name="vvm3_error_vmg_no_cellular_title">ଆପଣଙ୍କ ଭଏସ ମେଲବକ୍ସ ସହ ସଂଯୋଗ କରାଯାଇପାରିଲା ନାହିଁ</string>
+    <string name="vvm3_error_vmg_no_cellular_message">ଦୁଃଖିତ, ଆପଣଙ୍କ ଭଏସ ମେଲବକ୍ସ ସହ ସଂଯୋଗ କରିବାରେ ସମସ୍ୟା ହେଉଛି। ଯଦି ଆପଣ କମ ସିଗନାଲ ଥିବା ଅଞ୍ଚଳରେ ଅଛନ୍ତି, ତେବେ ଭଲ ସିଗନାଲ ପାଇବା ପର୍ଯ୍ୟନ୍ତ ଅପେକ୍ଷା କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ। ଯଦି ସମସ୍ୟା ରହେ, ତେବେ <xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g> ରେ କଷ୍ଟୋମର ସର୍ଭିସକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ ଏବଂ ସେମାନଙ୍କୁ କୁହନ୍ତୁ ଯେ ତ୍ରୁଟି କୋଡ଼ 9005।</string>
+    <string name="vvm3_error_spg_no_cellular_title">ଆପଣଙ୍କ ଭଏସ ମେଲବକ୍ସ ସହ ସଂଯୋଗ କରାଯାଇପାରିଲା ନାହିଁ</string>
+    <string name="vvm3_error_spg_no_cellular_message">ଦୁଃଖିତ, ଆପଣଙ୍କ ଭଏସ ମେଲବକ୍ସ ସହ ସଂଯୋଗ କରିବାରେ ସମସ୍ୟା ହେଉଛି। ଯଦି ଆପଣ କମ ସିଗନାଲ ଥିବା ଅଞ୍ଚଳରେ ଅଛନ୍ତି, ତେବେ ଭଲ ସିଗନାଲ ପାଇବା ପର୍ଯ୍ୟନ୍ତ ଅପେକ୍ଷା କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ। ଯଦି ସମସ୍ୟା ରହେ, ତେବେ <xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g> ରେ କଷ୍ଟୋମର ସର୍ଭିସକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ ଏବଂ ସେମାନଙ୍କୁ କୁହନ୍ତୁ ଯେ ତ୍ରୁଟି କୋଡ଼ 9006।</string>
+    <string name="vvm3_error_vms_timeout_title">କିଛି ଭୁଲ ହୋଇଗଲା</string>
+    <string name="vvm3_error_vms_timeout_message">ଦୁଃଖିତ, କିଛି ସମସ୍ୟା ହୋଇଛି। ଦୟାକରି ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ। ଯଦି ସମସ୍ୟା ରହେ, ତେବେ <xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g> ରେ କଷ୍ଟୋମର ସର୍ଭିସକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ ଏବଂ ସେମାନଙ୍କୁ କୁହନ୍ତୁ ଯେ ତ୍ରୁଟି କୋଡ଼ 9007।</string>
+    <string name="vvm3_error_vmg_timeout_title">କିଛି ଭୁଲ ହୋଇଗଲା</string>
+    <string name="vvm3_error_vmg_timeout_message">ଦୁଃଖିତ, କିଛି ସମସ୍ୟା ହୋଇଛି। ଦୟାକରି ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ। ଯଦି ସମସ୍ୟା ରହେ, ତେବେ <xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g> ରେ କଷ୍ଟୋମର ସର୍ଭିସକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ ଏବଂ ସେମାନଙ୍କୁ କୁହନ୍ତୁ ଯେ ତ୍ରୁଟି କୋଡ଼ 9008।</string>
+    <string name="vvm3_error_status_sms_timeout_title">କିଛି ଭୁଲ ହୋଇଗଲା</string>
+    <string name="vvm3_error_status_sms_timeout_message">ଦୁଃଖିତ, ଆପଣଙ୍କ ସେବା ସେଟ ଅପ କରିବାରେ ସମସ୍ୟା ହେଉଛି। ଦୟାକରି ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ। ଯଦି ସମସ୍ୟା ରହେ, ତେବେ <xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g> ରେ କଷ୍ଟୋମର ସର୍ଭିସକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ ଏବଂ ସେମାନଙ୍କୁ କୁହନ୍ତୁ ଯେ ତ୍ରୁଟି କୋଡ଼ 9009।</string>
+    <string name="vvm3_error_subscriber_blocked_title">ଆପଣଙ୍କ ଭଏସ ମେଲବକ୍ସ ସହ ସଂଯୋଗ କରାଯାଇପାରିଲା ନାହିଁ</string>
+    <string name="vvm3_error_subscriber_blocked_message">ଦୁଃଖିତ, ଏହି ସମୟରେ ଆପଣଙ୍କ ଭଏସ ମେଲବକ୍ସ ସହ ସଂଯୋଗ କରାଯାଇପାରୁନାହିଁ। ଦୟାକରି ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ। ଯଦି ସମସ୍ୟା ରହେ, ତେବେ <xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g> ରେ କଷ୍ଟୋମର ସର୍ଭିସକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ ଏବଂ ସେମାନଙ୍କୁ କୁହନ୍ତୁ ଯେ ତ୍ରୁଟି କୋଡ଼ 9990।\"</string>
+    <string name="vvm3_error_unknown_user_title">ଭଏସମେଲ ସେଟ ଅପ କରନ୍ତୁ</string>
+    <string name="vvm3_error_unknown_user_message">ଆପଣଙ୍କ ଆକାଉଣ୍ଟରେ ଭଏସମେଲ ସେଟ ଅପ ହୋଇନାହିଁ। ଦୟାକରି <xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g> ରେ କଷ୍ଟୋମର ସର୍ଭିସକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ ଏବଂ ସେମାନଙ୍କୁ କୁହନ୍ତୁ ଯେ ତ୍ରୁଟି କୋଡ଼ 9991।</string>
+    <string name="vvm3_error_unknown_device_title">"ଭଏସ୍‌ ମେଲ୍"</string>
+    <string name="vvm3_error_unknown_device_message">ଏହି ଡିଭାଇସରେ ଭିଜୁଆଲ ଭଏସମେଲ ବ୍ୟବହାର କରାଯାଇପାରିବ ନାହିଁ। ଦୟାକରି <xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g> ରେ କଷ୍ଟୋମର ସର୍ଭିସକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ ଏବଂ ସେମାନଙ୍କୁ କୁହନ୍ତୁ ଯେ ତ୍ରୁଟି କୋଡ଼ 9992।</string>
+    <string name="vvm3_error_invalid_password_title">କିଛି ଭୁଲ ହୋଇଗଲା</string>
+    <string name="vvm3_error_invalid_password_message">ଦୟାକରି <xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g> ରେ କଷ୍ଟୋମର ସର୍ଭିସକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ ଏବଂ ସେମାନଙ୍କୁ କୁହନ୍ତୁ ଯେ ତ୍ରୁଟି କୋଡ଼ 9993।</string>
+    <string name="vvm3_error_mailbox_not_initialized_title">ଭିଜୁଆଲ ଭଏସମେଲ</string>
+    <string name="vvm3_error_mailbox_not_initialized_message">ଭିଜୁଆଲ ଭଏସମେଲ ସେଟ ଅପ ସମ୍ପୂର୍ଣ୍ଣ କରିବାକୁ, ଦୟାକରି <xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g> ରେ କଷ୍ଟୋମର ସର୍ଭିସକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ ଏବଂ ସେମାନଙ୍କୁ କୁହନ୍ତୁ ଯେ ତ୍ରୁଟି କୋଡ଼ 9994।</string>
+    <string name="vvm3_error_service_not_provisioned_title">ଭିଜୁଆଲ ଭଏସମେଲ</string>
+    <string name="vvm3_error_service_not_provisioned_message">ଭିଜୁଆଲ ଭଏସମେଲ ସେଟ ଅପ ସମ୍ପୂର୍ଣ୍ଣ କରିବାକୁ, ଦୟାକରି <xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g> ରେ କଷ୍ଟୋମର ସର୍ଭିସକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ ଏବଂ ସେମାନଙ୍କୁ କୁହନ୍ତୁ ଯେ ତ୍ରୁଟି କୋଡ଼ 9995।</string>
+    <string name="vvm3_error_service_not_activated_title">ଭିଜୁଆଲ ଭଏସମେଲ</string>
+    <string name="vvm3_error_service_not_activated_message">ଭିଜୁଆଲ ଭଏସମେଲ ସକ୍ରିୟ କରିବାକୁ, ଦୟାକରି <xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g> ରେ କଷ୍ଟୋମର ସର୍ଭିସକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ ଏବଂ ସେମାନଙ୍କୁ କୁହନ୍ତୁ ଯେ ତ୍ରୁଟି କୋଡ଼ 9996।</string>
+    <string name="vvm3_error_user_blocked_title">କିଛି ଭୁଲ ହୋଇଗଲା</string>
+    <string name="vvm3_error_user_blocked_message">ଭିଜୁଆଲ ଭଏସମେଲ ସେଟ ଅପ ସମ୍ପୂର୍ଣ୍ଣ କରିବାକୁ, ଦୟାକରି <xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g> ରେ କଷ୍ଟୋମର ସର୍ଭିସକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ ଏବଂ ସେମାନଙ୍କୁ କୁହନ୍ତୁ ଯେ ତ୍ରୁଟି କୋଡ଼ 9998।</string>
+    <string name="vvm3_error_subscriber_unknown_title">ଭିଜୁଆଲ ଭଏସମେଲ ଅକ୍ଷମ ଅଛି</string>
+    <string name="vvm3_error_subscriber_unknown_message">ଭିଜୁଆଲ ଭଏସମେଲ ସକ୍ରିୟ କରିବାକୁ, ଦୟାକରି <xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g> ରେ କଷ୍ଟୋମର ସର୍ଭିସକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ।</string>
+    <string name="vvm3_error_imap_getquota_error_title">କିଛି ଭୁଲ ହୋଇଗଲା</string>
+    <string name="vvm3_error_imap_getquota_error_message">ଦୟାକରି <xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g> ରେ କଷ୍ଟୋମର ସର୍ଭିସକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ ଏବଂ ସେମାନଙ୍କୁ କୁହନ୍ତୁ ଯେ ତ୍ରୁଟି କୋଡ଼ 9997।</string>
+    <string name="vvm3_error_imap_select_error_title">କିଛି ଭୁଲ ହୋଇଗଲା</string>
+    <string name="vvm3_error_imap_select_error_message">ଦୟାକରି <xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g> ରେ କଷ୍ଟୋମର ସର୍ଭିସକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ ଏବଂ ସେମାନଙ୍କୁ କୁହନ୍ତୁ ଯେ ତ୍ରୁଟି କୋଡ଼ 9989।</string>
+    <string name="vvm3_error_imap_error_title">କିଛି ଭୁଲ ହୋଇଗଲା</string>
+    <string name="vvm3_error_imap_error_message">ଦୟାକରି <xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g> ରେ କଷ୍ଟୋମର ସର୍ଭିସକୁ ଯୋଗାଯୋଗ କରନ୍ତୁ ଏବଂ ସେମାନଙ୍କୁ କୁହନ୍ତୁ ଯେ ତ୍ରୁଟି କୋଡ଼ 9999।</string>
+    <string name="verizon_terms_and_conditions_title">ଭିଜୁଆଲ ଭଏସମେଲ ଚାଲୁ କରନ୍ତୁ</string>
+    <string name="verizon_terms_and_conditions_message"><xliff:g>%1$s</xliff:g> ଭିଜୁଆଲ ଭଏସମେଲ ଚାଲୁ କରି ଆପଣ Verizon Wireless ର ସର୍ତ୍ତାବଳୀ ସହ ସହମତ ହେଉଛନ୍ତି:\n\n<xliff:g>%2$s</xliff:g></string>
+    <string name="dialer_terms_and_conditions_title">ଭିଜୁଆଲ ଭଏସମେଲ ଚାଲୁ କରନ୍ତୁ</string>
+    <string name="dialer_terms_and_conditions_existing_user_title">ନୂଆ! ଆପଣଙ୍କ ଭଏସମେଲ ପଢନ୍ତୁ</string>
+    <string name="dialer_terms_and_conditions_1.0">ଭଏସମେଲ କଲ ନକରି ଆପଣଙ୍କ ମେସେଜ ଦେଖନ୍ତୁ ଓ ଶୁଣନ୍ତୁ। ଆପଣଙ୍କ ଭଏସମେଲର ଟ୍ରାନ୍‌ସକ୍ରିପ୍ଟ Google ର ମାଗଣା ଟ୍ରାନ୍‌ସକ୍ରିପସନ ସେବା ଦ୍ୱାରା ଦିଆଯାଏ। ଆପଣ ଯେକୌଣସି ସମୟରେ ସେଟିଂସରେ ଏହାକୁ ବନ୍ଦ କରିପାରିବେ। <xliff:g>%s</xliff:g></string>
+    <string name="dialer_terms_and_conditions_existing_user">ଆପଣଙ୍କ ଭଏସମେଲର ଟ୍ରାନ୍‌ସକ୍ରିପ୍ଟ ବର୍ତ୍ତମାନ Google ର ମାଗଣା ଟ୍ରାନ୍‌ସକ୍ରିପସନ ସେବା ଦ୍ୱାରା ଦିଆଯାଉଛି। ଆପଣ ଯେକୌଣସି ସମୟରେ ସେଟିଂସରେ ଏହାକୁ ବନ୍ଦ କରିପାରିବେ। %s</string>
+    <string name="dialer_terms_and_conditions_for_verizon_1.0">ଭଏସମେଲ କଲ ନକରି ଆପଣଙ୍କ ମେସେଜ ଦେଖନ୍ତୁ ଓ ଶୁଣନ୍ତୁ।</string>
+    <string name="dialer_terms_and_conditions_learn_more">ଅଧିକ ଜାଣନ୍ତୁ</string>
+    <string name="dialer_terms_and_conditions_existing_user_ack">ଠିକ ଅଛି, ବୁଝିଗଲି</string>
+    <string name="dialer_terms_and_conditions_existing_user_decline">ନା ଧନ୍ୟବାଦ</string>
+    <string name="terms_and_conditions_decline_dialog_title">ଭିଜୁଆଲ ଭଏସମେଲ ଅକ୍ଷମ କରିବେ?</string>
+    <string name="verizon_terms_and_conditions_decline_dialog_message">ସର୍ତ୍ତାବଳୀ ପ୍ରତ୍ୟାଖ୍ୟାନ କରିଲେ ଭିଜୁଆଲ ଭଏସମେଲ ଅକ୍ଷମ ହୋଇଯିବ।</string>
+    <string name="verizon_terms_and_conditions_decline_dialog_downgrade">"ଅକ୍ଷମ କରନ୍ତୁ"</string>
+    <string name="dialer_terms_and_conditions_decline_dialog_message">ଆପଣ ଭିଜୁଆଲ ଭଏସମେଲ ବନ୍ଦ କଲେ ଏହା ଅକ୍ଷମ ହୋଇଯିବ।</string>
+    <string name="dialer_terms_and_conditions_decline_dialog_downgrade">"ଅକ୍ଷମ କରନ୍ତୁ"</string>
+    <string name="verizon_terms_and_conditions_decline_set_pin_dialog_message">କେବଳ *86 କଲ କରି ଭଏସମେଲ ଆକ୍ସେସ କରାଯାଇପାରିବ। ଆଗକୁ ବଢ଼ିବାକୁ ଏକ ନୂଆ ଭଏସମେଲ PIN ସେଟ କରନ୍ତୁ।</string>
+    <string name="verizon_terms_and_conditions_decline_set_pin_dialog_set_pin">"PIN ସେଟ୍ କରନ୍ତୁ"</string>
+</resources>

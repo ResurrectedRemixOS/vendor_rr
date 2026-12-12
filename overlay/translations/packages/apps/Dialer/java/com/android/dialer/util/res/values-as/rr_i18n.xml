@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="default_notification_description">"ডিফ\'ল্ট ধ্বনি (<xliff:g id="DEFAULT_SOUND_TITLE">%1$s</xliff:g>)"</string>
+    <string name="ringtone_silent">"নাই"</string>
+    <string name="ringtone_unknown">"অজ্ঞাত ৰিংট\'ন"</string>
+    <string name="activity_not_available">এই ডিভাইচত ইয়াৰ বাবে কোনো এপ্‌ নাই</string>
+    <string name="outgoing_wps_warning">WPS কল কৰিলে আপোনাৰ বৰ্তমানৰ কল বিচ্ছিন্ন হ’ব।</string>
+    <string name="dialog_continue">"অব্যাহত ৰাখক"</string>
+    <string name="camera_privacy_text">কেমেৰাৰ অনুমতি সক্ৰিয় কৰা হ’ল</string>
+</resources>

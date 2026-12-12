@@ -11,23 +11,10 @@
     <string name="title_restore_error_less_storage">Non nc\'at logu in s\'archiviatzione</string>
     <string name="title_restore_error_offline">Ses foras de lìnia</string>
     <string name="title_restore_error_generic">Calicuna cosa est andada male</string>
-    <string name="message_external_source_blocked" product="watch">Pro sa seguresa tua, su rellògiu non tenet permissu pro installare aplicatziones disconnotas dae custa mitza. Podes modificare custu cumportamentu dae is Cunfiguratziones.</string>
     <string name="message_external_source_blocked" product="default">Pro sa seguresa tua, su telèfonu non tenet permissu pro installare aplicatziones disconnotas dae custa mitza. Podes modificare custu cumportamentu dae is Cunfiguratziones.</string>
     <string name="message_anonymous_source_warning" product="default">
         Su telèfonu e is datos personales tuos sunt prus espostos a
         atacos de aplicatziones disconnotas. Installende custa aplicatzione
-        atzetas de èssere responsàbile de cale si siat dannu
-        a su telèfonu tuo o de sa pèrdida de datos chi diat pòdere causare.
-    </string>
-    <string name="message_anonymous_source_warning" product="tablet">
-        Sa tauledda e is datos personale sunt prus espostos
-        a atacos de aplicatziones disconnotas. Installende custa aplicatzione
-        atzetas de èssere responsàbile de cale si siat dannu
-        a su telèfonu tuo o de sa pèrdida de datos chi diat pòdere causare.
-    </string>
-    <string name="message_anonymous_source_warning" product="tv">
-        Su televisore e is datos personale sunt prus espostos
-        a atacos de aplicatziones disconnotas. Installende custa aplicatzione
         atzetas de èssere responsàbile de cale si siat dannu
         a su telèfonu tuo o de sa pèrdida de datos chi diat pòdere causare.
     </string>

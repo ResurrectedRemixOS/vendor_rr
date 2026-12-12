@@ -37,7 +37,7 @@
     <string name="display_location">တည်နေရာပြရန်</string>
     <string name="maximum_number_of_lines">ဖြစ်ရပ်တစ်ခုတွင် စာကြောင်းအများဆုံး အရေအတွက်</string>
     <string name="default_start_last">အသုံးပြုခဲ့သော ကြည့်မှု</string>
-    <string name="week_start_locale_default">ဒေသ မူလသတ်မှတ်ချက်</string>
+    <string name="week_start_locale_default">ပုံသေ ဒေသမူ</string>
     <string name="preferences_days_per_week_title">တစ်ပတ်လျှင် ရက်အရေအတွက်</string>
     <string name="preferences_days_per_week_dialog">တစ်ပတ်လျှင် ရက်အရေအတွက်</string>
     <string name="preferences_default_event_duration_title">ဖြစ်ရပ် မူလကြာချိန်</string>

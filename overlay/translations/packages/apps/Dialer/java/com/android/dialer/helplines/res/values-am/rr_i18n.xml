@@ -1,26 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="helplines_name">የእርዳታ መስመሮች</string>
-    <string name="helplines_loading">"በመጫን ላይ…"</string>
-    <string name="helplines_empty">የእርዳታ መስመሮች አልተገኙም።\nሲም ካርድ ያስገቡና እንደገና ይሞክሩ</string>
-    <string name="helplines_help">"እገዛ"</string>
-    <string name="helplines_help_title">እነዚህ ለመደወል ደህና ናቸው</string>
-    <string name="helplines_help_message">ከእነዚህ ቁጥሮች መካከል አንዳቸውም በጥሪ ታሪክዎ ውስጥ የሉም።\nለተጨማሪ መረጃ ማንኛውንም ንጥል ጠቅ ማድረግ ይችላሉ</string>
-    <string name="helplines_help_more_message">የእርዳታ መስመሮች ዝርዝር በአስተዋጽዖ አበርካቾች በእጅ በሚዘመነው መረጃ የተሞላ ነው። ጎደለ ወይም የተሳሳተ መረጃ ካገኙ እባክዎ በ<xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g> ያግኙን</string>
-    <string name="helpline_button_more">"ተጨማሪ"</string>
-    <string name="unknown_helpline_name">ያልታወቀ ድርጅት</string>
-    <string name="helpline_name">"ስም"</string>
-    <string name="helpline_org">"ድርጅት"</string>
-    <string name="helpline_categories">"ምድቦች"</string>
-    <string name="helpline_number">"ቁጥር"</string>
-    <string name="helpline_website">"ድር ጣቢያ"</string>
-    <string name="helpline_language_cree">ክሪ</string>
-    <string name="helpline_language_english">"እንግሊዘኛ"</string>
-    <string name="helpline_language_french">"ፈረንሳይኛ"</string>
-    <string name="helpline_language_german">"ጀርመን"</string>
-    <string name="helpline_language_inuktitut">ኢኑክቲቱት</string>
-    <string name="helpline_language_ojibway">ኦጂብዌ</string>
-    <string name="helpline_language_turkish">"ቱርክኛ"</string>
     <string name="helpline_category_abuse">ጥቃት</string>
     <string name="helpline_category_acohol">አልኮል</string>
     <string name="helpline_category_addiction">ሱስ</string>
@@ -69,4 +48,25 @@
     <string name="helpline_category_war">ጦርነት</string>
     <string name="helpline_category_women">ሴቶች</string>
     <string name="helpline_category_youth">ወጣቶች</string>
+    <string name="helplines_name">የእርዳታ መስመሮች</string>
+    <string name="helplines_loading">"በመጫን ላይ…"</string>
+    <string name="helplines_empty">የእርዳታ መስመሮች አልተገኙም።\nሲም ካርድ ያስገቡና እንደገና ይሞክሩ</string>
+    <string name="helplines_help">"እገዛ"</string>
+    <string name="helplines_help_title">እነዚህ ለመደወል ደህና ናቸው</string>
+    <string name="helplines_help_message">ከእነዚህ ቁጥሮች መካከል አንዳቸውም በጥሪ ታሪክዎ ውስጥ የሉም።\nለተጨማሪ መረጃ ማንኛውንም ንጥል ጠቅ ማድረግ ይችላሉ</string>
+    <string name="helplines_help_more_message">የእርዳታ መስመሮች ዝርዝር በአስተዋጽዖ አበርካቾች በእጅ በሚዘመነው መረጃ የተሞላ ነው። ጎደለ ወይም የተሳሳተ መረጃ ካገኙ እባክዎ በ<xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g> ያግኙን</string>
+    <string name="helpline_button_more">"ተጨማሪ"</string>
+    <string name="unknown_helpline_name">ያልታወቀ ድርጅት</string>
+    <string name="helpline_name">"ስም"</string>
+    <string name="helpline_org">"ድርጅት"</string>
+    <string name="helpline_categories">"ምድቦች"</string>
+    <string name="helpline_number">"ቁጥር"</string>
+    <string name="helpline_website">"ድር ጣቢያ"</string>
+    <string name="helpline_language_cree">ክሪ</string>
+    <string name="helpline_language_english">"እንግሊዘኛ"</string>
+    <string name="helpline_language_french">"ፈረንሳይኛ"</string>
+    <string name="helpline_language_german">"ጀርመን"</string>
+    <string name="helpline_language_inuktitut">ኢኑክቲቱት</string>
+    <string name="helpline_language_ojibway">ኦጂብዌ</string>
+    <string name="helpline_language_turkish">"ቱርክኛ"</string>
 </resources>

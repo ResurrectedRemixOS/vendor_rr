@@ -1,26 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="helplines_name">সহায়ক হেল্পলাইন</string>
-    <string name="helplines_loading">"ল’ড হৈ আছে…"</string>
-    <string name="helplines_empty">কোনো সহায়ক হেল্পলাইন পোৱা নগ\'ল।\nএটা ছিম কাৰ্ড সুমুৱাওক আৰু পুনৰ চেষ্টা কৰক</string>
-    <string name="helplines_help">"সহায়"</string>
-    <string name="helplines_help_title">এইবোৰত কল কৰাটো নিৰাপদ</string>
-    <string name="helplines_help_message">এই নম্বৰবোৰ একোৱেই আপোনাৰ কল ইতিহাসত নাই।\nঅধিক তথ্যৰ বাবে যিকোনো বস্তুত ক্লিক কৰক</string>
-    <string name="helplines_help_more_message">হেল্পলাইনৰ তালিকাটো অৱদানকাৰীসকলে হস্তচালিতভাৱে আপডেট কৰা তথ্যৰে পূৰ্ণ। কোনো তথ্য নোহোৱা বা ভুল পালে, অনুগ্ৰহ কৰি <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g> ত আমাৰ সৈতে যোগাযোগ কৰক</string>
-    <string name="helpline_button_more">"অধিক"</string>
-    <string name="unknown_helpline_name">অজ্ঞাত প্ৰতিষ্ঠান</string>
-    <string name="helpline_name">"নাম"</string>
-    <string name="helpline_org">"সংস্থা"</string>
-    <string name="helpline_categories">"শ্ৰেণী"</string>
-    <string name="helpline_number">"সংখ্যা"</string>
-    <string name="helpline_website">"ৱেবছাইট"</string>
-    <string name="helpline_language_cree">ক্ৰী</string>
-    <string name="helpline_language_english">"ইংৰাজী"</string>
-    <string name="helpline_language_french">"ফৰাচী"</string>
-    <string name="helpline_language_german">"জাৰ্মান"</string>
-    <string name="helpline_language_inuktitut">ইনুকটিটুট</string>
-    <string name="helpline_language_ojibway">অজিব্ৱে</string>
-    <string name="helpline_language_turkish">"তুৰ্কী"</string>
     <string name="helpline_category_abuse">অপব্যৱহাৰ</string>
     <string name="helpline_category_acohol">মদ্যপান</string>
     <string name="helpline_category_addiction">আসক্তি</string>
@@ -69,4 +48,25 @@
     <string name="helpline_category_war">যুদ্ধ</string>
     <string name="helpline_category_women">মহিলা</string>
     <string name="helpline_category_youth">যুৱক-যুৱতী</string>
+    <string name="helplines_name">সহায়ক হেল্পলাইন</string>
+    <string name="helplines_loading">"ল’ড হৈ আছে…"</string>
+    <string name="helplines_empty">কোনো সহায়ক হেল্পলাইন পোৱা নগ\'ল।\nএটা ছিম কাৰ্ড সুমুৱাওক আৰু পুনৰ চেষ্টা কৰক</string>
+    <string name="helplines_help">"সহায়"</string>
+    <string name="helplines_help_title">এইবোৰত কল কৰাটো নিৰাপদ</string>
+    <string name="helplines_help_message">এই নম্বৰবোৰ একোৱেই আপোনাৰ কল ইতিহাসত নাই।\nঅধিক তথ্যৰ বাবে যিকোনো বস্তুত ক্লিক কৰক</string>
+    <string name="helplines_help_more_message">হেল্পলাইনৰ তালিকাটো অৱদানকাৰীসকলে হস্তচালিতভাৱে আপডেট কৰা তথ্যৰে পূৰ্ণ। কোনো তথ্য নোহোৱা বা ভুল পালে, অনুগ্ৰহ কৰি <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g> ত আমাৰ সৈতে যোগাযোগ কৰক</string>
+    <string name="helpline_button_more">"অধিক"</string>
+    <string name="unknown_helpline_name">অজ্ঞাত প্ৰতিষ্ঠান</string>
+    <string name="helpline_name">"নাম"</string>
+    <string name="helpline_org">"সংস্থা"</string>
+    <string name="helpline_categories">"শ্ৰেণী"</string>
+    <string name="helpline_number">"সংখ্যা"</string>
+    <string name="helpline_website">"ৱেবছাইট"</string>
+    <string name="helpline_language_cree">ক্ৰী</string>
+    <string name="helpline_language_english">"ইংৰাজী"</string>
+    <string name="helpline_language_french">"ফৰাচী"</string>
+    <string name="helpline_language_german">"জাৰ্মান"</string>
+    <string name="helpline_language_inuktitut">ইনুকটিটুট</string>
+    <string name="helpline_language_ojibway">অজিব্ৱে</string>
+    <string name="helpline_language_turkish">"তুৰ্কী"</string>
 </resources>

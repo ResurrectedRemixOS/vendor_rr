@@ -12,6 +12,12 @@
     <string name="space_trackpad_summary">ጠቋሚውን ለማንቀሳቀስ በክፍተት አሞሌው ላይ ያንሸራትቱ</string>
     <string name="backspace_trackpad">የኋልዮሽ ቁልፍ ትራክፓድ</string>
     <string name="backspace_trackpad_summary">ቃላትን ለመሰረዝ በኋልዮሽ ቁልፉ ላይ ያንሸራትቱ</string>
+    <string name="swipe_down_for_digits">ቁጥሮችን ለማየት ወደ ታች ያንሸራትቱ</string>
+    <string name="swipe_down_for_digits_summary">በቁልፍ ላይ ወደ ታች ያንሸራትቱ እዚያ የሚታየውን ቁጥር ለመተየብ</string>
+    <string name="show_clipboard_suggestions">የቅንጥብ ሰሌዳ ጥቆማዎች</string>
+    <string name="show_clipboard_suggestions_summary">በቅርቡ የተቀዱ ጽሑፎችንና የማረጋገጫ ኮዶችን ጠቁም</string>
+    <string name="clipboard_suggestion_description"><xliff:g id="text" example="482913">%s</xliff:g> ለጥፍ</string>
+    <string name="clipboard_suggestion_sensitive_description">የተቀዳውን ጽሑፍ ለጥፍ</string>
     <string name="show_longpress_hints">የረጅም ተጫንታ ፍንጮችን አሳይ</string>
     <string name="show_longpress_hints_summary">ለሚደገፉ ቁልፎች የረጅም ተጫንታ ፍንጮችን ያሳያል</string>
     <string name="show_emoji_key">የኢሞጂ ቁልፍ አሳይ</string>

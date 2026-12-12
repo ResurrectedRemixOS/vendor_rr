@@ -5,8 +5,8 @@
     <string name="keyguard_missing_sim_message_short">Gan SIM</string>
     <string name="keyboardview_keycode_enter">Iontráil</string>
     <string name="kg_wrong_pattern">Patrún mícheart</string>
-    <string name="kg_wrong_password">Pasfhocal mícheart</string>
-    <string name="kg_wrong_pin">PIN mícheart</string>
+    <string name="kg_wrong_password">Focal faire mícheart</string>
+    <string name="kg_wrong_pin">UAP mícheart</string>
     <string name="kg_fp_not_recognized">Níor aithníodh méarlorg</string>
     <string name="kg_invalid_sim_pin_hint">Clóscríobh PIN atá 4 go 8 uimhir.</string>
     <string name="kg_too_many_failed_password_attempts_dialog_message">

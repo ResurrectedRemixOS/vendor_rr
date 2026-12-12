@@ -64,7 +64,7 @@
     <string name="camera_gesture_summary">បើកកាមេរ៉ាពេលប្រើចលនាបង្វិលទ្វេដង</string>
     <string name="chop_chop_gesture_title">ដំបងកំប៉ុង</string>
     <string name="chop_chop_gesture_summary">បិទបើកពិលពេលប្រើចលនាដំបងកំប៉ុង</string>
-    <string name="hand_wave_silencer_title">ផ្ញើដៃឱ្យស្ងៀម</string>
+    <string name="hand_wave_silencer_title">រលកដើម្បីបិទសំឡេង</string>
     <string name="hand_wave_silencer_summary">ស្ងាត់ការហៅចូលដោយផ្ញើដៃលើអេក្រង់</string>
     <string name="flip_to_mute_title">ផ្តាប់សម្រាប់កុំរំខាន</string>
     <string name="flip_to_mute_summary">ដាក់ទូរស័ព្ទផ្ងារមុខចុះដើម្បីស្ងាត់ការជូនដំណឹង និងការហៅ</string>
@@ -129,7 +129,7 @@
     <string name="popup_camera_calibrate_success">បានក្រមាត់ដោយជោគជ័យ។ ឥឡូវអ្នកអាចបើកកាមេរ៉ាមុខបានហើយ។</string>
     <string name="popup_led_title">ពន្លឺ LED កាមេរ៉ា</string>
     <string name="popup_led_summary">បើកពន្លឺ LED ខណៈកាមេរ៉ាមុខលេចឡើង និងដកចូល</string>
-    <string name="popup_sound_title">ឥទ្ធិពលសំឡេង</string>
+    <string name="popup_sound_title">បែបផែនសំឡេង</string>
     <string name="popup_sound_muqin">ស៊ីឡូហ្វូន</string>
     <string name="popup_sound_yingyan">ខណ្ឌ</string>
     <string name="popup_sound_mofa">"វេទមន្ត"</string>

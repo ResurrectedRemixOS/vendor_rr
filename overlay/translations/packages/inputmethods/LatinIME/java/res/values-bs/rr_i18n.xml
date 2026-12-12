@@ -5,13 +5,19 @@
     <string name="keyboard_theme_material_follow_system">Material – prati postavke sistema</string>
     <string name="prefs_keyboard_height_scale">Razmjera visine tastature</string>
     <string name="number_row">Red sa brojevima</string>
-    <string name="number_row_summary">Uvijek prikaži red sa brojevima za sve rasporede koji imaju 4 reda tipki</string>
+    <string name="number_row_summary">Uvijek prikaži red brojeva za sve rasporede sa 4 reda tipki</string>
     <string name="number_row_password">Red sa brojevima za lozinke</string>
     <string name="number_row_password_summary">Uvijek prikaži red sa brojevima za sve rasporede sa 4 reda tipki pri unosu lozinke</string>
     <string name="space_trackpad">Touchpad na razmaknici</string>
     <string name="space_trackpad_summary">Prevlačite po razmaknici da pomjerate kursor</string>
     <string name="backspace_trackpad">Touchpad na tipki za brisanje</string>
     <string name="backspace_trackpad_summary">Prevlačite po tipki za brisanje da obrišete riječi</string>
+    <string name="swipe_down_for_digits">Prevucite nadole za brojeve</string>
+    <string name="swipe_down_for_digits_summary">Prevucite nadole na tasteru da unesete broj prikazan na njemu</string>
+    <string name="show_clipboard_suggestions">Prijedlozi iz međuspremnika</string>
+    <string name="show_clipboard_suggestions_summary">Predlaži nedavno kopirani tekst i kodove za verifikaciju</string>
+    <string name="clipboard_suggestion_description">Nalijepi <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Nalijepi kopirani tekst</string>
     <string name="show_longpress_hints">Prikaži savjete za dugo pritiskanje tipki</string>
     <string name="show_longpress_hints_summary">Prikazuje savjete za dugi pritisak za podržane tipke</string>
     <string name="show_emoji_key">Prikaži tipku za emoji</string>

@@ -20,6 +20,7 @@
     <string name="select_text">Tagh</string>
     <string name="screenshot_text">Glacadh-sgrìn</string>
     <string name="desktop_mode_layout_menu_snap_text">Ath-mheudaich</string>
+    <string name="desktop_mode_layout_menu_immersive_button_text">Tumadh</string>
     <string name="desktop_mode_layout_menu_maximize_button_text">Làn-mheudaich</string>
     <string name="open_by_default_dialog_dismiss_button_text">Ceart ma-thà</string>
     <string name="open_by_default_splash_dialog_checkbox_text">Cuimhnich mo roghainn</string>

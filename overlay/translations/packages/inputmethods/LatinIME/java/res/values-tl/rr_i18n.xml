@@ -12,6 +12,12 @@
     <string name="space_trackpad_summary">I-swipe ang space bar para igalaw ang cursor</string>
     <string name="backspace_trackpad">Trackpad ng backspace key</string>
     <string name="backspace_trackpad_summary">I-swipe ang backspace key para burahin ang mga salita</string>
+    <string name="swipe_down_for_digits">I-swipe pababa para sa mga numero</string>
+    <string name="swipe_down_for_digits_summary">I-swipe pababa sa isang key para i-type ang numerong nakalagay dito</string>
+    <string name="show_clipboard_suggestions">Mga suggestion sa clipboard</string>
+    <string name="show_clipboard_suggestions_summary">Magmungkahi ng kamakailang kinopyang text at mga verification code</string>
+    <string name="clipboard_suggestion_description">Paste <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Paste copied text</string>
     <string name="show_longpress_hints">Ipakita ang mga hint sa matagal na pagpindot</string>
     <string name="show_longpress_hints_summary">Nagpapakita ng hint sa matagal na pagpindot para sa mga susing sinusuportahan</string>
     <string name="show_emoji_key">Ipakita ang emoji key</string>

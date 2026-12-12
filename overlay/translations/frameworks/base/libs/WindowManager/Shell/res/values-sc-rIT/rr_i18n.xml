@@ -22,6 +22,7 @@
     <string name="manage_windows_text">Gesti is ventanas</string>
     <string name="change_aspect_ratio_text">Modifica is proportziones de aspetu</string>
     <string name="desktop_mode_layout_menu_snap_text">Torra a cunfigurare sa mannària</string>
+    <string name="desktop_mode_layout_menu_immersive_button_text">Immersivu</string>
     <string name="desktop_mode_layout_menu_immersive_restore_button_text">Riprìstina</string>
     <string name="desktop_mode_layout_menu_maximize_button_text">Massimiza</string>
     <string name="desktop_mode_layout_menu_restore_button_text">Riprìstina</string>

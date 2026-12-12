@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="favorites_header">Preferidos</string>
+    <string name="suggestions_header">Fitianos</string>
+    <string name="speed_dial_turn_on_contacts_permission">Ativa</string>
+    <string name="speed_dial_remove_favorites">Boga dae preferidos</string>
+</resources>

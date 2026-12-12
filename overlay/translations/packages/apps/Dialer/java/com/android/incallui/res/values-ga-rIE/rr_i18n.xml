@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="notification_on_hold">Ar feitheamh</string>
+    <string name="notification_incoming_call">Glao isteach</string>
+    <string name="notification_action_accept">Glac leis</string>
+    <string name="goPrivate">dul go príobháideach</string>
+    <string name="manageConferenceLabel">Bainistigh glao comhdhála</string>
+    <string name="callFailed_simError">Gan aon SIM nó earráid SIM</string>
+    <string name="conference_caller_disconnect_content_description">Críochnaigh an glao</string>
+    <string name="conference_call_name">Glao comhdhála</string>
+    <string name="generic_conference_call_name">Ar ghlao</string>
+</resources>

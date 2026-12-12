@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="incall_content_description_merge_calls">Uriff verbannen</string>
+    <string name="incall_content_description_earpiece">Lautsprecher</string>
+    <string name="incall_content_description_speaker">Lautsprecher</string>
+    <string name="incall_content_description_headset">Handy-Kopfhörer</string>
+    <string name="incall_label_speaker">Lautsprecher</string>
+</resources>

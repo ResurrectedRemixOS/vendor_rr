@@ -171,7 +171,9 @@
     <string name="hardware_keys_action_sleep">"स्क्रीन बंद करा"</string>
     <string name="hardware_keys_action_last_app">शेवटचे ॲप</string>
     <string name="hardware_keys_action_split_screen">"स्प्लिट स्क्रीन"</string>
-    <string name="hardware_keys_action_kill_app">पुढील ॲप बंद करा</string>
+    <string name="hardware_keys_action_kill_app">फोरग्राउंड ॲप बंद करा</string>
+    <string name="hardware_keys_action_partial_screenshot">आंशिक स्क्रीनशॉट</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">रिंगर मोड बदला</string>
     <string name="camera_sleep_on_release_title">स्क्रीन पीक</string>
     <string name="camera_sleep_on_release_summary">अर्धे दाबल्यास बटण धरून असतानाच स्क्रीन चालू राहील</string>
     <string name="camera_launch_title">कॅमेरा सुरू करा</string>
@@ -398,8 +400,8 @@
     <string name="network_traffic_mode_down">फक्त डाउनलोड</string>
     <string name="network_traffic_mode_all">अपलोड आणि डाउनलोड</string>
     <string name="network_traffic_position_title">स्थिती</string>
-    <string name="network_traffic_autohide">आपोआप लपवा</string>
-    <string name="network_traffic_autohide_summary">कोणतीही हालचाल नसताना ट्रॅफिक मॉनिटर लपवा</string>
+    <string name="network_traffic_autohide">निष्क्रिय असताना लपवा</string>
+    <string name="network_traffic_autohide_summary">येथे सेट केलेल्या गतीपेक्षा कमी</string>
     <string name="network_traffic_hide_arrows">बाण लपवा</string>
     <string name="network_traffic_hide_arrows_summary">अपलोड आणि डाउनलोड दिशा दर्शवणारे बाण लपवा</string>
     <string name="network_traffic_units_title">ट्रॅफिक मोजमापाची एकके</string>

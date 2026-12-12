@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="touchscreen_c_gesture_title">Kaméra</string>
+    <string name="touchscreen_music_gesture_title">Musik</string>
     <string name="dialog_ok">Okéh</string>
+    <string name="none">Euweuh</string>
+    <string name="popup_sound_title">Éfék sora</string>
+    <string name="alert_slider_mode_none">Euweuh</string>
 </resources>

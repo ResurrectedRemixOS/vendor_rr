@@ -150,7 +150,7 @@
     <string name="rescan_media_store_confirm_title">Ponovo skeniraj MediaStore bazu podataka</string>
     <string name="rescan_media_store_confirm_message">Želite li pokrenuti ponovno skeniranje MediaStore baze podataka? Ovo može riješiti nedostajuće lokalne medijske stavke</string>
     <string name="rescan_media_store_confirm_positive">Ponovo skeniraj</string>
-    <string name="rescan_media_store_started">Ponovno skeniranje MediaStore-a je pokrenuto</string>
+    <string name="rescan_media_store_started">Započeto ponovno skeniranje MediaStore-a</string>
     <string name="split_local_devices">Podijeli lokalne uređaje</string>
     <string name="split_local_devices_summary">Ako je omogućeno, unutrašnja pohrana i vanjski uređaji (SD kartice, USB uređaji itd.) pojavit će se pod različitim pružateljima</string>
     <string name="now_playing_widget_description">"Sad se reproducira"</string>

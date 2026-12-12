@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">שיפור תנועה בווידאו</string>
+    <string name="memc_summary">טכנולוגיית אינטרפולציית פריימים לווידאו מבוססת MEMC הופכת אנימציות לחלקות יותר.</string>
+    <string name="memc_supported_apps">אפליקציות נתמכות</string>
+    <string name="memc_effect">אפקט האופטימיזציה</string>
+    <string name="memc_effect_60">שדרג ל-60 fps</string>
+    <string name="memc_effect_120">שדרג ל-120 fps</string>
+    <string name="memc_effect_120_summary">תצוגה חלקה יותר אך צריכת חשמל גבוהה יותר</string>
+    <string name="memc_apps_empty">אפליקציות יופיעו כאן אחרי שהשיפור יופעל בזמן ניגון וידאו בהן.</string>
+    <string name="memc_starting">מפעיל החלקת גרפיקה בתנועה</string>
+    <string name="memc_starting_120">מפעיל החלקת תנועה היפר</string>
+    <string name="memc_footer">פועל בזמן ניגון וידאו במסך מלא לרוחב. צריכת הסוללה תגדל.</string>
+</resources>

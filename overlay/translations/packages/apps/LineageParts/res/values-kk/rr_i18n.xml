@@ -158,6 +158,8 @@
     <string name="hardware_keys_action_last_app">Соңғы қолданба</string>
     <string name="hardware_keys_action_split_screen">"Экранды бөлу"</string>
     <string name="hardware_keys_action_kill_app">Алдыңғы қолданбаны тоқтату</string>
+    <string name="hardware_keys_action_partial_screenshot">Ішінара скриншот</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Шырылдақ режимін ауыстыру</string>
     <string name="camera_sleep_on_release_title">Экранға қысқаша қарау</string>
     <string name="camera_sleep_on_release_summary">Жартылай басу тек түйме басылып тұрғанда экранды қосулы ұстайды</string>
     <string name="camera_launch_title">Камераны іске қосу</string>
@@ -256,7 +258,7 @@
     <string name="profile_settings_title">Профиль</string>
     <string name="profile_empty_list_profiles_off">Жүйелік профильдерді теңестіру және пайдалану үшін профильдерді қосыңыз.</string>
     <string name="profile_settings_summary_off">Профильдер өшірулі</string>
-    <string name="profile_trigger_configure">Табу триггерін баптау</string>
+    <string name="profile_trigger_configure">Триггерді конфигурациялау</string>
     <string name="profile_write_nfc_tag">NFC тегіне жазу</string>
     <string name="profile_write_touch_tag">Жазу үшін тегке тигізіңіз</string>
     <string name="profile_write_success">Тег сәтті жазылды</string>
@@ -341,7 +343,7 @@
     <string name="status_bar_icons_title">Күйін көрсету жолағының белгішелері</string>
     <string name="status_bar_system_icons_title">Жүйе белгішелері</string>
     <string name="status_bar_system_icons_summary">Күйін көрсету жолағында қай белгішелердің көрсетілетінін басқару</string>
-    <string name="status_bar_clock_title">"Cағат"</string>
+    <string name="status_bar_clock_title">Cағат</string>
     <string name="status_bar_clock_show_seconds_title">Секундтарды көрсету</string>
     <string name="status_bar_clock_show_seconds_summary">"Сағаттарды, минуттарды және секундтарды көрсету"</string>
     <string name="status_bar_clock_auto_hide_title">Автоматты жасыру</string>
@@ -384,8 +386,8 @@
     <string name="network_traffic_mode_down">Тек жүктеп алу</string>
     <string name="network_traffic_mode_all">Жүктеу және жүктеп алу</string>
     <string name="network_traffic_position_title">Орны</string>
-    <string name="network_traffic_autohide">Автоматты жасыру</string>
-    <string name="network_traffic_autohide_summary">Белсенділік болмаған кезде трафик мониторын жасыру</string>
+    <string name="network_traffic_autohide">Бос тұрғанда жасыру</string>
+    <string name="network_traffic_autohide_summary">Мұнда көрсетілген жылдамдықтан төмен</string>
     <string name="network_traffic_hide_arrows">Көрсеткілерді жасыру</string>
     <string name="network_traffic_hide_arrows_summary">Жүктеу және жүктеп алу бағыт көрсеткілерін жасыру</string>
     <string name="network_traffic_units_title">Трафикті өлшеу бірліктері</string>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="action_menu_back_from_search">"সন্ধান কৰা বন্ধ কৰক"</string>
+    <string name="description_clear_search">"সন্ধান কৰা বস্তুবোৰ মচক"</string>
+    <string name="action_menu_overflow_description">"অধিক বিকল্প"</string>
+    <string name="description_start_voice_search">কণ্ঠ সন্ধান আৰম্ভ কৰক</string>
+    <string name="dialer_hint_find_contact">"সম্পৰ্কসূচীত সন্ধান কৰক"</string>
+    <string name="settings">"ছেটিং"</string>
+    <string name="main_remove_contact">আঁতৰাওক</string>
+</resources>

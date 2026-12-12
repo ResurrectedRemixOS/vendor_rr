@@ -27,10 +27,6 @@
         <item quantity="one">ট্র্যাশ থেকে %d টি ফাইল পুনরুদ্ধার করা হয়েছে</item>
         <item quantity="other">ট্র্যাশ থেকে %d টি ফাইল পুনরুদ্ধার করা হয়েছে</item>
     </plurals>
-    <plurals name="restore_file_from_trash_unsuccessful">
-        <item quantity="one">ট্র্যাশ থেকে %d টি ফাইল পুনরুদ্ধার করা যায়নি</item>
-        <item quantity="other">ট্র্যাশ থেকে %d টি ফাইল পুনরুদ্ধার করা যায়নি</item>
-    </plurals>
     <string name="manage_media_permission_title">মিডিয়া অনুমতি পরিচালনা করুন</string>
     <string name="manage_media_permission_message">ছবি ও ভিডিও আরও ভালোভাবে পরিচালনার জন্য অ্যাপকে আপনার মিডিয়া ফাইল পরিচালনার অনুমতি দিন</string>
     <string name="media_info_unknown">"অজানা"</string>
@@ -85,5 +81,9 @@
     <string name="hide_native_seek_buttons_title">নেটিভ সিক বোতাম লুকান</string>
     <string name="hide_native_seek_buttons_description">ভিডিও প্লেয়ার নিয়ন্ত্রণ থেকে রিওয়াইন্ড ও ফাস্ট-ফরওয়ার্ড বোতাম লুকান</string>
     <string name="remember_video_playback_position_enabled_title">প্লেব্যাক অবস্থান মনে রাখুন</string>
-    <string name="remember_video_playback_position_enabled_description">শেষবার যেখানে থেমেছিল সেখান থেকে ভিডিও চালু হবে</string>
+    <string name="remember_video_playback_position_enabled_description">শেষবার থামানো জায়গা থেকে ভিডিও আবার চালু করুন</string>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">ট্র্যাশ থেকে %d টি ফাইল পুনরুদ্ধার করা যায়নি</item>
+        <item quantity="other">ট্র্যাশ থেকে %d টি ফাইল পুনরুদ্ধার করা যায়নি</item>
+    </plurals>
 </resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="type_incoming">Glao isteach</string>
+    <string name="type_missed">Glao caillte</string>
+    <string name="just_now">Díreach anois</string>
+    <string name="new_call_log_secondary_blocked">Blocáilte</string>
+</resources>

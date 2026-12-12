@@ -3,5 +3,12 @@
     <string name="esim_settings_title">የeSIM ቅንብሮች</string>
     <string name="esim_toggle_title">"ኢሲም"</string>
     <string name="esim_toggle_summary">ምናባዊ ሲም ካርድ ለመጠቀም የኦፕሬተር መገለጫ ያውርዱ እና ያግብሩ</string>
+    <string name="esim_toggle_enabling">eSIM በማንቃት ላይ…</string>
+    <string name="esim_toggle_disabling">eSIM በማጥፋት ላይ…</string>
+    <string name="esim_enable_warning_single">eSIM ማንቃት ሲም %1$d ን ያጠፋል። ይቀጥል?</string>
+    <string name="esim_enable_warning_multiple">እነዚህን eSIMs ማንቃት ሁሉንም ፊዚካል ሲሞች ያጠፋል። ይቀጥል?</string>
+    <string name="esim_enable_warning_unknown">eSIM ማንቃት ፊዚካል ሲሞችን ሊያጠፋ ይችላል። ይቀጥል?</string>
+    <string name="esim_switch_failed">ሲሞችን መቀየር አልተቻለም። እንደገና ይሞክሩ።</string>
     <string name="esim_toggle_dialog_cancel">"ይቅር"</string>
+    <string name="esim_toggle_dialog_continue">"እሺ"</string>
 </resources>

@@ -10,7 +10,7 @@
     <string name="device_gestures_panel_summary">Spesielle enhetsbevegelser</string>
     <string name="moto_gestures_panel_title">Moto-bevegelser</string>
     <string name="none">"Ingen"</string>
-    <string name="high_touch_sensitivity_title">Høy berøringsskjerm-sensitivitet</string>
+    <string name="high_touch_sensitivity_title">Høy touch sensitivitet</string>
     <string name="high_touch_sensitivity_summary">Øk berøringsskjermens følsomhet slik at den kan brukes med hansker</string>
     <string name="quick_charge_title">Hurtiglading</string>
     <string name="quick_charge_summary">Slå hurtiglading av og på. Koble laderen fra og til igjen etter å ha endret denne innstillingen</string>

@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="spoken_description_dock_keyboard">Клавиатура док-панели</string>
+    <string name="swipe_down_for_digits">Провести вниз - цифры</string>
+    <string name="swipe_down_for_digits_summary">Проведите вниз по клавише, чтобы ввести указанное на ней число</string>
+    <string name="show_clipboard_suggestions">Предложения из буфера обмена</string>
+    <string name="show_clipboard_suggestions_summary">Предлагать недавно скопированный текст и коды подтверждения</string>
+    <string name="clipboard_suggestion_description">Вставить <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Вставить скопированный текст</string>
 </resources>

@@ -5,6 +5,7 @@
     <string name="stylus_vibrate_title">Dèan crith</string>
     <string name="popup_calibration_title">Cailbhreachadh</string>
     <string name="popup_camera_tip">Rabhadh</string>
+    <string name="popup_sound_title">Èifeachdan fuaime</string>
     <string name="doze_brightness_adaptive">Soilleireachd cho-fhreagrach</string>
     <string name="alert_slider_selection_dialog_title">Gluasad</string>
     <string name="alert_slider_mode_none">Chan eil gin</string>

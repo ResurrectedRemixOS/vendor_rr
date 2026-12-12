@@ -5,6 +5,7 @@
     <string name="menu_settings">Көйләүләр</string>
     <string name="background_shortcuts_save_action">Саклау</string>
     <string name="settings_title">Көйләүләр</string>
+    <string name="pref_start_page_dialog_reset">Ташлау</string>
     <string name="pref_location_title">Урнашу урыны</string>
     <string name="favorite_added">Сайланмаларга өстәлде</string>
     <string name="protected_media_dialog_deny">Кире кагу</string>

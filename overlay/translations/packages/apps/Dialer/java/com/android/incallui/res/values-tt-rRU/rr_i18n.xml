@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="notification_ongoing_call">Чыгучы шалтырату</string>
+    <string name="notification_incoming_call">Керүче шалтырату</string>
+    <string name="notification_incoming_video_call">Керүче видеошалтырату</string>
+    <string name="notification_action_dismiss">Кире кагу</string>
+</resources>

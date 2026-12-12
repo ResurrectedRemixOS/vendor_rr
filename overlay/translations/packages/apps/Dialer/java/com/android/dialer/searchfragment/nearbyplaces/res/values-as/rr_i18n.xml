@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="nearby_places">ওচৰৰ স্থান</string>
+    <string name="search_location_permission">আপোনাৰ ওচৰৰ ঠাইৰ কন্টাক্ট তথ্য পাবলৈ অৱস্থানৰ প্ৰৱেশৰ অনুমতি দিয়ক।</string>
+    <string name="nearby_places_allow">"অনুমতি দিয়ক"</string>
+    <string name="nearby_places_dismiss">"অগ্ৰাহ্য কৰক"</string>
+</resources>

@@ -173,7 +173,9 @@
     <string name="hardware_keys_action_sleep">"ਸਕ੍ਰੀਨ ਨੂੰ ਬੰਦ ਕਰੋ"</string>
     <string name="hardware_keys_action_last_app">ਪਿਛਲੀ ਐਪ</string>
     <string name="hardware_keys_action_split_screen">"ਸਪਲਿਟ ਸਕ੍ਰੀਨ"</string>
-    <string name="hardware_keys_action_kill_app">ਅਗਲੀ ਐਪ ਬੰਦ ਕਰੋ</string>
+    <string name="hardware_keys_action_kill_app">ਸਭ ਤੋਂ ਉੱਪਰਲੀ ਐਪ ਬੰਦ ਕਰੋ</string>
+    <string name="hardware_keys_action_partial_screenshot">ਅੰਸ਼ਕ ਸਕ੍ਰੀਨਸ਼ਾਟ</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">ਰਿੰਗਰ ਮੋਡ ਬਦਲੋ</string>
     <string name="camera_sleep_on_release_title">ਸਕ੍ਰੀਨ ਝਾਤ</string>
     <string name="camera_sleep_on_release_summary">ਅੱਧਾ ਦਬਾਉਣ \'ਤੇ ਸਕ੍ਰੀਨ ਸਿਰਫ਼ ਉਦੋਂ ਤੱਕ ਚਾਲੂ ਰਹੇਗੀ ਜਦੋਂ ਬਟਨ ਦਬਿਆ ਹੋਵੇ</string>
     <string name="camera_launch_title">ਕੈਮਰਾ ਖੋਲ੍ਹੋ</string>
@@ -240,7 +242,7 @@
     <string name="camera_double_tap_power_gesture_title">ਕੈਮਰੇ ਲਈ ਪਾਵਰ ਬਟਨ ਦੋ ਵਾਰ ਦਬਾਓ</string>
     <string name="camera_double_tap_power_gesture_desc">ਸਕ੍ਰੀਨ ਅਨਲੌਕ ਕੀਤੇ ਬਿਨਾਂ ਕੈਮਰਾ ਤੁਰੰਤ ਖੋਲ੍ਹੋ</string>
     <string name="torch_long_press_power_gesture_title">ਲੰਬਾ ਦਬਾ ਕੇ ਟਾਰਚ</string>
-    <string name="torch_long_press_power_gesture_desc">ਸਕ੍ਰੀਨ ਬੰਦ ਹੋਣ \'ਤੇ ਪਾਵਰ ਬਟਨ ਲੰਬਾ ਦਬਾ ਕੇ ਟਾਰਚ ਚਾਲੂ ਕਰੋ</string>
+    <string name="torch_long_press_power_gesture_desc">ਡਿਸਪਲੇ ਬੰਦ ਹੋਣ \'ਤੇ ਪਾਵਰ ਬਟਨ ਨੂੰ ਲੰਬਾ ਦਬਾ ਕੇ ਟਾਰਚ ਚਾਲੂ ਕਰੋ</string>
     <string name="torch_long_press_power_timeout_title">ਟਾਰਚ ਆਪਣੇ ਆਪ ਬੰਦ ਕਰੋ</string>
     <string name="torch_long_press_power_timeout_never">"ਕਦੇ ਵੀ ਨਹੀਂ"</string>
     <string name="torch_long_press_power_timeout_1min">"1 ਮਿੰਟ"</string>
@@ -261,7 +263,7 @@
     <string name="profile_setup_actions_title">ਦੂਜਾ ਕਦਮ: ਕਾਰਵਾਈਆਂ ਸੈੱਟ ਕਰੋ</string>
     <string name="profile_setup_actions_title_config">ਕਾਰਵਾਈਆਂ ਮੁੜ ਸੰਰਚਿਤ ਕਰੋ</string>
     <string name="wireless_networks_settings_title">"ਵਾਇਰਲੈੱਸ ਅਤੇ ਨੈੱਟਵਰਕ"</string>
-    <string name="no_bluetooth_triggers">ਕੋਈ ਬਲੂਟੂਥ ਡਿਵਾਈਸ ਜੋੜੀ ਨਹੀਂ ਗਈ।\nਟਰਿੱਗਰ ਸੈੱਟ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਬਲੂਟੂਥ ਡਿਵਾਈਸ ਜੋੜਨ ਲਈ ਟੈਪ ਕਰੋ।</string>
+    <string name="no_bluetooth_triggers">ਕੋਈ ਬਲੂਟੁੱਥ ਡਿਵਾਈਸ ਜੋੜੀ ਨਹੀਂ ਗਈ।\nਟ੍ਰਿਗਰ ਸੈੱਟ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਬਲੂਟੁੱਥ ਡਿਵਾਈਸ ਜੋੜਨ ਲਈ ਟੈਪ ਕਰੋ।</string>
     <string name="no_wifi_triggers">ਕੋਈ Wi‑Fi ਐਕਸੈਸ ਪੁਆਇੰਟ ਸੈੱਟ ਨਹੀਂ ਹੈ।\nਟਰਿੱਗਰ ਸੈੱਟ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ Wi‑Fi ਨਾਲ ਜੁੜਨ ਲਈ ਟੈਪ ਕਰੋ।</string>
     <string name="no_triggers_configured">ਕੋਈ ਟਰਿੱਗਰ ਸੈੱਟ ਨਹੀਂ ਹੈ। ਹੋਰ ਜੋੜਨ ਲਈ ਟੈਪ ਕਰੋ।</string>
     <string name="no_triggers_configured_nfc">ਨਵਾਂ NFC ਟਰਿੱਗਰ ਸੈੱਟ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ।</string>
@@ -280,7 +282,7 @@
     <string name="profile_selected">ਚੁਣੀ ਪ੍ਰੋਫ਼ਾਈਲ: %1$s</string>
     <string name="profile_nfc_text">ਕਿਸੇ NFC ਟੈਗ ਵਿੱਚ ਪ੍ਰੋਫ਼ਾਈਲ ਲਿਖਣ ਨਾਲ ਟੈਗ ਨੂੰ ਛੂਹ ਕੇ ਪ੍ਰੋਫ਼ਾਈਲ ਚੁਣੀ ਜਾ ਸਕਦੀ ਹੈ। ਦੂਜੀ ਵਾਰ ਛੂਹਣ ਨਾਲ ਪਹਿਲਾਂ ਚੁਣੀ ਪ੍ਰੋਫ਼ਾਈਲ ਚੁਣੀ ਜਾਵੇਗੀ।</string>
     <string name="profile_unknown_nfc_tag">ਅਣਜਾਣ ਪ੍ਰੋਫ਼ਾਈਲ</string>
-    <string name="profile_add_nfc_text">ਇਹ NFC ਟੈਗ ਇੱਕ ਅਣਜਾਣ ਪ੍ਰੋਫ਼ਾਈਲ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦਾ ਹੈ। ਇਸ NFC ਟੈਗ ਨੂੰ ਕਿਸੇ ਮੌਜੂਦਾ ਪ੍ਰੋਫ਼ਾਈਲ ਨਾਲ ਜੋੜਨ ਨਾਲ ਭਵਿੱਖ ਵਿੱਚ ਉਸ ਪ੍ਰੋਫ਼ਾਈਲ ਨੂੰ ਚੁਣਿਆ ਜਾ ਸਕੇਗਾ।</string>
+    <string name="profile_add_nfc_text">ਇਹ NFC ਟੈਗ ਇੱਕ ਅਣਜਾਣ ਪ੍ਰੋਫਾਈਲ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦਾ ਹੈ। ਇਸ NFC ਟੈਗ ਨੂੰ ਕਿਸੇ ਮੌਜੂਦਾ ਪ੍ਰੋਫਾਈਲ ਨਾਲ ਜੋੜਨ ਨਾਲ ਭਵਿੱਖ ਵਿੱਚ ਉਸ ਪ੍ਰੋਫਾਈਲ ਨੂੰ ਚੁਣਿਆ ਜਾ ਸਕੇਗਾ।</string>
     <string name="profile_select">ਪ੍ਰੋਫ਼ਾਈਲ ਚੁਣੋ</string>
     <string name="profile_remove_dialog_message">ਪ੍ਰੋਫ਼ਾਈਲ %1$s ਹਟਾਈਏ?</string>
     <string name="profile_populate_profile_from_state">ਮੌਜੂਦਾ ਡਿਵਾਈਸ ਸੈਟਿੰਗਾਂ ਵਰਤ ਕੇ ਪ੍ਰੋਫ਼ਾਈਲ ਸੰਰਚਿਤ ਕਰਨੀ ਹੈ?</string>
@@ -367,7 +369,7 @@
     <string name="status_bar_clock_position_left">"ਖੱਬਾ"</string>
     <string name="status_bar_clock_position_center">ਵਿਚਕਾਰ</string>
     <string name="status_bar_am_pm_title">AM/PM ਸ਼ੈਲੀ</string>
-    <string name="status_bar_am_pm_info">24-ਘੰਟੇ ਵਾਲੀ ਘੜੀ ਚਾਲੂ ਹੈ</string>
+    <string name="status_bar_am_pm_info">24-ਘੰਟੇ ਘੜੀ ਚਾਲੂ ਹੈ</string>
     <string name="status_bar_am_pm_normal">ਆਮ</string>
     <string name="status_bar_am_pm_small">"ਛੋਟਾ"</string>
     <string name="status_bar_am_pm_hidden">"ਲੁਕਾਇਆ"</string>
@@ -400,8 +402,8 @@
     <string name="network_traffic_mode_down">ਸਿਰਫ਼ ਡਾਊਨਲੋਡ</string>
     <string name="network_traffic_mode_all">ਅੱਪਲੋਡ ਅਤੇ ਡਾਊਨਲੋਡ</string>
     <string name="network_traffic_position_title">ਸਥਿਤੀ</string>
-    <string name="network_traffic_autohide">ਆਪਣੇ ਆਪ ਲੁਕਾਓ</string>
-    <string name="network_traffic_autohide_summary">ਕੋਈ ਗਤੀਵਿਧੀ ਨਾ ਹੋਣ \'ਤੇ ਟ੍ਰੈਫ਼ਿਕ ਮਾਨੀਟਰ ਲੁਕਾਓ</string>
+    <string name="network_traffic_autohide">ਵਿਹਲ ਹੋਣ ʼਤੇ ਲੁਕਾਓ</string>
+    <string name="network_traffic_autohide_summary">ਇੱਥੇ ਸੈੱਟ ਕੀਤੀ ਸਪੀਡ ਤੋਂ ਹੇਠਾਂ</string>
     <string name="network_traffic_hide_arrows">ਤੀਰ ਲੁਕਾਓ</string>
     <string name="network_traffic_hide_arrows_summary">ਅੱਪਲੋਡ ਅਤੇ ਡਾਊਨਲੋਡ ਦਿਸ਼ਾ ਦੇ ਤੀਰ ਲੁਕਾਓ</string>
     <string name="network_traffic_units_title">ਟ੍ਰੈਫ਼ਿਕ ਮਾਪ ਇਕਾਈਆਂ</string>

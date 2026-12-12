@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="content_description_rtt_check_button">আগবাঢ়ক</string>
+    <string name="rtt_input_hint">এটা বাৰ্তা টাইপ কৰক</string>
+    <string name="content_description_rtt_chat_avatar">অৱতাৰ</string>
+    <string name="rtt_button_back">"উভতি যাওক"</string>
+    <string name="rtt_status_banner_text"><xliff:g id="name">%s</xliff:g>ক RTT কলত যোগ দিবলৈ অপেক্ষা কৰা হৈছে&#8230;</string>
+    <string name="rtt_transcript_advisory">অন্য পক্ষই আপুনি টাইপ কৰা দেখিব পাৰে। প্ৰতিলিপি আপোনাৰ ডিভাইচত কলৰ ইতিহাসত সংৰক্ষিত হয়।</string>
+</resources>

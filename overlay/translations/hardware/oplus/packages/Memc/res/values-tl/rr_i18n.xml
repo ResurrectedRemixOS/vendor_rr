@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Pagpapaganda ng video motion</string>
+    <string name="memc_summary">Pinapakinis ng teknolohiyang MEMC-based video frame interpolation ang animation.</string>
+    <string name="memc_supported_apps">Mga suportadong app</string>
+    <string name="memc_effect">Epekto ng optimization</string>
+    <string name="memc_effect_60">I-boost sa 60 fps</string>
+    <string name="memc_effect_120">I-boost sa 120 fps</string>
+    <string name="memc_effect_120_summary">Mas makinis na display pero mas maraming nakokonsumong kuryente</string>
+    <string name="memc_apps_empty">Lumalabas dito ang mga app pagkatapos mong i-on ang video motion enhancement habang nagpe-play ng video sa mga ito.</string>
+    <string name="memc_starting">Ina-on ang Motion graphics smoothing</string>
+    <string name="memc_starting_120">Ina-on ang Hyper motion smoothing</string>
+    <string name="memc_footer">Gumagana habang nagpe-play ng video na naka-full screen sa landscape. Tataas ang paggamit ng baterya.</string>
+</resources>

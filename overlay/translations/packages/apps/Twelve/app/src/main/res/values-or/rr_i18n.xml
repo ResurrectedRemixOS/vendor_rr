@@ -91,13 +91,13 @@
     <string name="audio_output_device_type_external_speakers">ବାହ୍ୟ ସ୍ପିକର</string>
     <string name="audio_output_device_type_hdmi">HDMI</string>
     <string name="audio_output_device_type_remote">ରିମୋଟ</string>
-    <string name="audio_output_device_type_hearing_aid">ଶ୍ରବଣ ଯନ୍ତ୍ର</string>
+    <string name="audio_output_device_type_hearing_aid">ହିଅରିଂ ଏଡ</string>
     <string name="audio_format_compression_unknown">"ଅଜଣା"</string>
     <string name="audio_format_compression_lossy">କ୍ଷତିଯୁକ୍ତ</string>
     <string name="audio_format_compression_lossless">କ୍ଷତିହୀନ</string>
     <string name="audio_format_compression_uncompressed">ଅସଙ୍କୁଚିତ</string>
     <string name="audio_output_issue_downsampling">ଡାଉନସ୍ୟାମ୍ପଲିଂ</string>
-    <string name="audio_output_issue_downsampling_description">ଆଉଟପୁଟ ଡିଭାଇସ ଲକ୍ଷ୍ୟ ନମୁନା ହାର ସମର୍ଥନ ନକରିବାରୁ ଆପ ବର୍ତ୍ତମାନ ଅଡିଓକୁ ଡାଉନସ୍ୟାମ୍ପଲ କରୁଛି</string>
+    <string name="audio_output_issue_downsampling_description">ଆଉଟପୁଟ ଡିଭାଇସ ଲକ୍ଷ୍ୟ ନମୁନା ହାର ସମର୍ଥନ ନକରିବାରୁ ଏପ ଅଡିଓକୁ ନିମ୍ନ କରୁଛି</string>
     <string name="audio_output_issue_pcm_float_mode_disabled">32-ବିଟ ଫ୍ଲୋଟିଂ ପଏଣ୍ଟ ଆଉଟପୁଟ ଅକ୍ଷମ ଅଛି</string>
     <string name="audio_output_issue_pcm_float_mode_disabled_description">ଅଡିଓ ଗୁଣବତ୍ତା 32-ବିଟ ଫ୍ଲୋଟିଂ ପଏଣ୍ଟ ଆଉଟପୁଟ ମୋଡରେ ଉନ୍ନତ ହୋଇପାରେ। ଆପଣ ଆପ ସେଟିଂସରୁ ଏହାକୁ ସକ୍ଷମ କରିପାରିବେ</string>
     <string name="audio_output_issue_downmixing">ଡାଉନମିକ୍ସିଂ</string>
@@ -111,7 +111,7 @@
     <string name="provider_argument_use_legacy_authentication">ପୁରୁଣା ପ୍ରମାଣୀକରଣ ବ୍ୟବହାର କରନ୍ତୁ</string>
     <string name="provider_argument_volume_name">ଭଲ୍ୟୁମ ନାମ</string>
     <string name="provider_argument_validation_error_required">ଏକ ମୂଲ୍ୟ ଆବଶ୍ୟକ</string>
-    <string name="provider_argument_validation_error_malformed_http_uri">ଏକ ବୈଧ HTTP ବା HTTPS URL ହେବା ଆବଶ୍ୟକ (ଯଥା http://192.168.1.100 ବା https://google.com)</string>
+    <string name="provider_argument_validation_error_malformed_http_uri">ଏକ ବୈଧ HTTP କିମ୍ବା HTTPS URL ହେବା ଆବଶ୍ୟକ (ଯଥା: http://192.168.1.100 କିମ୍ବା https://google.com)</string>
     <string name="no_provider">କୌଣସି ପ୍ରୋଭାଇଡର ନାହିଁ</string>
     <string name="providers">ପ୍ରୋଭାଇଡର</string>
     <string name="add_provider_action">ଯୋଡ଼ନ୍ତୁ</string>
@@ -119,7 +119,7 @@
     <string name="manage_provider">ପ୍ରୋଭାଇଡର ପରିଚାଳନା କରନ୍ତୁ</string>
     <string name="save_provider_action">"ସେଭ କରନ୍ତୁ"</string>
     <string name="delete_provider_action">"ଡିଲିଟ କରନ୍ତୁ"</string>
-    <string name="delete_provider_confirmation">ଆପଣ ନିଶ୍ଚିତ କି ଏହି ପ୍ରୋଭାଇଡର ଡିଲିଟ କରିବାକୁ ଚାହୁଁଛନ୍ତି?</string>
+    <string name="delete_provider_confirmation">ଆପଣ ନିଶ୍ଚିତ କି ଏହି ପ୍ରଦାତାକୁ ଡିଲିଟ କରିବାକୁ ଚାହୁଁଛନ୍ତି?</string>
     <string name="provider_name">"ନାମ"</string>
     <string name="provider_name_error">ଏକ ନାମ ପ୍ରବେଶ କରନ୍ତୁ</string>
     <string name="provider_type">ପ୍ରୋଭାଇଡର ପ୍ରକାର</string>

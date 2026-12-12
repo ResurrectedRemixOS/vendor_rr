@@ -5,7 +5,7 @@
     <string name="reels_title">Reels</string>
     <string name="albums_title">"Цомог"</string>
     <string name="categories_title">"Ангилал"</string>
-    <string name="library_title">Сан</string>
+    <string name="library_title">Цомгийн сан</string>
     <string name="album_favorites">"Дуртай"</string>
     <string name="album_trash">"Хогийн сав"</string>
     <string name="album_reels">Reels</string>
@@ -31,9 +31,9 @@
     <string name="file_action_information">"Мэдээлэл"</string>
     <string name="file_action_move_to_trash">"Хогийн сав руу зөөх"</string>
     <string name="file_action_remove_from_favorites">Дуртайгаас хасах</string>
-    <string name="file_action_restore_from_trash">Хогын савнаас сэргээх</string>
+    <string name="file_action_restore_from_trash">Хогноос сэргээх</string>
     <string name="file_action_share">"Хуваалцах"</string>
-    <string name="file_action_use_as">Ашиглах:</string>
+    <string name="file_action_use_as">Дараах байдлаар ашиглах</string>
     <string name="file_action_undo_action">"Болих"</string>
     <string name="no_media">Медиа байхгүй</string>
     <string name="pick_a_photo">Зураг сонгох</string>

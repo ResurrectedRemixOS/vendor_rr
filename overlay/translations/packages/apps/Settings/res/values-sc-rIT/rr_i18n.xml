@@ -221,7 +221,7 @@
     <string name="mouse_keys_seek_bar_increase_button_description">Cresche</string>
     <string name="mouse_keys_directional_summary">Imprea is teclas \"<xliff:g id="directional_label" example="7,8,9,u,o,j,k,l">%s</xliff:g>\" pro ispostare su puntadore</string>
     <string name="mouse_keys_acceleration_fast_icon_desc">Lestru</string>
-    <string name="mouse_keys_acceleration_slow_icon_desc">Lenta</string>
+    <string name="mouse_keys_acceleration_slow_icon_desc">Lentu</string>
     <string name="keyboard_default_layout">Predefinidu</string>
     <string name="game_controller_key_remapping_category">Butones</string>
     <string name="game_controller_reset_dialog_button">Torra a impostare</string>

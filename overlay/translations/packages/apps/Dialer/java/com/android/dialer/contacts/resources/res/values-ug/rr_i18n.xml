@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sms_other">تېكىست</string>
+    <string name="nameLabelsGroup">ئاتى</string>
+    <string name="full_name">ئاتى</string>
+    <string name="phoneLabelsGroup">تېلېفون</string>
+    <string name="emailLabelsGroup">ئېلخەت</string>
+    <string name="organizationLabelsGroup">تەشكىلات</string>
+    <string name="ghostData_title">ماۋزۇ</string>
+    <string name="websiteLabelsGroup">تور بېكەت</string>
+    <string name="email_other">ئېلخەت</string>
+    <string name="email">ئېلخەت</string>
+    <string name="postal_country">دۆلەت</string>
+    <string name="description_clear_search">ئىزدەشنى تازىلا</string>
+</resources>

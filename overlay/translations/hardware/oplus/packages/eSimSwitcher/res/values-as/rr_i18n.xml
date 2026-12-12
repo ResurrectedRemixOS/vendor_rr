@@ -3,5 +3,12 @@
     <string name="esim_settings_title">eSIM ছেটিং</string>
     <string name="esim_toggle_title">"ই-ছিম"</string>
     <string name="esim_toggle_summary">ভাৰ্চুৱেল SIM কাৰ্ড ব্যৱহাৰ কৰিবলৈ অপাৰেটৰ প্ৰফাইল ডাউনলোড কৰি সক্ৰিয় কৰক</string>
+    <string name="esim_toggle_enabling">eSIM সক্ৰিয় কৰি থকা হৈছে…</string>
+    <string name="esim_toggle_disabling">eSIM নিষ্ক্ৰিয় কৰি থকা হৈছে…</string>
+    <string name="esim_enable_warning_single">eSIM সক্ৰিয় কৰিলে SIM %1$d নিষ্ক্ৰিয় হ’ব। অব্যাহত ৰাখিবনে?</string>
+    <string name="esim_enable_warning_multiple">এই eSIMবোৰ সক্ৰিয় কৰিলে সকলো ভৌতিক SIM নিষ্ক্ৰিয় হ’ব। অব্যাহত ৰাখিবনে?</string>
+    <string name="esim_enable_warning_unknown">eSIM সক্ৰিয় কৰিলে ভৌতিক SIMবোৰ নিষ্ক্ৰিয় হ’ব পাৰে। অব্যাহত ৰাখিবনে?</string>
+    <string name="esim_switch_failed">SIM সলনি কৰিব পৰা নগ’ল। আকৌ চেষ্টা কৰক।</string>
     <string name="esim_toggle_dialog_cancel">"বাতিল কৰক"</string>
+    <string name="esim_toggle_dialog_continue">"ঠিক আছে"</string>
 </resources>

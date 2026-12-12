@@ -12,6 +12,12 @@
     <string name="space_trackpad_summary">කර්සරය ගෙනයාමට ඉඩ පටිය මත ස්වයිප් කරන්න</string>
     <string name="backspace_trackpad">පසුබස්‌ යතුර ස්පර්ශ පැඩ්ටය</string>
     <string name="backspace_trackpad_summary">වචන මකා දැමීමට පසුබස් යතුර මත ස්වයිප් කරන්න</string>
+    <string name="swipe_down_for_digits">අංක සඳහා පහළට ස්වයිප් කරන්න</string>
+    <string name="swipe_down_for_digits_summary">එහි පෙන්වන අංකය ටයිප් කිරීමට යතුරක් මත පහළට ස්වයිප් කරන්න</string>
+    <string name="show_clipboard_suggestions">පසුරු පුවරු යෝජනා</string>
+    <string name="show_clipboard_suggestions_summary">මෑතදී පිටපත් කළ පෙළ සහ සත්‍යාපන කේත යෝජනා කරන්න</string>
+    <string name="clipboard_suggestion_description"><xliff:g id="text" example="482913">%s</xliff:g> අලවන්න</string>
+    <string name="clipboard_suggestion_sensitive_description">පිටපත් කළ පෙළ අලවන්න</string>
     <string name="show_longpress_hints">දිගු ඔබාගැනීමේ ඉඟි පෙන්වන්න</string>
     <string name="show_longpress_hints_summary">සහාය දක්වන යතුරු සඳහා දිගු ඔබාගැනීමේ ඉඟි පෙන්වයි</string>
     <string name="show_emoji_key">ඉමොජි යතුර පෙන්වන්න</string>

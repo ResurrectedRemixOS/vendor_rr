@@ -3,5 +3,12 @@
     <string name="esim_settings_title">eSIM-i seaded</string>
     <string name="esim_toggle_title">eSIM</string>
     <string name="esim_toggle_summary">Laadi alla ja aktiveeri operaatoriprofiil virtuaalse SIM-kaardi kasutamiseks</string>
+    <string name="esim_toggle_enabling">eSIM-i lubamine…</string>
+    <string name="esim_toggle_disabling">eSIM-i keelamine…</string>
+    <string name="esim_enable_warning_single">eSIM-i lubamine keelab SIM-kaardi %1$d. Kas jätkan?</string>
+    <string name="esim_enable_warning_multiple">Nende eSIM-ide lubamine keelab kõik füüsilised SIM-kaardid. Kas jätkan?</string>
+    <string name="esim_enable_warning_unknown">eSIM-i lubamine võib keelata füüsilised SIM-kaardid. Kas jätkan?</string>
+    <string name="esim_switch_failed">SIM-kaartide vahetamine ei õnnestunud. Proovi uuesti.</string>
     <string name="esim_toggle_dialog_cancel">"Tühista"</string>
+    <string name="esim_toggle_dialog_continue">OK</string>
 </resources>

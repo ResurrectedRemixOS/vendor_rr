@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="user_rejected_calendar_write_permission_lineage">કૅલેન્ડરને યોગ્ય રીતે કામ કરવા માટે કૅલેન્ડર વાંચવા અને લખવાની પરવાનગીઓ જોઈએ. કૃપા કરીને ફરી પ્રયાસ કરો.</string>
+    <string name="user_rejected_calendar_write_permission_lineage">કૅલેન્ડર યોગ્ય રીતે કામ કરવા માટે કૅલેન્ડર વાંચવા અને લખવાની પરવાનગીઓ જરૂરી છે. કૃપા કરીને ફરી પ્રયાસ કરો.</string>
     <string name="preferences_menu_about_lineage">કૅલેન્ડર વિશે</string>
     <string name="no_reminder_label">"કોઈ નહીં"</string>
     <string name="no_snooze_label">"કોઈ નહીં"</string>
@@ -37,7 +37,7 @@
     <string name="display_location">સ્થાન બતાવો</string>
     <string name="maximum_number_of_lines">ઇવેન્ટમાં લાઇનની મહત્તમ સંખ્યા</string>
     <string name="default_start_last">અગાઉ વપરાયેલું દૃશ્ય</string>
-    <string name="week_start_locale_default">લોકેલ ડિફૉલ્ટ</string>
+    <string name="week_start_locale_default">લોકેલ ડિફોલ્ટ</string>
     <string name="preferences_days_per_week_title">અઠવાડિયાના દિવસો</string>
     <string name="preferences_days_per_week_dialog">અઠવાડિયાના દિવસો</string>
     <string name="preferences_default_event_duration_title">ડિફૉલ્ટ ઇવેન્ટ અવધિ</string>

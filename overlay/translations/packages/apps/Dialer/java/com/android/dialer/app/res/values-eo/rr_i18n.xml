@@ -2,4 +2,15 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="allow">Permesi</string>
     <string name="deny">Malpermesi</string>
+    <string name="applicationLabel">Telefono</string>
+    <string name="notification_missedCall_message">Mesaĝo</string>
+    <string name="action_menu_overflow_description">Pli opcioj</string>
+    <string name="dialer_settings_label">Agordoj</string>
+    <string name="voicemailMultiSelectDeleteConfirm">Forigi</string>
+    <string name="voicemailMultiSelectDeleteCancel">Nuligi</string>
+    <string name="tab_all_contacts">Kontaktoj</string>
+    <string name="call_log_header_today">Hodiaŭ</string>
+    <string name="display_options_title">Montradaj opcioj</string>
+    <string name="accessibility_settings_title">Alirebleco</string>
+    <string name="respond_via_sms_setting_title">Rapidaj respondoj</string>
 </resources>

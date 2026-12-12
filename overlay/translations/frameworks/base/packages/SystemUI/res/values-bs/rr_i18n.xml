@@ -16,8 +16,8 @@
     <string name="accessibility_adaptive_brightness">"Prilagodljiva osvijetljenost"</string>
     <string name="status_bar_icons_title">Ikone statusne trake</string>
     <string name="quick_settings_ambient_display_label">"Ambijentalni prikaz"</string>
-    <string name="accessibility_quick_settings_ambient_display_off">Ambijentalni prikaz isključen.</string>
-    <string name="accessibility_quick_settings_ambient_display_on">Ambijentalni prikaz uključen.</string>
+    <string name="accessibility_quick_settings_ambient_display_off">Ambijentalni ekran isključen.</string>
+    <string name="accessibility_quick_settings_ambient_display_on">Ambijentalni ekran uključen.</string>
     <string name="quick_settings_aod_label">AOD</string>
     <string name="quick_settings_aod_off_powersave_label">AOD isključen\nŠtednja baterije</string>
     <string name="quick_settings_caffeine_label">"Kofein"</string>

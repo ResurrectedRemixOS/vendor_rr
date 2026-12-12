@@ -55,6 +55,7 @@
     <string name="quick_settings_bluetooth_secondary_label_input">Agang</string>
     <string name="quick_settings_bluetooth_secondary_label_hearing_aids">Héierapparater</string>
     <string name="quick_settings_camera_mic_available">Disponibel</string>
+    <string name="quick_settings_camera_mic_blocked">Blockéiert</string>
     <string name="quick_settings_cast_title">Iwwerdroen</string>
     <string name="quick_settings_cast_detail_title">Schierm op Apparat iwwerdroen</string>
     <string name="quick_settings_cast_disconnect">Deconnectéieren</string>
@@ -111,6 +112,7 @@
     <string name="keyboard_shortcut_group_applications_assist">Assistent</string>
     <string name="keyboard_shortcut_group_applications_contacts">Kontakter</string>
     <string name="keyboard_shortcut_group_applications_email">E-Mail</string>
+    <string name="keyboard_shortcut_group_applications_music">Musek</string>
     <string name="keyboard_shortcut_group_applications_calendar">Kalenner</string>
     <string name="battery">Akku</string>
     <string name="headset">Kopfhörer</string>

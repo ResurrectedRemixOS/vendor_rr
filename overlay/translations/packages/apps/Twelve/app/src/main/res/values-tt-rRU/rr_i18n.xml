@@ -9,11 +9,13 @@
     <string name="audio_output_device_name">Исем</string>
     <string name="audio_output_device_name_unknown">Билгесез</string>
     <string name="audio_output_device_type_unknown">Билгесез</string>
+    <string name="audio_output_device_type_headphones">Колакчыннар</string>
     <string name="audio_format_compression_unknown">Билгесез</string>
     <string name="provider_argument_password">Серсүз</string>
     <string name="save_provider_action">Саклау</string>
     <string name="provider_name">Исем</string>
     <string name="title_activity_settings">Көйләүләр</string>
+    <string name="reset_local_stats_confirm_positive">Ташлау</string>
     <string name="sort_by_name">Исем</string>
     <string name="sort_by_unknown">Билгесез</string>
     <string name="unknown">Билгесез</string>

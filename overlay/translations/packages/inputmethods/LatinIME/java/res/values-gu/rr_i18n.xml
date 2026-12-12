@@ -11,6 +11,12 @@
     <string name="space_trackpad_summary">કર્સર ખસેડવા માટે સ્પેસ બાર પર સ્વાઇપ કરો</string>
     <string name="backspace_trackpad">બૅકસ્પેસ કી ટ્રૅકપૅડ</string>
     <string name="backspace_trackpad_summary">શબ્દો ડિલીટ કરવા માટે બૅકસ્પેસ કી પર સ્વાઇપ કરો</string>
+    <string name="swipe_down_for_digits">નંબર માટે નીચે સ્વાઇપ કરો</string>
+    <string name="swipe_down_for_digits_summary">તેના પરનો નંબર ટાઇપ કરવા માટે કી પર નીચે સ્વાઇપ કરો</string>
+    <string name="show_clipboard_suggestions">ક્લિપબોર્ડ સૂચનો</string>
+    <string name="show_clipboard_suggestions_summary">તાજેતરમાં કૉપી કરેલો ટેક્સ્ટ અને ચકાસણી કોડ સૂચવો</string>
+    <string name="clipboard_suggestion_description"><xliff:g id="text" example="482913">%s</xliff:g> પેસ્ટ કરો</string>
+    <string name="clipboard_suggestion_sensitive_description">કૉપી કરેલો ટેક્સ્ટ પેસ્ટ કરો</string>
     <string name="show_longpress_hints">લાંબા દબાવના સંકેતો બતાવો</string>
     <string name="show_longpress_hints_summary">સપોર્ટેડ કી માટે લાંબા દબાવના સંકેત બતાવે છે</string>
     <string name="show_emoji_key">ઇમોજી કી બતાવો</string>

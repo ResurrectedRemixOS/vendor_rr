@@ -6,23 +6,8 @@
     <string name="title_restore_error_less_storage">Nun hai abondu almacenamientu</string>
     <string name="title_restore_error_offline">Nun tienes conexón a internet</string>
     <string name="title_restore_error_generic">Prodúxose un error</string>
-    <string name="message_external_source_blocked" product="tablet">Por seguranza, la tableta nun permite instalar aplicaciones desconocíes d\'esta fonte. Pues camudar esti comportamientu en Configuración.</string>
-    <string name="message_external_source_blocked" product="tv">Por seguranza, la TV nun permite instalar aplicaciones desconocíes d\'esta fonte. Pues camudar esti comportamientu en Configuración.</string>
-    <string name="message_external_source_blocked" product="watch">Pa la to seguranza, el reló nun tien permisu pa instalar aplicaciones desconocíes dende esta fonte. Pues camudar esti comportamientu en Configuración</string>
     <string name="message_external_source_blocked" product="default">Por seguranza, el teléfonu nun permite instalar aplicaciones desconocíes d\'esta fonte. Pues camudar esti comportamientu en Configuración.</string>
     <string name="message_anonymous_source_warning" product="default">        Los datos personales y los del teléfonu son más
-        vulnerables a los ataques d\'aplicaciones desconocíes.
-        Al instalar esta aplicación, aceptes que yes responsable
-        de cualesquier dañu que se produza al preséu o de la
-        perda de datos que resulte del usu de l\'aplicación.
-    </string>
-    <string name="message_anonymous_source_warning" product="tablet">        Los datos personales y los de la tableta son más
-        vulnerables a los ataques d\'aplicaciones desconocíes.
-        Al instalar esta aplicación, aceptes que yes responsable
-        de cualesquier dañu que se produza al preséu o de la
-        perda de datos que resulte del usu de l\'aplicación.
-    </string>
-    <string name="message_anonymous_source_warning" product="tv">        Los datos personales y los de la TV son más
         vulnerables a los ataques d\'aplicaciones desconocíes.
         Al instalar esta aplicación, aceptes que yes responsable
         de cualesquier dañu que se produza al preséu o de la

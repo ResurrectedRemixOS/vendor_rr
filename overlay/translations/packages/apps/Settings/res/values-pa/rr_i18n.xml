@@ -68,23 +68,11 @@
     <string name="lockpattern_settings_enable_dots_title">ਪੈਟਰਨ ਬਿੰਦੀਆਂ ਦਿਖਾਓ</string>
     <string name="max_refresh_rate_title">ਵੱਧ ਤੋਂ ਵੱਧ ਰਿਫ੍ਰੈਸ਼ ਰੇਟ</string>
     <string name="min_refresh_rate_title">ਘੱਟੋ-ਘੱਟ ਰਿਫ੍ਰੈਸ਼ ਰੇਟ</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">ਆਪਣੇ ਟੈਬਲੇਟ ਦੇ ਅਗਲੇ ਪਾਸੇ ਫਿੰਗਰਪ੍ਰਿੰਟ ਸੈਂਸਰ ਲੱਭੋ।</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">ਆਪਣੀ ਡਿਵਾਈਸ ਦੇ ਅਗਲੇ ਪਾਸੇ ਫਿੰਗਰਪ੍ਰਿੰਟ ਸੈਂਸਰ ਲੱਭੋ।</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">ਆਪਣੇ ਫ਼ੋਨ ਦੇ ਅਗਲੇ ਪਾਸੇ ਫਿੰਗਰਪ੍ਰਿੰਟ ਸੈਂਸਰ ਲੱਭੋ।</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">ਆਪਣੇ ਟੈਬਲੇਟ ਦੇ ਪਿਛਲੇ ਪਾਸੇ ਫਿੰਗਰਪ੍ਰਿੰਟ ਸੈਂਸਰ ਲੱਭੋ।</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">ਆਪਣੀ ਡਿਵਾਈਸ ਦੇ ਪਿਛਲੇ ਪਾਸੇ ਫਿੰਗਰਪ੍ਰਿੰਟ ਸੈਂਸਰ ਲੱਭੋ।</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">ਆਪਣੇ ਫ਼ੋਨ ਦੇ ਪਿਛਲੇ ਪਾਸੇ ਫਿੰਗਰਪ੍ਰਿੰਟ ਸੈਂਸਰ ਲੱਭੋ।</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">ਆਪਣੇ ਟੈਬਲੇਟ ਦੇ ਪਾਸੇ ਫਿੰਗਰਪ੍ਰਿੰਟ ਸੈਂਸਰ ਲੱਭੋ।</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">ਆਪਣੀ ਡਿਵਾਈਸ ਦੇ ਪਾਸੇ ਫਿੰਗਰਪ੍ਰਿੰਟ ਸੈਂਸਰ ਲੱਭੋ।</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">ਆਪਣੇ ਫ਼ੋਨ ਦੇ ਪਾਸੇ ਫਿੰਗਰਪ੍ਰਿੰਟ ਸੈਂਸਰ ਲੱਭੋ।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">ਆਪਣੇ ਟੈਬਲੇਟ ਦੇ ਅਗਲੇ ਪਾਸੇ ਸੈਂਸਰ ਨੂੰ ਛੂਹੋ।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">ਆਪਣੀ ਡਿਵਾਈਸ ਦੇ ਅਗਲੇ ਪਾਸੇ ਸੈਂਸਰ ਨੂੰ ਛੂਹੋ।</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">ਆਪਣੇ ਫ਼ੋਨ ਦੇ ਅਗਲੇ ਪਾਸੇ ਸੈਂਸਰ ਨੂੰ ਛੂਹੋ।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">ਆਪਣੇ ਟੈਬਲੇਟ ਦੇ ਪਿਛਲੇ ਪਾਸੇ ਸੈਂਸਰ ਨੂੰ ਛੂਹੋ।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">ਆਪਣੀ ਡਿਵਾਈਸ ਦੇ ਪਿਛਲੇ ਪਾਸੇ ਸੈਂਸਰ ਨੂੰ ਛੂਹੋ।</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">ਆਪਣੇ ਫ਼ੋਨ ਦੇ ਪਿਛਲੇ ਪਾਸੇ ਸੈਂਸਰ ਨੂੰ ਛੂਹੋ।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">ਆਪਣੇ ਟੈਬਲੇਟ ਦੇ ਪਾਸੇ ਸੈਂਸਰ ਨੂੰ ਛੂਹੋ।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">ਆਪਣੀ ਡਿਵਾਈਸ ਦੇ ਪਾਸੇ ਸੈਂਸਰ ਨੂੰ ਛੂਹੋ।</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">ਆਪਣੇ ਫ਼ੋਨ ਦੇ ਪਾਸੇ ਸੈਂਸਰ ਨੂੰ ਛੂਹੋ।</string>
     <string name="show_navbar_hint_title">ਨੈਵੀਗੇਸ਼ਨ ਸੰਕੇਤ</string>
     <string name="show_navbar_hint_summary">ਸਕ੍ਰੀਨ ਦੇ ਹੇਠਾਂ ਨੈਵੀਗੇਸ਼ਨ ਸੰਕੇਤ ਪੱਟੀ ਦਿਖਾਓ</string>

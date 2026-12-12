@@ -7,27 +7,12 @@
     <string name="title_restore_error_less_storage">No vonde memorie di archivazion</string>
     <string name="title_restore_error_offline">Tu sês fûr rêt</string>
     <string name="title_restore_error_generic">Alc al è lât strucj</string>
-    <string name="message_external_source_blocked" product="tablet">Pe tô sigurece, pal moment il to tablet nol à i permès par instalâ aplicazions no cognossudis di cheste origjin. Tu puedis cambiâ cheste opzion tes Impostazions.</string>
-    <string name="message_external_source_blocked" product="tv">Pe tô sigurece, pal moment la tô TV no à i permès par instalâ aplicazions no cognossudis di cheste origjin. Tu puedis cambiâ cheste opzion tes Impostazions.</string>
-    <string name="message_external_source_blocked" product="watch">Pe tô sigurece, pal moment il to orloi nol à i permès par instalâ aplicazions no cognossudis di cheste origjin. Tu puedis cambiâ cheste opzion tes Impostazions.</string>
     <string name="message_external_source_blocked" product="default">Pe tô sigurece, pal moment il to telefon nol à i permès par instalâ aplicazions no cognossudis di cheste origjin. Tu puedis cambiâ cheste opzion tes Impostazions.</string>
     <string name="message_anonymous_source_warning" product="default">
         Il to telefon e i tiei dâts personâi a son plui vulnerabii
         ai atacs di aplicazions no cognossudis. Se tu instalis cheste
         aplicazion tu acetis di jessi responsabil di eventuâi dams
         al to telefon o de eventuâl pierdite di dâts dovude al lôr ûs.
-    </string>
-    <string name="message_anonymous_source_warning" product="tablet">
-        Il to tablet e i tiei dâts personâi a son plui vulnerabii
-        ai atacs di aplicazions no cognossudis. Se tu instalis cheste
-        aplicazion tu acetis di jessi responsabil di eventuâi dams
-        al to tablet o de eventuâl pierdite di dâts dovude al lôr ûs.
-    </string>
-    <string name="message_anonymous_source_warning" product="tv">
-        La tô TV e i tiei dâts personâi a son plui vulnerabii
-        ai atacs di aplicazions no cognossudis. Se tu instalis cheste
-        aplicazion tu acetis di jessi responsabil di eventuâi dams
-        ae tô TV o de eventuâl pierdite di dâts dovude al lôr ûs.
     </string>
     <string name="message_restore_error_offline">
         Par ripristinâ cheste aplicazion, controle la tô conession a internet e torne prove

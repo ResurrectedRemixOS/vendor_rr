@@ -1,26 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="helplines_name">Гарачыя лініі</string>
-    <string name="helplines_loading">"Ідзе загрузка…"</string>
-    <string name="helplines_empty">Гарачыя лініі не знойдзены.\nУстаўце SIM-картку і паспрабуйце яшчэ раз</string>
-    <string name="helplines_help">"Даведка"</string>
-    <string name="helplines_help_title">Гэтыя нумары бяспечна выклікаць</string>
-    <string name="helplines_help_message">Ніводзін з гэтых нумароў не з\'яўляецца ў гісторыі вашых выклікаў.\nНацісніце любы элемент, каб атрымаць дадатковую інфармацыю</string>
-    <string name="helplines_help_more_message">Спіс гарачых ліній запаўняецца інфармацыяй, якую ўручную абнаўляюць удзельнікі. Калі вы знайшлі адсутнюю або няправільную інфармацыю, калі ласка, напішыце нам на <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g></string>
-    <string name="helpline_button_more">"Яшчэ"</string>
-    <string name="unknown_helpline_name">Невядомая арганізацыя</string>
-    <string name="helpline_name">"Назва"</string>
-    <string name="helpline_org">"Арганізацыя"</string>
-    <string name="helpline_categories">"Катэгорыі"</string>
-    <string name="helpline_number">"Нумар"</string>
-    <string name="helpline_website">"Вэб-сайт"</string>
-    <string name="helpline_language_cree">Крыі</string>
-    <string name="helpline_language_english">"Англійская"</string>
-    <string name="helpline_language_french">"Французская"</string>
-    <string name="helpline_language_german">"Нямецкая"</string>
-    <string name="helpline_language_inuktitut">Інуктытут</string>
-    <string name="helpline_language_ojibway">Аджыбва</string>
-    <string name="helpline_language_turkish">"Турэцкая"</string>
     <string name="helpline_category_abuse">Гвалт</string>
     <string name="helpline_category_acohol">Алкаголь</string>
     <string name="helpline_category_addiction">Залежнасць</string>
@@ -69,4 +48,25 @@
     <string name="helpline_category_war">Вайна</string>
     <string name="helpline_category_women">Жанчыны</string>
     <string name="helpline_category_youth">Моладзь</string>
+    <string name="helplines_name">Гарачыя лініі</string>
+    <string name="helplines_loading">"Ідзе загрузка…"</string>
+    <string name="helplines_empty">Гарачыя лініі не знойдзены.\nУстаўце SIM-картку і паспрабуйце яшчэ раз</string>
+    <string name="helplines_help">"Даведка"</string>
+    <string name="helplines_help_title">Гэтыя нумары бяспечна выклікаць</string>
+    <string name="helplines_help_message">Ніводзін з гэтых нумароў не з\'яўляецца ў гісторыі вашых выклікаў.\nНацісніце любы элемент, каб атрымаць дадатковую інфармацыю</string>
+    <string name="helplines_help_more_message">Спіс гарачых ліній запаўняецца інфармацыяй, якую ўручную абнаўляюць удзельнікі. Калі вы знайшлі адсутнюю або няправільную інфармацыю, калі ласка, напішыце нам на <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g></string>
+    <string name="helpline_button_more">"Яшчэ"</string>
+    <string name="unknown_helpline_name">Невядомая арганізацыя</string>
+    <string name="helpline_name">"Назва"</string>
+    <string name="helpline_org">"Арганізацыя"</string>
+    <string name="helpline_categories">"Катэгорыі"</string>
+    <string name="helpline_number">"Нумар"</string>
+    <string name="helpline_website">"Вэб-сайт"</string>
+    <string name="helpline_language_cree">Крыі</string>
+    <string name="helpline_language_english">"Англійская"</string>
+    <string name="helpline_language_french">"Французская"</string>
+    <string name="helpline_language_german">"Нямецкая"</string>
+    <string name="helpline_language_inuktitut">Інуктытут</string>
+    <string name="helpline_language_ojibway">Аджыбва</string>
+    <string name="helpline_language_turkish">"Турэцкая"</string>
 </resources>

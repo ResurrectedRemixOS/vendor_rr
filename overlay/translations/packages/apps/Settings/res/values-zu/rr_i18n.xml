@@ -68,23 +68,11 @@
     <string name="lockpattern_settings_enable_dots_title">Bonisa amachashaza ephethini</string>
     <string name="max_refresh_rate_title">Izinga eliphezulu lokuvuselela</string>
     <string name="min_refresh_rate_title">Izinga elincane lokuvuselela</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Thola inzwa yesigxivizo somunwe ngaphambili ethebhulethini yakho.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Thola inzwa yesigxivizo somunwe ngaphambili kudivayisi yakho.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">Thola inzwa yesigxivizo somunwe ngaphambili kufoni yakho.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Thola inzwa yesigxivizo somunwe ngemuva kwethebhulethi yakho.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Thola inzwa yesigxivizo somunwe ngemuva kwedivayisi yakho.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Thola inzwa yesigxivizo somunwe ngemuva kwefoni yakho.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Thola inzwa yesigxivizo somunwe ohlangothini lwethebhulethi yakho.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Thola inzwa yesigxivizo somunwe ohlangothini ledivayisi yakho.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">Thola inzwa yesigxivizo somunwe ohlangothini lwefoni yakho.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Thinta inzwa ngaphambili kwethebhulethi yakho.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Thinta inzwa ngaphambili kudivayisi yakho.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Thinta inzwa ngaphambili kufoni yakho.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Thinta inzwa ngemuva kwethebhulethi yakho.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Thinta inzwa ngemuva kwedivayisi yakho.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Thinta inzwa ngemuva kwefoni yakho.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Thinta inzwa ohlangothini lwethebhulethi yakho.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Thinta inzwa ohlangothini ledivayisi yakho.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Thinta inzwa ohlangothini lwefoni yakho.</string>
     <string name="show_navbar_hint_title">Isiphakamiso sokuzula</string>
     <string name="show_navbar_hint_summary">Bonisa ibha yesiphakamiso sokuzula ngaphansi kwesikrini</string>
@@ -131,5 +119,5 @@
     <string name="status_iccid">I-ICCID</string>
     <string name="testing_sim_toolkit">Amathuluzi e-SIM</string>
     <string name="platform_compat_target_sdk_title">Inikwe amandla ye-targetSdkVersion &gt;= <xliff:g id="number" example="29">%d</xliff:g></string>
-    <string name="personal_context_title">Umphathi Wombhalo Womuntu Siqu</string>
+    <string name="personal_context_title">Personal Context Manager</string>
 </resources>

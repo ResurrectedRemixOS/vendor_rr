@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="type_incoming">Керүче шалтырату</string>
+    <string name="type_missed">Алынмаган шалтырату</string>
+    <string name="type_voicemail">Тавыш почтасы</string>
+    <string name="voicemail_string">Тавыш почтасы</string>
+    <string name="new_call_log_unknown">Билгесез</string>
+</resources>

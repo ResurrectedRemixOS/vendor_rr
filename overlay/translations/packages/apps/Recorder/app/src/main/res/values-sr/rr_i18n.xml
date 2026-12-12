@@ -12,7 +12,7 @@
     <string name="record_again">Снимите поново</string>
     <string name="confirm_result_title">Користити снимак?</string>
     <string name="confirm_result_message">Да ли желите да користите последњи снимак?</string>
-    <string name="sound_recording_title_paused">"Паузирано"</string>
+    <string name="sound_recording_title_paused">Паузирано</string>
     <string name="settings_title">"Подешавања"</string>
     <string name="settings_location_message">Означите снимке тренутном локацијом</string>
     <string name="settings_quality_high">Снимај у високом квалитету</string>

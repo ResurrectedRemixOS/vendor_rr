@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name">"गैलरी"</string>
-    <string name="app_permissions_toast">उपयोगकर्ता ने अनुमतियां नहीं दी हैं।</string>
+    <string name="app_permissions_toast">उपयोगकर्ता द्वारा अनुमतियां नहीं दी गईं।</string>
     <string name="reels_title">रील्स</string>
     <string name="albums_title">"एल्बम"</string>
     <string name="categories_title">"कैटगरी"</string>
@@ -31,7 +31,7 @@
     <string name="file_action_information">"जानकारी"</string>
     <string name="file_action_move_to_trash">"ट्रैश में ले जाएं"</string>
     <string name="file_action_remove_from_favorites">पसंदीदा से हटाएं</string>
-    <string name="file_action_restore_from_trash">ट्रैश से वापस लाएं</string>
+    <string name="file_action_restore_from_trash">ट्रैश से पुनर्स्थापित करें</string>
     <string name="file_action_share">"शेयर करें"</string>
     <string name="file_action_use_as">इसके रूप में उपयोग करें</string>
     <string name="file_action_undo_action">"पहले जैसा करें"</string>
@@ -55,7 +55,7 @@
     <string name="edge_tap_navigation_enable_title">किनारे पर टैप करके नेविगेशन</string>
     <string name="edge_tap_navigation_enabled_description">मीडिया के बीच जाने के लिए स्क्रीन के बाएं या दाएं किनारे पर टैप करें</string>
     <string name="double_tap_to_seek_enabled_title">डबल-टैप से सीक करना चालू करें</string>
-    <string name="double_tap_to_seek_enabled_description">वीडियो के बाएं या दाएं हिस्से पर डबल-टैप करके पीछे या आगे जाएं</string>
+    <string name="double_tap_to_seek_enabled_description">वीडियो के बाईं या दाईं ओर दो बार टैप करके पीछे या आगे छोड़ें</string>
     <string name="double_tap_to_seek_seconds_title">वीडियो पर डबल-टैप करके आगे/पीछे जाएं</string>
     <string name="double_tap_to_seek_seconds_description">डबल-टैप करने पर कितने सेकंड छोड़ने हैं</string>
     <string name="hide_native_seek_buttons_title">नेटिव सीक बटन छिपाएं</string>

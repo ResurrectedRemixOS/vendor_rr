@@ -46,14 +46,14 @@
     <string name="pickup_sensor_title">पिकअप सेंसर</string>
     <string name="proximity_sensor_title">प्रॉक्सिमिटी सेंसर</string>
     <string name="hand_wave_gesture_title">हाथ हिलाना</string>
-    <string name="hand_wave_gesture_summary">हाथ हिलाने पर सूचनाओं की पल्स दिखाएं</string>
+    <string name="hand_wave_gesture_summary">हाथ हिलाने पर पल्स सूचनाएं</string>
     <string name="hand_wave_gesture_flat_title">स्थिति पहचानें</string>
     <string name="hand_wave_gesture_flat_summary">पल्स तभी दिखाएं जब फ़ोन किसी समतल सतह पर सीधा रखा हो</string>
     <string name="pick_up_gesture_title">पिक-अप</string>
     <string name="pick_up_gesture_summary">उठाने पर सूचनाओं की पल्स दिखाएं</string>
     <string name="pick_up_wake_gesture_summary">उठाने पर डिवाइस जगाएं</string>
     <string name="pocket_gesture_title">जेब</string>
-    <string name="pocket_gesture_summary">जेब से निकालने पर सूचनाओं की पल्स दिखाएं</string>
+    <string name="pocket_gesture_summary">जेब से निकालने पर पल्स नोटिफिकेशन</string>
     <string name="proximity_wake_title">प्रॉक्सिमिटी से जगाना</string>
     <string name="proximity_wake_enable_title">प्रॉक्सिमिटी से जगाना</string>
     <string name="proximity_wake_enable_summary">हाथ हिलाने पर डिवाइस जगाएं</string>
@@ -72,8 +72,8 @@
     <string name="lift_to_silence_title">उठाकर घंटी बंद करें</string>
     <string name="lift_to_silence_summary">आने वाली कॉल शांत करने के लिए फ़ोन उठाएं। यह तभी काम करता है जब फ़ोन समतल रखा हुआ हो</string>
     <string name="action_none">"बंद करें"</string>
-    <string name="action_launch_camera">कैमरा शुरू करें</string>
-    <string name="action_torch">टॉर्च चालू/बंद करें</string>
+    <string name="action_launch_camera">कैमरा लॉन्च करें</string>
+    <string name="action_torch">टॉर्च टॉगल करें</string>
     <string name="feedback_intensity_title">हैप्टिक फ़ीडबैक की तीव्रता</string>
     <string name="feedback_intensity_summary">डबल-ट्विस्ट और चॉप-चॉप क्रियाओं के लिए हैप्टिक फ़ीडबैक की तीव्रता</string>
     <string name="feedback_intensity_none">"बंद है"</string>
@@ -85,7 +85,7 @@
     <string name="none">"कोई नहीं"</string>
     <string name="button_panel_title">अतिरिक्त बटन</string>
     <string name="button_swap_title">बटन बदलें</string>
-    <string name="button_swap_summary">हाल के और बैक बटन का क्रम बदलें</string>
+    <string name="button_swap_summary">हालिया और बैक बटन का क्रम बदलें</string>
     <string name="fingerprint_title">"फ़िंगरप्रिंट"</string>
     <string name="fingerprint_as_home_title">फ़िंगरप्रिंट को होम के रूप में</string>
     <string name="fingerprint_as_home_summary">फ़िंगरप्रिंट सेंसर को होम बटन की तरह इस्तेमाल करें</string>

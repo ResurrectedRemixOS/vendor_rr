@@ -11,6 +11,12 @@
     <string name="space_trackpad_summary">କର୍ସର ସରାଇବା ପାଇଁ ସ୍ପେସ୍ ବାର୍ ଉପରେ ସ୍ୱାଇପ୍ କରନ୍ତୁ</string>
     <string name="backspace_trackpad">ବ୍ୟାକସ୍ପେସ୍ କୀ ଟ୍ରାକପ୍ୟାଡ୍</string>
     <string name="backspace_trackpad_summary">ଶବ୍ଦ ଡିଲିଟ୍ କରିବା ପାଇଁ ବ୍ୟାକସ୍ପେସ୍ କୀ ଉପରେ ସ୍ୱାଇପ୍ କରନ୍ତୁ</string>
+    <string name="swipe_down_for_digits">ସଂଖ୍ୟା ପାଇଁ ତଳକୁ ସ୍ୱାଇପ କରନ୍ତୁ</string>
+    <string name="swipe_down_for_digits_summary">ଏକ କୀ ଉପରେ ତଳକୁ ସ୍ୱାଇପ କରି ଏହାରେ ଦେଖାଯାଉଥିବା ସଂଖ୍ୟା ଟାଇପ କରନ୍ତୁ</string>
+    <string name="show_clipboard_suggestions">କ୍ଲିପବୋର୍ଡ ପରାମର୍ଶ</string>
+    <string name="show_clipboard_suggestions_summary">ସମ୍ପ୍ରତି କପି ହୋଇଥିବା ଟେକ୍ସଟ ଏବଂ ଯାଞ୍ଚ କୋଡ ପରାମର୍ଶ ଦିଅନ୍ତୁ</string>
+    <string name="clipboard_suggestion_description"><xliff:g id="text" example="482913">%s</xliff:g> ପେଷ୍ଟ କରନ୍ତୁ</string>
+    <string name="clipboard_suggestion_sensitive_description">କପି ହୋଇଥିବା ଟେକ୍ସଟ ପେଷ୍ଟ କରନ୍ତୁ</string>
     <string name="show_longpress_hints">ଲଙ୍ଗ-ପ୍ରେସ୍ କୀ ସୂଚନା ଦେଖାନ୍ତୁ</string>
     <string name="show_longpress_hints_summary">ସମର୍ଥିତ କୀ ପାଇଁ ଲଙ୍ଗ-ପ୍ରେସ୍ ସୂଚନା ଦେଖାଏ</string>
     <string name="show_emoji_key">ଇମୋଜି କୀ ଦେଖାନ୍ତୁ</string>

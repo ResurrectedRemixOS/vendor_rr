@@ -158,6 +158,8 @@
     <string name="hardware_keys_action_last_app">နောက်ဆုံးအက်ပ်</string>
     <string name="hardware_keys_action_split_screen">"မျက်နှာပြင် ခွဲ၍ပြသခြင်း"</string>
     <string name="hardware_keys_action_kill_app">ရှေ့ဆုံးအက်ပ်ကို ပိတ်ရန်</string>
+    <string name="hardware_keys_action_partial_screenshot">တစ်စိတ်တစ်ပိုင်း ဖန်သားပြင်ပုံ</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">ဆက်တိုက် အသံပုံစံ ပြောင်းရန်</string>
     <string name="camera_sleep_on_release_title">ဖန်သားပြင် ချောင်းကြည့်ခြင်း</string>
     <string name="camera_sleep_on_release_summary">ခလုတ်ကို ကိုင်ထားသည့်အတိုင်းသာ ဖန်သားပြင် ဖွင့်ထားမည်ဖြစ်သည်</string>
     <string name="camera_launch_title">ကင်မရာဖွင့်ရန်</string>
@@ -384,8 +386,8 @@
     <string name="network_traffic_mode_down">ဒေါင်းလုဒ်သာ</string>
     <string name="network_traffic_mode_all">အပ်လုဒ်နှင့် ဒေါင်းလုဒ်</string>
     <string name="network_traffic_position_title">နေရာ</string>
-    <string name="network_traffic_autohide">အလိုအလျောက် ဝှက်ရန်</string>
-    <string name="network_traffic_autohide_summary">လှုပ်ရှားမှု မရှိသောအခါ အသွားအလာ စောင့်ကြည့်မှုကို ဝှက်ရန်</string>
+    <string name="network_traffic_autohide">အလုပ်မလုပ်သောအခါ ဖျောက်ရန်</string>
+    <string name="network_traffic_autohide_summary">ဤနေရာတွင် သတ်မှတ်ထားသော အမြန်နှုန်းအောက်တွင်</string>
     <string name="network_traffic_hide_arrows">မြားများကို ဝှက်ရန်</string>
     <string name="network_traffic_hide_arrows_summary">အပ်လုဒ်နှင့် ဒေါင်းလုဒ် အပြိုင်းအရပ် မြားများကို ဝှက်ရန်</string>
     <string name="network_traffic_units_title">အသွားအလာ တိုင်းတာမှု ယူနစ်များ</string>

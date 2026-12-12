@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="call_custom"><xliff:g id="custom">%s</xliff:g> କଲ କରନ୍ତୁ</string>
+    <string name="call_home">"ଘର ନମ୍ବର୍‌କୁ କଲ୍ କରନ୍ତୁ"</string>
+    <string name="call_mobile">"ମୋବାଇଲ୍‍କୁ କଲ୍‍ କରନ୍ତୁ"</string>
+    <string name="call_work">"କାର୍ଯ୍ୟ ନମ୍ବର୍‌କୁ କଲ୍ କରନ୍ତୁ"</string>
+    <string name="call_fax_work">"କାର୍ଯ୍ୟ ଫାକ୍ସ ନମ୍ବର୍‌କୁ କଲ୍ କରନ୍ତୁ"</string>
+    <string name="call_fax_home">"ଘର ଫାକ୍ସ ନମ୍ବର୍‌କୁ କଲ୍ କରନ୍ତୁ"</string>
+    <string name="call_pager">"ପେଜର୍‍ ନମ୍ୱର୍‌କୁ କଲ୍‍ କରନ୍ତୁ"</string>
+    <string name="call_other">କଲ</string>
+    <string name="call_callback">"କଲବ୍ୟାକ୍‍ ନମ୍ବର୍‌ରେ କ‍ଲ୍‍ କରନ୍ତୁ"</string>
+    <string name="call_car">"କାର୍‍ ଫୋନ୍‌କୁ କଲ୍‍ କରନ୍ତୁ"</string>
+    <string name="call_company_main">"କମ୍ପାନୀର ମୁଖ୍ୟ ଫୋନ୍‍କୁ କଲ୍‍ କରନ୍ତୁ"</string>
+    <string name="call_isdn">"ISDN ଫୋନ୍‍ ନମ୍ବର୍‍କୁ କଲ୍‍ କରନ୍ତୁ"</string>
+    <string name="call_main">"ମୁଖ୍ୟ ନମ୍ବର୍‌କୁ କଲ୍ କରନ୍ତୁ"</string>
+    <string name="call_other_fax">"ଫାକ୍ସ ନମ୍ବର୍‍କୁ କଲ୍‍ କରନ୍ତୁ"</string>
+    <string name="call_radio">"ରେଡ଼ିଓ ଫୋନ୍ ନମ୍ବର୍‌କୁ କଲ୍ କରନ୍ତୁ"</string>
+    <string name="call_telex">"ଟେଲେକ୍ସ ନମ୍ବର୍‌କୁ କଲ୍ କରନ୍ତୁ"</string>
+    <string name="call_tty_tdd">"TTY/TDD ନମ୍ବର୍‌କୁ କଲ୍ କରନ୍ତୁ"</string>
+    <string name="call_work_mobile">"ୱର୍କ ମୋବାଇଲକୁ କଲ୍ କରନ୍ତୁ"</string>
+    <string name="call_work_pager">"କାର୍ଯ୍ୟ ପେଜର୍‍ ନମ୍ବର୍‍କୁ କଲ୍‍ କରନ୍ତୁ"</string>
+    <string name="call_assistant"><xliff:g id="assistant">%s</xliff:g> କଲ କରନ୍ତୁ</string>
+    <string name="call_mms">"MMS ନମ୍ବର୍‌କୁ କଲ୍ କରନ୍ତୁ"</string>
+    <string name="sms_custom"><xliff:g id="custom">%s</xliff:g> କୁ ଟେକ୍ସଟ କରନ୍ତୁ</string>
+    <string name="sms_home">"ଘର ଫୋନ୍‍ ନମ୍ବର୍‍କୁ SMS ପଠାନ୍ତୁ"</string>
+    <string name="sms_mobile">"ମୋବାଇଲ୍‍ ନମ୍ବର୍‍କୁ SMS ପଠାନ୍ତୁ"</string>
+    <string name="sms_work">"କାର୍ଯ୍ୟସ୍ଥଳୀ ଫୋନ୍‍ ନମ୍ବର୍‍କୁ SMS ପଠାନ୍ତୁ"</string>
+    <string name="sms_fax_work">"ୱର୍କ ଫାକ୍ସ ନମ୍ବର୍‌କୁ SMS ପଠାନ୍ତୁ"</string>
+    <string name="sms_fax_home">"ଘର ଫ୍ୟାକ୍ସ ନମ୍ବର୍‍କୁ SMS ପଠାନ୍ତୁ"</string>
+    <string name="sms_pager">"ପେଜର୍‍ ନମ୍ବର୍‍କୁ SMS ପଠାନ୍ତୁ"</string>
+    <string name="sms_other">"SMS"</string>
+    <string name="sms_callback">"କଲବ୍ୟାକ୍‍ ଫୋନ୍‍ ନମ୍ବର୍‍କୁ SMS ପଠାନ୍ତୁ"</string>
+    <string name="sms_car">"କାର୍‍ ଫୋନ୍‍କୁ SMS ପଠାନ୍ତୁ"</string>
+    <string name="sms_company_main">"କମ୍ପାନୀ ମୁଖ୍ୟ ଫୋନ୍‍କୁ SMS ପଠାନ୍ତୁ"</string>
+    <string name="sms_isdn">"ISDN ଫୋନ୍‍ ନମ୍ବର୍‍କୁ SMS ପଠାନ୍ତୁ"</string>
+    <string name="sms_main">"ମୁଖ୍ୟ ଫୋନ୍‍ ନମ୍ବର୍‍କୁ SMS ପଠାନ୍ତୁ"</string>
+    <string name="sms_other_fax">"ଫାକ୍ସ ନମ୍ବର୍‍କୁ SMS ପଠାନ୍ତୁ"</string>
+    <string name="sms_radio">"ରେଡିଓ ନମ୍ବର୍‍କୁ SMS ପଠାନ୍ତୁ"</string>
+    <string name="sms_telex">"ଟେଲେକ୍ସ ନମ୍ବର୍‍କୁ SMS ପଠାନ୍ତୁ"</string>
+    <string name="sms_tty_tdd">"TTY/TDD ନମ୍ବର୍‍କୁ SMS ପଠାନ୍ତୁ"</string>
+    <string name="sms_work_mobile">"କାର୍ଯ୍ୟସ୍ଥଳୀ ମୋବାଇଲ୍‍ ନମ୍ବର୍‍କୁ SMS ପଠାନ୍ତୁ"</string>
+    <string name="sms_work_pager">"କାର୍ଯ୍ୟ ପେଜର୍ ନମ୍ବର୍‌କୁ SMS ପଠାନ୍ତୁ"</string>
+    <string name="sms_assistant">"<xliff:g id="ASSISTANT">%s</xliff:g>କୁ SMS ପଠାନ୍ତୁ"</string>
+    <string name="sms_mms">"MMS ପଠାନ୍ତୁ"</string>
+    <string name="clearFrequentsConfirmation_title">"ପ୍ରାୟତଃ ସମ୍ପର୍କ କରାଯାଉଥିବାକୁ ଖାଲି କରିବେ?"</string>
+    <string name="clearFrequentsConfirmation">"ଆପଣଙ୍କୁ ଯୋଗାଯୋଗ ଏବଂ ଫୋନ୍ ଆପ୍‌ରୁ ପ୍ରାୟତଃ ସମ୍ପର୍କ କରାଯାଉଥିବା ସୂଚୀକୁ ଡିଲିଟ୍ କରିବା ସହ ନିଜ ଇମେଲ୍ ଆପ୍‌କୁ ନିଜର ଠିକଣା ପସନ୍ଦକୁ ମୂଳରୁ ଜାଣିବା ପାଇଁ ବାଧ୍ୟ କରିବାକୁ ହେବ।"</string>
+    <string name="clearFrequentsProgress_title">"ପ୍ରାୟତଃ ସମ୍ପର୍କ କରାଯାଉଥିବାକୁ ଖାଲି କରାଯାଉଛି…"</string>
+    <string name="directory_search_label">"ଡାଇରେକ୍ଟୋରୀ"</string>
+    <string name="directory_search_label_work">"କାର୍ଯ୍ୟ ଡାଇରେକ୍ଟୋରୀ"</string>
+    <string name="missing_name">"(କୌଣସି ନାମ ନାହିଁ)"</string>
+    <string name="view_updates_from_group">"ଅପଡେଟ୍‌ଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ"</string>
+    <string name="account_phone">କେବଳ ଡିଭାଇସରେ, ସିଙ୍କ ହୋଇନାହିଁ</string>
+    <string name="nameLabelsGroup">"ନାମ"</string>
+    <string name="nicknameLabelsGroup">"ଡାକନାମ"</string>
+    <string name="full_name">"ନାମ"</string>
+    <string name="name_given">"ପ୍ରଥମ ନାମ"</string>
+    <string name="name_family">"ଶେଷ ନାମ"</string>
+    <string name="name_prefix">"ନାମ ପ୍ରିଫିକ୍ସ"</string>
+    <string name="name_middle">"ମଧ୍ୟ ନାମ"</string>
+    <string name="name_suffix">"ନାମ ସଫିକ୍ସ"</string>
+    <string name="name_phonetic">"ଫୋନେଟିକ୍ ନାମ"</string>
+    <string name="name_phonetic_given">"ଫୋନେଟିକ୍‍ ପ୍ରଥମ ନାମ"</string>
+    <string name="name_phonetic_middle">"ଫୋନେଟିକ୍ ମଧ୍ୟ ନାମ"</string>
+    <string name="name_phonetic_family">"ଫୋନେଟିକ୍‍ ଶେଷ ନାମ"</string>
+    <string name="phoneLabelsGroup">"ଫୋନ"</string>
+    <string name="emailLabelsGroup">"ଇମେଲ"</string>
+    <string name="postalLabelsGroup">"ଠିକଣା"</string>
+    <string name="imLabelsGroup">IM</string>
+    <string name="organizationLabelsGroup">"ସଂସ୍ଥା"</string>
+    <string name="relationLabelsGroup">"ସମ୍ପର୍କ"</string>
+    <string name="eventLabelsGroup">"ସ୍ୱତନ୍ତ୍ର ତାରିଖ"</string>
+    <string name="sms">"SMS"</string>
+    <string name="postal_address">"ଠିକଣା"</string>
+    <string name="ghostData_company">"କମ୍ପାନୀ"</string>
+    <string name="ghostData_title">"ଟାଇଟଲ୍"</string>
+    <string name="label_notes">"ନୋଟ୍"</string>
+    <string name="label_sip_address">SIP</string>
+    <string name="websiteLabelsGroup">"ୱେବସାଇଟ୍"</string>
+    <string name="groupsLabel">ଗୋଷ୍ଠୀ</string>
+    <string name="email_home">"ଘର ଇମେଲ୍ ଠିକଣାରେ ଇମେଲ୍ କରନ୍ତୁ"</string>
+    <string name="email_mobile">"ମୋବାଇଲ୍‍‍‍‍କୁ ଇମେଲ୍ ପଠାନ୍ତୁ"</string>
+    <string name="email_work">"କାର୍ଯ୍ୟସ୍ଥଳୀକୁ ଇମେଲ୍‍ ପଠାନ୍ତୁ"</string>
+    <string name="email_other">"ଇମେଲ"</string>
+    <string name="email_custom"><xliff:g id="custom">%s</xliff:g> କୁ ଇମେଲ କରନ୍ତୁ</string>
+    <string name="email">"ଇମେଲ"</string>
+    <string name="postal_street">"ମାର୍ଗ"</string>
+    <string name="postal_city">"ସହର"</string>
+    <string name="postal_region">"ରାଜ୍ୟ"</string>
+    <string name="postal_postcode">"ZIP କୋଡ୍"</string>
+    <string name="postal_country">"ଦେଶ"</string>
+    <string name="map_home">"ଘର ଠିକଣା ଦେଖନ୍ତୁ"</string>
+    <string name="map_work">"କାର୍ଯ୍ୟସ୍ଥଳୀ ଠିକଣା ଦେଖନ୍ତୁ"</string>
+    <string name="map_other">"ଠିକଣା ଦେଖନ୍ତୁ"</string>
+    <string name="map_custom"><xliff:g id="custom">%s</xliff:g> ଠିକଣା ଦେଖନ୍ତୁ</string>
+    <string name="chat_aim">"AIM ବ୍ୟବହାର କରି ଚା‍ଟ୍‍ କରନ୍ତୁ"</string>
+    <string name="chat_msn">"Windows Live ବ୍ୟବହାର କରି ଚାଟ୍ କରନ୍ତୁ"</string>
+    <string name="chat_yahoo">"Yahoo ବ୍ୟବହାର କରି ଚାଟ୍‍ କରନ୍ତୁ"</string>
+    <string name="chat_skype">"Skype ବ୍ୟବହାର କରି ଚାଟ୍‍ କରନ୍ତୁ"</string>
+    <string name="chat_qq">"QQ ବ୍ୟବହାର କରି ଚାଟ୍‍ କରନ୍ତୁ"</string>
+    <string name="chat_gtalk">"Google Talk ବ୍ୟବହାର କରି ଚାଟ୍‍ କରନ୍ତୁ"</string>
+    <string name="chat_icq">"ICQ ବ୍ୟବହାର କରି ଚା‍ଟ୍‍ କରନ୍ତୁ"</string>
+    <string name="chat_jabber">"Jabber ବ୍ୟବହାର କରି ଚାଟ୍‍ କରନ୍ତୁ"</string>
+    <string name="chat">"ଚାଟ୍ କରନ୍ତୁ"</string>
+    <string name="display_options_sort_list_by">"ଏହି ଅନୁସାରେ ସଜାନ୍ତୁ"</string>
+    <string name="display_options_sort_by_given_name">"ପ୍ରଥମ ନାମ"</string>
+    <string name="display_options_sort_by_family_name">"ଶେଷ ନାମ"</string>
+    <string name="display_options_view_names_as">"ନାମ ଫର୍ମାଟ୍"</string>
+    <string name="display_options_view_given_name_first">"ପ୍ରଥମେ ପ୍ରଥମ ନାମ"</string>
+    <string name="display_options_view_family_name_first">"ପ୍ରଥମେ ଶେଷ ନାମ"</string>
+    <string name="menu_clear_frequents">ବାରମ୍ବାର ଯୋଗାଯୋଗ ସଫା କରନ୍ତୁ</string>
+    <string name="action_menu_back_from_search">"ସର୍ଚ୍ଚ କରିବା ବନ୍ଦ କରନ୍ତୁ"</string>
+    <string name="description_clear_search">"ସର୍ଚ୍ଚ ଖାଲି କରନ୍ତୁ"</string>
+    <string name="select_account_dialog_title">"ଆକାଉଣ୍ଟ"</string>
+    <string name="set_default_account">"କଲ୍‌ ପାଇଁ ଏହାକୁ ସର୍ବଦା ବ୍ୟବହାର କରନ୍ତୁ"</string>
+    <string name="call_with_a_note">"ଏକ ନୋଟ୍ ସହ କଲ୍ କରନ୍ତୁ"</string>
+    <string name="call_subject_hint">କଲ ସହ ପଠାଇବାକୁ ଏକ ନୋଟ ଟାଇପ କରନ୍ତୁ ...</string>
+    <string name="send_and_call_button">"ପଠାନ୍ତୁ ଓ କଲ୍ କରନ୍ତୁ"</string>
+    <string name="tab_title"><xliff:g id="title">%1$s</xliff:g> ଟ୍ୟାବ।</string>
+    <plurals name="tab_title_with_unread_items">
+        <item quantity="one"><xliff:g id="title">%1$s</xliff:g> ଟ୍ୟାବ। <xliff:g id="count">%2$d</xliff:g> ଟି ଅପଠିତ ଆଇଟମ।</item>
+        <item quantity="other"><xliff:g id="title">%1$s</xliff:g> ଟ୍ୟାବ। <xliff:g id="count">%2$d</xliff:g> ଟି ଅପଠିତ ଆଇଟମ।</item>
+    </plurals>
+    <string name="description_search_video_call">"ଭିଡିଓ କଲ୍ କରନ୍ତୁ"</string>
+</resources>

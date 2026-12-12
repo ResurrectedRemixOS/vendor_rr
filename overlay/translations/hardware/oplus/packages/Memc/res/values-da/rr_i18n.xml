@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Forbedring af videobevægelse</string>
+    <string name="memc_summary">MEMC-baseret billedinterpolationsteknologi gør animationer mere flydende.</string>
+    <string name="memc_supported_apps">Understøttede apps</string>
+    <string name="memc_effect">Optimeringseffekt</string>
+    <string name="memc_effect_60">Forøg til 60 fps</string>
+    <string name="memc_effect_120">Forøg til 120 fps</string>
+    <string name="memc_effect_120_summary">Jævnere skærm, men højere strømforbrug</string>
+    <string name="memc_apps_empty">Apps vises her, når forbedring af videobevægelse er slået til, mens du afspiller en video i dem.</string>
+    <string name="memc_starting">Slår Bevægelsesglatning til</string>
+    <string name="memc_starting_120">Slår Hyper-bevægelsesglatning til</string>
+    <string name="memc_footer">Virker ved afspilning af videoer på fuld skærm i liggende retning. Batteriforbruget øges.</string>
+</resources>

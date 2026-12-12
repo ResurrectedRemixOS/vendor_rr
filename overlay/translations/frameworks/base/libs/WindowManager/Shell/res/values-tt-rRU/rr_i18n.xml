@@ -3,4 +3,5 @@
     <string name="pip_phone_settings">Көйләүләр</string>
     <string name="bubble_content_description_single"><xliff:g id="app_name" example="YouTube">%2$s</xliff:g>: <xliff:g id="notification_title" example="some title">%1$s</xliff:g></string>
     <string name="letterbox_restart_cancel">Баш тарту</string>
+    <string name="desktop_mode_layout_menu_immersive_button_text">Чумдыручы</string>
 </resources>

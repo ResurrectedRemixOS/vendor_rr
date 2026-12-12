@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="call_incoming_swipe_to_answer">ଉଠାଇବାକୁ ଉପରକୁ ସ୍ୱାଇପ କରନ୍ତୁ</string>
+    <string name="call_incoming_swipe_to_reject">ପ୍ରତ୍ୟାଖ୍ୟାନ ପାଇଁ ତଳକୁ ସ୍ୱାଇପ କରନ୍ତୁ</string>
+    <string name="a11y_incoming_call_swipe_to_answer">କଲ ଉଠାଇବାକୁ ଦୁଇ ଆଙ୍ଗୁଠିରେ ଉପରକୁ କିମ୍ବା ପ୍ରତ୍ୟାଖ୍ୟାନ ପାଇଁ ତଳକୁ ସ୍ୱାଇପ କରନ୍ତୁ</string>
+    <string name="call_incoming_will_disconnect">ଏହି କଲ ଉଠାଇଲେ ଆପଣଙ୍କ ଭିଡିଓ କଲ ସମାପ୍ତ ହେବ</string>
+    <string name="a11y_call_incoming_decline_description">"ଅଗ୍ରାହ୍ୟ କରନ୍ତୁ"</string>
+    <string name="call_incoming_decline">"ଅଗ୍ରାହ୍ୟ କରନ୍ତୁ"</string>
+    <string name="a11y_call_incoming_answer_description">"ଉତ୍ତର ଦିଅନ୍ତୁ"</string>
+    <string name="call_incoming_answer">"ଉତ୍ତର ଦିଅନ୍ତୁ"</string>
+</resources>

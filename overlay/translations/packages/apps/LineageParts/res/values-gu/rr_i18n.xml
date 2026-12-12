@@ -158,6 +158,8 @@
     <string name="hardware_keys_action_last_app">છેલ્લી ઍપ</string>
     <string name="hardware_keys_action_split_screen">"સ્ક્રીનને વિભાજિત કરો"</string>
     <string name="hardware_keys_action_kill_app">અગ્રભૂમિ ઍપ બંધ કરો</string>
+    <string name="hardware_keys_action_partial_screenshot">આંશિક સ્ક્રીનશૉટ</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">રિંગર મોડ બદલો</string>
     <string name="camera_sleep_on_release_title">સ્ક્રીન પીક</string>
     <string name="camera_sleep_on_release_summary">અડધું દબાવવાથી બટન દબાવેલું હોય ત્યાં સુધી જ સ્ક્રીન ચાલુ રહેશે</string>
     <string name="camera_launch_title">કેમેરા લૉન્ચ કરો</string>
@@ -341,7 +343,7 @@
     <string name="status_bar_icons_title">સ્ટેટસ બાર આઇકન</string>
     <string name="status_bar_system_icons_title">સિસ્ટમ આઇકન</string>
     <string name="status_bar_system_icons_summary">સ્ટેટસ બારમાં કયા આઇકન બતાવવા તે નિયંત્રિત કરો</string>
-    <string name="status_bar_clock_title">"ઘડિયાળ"</string>
+    <string name="status_bar_clock_title">ઘડિયાળ</string>
     <string name="status_bar_clock_show_seconds_title">સેકંડ બતાવો</string>
     <string name="status_bar_clock_show_seconds_summary">"કલાક, મિનિટ અને સેકન્ડ બતાવો"</string>
     <string name="status_bar_clock_auto_hide_title">ઑટો છુપાવો</string>
@@ -384,8 +386,8 @@
     <string name="network_traffic_mode_down">માત્ર ડાઉનલોડ</string>
     <string name="network_traffic_mode_all">અપલોડ અને ડાઉનલોડ</string>
     <string name="network_traffic_position_title">સ્થાન</string>
-    <string name="network_traffic_autohide">ઑટો છુપાવો</string>
-    <string name="network_traffic_autohide_summary">કોઈ પ્રવૃત્તિ ન હોય ત્યારે ટ્રાફિક મોનિટર છુપાવો</string>
+    <string name="network_traffic_autohide">નિષ્ક્રિય હોય ત્યારે છુપાવો</string>
+    <string name="network_traffic_autohide_summary">અહીં સેટ કરેલી ઝડપથી નીચે</string>
     <string name="network_traffic_hide_arrows">ઍરો છુપાવો</string>
     <string name="network_traffic_hide_arrows_summary">અપલોડ અને ડાઉનલોડ દિશાના ઍરો છુપાવો</string>
     <string name="network_traffic_units_title">ટ્રાફિક માપના એકમો</string>

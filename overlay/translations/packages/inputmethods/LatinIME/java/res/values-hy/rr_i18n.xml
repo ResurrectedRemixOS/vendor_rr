@@ -12,6 +12,12 @@
     <string name="space_trackpad_summary">Սահեցրեք տարածության ստեղնի վրա՝ կուրսորը տեղափոխելու համար</string>
     <string name="backspace_trackpad">Ջնջման ստեղնի թրեքփադ</string>
     <string name="backspace_trackpad_summary">Սահեցրեք ջնջման ստեղնի վրա՝ բառերը ջնջելու համար</string>
+    <string name="swipe_down_for_digits">Սահեցրեք ներքև թվերի համար</string>
+    <string name="swipe_down_for_digits_summary">Սահեցրեք ներքև ստեղնի վրա՝ դրա վրա ցուցադրված թիվը մուտքագրելու համար</string>
+    <string name="show_clipboard_suggestions">Սեղմատախտակի առաջարկներ</string>
+    <string name="show_clipboard_suggestions_summary">Առաջարկել վերջերս պատճենված տեքստն ու ստուգման կոդերը</string>
+    <string name="clipboard_suggestion_description">Տեղադրել <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Տեղադրել պատճենված տեքստը</string>
     <string name="show_longpress_hints">Ցուցադրել երկար սեղմման հուշումները</string>
     <string name="show_longpress_hints_summary">Ցուցադրում է երկար սեղմման հուշումները աջակցվող ստեղների համար</string>
     <string name="show_emoji_key">Ցուցադրել emoji ստեղնը</string>

@@ -13,7 +13,7 @@
     <string name="global_action_restart_fastboot_progress">Fastbootd режиміне қайта іске қосылуда…</string>
     <string name="global_action_current_user">Ағымдағы</string>
     <string name="global_action_users">"Пайдаланушылар"</string>
-    <string name="clock">"Cағат"</string>
+    <string name="clock">Cағат</string>
     <string name="accessibility_adaptive_brightness">"Жарықтықты бейімдеу"</string>
     <string name="status_bar_icons_title">Күйін көрсету жолағының белгішелері</string>
     <string name="quick_settings_ambient_display_label">"Экранды автоматты қосу"</string>

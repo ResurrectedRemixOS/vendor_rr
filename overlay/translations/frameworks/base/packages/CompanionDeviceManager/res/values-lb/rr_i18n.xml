@@ -13,5 +13,4 @@
     <string name="permission_notifications">Notifikatiounen</string>
     <string name="permission_microphone_summary">Toun ophuelen</string>
     <string name="device_type" product="default">Telefon</string>
-    <string name="device_type" product="device">Apparat</string>
 </resources>

@@ -60,7 +60,7 @@
     <string name="actions_title">"Tindakan"</string>
     <string name="device_gestures_panel_summary">Gerak isyarat peranti khas</string>
     <string name="moto_gestures_panel_title">Gerak isyarat Moto</string>
-    <string name="camera_gesture_title">Pilin dua kali</string>
+    <string name="camera_gesture_title">Pusing dua kali</string>
     <string name="camera_gesture_summary">Buka kamera apabila menggunakan gerak isyarat pilin dua kali</string>
     <string name="chop_chop_gesture_title">Ketuk-ketuk</string>
     <string name="chop_chop_gesture_summary">Tukar Lampu Suluh apabila menggunakan gerak isyarat ketuk-ketuk</string>
@@ -70,10 +70,10 @@
     <string name="flip_to_mute_summary">Letakkan telefon menghadap ke bawah untuk menyenyapkan pemberitahuan dan panggilan</string>
     <string name="dnd_access">Sila berikan akses Jangan Ganggu kepada CMActions untuk menggunakan ciri ini.</string>
     <string name="lift_to_silence_title">Angkat untuk henti berdering</string>
-    <string name="lift_to_silence_summary">Angkat telefon untuk menyenyapkan panggilan masuk. Ia hanya berfungsi apabila telefon bermula dalam keadaan mendatar</string>
+    <string name="lift_to_silence_summary">Angkat telefon untuk senyapkan panggilan masuk. Ia hanya berfungsi apabila telefon anda bermula dalam keadaan mendatar</string>
     <string name="action_none">"Lumpuhkan"</string>
     <string name="action_launch_camera">Lancarkan kamera</string>
-    <string name="action_torch">Tukar suis</string>
+    <string name="action_torch">Togol suluh</string>
     <string name="feedback_intensity_title">Kekuatan maklum balas haptik</string>
     <string name="feedback_intensity_summary">Kekuatan maklum balas haptik untuk tindakan pilin dua kali dan ketuk-ketuk</string>
     <string name="feedback_intensity_none">"Dilumpuhkan"</string>
@@ -93,7 +93,7 @@
     <string name="fingerprint_wakeup_summary">Benarkan penderia cap jari membangunkan peranti semasa skrin mati</string>
     <string name="fingerprint_pocketmode_title">Elakkan bangun tanpa sengaja</string>
     <string name="fingerprint_pocketmode_summary">Semak penderia jarak sebelum bangun yang dicetuskan oleh penderia cap jari</string>
-    <string name="fingerprint_sleep_title">Tidur cap jari</string>
+    <string name="fingerprint_sleep_title">Tidur sidik jari</string>
     <string name="fingerprint_sleep_summary">Tekan penderia cap jari untuk mematikan skrin</string>
     <string name="high_touch_sensitivity_title">Kepekaan sentuhan tinggi</string>
     <string name="high_touch_sensitivity_summary">Tingkatkan kepekaan skrin sentuh supaya ia boleh digunakan semasa memakai sarung tangan</string>
@@ -102,7 +102,7 @@
     <string name="camera_focus_fix_title">Pembetulan fokus kamera</string>
     <string name="camera_focus_fix_summary">Dayakan jika anda menghadapi masalah kamera tidak fokus</string>
     <string name="wake_on_gesture_title">Bangun dengan gerak isyarat</string>
-    <string name="wake_on_gesture_summary">Bangunkan peranti dan bukan denyutkan pemberitahuan apabila gerak isyarat dikesan</string>
+    <string name="wake_on_gesture_summary">Bangunkan peranti dan bukannya mendenyutkan pemberitahuan apabila berlaku gerak isyarat</string>
     <string name="stylus_panel_title">"Stilus"</string>
     <string name="stylus_panel_summary">Kawal kelakuan stilus</string>
     <string name="stylus_removed_category_title">Stilus dikeluarkan</string>
@@ -112,8 +112,8 @@
     <string name="stylus_screen_off_when_inserted_title">"Matikan skrin"</string>
     <string name="stylus_screen_off_when_inserted_summary">Matikan skrin apabila stilus dimasukkan</string>
     <string name="stylus_vibrate_title">"Getar"</string>
-    <string name="stylus_vibrate_when_removed_summary">Getar apabila stilus dikeluarkan</string>
-    <string name="stylus_vibrate_when_inserted_summary">Getar apabila stilus dimasukkan</string>
+    <string name="stylus_vibrate_when_removed_summary">Getar apabila pen stylus dikeluarkan</string>
+    <string name="stylus_vibrate_when_inserted_summary">Getar apabila pen stylus dimasukkan</string>
     <string name="stylus_launch_app_title">Lancarkan apl apabila dikeluarkan</string>
     <string name="popup_title">Tetapan kamera hadapan</string>
     <string name="popup_calibration_title">"Penentukuran"</string>
@@ -121,8 +121,8 @@
     <string name="popup_calibration_warning_title">Penentukuran motor</string>
     <string name="popup_calibration_warning_text">Penggunaan penentukuran yang tidak perlu boleh menyebabkan kerosakan kekal. Disyorkan untuk menentukur motor kamera timbul hanya jika ia tidak bergerak dengan betul atau berada dalam kedudukan yang salah!</string>
     <string name="popup_camera_tip">"Amaran"</string>
-    <string name="popup_camera_takeback_failed_calibrate">Tidak dapat menutup kamera hadapan. Cuba tentukur motor.</string>
-    <string name="popup_camera_popup_failed_calibrate">Tidak dapat membuka kamera hadapan. Cuba tentukur motor.</string>
+    <string name="popup_camera_takeback_failed_calibrate">Tidak dapat menutup kamera depan. Cuba tentukur motor.</string>
+    <string name="popup_camera_popup_failed_calibrate">Tidak dapat membuka kamera depan. Cuba tentukur motor.</string>
     <string name="popup_camera_calibrate_running">Kamera hadapan tidak boleh digunakan semasa penentukuran.</string>
     <string name="popup_camera_calibrate_now">Tentukur</string>
     <string name="popup_camera_calibrate_failed">Tidak dapat menentukur</string>

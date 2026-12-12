@@ -1,4 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="deny">Кире кагу</string>
+    <string name="applicationLabel">Телефон</string>
+    <string name="notification_missedCall_message">Язу</string>
+    <string name="action_menu_overflow_description">Күбрәк көйләүләр</string>
+    <string name="dialer_settings_label">Көйләүләр</string>
+    <string name="voicemail">Тавыш почтасы</string>
+    <string name="voicemailMultiSelectDeleteCancel">Баш тарту</string>
+    <string name="dialer_hint_find_contact">Контактлар эзләү</string>
+    <string name="tab_all_contacts">Контактлар</string>
+    <string name="call_log_header_today">Бүген</string>
+    <string name="accessibility_settings_title">Махсус мөмкинлекләр</string>
+    <string name="ringtone_title">Рингтон</string>
+    <string name="voicemail_settings_label">Тавыш почтасы</string>
 </resources>

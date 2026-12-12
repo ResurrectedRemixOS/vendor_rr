@@ -34,7 +34,7 @@
     <string name="display_location">स्थान देखाउनुहोस्</string>
     <string name="maximum_number_of_lines">इभेन्टमा लाइनहरूको अधिकतम सङ्ख्या</string>
     <string name="default_start_last">पहिले प्रयोग गरिएको दृश्य</string>
-    <string name="week_start_locale_default">स्थानीय पूर्वनिर्धारित</string>
+    <string name="week_start_locale_default">पूर्वनिर्धारित लोकेल</string>
     <string name="preferences_days_per_week_title">हप्तामा दिनहरू</string>
     <string name="preferences_days_per_week_dialog">हप्तामा दिनहरू</string>
     <string name="preferences_default_event_duration_title">पूर्वनिर्धारित इभेन्ट अवधि</string>
@@ -44,8 +44,8 @@
     <string name="snooze_delay_dialog_title">स्नुज ढिलाइ सेट गर्नुहोस्</string>
     <string name="preferences_default_snooze_delay_title">पूर्वनिर्धारित स्नुज ढिलाइ समय</string>
     <string name="preferences_default_snooze_delay_dialog">पूर्वनिर्धारित स्नुज ढिलाइ</string>
-    <string name="preferences_staggered_display_title">स्यावधानीपूर्वक देखाउने</string>
-    <string name="preferences_staggered_display_summary">ओभरल्यापिङ इभेन्टहरू स्यावधानीपूर्वक लेआउटमा देखाउनुहोस्</string>
+    <string name="preferences_staggered_display_title">स्तरीकृत डिस्प्ले</string>
+    <string name="preferences_staggered_display_summary">स्तरीकृत लेआउटमा मिल्दा घटनाहरू देखाउनुहोस्</string>
     <string name="app_copyright">© 2015-<xliff:g>%1$s</xliff:g> The Etar Project. केही भाग © 2005-<xliff:g>%1$s</xliff:g> The Android Open Source Project.</string>
     <string name="authors">लेखकहरू</string>
     <string name="changelog">परिवर्तन लग</string>

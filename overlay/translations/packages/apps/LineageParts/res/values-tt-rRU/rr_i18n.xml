@@ -2,6 +2,7 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="loading">Йөкләү\u2026</string>
     <string name="cancel">Баш тарту</string>
+    <string name="reset">Ташлау</string>
     <string name="settings">Көйләүләр</string>
     <string name="name">Исем</string>
     <string name="privacy_settings_title">Хосусыйлык</string>
@@ -14,10 +15,12 @@
     <string name="power_menu_airplane_title">Очу режимы</string>
     <string name="profile_action_enable">Кабызу</string>
     <string name="profile_name_title">Исем</string>
+    <string name="profile_reset_title">Ташлау</string>
     <string name="profile_profiles_manage">Профильләр</string>
     <string name="ringtone_title">Рингтон</string>
     <string name="profile_airplanemode_title">Очу режимы</string>
     <string name="toggleLocation">Урнашу урыны</string>
+    <string name="incoming_call_volume_title">Рингтон</string>
     <string name="notification_volume_title">Искәртү</string>
     <string name="status_bar_clock_title">Cәгать</string>
     <string name="status_bar_brightness_category">Яктылык</string>

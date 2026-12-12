@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="snack_bar_not_default">AudioFX nije tvoj zadani upravljački panel za efekte.</string>
+    <string name="snack_bar_not_default">AudioFX nije tvoj zadani kontrolni panel za efekte.</string>
     <string name="snack_bar_not_default_set">"Postavi zadano"</string>
     <string name="flat">Ravno</string>
     <string name="heavy_metal">Heavy Metal</string>

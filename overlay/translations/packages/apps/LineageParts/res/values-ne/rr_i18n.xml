@@ -158,6 +158,8 @@
     <string name="hardware_keys_action_last_app">अन्तिम एप</string>
     <string name="hardware_keys_action_split_screen">"स्प्लिट स्क्रिन"</string>
     <string name="hardware_keys_action_kill_app">अग्रभूमिको एप बन्द गर्नुहोस्</string>
+    <string name="hardware_keys_action_partial_screenshot">आंशिक स्क्रिनसट</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">घन्टी मोड क्रमशः बदल्नुहोस्</string>
     <string name="camera_sleep_on_release_title">स्क्रिन पिक</string>
     <string name="camera_sleep_on_release_summary">बटन थिचिरहँदा मात्र आधा थिचाइले स्क्रिन खुला राख्छ</string>
     <string name="camera_launch_title">क्यामेरा चलाउनुहोस्</string>
@@ -384,8 +386,8 @@
     <string name="network_traffic_mode_down">डाउनलोड मात्र</string>
     <string name="network_traffic_mode_all">अपलोड र डाउनलोड</string>
     <string name="network_traffic_position_title">स्थिति</string>
-    <string name="network_traffic_autohide">स्वतः लुकाउनुहोस्</string>
-    <string name="network_traffic_autohide_summary">कुनै गतिविधि नभएमा ट्राफिक मनिटर लुकाउनुहोस्</string>
+    <string name="network_traffic_autohide">निष्क्रिय हुँदा लुकाउनुहोस्</string>
+    <string name="network_traffic_autohide_summary">यहाँ सेट गरिएको गतिभन्दा कममा</string>
     <string name="network_traffic_hide_arrows">तीर लुकाउनुहोस्</string>
     <string name="network_traffic_hide_arrows_summary">अपलोड र डाउनलोडका दिशा तीर लुकाउनुहोस्</string>
     <string name="network_traffic_units_title">ट्राफिक मापन एकाइहरू</string>

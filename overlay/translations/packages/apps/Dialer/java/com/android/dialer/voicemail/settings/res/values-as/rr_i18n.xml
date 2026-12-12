@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="voicemail_settings_title">"ভইচমেইল"</string>
+    <string name="voicemail_notifications_preference_title">"জাননী"</string>
+    <string name="voicemail_change_greeting_preference_title">ভইচমেইল অভিবাদন</string>
+    <string name="current_voicemail_greeting_record_instruction">অভিবাদন ৰেকৰ্ড কৰক</string>
+    <string name="current_voicemail_greeting_recording_title">মোৰ ভইচমেইল অভিবাদন</string>
+    <string name="change_greeting_text">ৰেকৰ্ড কৰিবলৈ টিপক</string>
+    <string name="save_button_text">"ছেভ কৰক"</string>
+    <string name="redo_button_text">"পুনৰ চেষ্টা কৰক"</string>
+    <string name="voicemail_advanced_settings_title">উন্নত ছেটিং</string>
+    <string name="voicemail_visual_voicemail_switch_title">ভিজুৱেল ভইচমেইল</string>
+    <string name="voicemail_visual_voicemail_auto_archive_switch_title">অতিৰিক্ত বেকআপ আৰু সঞ্চয়</string>
+    <string name="voicemail_set_pin_preference_title">"পিন ছেট কৰক"</string>
+    <string name="voicemail_change_pin_preference_title">"পিন সলনি কৰক"</string>
+    <string name="voicemail_change_pin_preference_summary_disable">PIN সলনি কৰিবলৈ ভিজুৱেল ভইচমেইল সক্ষম কৰিব লাগিব</string>
+    <string name="voicemail_change_pin_preference_summary_not_activated">ভিজুৱেল ভইচমেইল এতিয়াও সক্ৰিয় হোৱা নাই, অনুগ্ৰহ কৰি পিছত পুনৰ চেষ্টা কৰক</string>
+    <string name="vm_change_pin_progress_message">"অনুগ্রহ কৰি অপেক্ষা কৰক।"</string>
+    <string name="vm_change_pin_error_too_short">"নতুন পিনটো অতিকে চুটি।"</string>
+    <string name="vm_change_pin_error_too_long">"নতুন পিনটো অত্যধিক দীঘল।"</string>
+    <string name="vm_change_pin_error_too_weak">"নতুন পিনটো খুবেই দুৰ্বল। এটা জটিল পাছৱৰ্ড সেইটো য\'ত ধাৰাবাহিক বৰ্ণ বা সংখ্যা নাথাকে বা য\'ত একেটা সংখ্যাকে বাৰে বাৰে ব্যৱহাৰ কৰা নহয়।"</string>
+    <string name="vm_change_pin_error_mismatch">"পুৰণি পিনটো মিলা নাই।"</string>
+    <string name="vm_change_pin_error_invalid">"নতুন পিনটোত অমান্য বৰ্ণ আছে।"</string>
+    <string name="vm_change_pin_error_system_error">"পিন সলনি কৰিব পৰা নাই"</string>
+    <string name="change_pin_title">"ভইচমেইলৰ পিন সলনি কৰক"</string>
+    <string name="change_pin_continue_label">"অব্যাহত ৰাখক"</string>
+    <string name="change_pin_enter_old_pin_header">"আপোনাৰ পুৰণি পিন নিশ্চিত কৰক"</string>
+    <string name="change_pin_enter_old_pin_hint">"অব্যাহত ৰাখিবলৈ আপোনাৰ ভইচমেইল পিনটো দিয়ক।"</string>
+    <string name="change_pin_enter_new_pin_header">"এটা নতুন পিন ছেট কৰক"</string>
+    <string name="change_pin_enter_new_pin_hint">PIN ত <xliff:g example="4" id="min">%1$d</xliff:g>-<xliff:g example="7" id="max">%2$d</xliff:g> টা সংখ্যা থাকিব লাগিব।</string>
+    <string name="change_pin_confirm_pin_header">"আপোনাৰ পিন নিশ্চিত কৰক"</string>
+    <string name="change_pin_confirm_pins_dont_match">"পিনসমূহ মিলা নাই"</string>
+    <string name="change_pin_succeeded">"ভইচমেইল পিন আপডে’ট কৰা হ’ল"</string>
+    <string name="change_pin_system_error">"পিন ছেট কৰিব পৰা নাই"</string>
+    <string name="voicemail_activating_summary_info">ভইচমেইল সক্ৰিয় কৰা হৈছে</string>
+    <string name="confirm_disable_voicemail_dialog_title">ভিজুৱেল ভইচমেইল বন্ধ কৰক</string>
+    <string name="confirm_disable_voicemail_dialog_message">এইটোৱে এই এপত সংৰক্ষিত সকলো ভইচমেইল আৰু Google ৰ ট্ৰান্সক্ৰিপ্ট মচি পেলাব। আপোনাৰ বাহকে নিজৰ প্ৰতিলিপি ৰাখিব পাৰে।</string>
+    <string name="confirm_disable_voicemail_accept_dialog_label">বন্ধ কৰক</string>
+</resources>

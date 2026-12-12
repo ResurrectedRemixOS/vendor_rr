@@ -78,7 +78,7 @@
     <string name="history_snackbar_item_deleted_message">"နောက်ပြန်ရန်"</string>
     <string name="favorite_title">"အကြိုက်ဆုံးများ"</string>
     <string name="favorite_added">"အကြိုက်ဆုံးများ ထဲကို ထည့်ပြီး"</string>
-    <string name="favorite_empty">ဤနေရာတွင် ဘာမှမရှိပါ၊ မကြိုက်သော လင့်ခ်တစ်ခုကို ထည့်ပါ</string>
+    <string name="favorite_empty">ဘာမှမရှိသေးပါ၊ ဤနေရာတွင်ကြည့်ရန် အကြိုက်ဆုံးလင့်ခ်တစ်ခုထည့်ပါ</string>
     <string name="favorite_edit_dialog_title">အကြိုက်ဆုံးကို တည်းဖြတ်ရန်</string>
     <string name="favorite_edit_title">"ခေါင်းစဉ်"</string>
     <string name="favorite_edit_url">URL</string>

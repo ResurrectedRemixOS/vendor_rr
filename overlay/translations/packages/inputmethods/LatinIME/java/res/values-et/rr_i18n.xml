@@ -9,6 +9,12 @@
     <string name="space_trackpad_summary">Kursori liigutamiseks libista tühikuklahvil</string>
     <string name="backspace_trackpad">Kustutusklahvi puuteplaat</string>
     <string name="backspace_trackpad_summary">Sõnade kustutamiseks libista kustutusklahvil</string>
+    <string name="swipe_down_for_digits">Numbrite jaoks libista alla</string>
+    <string name="swipe_down_for_digits_summary">Libista klahvil alla, et sisestada sellel kuvatud number</string>
+    <string name="show_clipboard_suggestions">Lõikelaua soovitused</string>
+    <string name="show_clipboard_suggestions_summary">Paku hiljuti kopeeritud teksti ja kinnituskoode</string>
+    <string name="clipboard_suggestion_description">Kleebi <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Kleebi kopeeritud tekst</string>
     <string name="show_longpress_hints">Näita pikalt vajutamise vihjeid</string>
     <string name="show_longpress_hints_summary">Näitab pikalt vajutamise vihjeid toetatud klahvidel</string>
     <string name="show_emoji_key">Näita emotikonide klahvi</string>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="custom_message_hint">নিজা বাৰ্তা লিখক</string>
+    <string name="toolbar_close">বন্ধ কৰক</string>
+    <string name="all_contacts_empty">আপোনাৰ এতিয়াও কোনো সম্পৰ্ক নাই</string>
+    <string name="all_contacts_empty_add_contact_action">"নতুন সম্পৰ্ক সৃষ্টি কৰক"</string>
+    <string name="permission_single_turn_on">"অন কৰক"</string>
+    <string name="permission_no_contacts">আপোনাৰ সম্পৰ্কসমূহ চাবলৈ, সম্পৰ্ক অনুমতি অন কৰক।</string>
+    <string name="add_contact_not_available">কোনো সম্পৰ্ক এপ উপলব্ধ নাই</string>
+</resources>

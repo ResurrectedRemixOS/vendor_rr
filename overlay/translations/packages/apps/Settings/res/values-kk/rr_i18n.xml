@@ -68,23 +68,11 @@
     <string name="lockpattern_settings_enable_dots_title">Үлгі нүктелерін көрсету</string>
     <string name="max_refresh_rate_title">Ең жоғары жаңарту жиілігі</string>
     <string name="min_refresh_rate_title">Ең төмен жаңарту жиілігі</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Саусақ ізі сенсорын планшетіңіздің алдыңғы жағынан табыңыз.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Саусақ ізі сенсорын құрылғыңыздың алдыңғы жағынан табыңыз.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">Саусақ ізі сенсорын телефоныңыздың алдыңғы жағынан табыңыз.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Саусақ ізі сенсорын планшетіңіздің артқы жағынан табыңыз.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Саусақ ізі сенсорын құрылғыңыздың артқы жағынан табыңыз.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Саусақ ізі сенсорын телефоныңыздың артқы жағынан табыңыз.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Саусақ ізі сенсорын планшетіңіздің бүйірінен табыңыз.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Саусақ ізі сенсорын құрылғыңыздың бүйірінен табыңыз.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">Саусақ ізі сенсорын телефоныңыздың бүйірінен табыңыз.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Планшетіңіздің алдыңғы жағындағы сенсорды түртіңіз.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Құрылғыңыздың алдыңғы жағындағы сенсорды түртіңіз.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Телефоныңыздың алдыңғы жағындағы сенсорды түртіңіз.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Планшетіңіздің артқы жағындағы сенсорды түртіңіз.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Құрылғыңыздың артқы жағындағы сенсорды түртіңіз.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Телефоныңыздың артқы жағындағы сенсорды түртіңіз.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Планшетіңіздің бүйіріндегі сенсорды түртіңіз.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Құрылғыңыздың бүйіріндегі сенсорды түртіңіз.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Телефоныңыздың бүйіріндегі сенсорды түртіңіз.</string>
     <string name="show_navbar_hint_title">Навигация кеңесі</string>
     <string name="show_navbar_hint_summary">Экранның төменгі жағында навигация кеңесі жолағын көрсету</string>

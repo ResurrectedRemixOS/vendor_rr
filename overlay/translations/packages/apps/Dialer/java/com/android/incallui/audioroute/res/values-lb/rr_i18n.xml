@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="audioroute_speaker">Lautsprecher</string>
+    <string name="audioroute_phone">Telefon</string>
+    <string name="audioroute_headset">Handy-Kopfhörer</string>
+</resources>

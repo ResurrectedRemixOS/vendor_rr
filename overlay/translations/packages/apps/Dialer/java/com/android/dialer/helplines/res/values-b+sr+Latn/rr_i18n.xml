@@ -1,26 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="helplines_name">Linije za pomoć</string>
-    <string name="helplines_loading">"Učitava se…"</string>
-    <string name="helplines_empty">Nisu pronađene linije za pomoć.\nUmetnite SIM karticu i pokušajte ponovo</string>
-    <string name="helplines_help">"Pomoć"</string>
-    <string name="helplines_help_title">Ovi brojevi su bezbedni za pozivanje</string>
-    <string name="helplines_help_message">Nijedan od ovih brojeva ne postoji u istoriji poziva.\nMožete da dodirnete bilo koju stavku za više informacija</string>
-    <string name="helplines_help_more_message">Lista linija za pomoć popunjava se informacijama koje ručno ažuriraju saradnici. Ako naiđete na nedostajuće ili netačne informacije, slobodno nas kontaktirajte na <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g></string>
-    <string name="helpline_button_more">"Još"</string>
-    <string name="unknown_helpline_name">Nepoznata organizacija</string>
-    <string name="helpline_name">"Naziv"</string>
-    <string name="helpline_org">"Organizacija"</string>
-    <string name="helpline_categories">"Kategorije"</string>
-    <string name="helpline_number">"Broj"</string>
-    <string name="helpline_website">"Veb-sajt"</string>
-    <string name="helpline_language_cree">Kri</string>
-    <string name="helpline_language_english">"engleski"</string>
-    <string name="helpline_language_french">"francuska"</string>
-    <string name="helpline_language_german">"nemačka"</string>
-    <string name="helpline_language_inuktitut">Inuktitut</string>
-    <string name="helpline_language_ojibway">Odžibva</string>
-    <string name="helpline_language_turkish">"turska"</string>
     <string name="helpline_category_abuse">Zlostavljanje</string>
     <string name="helpline_category_acohol">Alkohol</string>
     <string name="helpline_category_addiction">Zavisnost</string>
@@ -54,7 +33,7 @@
     <string name="helpline_category_muslim">Muslimani</string>
     <string name="helpline_category_parents">Roditelji</string>
     <string name="helpline_category_pregnancy">"Trudnoća"</string>
-    <string name="helpline_category_psychological">Psihološko</string>
+    <string name="helpline_category_psychological">Psihološka</string>
     <string name="helpline_category_senior">Stariji</string>
     <string name="helpline_category_sexual_abuse">Seksualno zlostavljanje</string>
     <string name="helpline_category_sexual_assault">Seksualni napad</string>
@@ -68,4 +47,25 @@
     <string name="helpline_category_war">Rat</string>
     <string name="helpline_category_women">Žene</string>
     <string name="helpline_category_youth">Omladina</string>
+    <string name="helplines_name">Telefonske linije za pomoć</string>
+    <string name="helplines_loading">"Učitava se…"</string>
+    <string name="helplines_empty">Linije za pomoć nisu pronađene.\nUmetnite SIM karticu i probajte ponovo</string>
+    <string name="helplines_help">"Pomoć"</string>
+    <string name="helplines_help_title">Ovi brojevi su bezbedni za pozivanje</string>
+    <string name="helplines_help_message">Nijedan od ovih brojeva ne postoji u istoriji poziva.\nMožete da dodirnete bilo koju stavku za više informacija</string>
+    <string name="helplines_help_more_message">Lista linija za pomoć popunjava se informacijama koje ručno ažuriraju saradnici. Ako naiđete na nedostajuće ili netačne informacije, slobodno nas kontaktirajte na <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g></string>
+    <string name="helpline_button_more">"Još"</string>
+    <string name="unknown_helpline_name">Nepoznata organizacija</string>
+    <string name="helpline_name">"Naziv"</string>
+    <string name="helpline_org">"Organizacija"</string>
+    <string name="helpline_categories">"Kategorije"</string>
+    <string name="helpline_number">"Broj"</string>
+    <string name="helpline_website">"Veb-sajt"</string>
+    <string name="helpline_language_cree">Cree</string>
+    <string name="helpline_language_english">"engleski"</string>
+    <string name="helpline_language_french">"francuska"</string>
+    <string name="helpline_language_german">"nemačka"</string>
+    <string name="helpline_language_inuktitut">Inuktitut</string>
+    <string name="helpline_language_ojibway">Odžibva</string>
+    <string name="helpline_language_turkish">"turska"</string>
 </resources>

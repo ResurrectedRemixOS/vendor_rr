@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="post_call_message">কিয় কল কৰিছিল কওক</string>
+    <string name="post_call_message_1">এইটো জৰুৰী। মোক ঘূৰাই কল কৰক।</string>
+    <string name="post_call_message_2">আপোনাৰ যেতিয়া সময় হয় মোক ঘূৰাই কল কৰক।</string>
+    <string name="post_call_message_3">জৰুৰী নহয়, পিছত কথা পাতিম।</string>
+    <string name="post_call_send_message">"বাৰ্তা পঠিয়াওক"</string>
+    <string name="post_call_message_sent">বাৰ্তা পঠোৱা হ\'ল</string>
+    <string name="view">"চাওক"</string>
+</resources>

@@ -1,5 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Scan leeft\u2026</item>
+        <item>Connectioun gëtt hiergestallt\u2026</item>
+        <item>Authentifizéierung\u2026</item>
+        <item>IP-Adress gëtt ofgeruff\u2026</item>
+        <item>Verbonnen</item>
+        <item>Ugehalen</item>
+        <item>Connectioun gëtt getrennt\u2026</item>
+        <item>Connectioun getrennt</item>
+        <item>Net erfollegräich</item>
+        <item>Blockéiert</item>
+        <item>Schlecht Internetconnectioun gëtt temporär ignoréiert</item>
+    </string-array>
     <string-array name="hdcp_checking_titles">
         <item>Ni iwwerpréiwen</item>
         <item>Just op DRM-Inhalter iwwerpréiwen</item>
@@ -58,6 +72,7 @@
     <string name="wifi_disconnected">Connectioun getrennt</string>
     <string name="wifi_disabled_generic">Desaktivéiert</string>
     <string name="bluetooth_disconnected">Connectioun getrennt</string>
+    <string name="bluetooth_disconnecting">Connectioun gëtt getrennt\u2026</string>
     <string name="bluetooth_connecting">Connectioun gëtt hiergestallt\u2026</string>
     <string name="bluetooth_profile_hearing_aid">Héierapparater</string>
     <string name="bluetooth_pairing_accept">Koppelen</string>

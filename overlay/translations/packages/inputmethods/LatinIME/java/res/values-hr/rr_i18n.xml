@@ -1,15 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="keyboard_theme_material_follow_system">Material - prati postavke sustava</string>
+    <string name="keyboard_theme_material_follow_system">Material – prati postavke sustava</string>
     <string name="prefs_keyboard_height_scale">Mjerilo visine tipkovnice</string>
     <string name="number_row">Red brojeva</string>
     <string name="number_row_summary">Uvijek prikaži red brojeva za sve rasporede koji imaju 4 reda tipki</string>
-    <string name="number_row_password">Red brojeva za lozinke</string>
+    <string name="number_row_password">Redak s brojevima za lozinke</string>
     <string name="number_row_password_summary">Uvijek prikaži red brojeva za sve rasporede koji imaju 4 reda tipki pri unosu lozinke</string>
     <string name="space_trackpad">Dodirna površina razmaknice</string>
     <string name="space_trackpad_summary">Prevucite po razmaknici za pomicanje kursora</string>
     <string name="backspace_trackpad">Dodirna površina tipke za brisanje</string>
-    <string name="backspace_trackpad_summary">Prevucite po tipki za brisanje za brisanje riječi</string>
+    <string name="backspace_trackpad_summary">Prijeđite prstom preko tipke za brisanje da biste obrisali riječi</string>
+    <string name="swipe_down_for_digits">Prijeđite prstom prema dolje za brojeve</string>
+    <string name="swipe_down_for_digits_summary">Prijeđite prstom prema dolje po tipki za unos prikazanog broja</string>
+    <string name="show_clipboard_suggestions">Prijedlozi međuspremnika</string>
+    <string name="show_clipboard_suggestions_summary">Predlaži nedavno kopirani tekst i kodove za provjeru</string>
+    <string name="clipboard_suggestion_description">Zalijepi <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Zalijepi kopirani tekst</string>
     <string name="show_longpress_hints">Prikaži savjete za dugi pritisak tipke</string>
     <string name="show_longpress_hints_summary">Prikazuje savjete za dugi pritisak za podržane tipke</string>
     <string name="show_emoji_key">Prikaži tipku za emoji</string>
@@ -20,7 +26,7 @@
     <string name="spoken_description_split_keyboard">Podijeljena tipkovnica</string>
     <string name="spoken_description_merge_keyboard">Spoji tipkovnicu</string>
     <string name="spoken_description_float_keyboard">Plutajuća tipkovnica</string>
-    <string name="spoken_description_dock_keyboard">Usidri tipkovnicu</string>
+    <string name="spoken_description_dock_keyboard">Pričvrsti tipkovnicu</string>
     <string name="floating_keyboard_drag_handle">Premjesti tipkovnicu</string>
     <string name="floating_keyboard_resize_handle">Promijeni veličinu tipkovnice</string>
     <string name="floating_keyboard_reset">"Poništi"</string>

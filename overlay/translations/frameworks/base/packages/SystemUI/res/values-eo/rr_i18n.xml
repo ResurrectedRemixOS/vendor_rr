@@ -47,9 +47,11 @@
     <string name="keyboard_shortcut_group_system">Sistemo</string>
     <string name="keyboard_shortcut_search_category_system">Sistemo</string>
     <string name="keyboard_shortcut_group_applications_contacts">Kontaktoj</string>
+    <string name="keyboard_shortcut_group_applications_music">Muziko</string>
     <string name="keyboard_shortcut_group_applications_calendar">Kalendaro</string>
     <string name="keyboard_shortcut_group_applications_calculator">Kalkulilo</string>
     <string name="save">Konservi</string>
+    <string name="reset">Restarigi</string>
     <string name="qs_edit_edit_tab">Redakti</string>
     <string name="accessibility_shortcutchooser_done_button">Farite</string>
     <string name="accessibility_shortcutchooser_edit_button">Redakti</string>
@@ -74,6 +76,7 @@
     <string name="shortcut_helper_category_system">Sistemo</string>
     <string name="shortcutHelper_category_accessibility">Alirebleco</string>
     <string name="shortcut_helper_category_a11y">Alirebleco</string>
+    <string name="shortcut_helper_reset_button_text">Restarigi</string>
     <string name="shortcut_helper_done_button_text">Farite</string>
     <string name="touchpad_tutorial_done_button">Farite</string>
     <string name="gesture_error_title">Reprovi</string>

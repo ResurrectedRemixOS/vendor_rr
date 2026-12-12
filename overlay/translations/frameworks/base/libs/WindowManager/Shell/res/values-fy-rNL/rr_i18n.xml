@@ -6,5 +6,6 @@
     <string name="letterbox_restart_cancel">Annulearje</string>
     <string name="back_button_text">Tebek</string>
     <string name="screenshot_text">Skermôfdruk</string>
+    <string name="desktop_mode_layout_menu_immersive_button_text">Ynlibjend</string>
     <string name="a11y_action_pip_move_done">Foltôge</string>
 </resources>

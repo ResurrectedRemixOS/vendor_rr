@@ -70,11 +70,11 @@
     <string name="trust_notification_content_keys">यह बिल्ड सार्वजनिक कुंजियों से साइन किया गया था</string>
     <string name="trust_notification_title_onboarding">Trust के बारे में जानें</string>
     <string name="trust_notification_content_onboarding">जानें कि अपने डिवाइस को सुरक्षित कैसे रखें</string>
-    <string name="trust_notification_action_manage">अलर्ट मैनेज करें</string>
+    <string name="trust_notification_action_manage">अलर्ट प्रबंधित करें</string>
     <string name="charging_control_notification_channel">चार्जिंग नियंत्रण</string>
     <string name="charging_control_notification_title">चार्जिंग नियंत्रण</string>
     <string name="charging_control_notification_cancel_once">"रद्द करें"</string>
-    <string name="charging_control_notification_content_limit">बैटरी %1$d%% तक चार्ज होगी</string>
+    <string name="charging_control_notification_content_limit">बैटरी %1$d%% तक चार्ज की जाएगी</string>
     <string name="charging_control_notification_content_limit_reached">बैटरी %1$d%% तक चार्ज हो गई है</string>
     <string name="charging_control_notification_content_target">बैटरी %1$s पर पूरी तरह चार्ज होगी</string>
     <string name="charging_control_notification_content_target_reached">बैटरी चार्ज हो गई है</string>

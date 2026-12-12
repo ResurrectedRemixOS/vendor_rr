@@ -46,23 +46,11 @@
     <string name="high_touch_polling_rate_summary">زيادة معدل استطلاع شاشة اللمس</string>
     <string name="tethering_allow_vpn_upstreams_title">استخدام VPN للأجهزة المتصلة</string>
     <string name="tethering_allow_vpn_upstreams_summary">عندما يستخدم هذا الجهاز VPN، ستستخدم جميع الأجهزة المتصلة بنقطة الاتصال الشخصية الشبكة الافتراضية نفسها</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">حدِّد موقع مستشعر البصمة في الجزء الأمامي من جهازك اللوحي.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">حدِّد موقع مستشعر البصمة في الجزء الأمامي من جهازك.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">حدِّد موقع مستشعر البصمة في الجزء الأمامي من هاتفك.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">حدِّد موقع مستشعر البصمة في الجزء الخلفي من جهازك اللوحي.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">حدِّد موقع مستشعر البصمة في الجزء الخلفي من جهازك.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">حدِّد موقع مستشعر البصمة في الجزء الخلفي من هاتفك.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">حدِّد موقع مستشعر البصمة في جانب جهازك اللوحي.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">حدِّد موقع مستشعر البصمة في جانب جهازك.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">حدِّد موقع مستشعر البصمة في جانب هاتفك.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">المس المستشعر في الجزء الأمامي من جهازك اللوحي.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">المس المستشعر في الجزء الأمامي من جهازك.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">المس المستشعر في الجزء الأمامي من هاتفك.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">المس المستشعر في الجزء الخلفي من جهازك اللوحي.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">المس المستشعر في الجزء الخلفي من جهازك.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">المس المستشعر في الجزء الخلفي من هاتفك.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">المس المستشعر في جانب جهازك اللوحي.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">المس المستشعر في جانب جهازك.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">المس المستشعر في جانب هاتفك.</string>
     <string name="auto_brightness_one_shot_title">السطوع التلقائي لقطة واحدة</string>
     <string name="auto_brightness_one_shot_summary">سيتم تعديل السطوع فقط في اللحظة التي يتم فيها تشغيل الشاشة</string>

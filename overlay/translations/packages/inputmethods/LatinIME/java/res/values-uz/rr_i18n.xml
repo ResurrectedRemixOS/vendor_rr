@@ -12,6 +12,12 @@
     <string name="space_trackpad_summary">Kursorni siljitish uchun bo‘shliq tugmasida suring</string>
     <string name="backspace_trackpad">Orqaga o‘chirish tugmasi trekpadi</string>
     <string name="backspace_trackpad_summary">Backspace tugmasini surib so‘zlarni o‘chirish</string>
+    <string name="swipe_down_for_digits">Raqamlar uchun pastga suring</string>
+    <string name="swipe_down_for_digits_summary">Tugmada ko‘rsatilgan raqamni terish uchun tugmani pastga suring</string>
+    <string name="show_clipboard_suggestions">Buferdagi takliflar</string>
+    <string name="show_clipboard_suggestions_summary">Yaqinda nusxalangan matn va tasdiqlash kodlarini taklif qilish</string>
+    <string name="clipboard_suggestion_description"><xliff:g id="text" example="482913">%s</xliff:g> ni joylashtirish</string>
+    <string name="clipboard_suggestion_sensitive_description">Nusxalangan matnni joylashtirish</string>
     <string name="show_longpress_hints">Uzoq bosish belgilari ko‘rsatilsin</string>
     <string name="show_longpress_hints_summary">Qo‘llab-quvvatlanadigan tugmalar uchun uzoq bosish maslahatlarini ko‘rsatadi</string>
     <string name="show_emoji_key">Emoji tugmasini ko‘rsatish</string>

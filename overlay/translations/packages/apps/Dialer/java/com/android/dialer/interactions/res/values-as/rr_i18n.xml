@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sms_disambig_title">নম্বৰ বাছক</string>
+    <string name="call_disambig_title">নম্বৰ বাছক</string>
+    <string name="make_primary">এই বাছনি মনত ৰাখক</string>
+</resources>

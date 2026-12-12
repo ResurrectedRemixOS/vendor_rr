@@ -3,5 +3,12 @@
     <string name="esim_settings_title">Configuración de eSIM</string>
     <string name="esim_toggle_title">eSIM</string>
     <string name="esim_toggle_summary">Descarga e activa un perfil de operador para usar unha tarxeta SIM virtual</string>
+    <string name="esim_toggle_enabling">Activando a eSIM…</string>
+    <string name="esim_toggle_disabling">Desactivando a eSIM…</string>
+    <string name="esim_enable_warning_single">Activar a eSIM desactivará a SIM %1$d. Continuar?</string>
+    <string name="esim_enable_warning_multiple">Activar estas eSIM desactivará todas as SIM físicas. Continuar?</string>
+    <string name="esim_enable_warning_unknown">Activar a eSIM pode desactivar as SIM físicas. Continuar?</string>
+    <string name="esim_switch_failed">Non se puideron cambiar as SIM. Téntao de novo.</string>
     <string name="esim_toggle_dialog_cancel">"Cancelar"</string>
+    <string name="esim_toggle_dialog_continue">"Aceptar"</string>
 </resources>

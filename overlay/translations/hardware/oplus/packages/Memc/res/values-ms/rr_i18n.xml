@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Peningkatan gerakan video</string>
+    <string name="memc_summary">Teknologi interpolasi bingkai video berasaskan MEMC menjadikan animasi lebih lancar.</string>
+    <string name="memc_supported_apps">Apl yang disokong</string>
+    <string name="memc_effect">Kesan pengoptimuman</string>
+    <string name="memc_effect_60">Tingkatkan kepada 60 fps</string>
+    <string name="memc_effect_120">Tingkatkan kepada 120 fps</string>
+    <string name="memc_effect_120_summary">Paparan lebih lancar tetapi penggunaan kuasa lebih tinggi</string>
+    <string name="memc_apps_empty">Apl dipaparkan di sini selepas peningkatan gerakan video dihidupkan semasa memainkan video dalam apl tersebut.</string>
+    <string name="memc_starting">Menghidupkan Pelicinan grafik gerakan</string>
+    <string name="memc_starting_120">Menghidupkan Pelicinan gerakan hiper</string>
+    <string name="memc_footer">Berfungsi semasa memainkan video skrin penuh dalam mod landskap. Penggunaan bateri akan meningkat.</string>
+</resources>

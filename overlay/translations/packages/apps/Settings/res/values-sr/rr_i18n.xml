@@ -54,28 +54,16 @@
     <string name="tethering_allow_vpn_upstreams_summary">Када овај уређај користи VPN, сви уређаји повезани на хотспот користиће исти VPN</string>
     <string name="max_refresh_rate_title">Najviše osvežavanje ekrana</string>
     <string name="min_refresh_rate_title">Минимална учесталост освежавања</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Пронађите сензор за отисак прста на предњој страни таблета.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Пронађите сензор за отисак прста на предњој страни уређаја.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">Пронађите сензор за отисак прста на предњој страни телефона.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Пронађите сензор за отисак прста на задњој страни таблета.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Пронађите сензор за отисак прста на задњој страни уређаја.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Пронађите сензор за отисак прста на задњој страни телефона.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Пронађите сензор за отисак прста на бочној страни таблета.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Пронађите сензор за отисак прста на бочној страни уређаја.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">Пронађите сензор за отисак прста на бочној страни телефона.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Додирните сензор на предњој страни таблета.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Додирните сензор на предњој страни уређаја.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Додирните сензор на предњој страни телефона.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Додирните сензор на задњој страни таблета.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Додирните сензор на задњој страни уређаја.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Додирните сензор на задњој страни телефона.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Додирните сензор на бочној страни таблета.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Додирните сензор на бочној страни уређаја.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Додирните сензор на бочној страни телефона.</string>
     <string name="show_navbar_hint_title">Савет за навигацију</string>
     <string name="show_navbar_hint_summary">Прикажи траку са саветом за навигацију на дну екрана</string>
-    <string name="auto_brightness_one_shot_title">Једнократно аутоматско подешавање осветљености</string>
-    <string name="auto_brightness_one_shot_summary">Подешавање осветљености се врши само у тренутку укључивања екрана</string>
+    <string name="auto_brightness_one_shot_title">Једнократно аутоматско осветљење</string>
+    <string name="auto_brightness_one_shot_summary">Подешавање осветљености ће се десити само у тренутку када се екран укључи</string>
     <string name="data_usage_app_restrict_all">Дозволи приступ мрежи</string>
     <string name="data_usage_app_restrict_all_summary">Омогући коришћење мреже</string>
     <string name="data_usage_app_restrict_mobile">"Мобилни подаци"</string>

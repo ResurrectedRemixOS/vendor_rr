@@ -1,17 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <plurals name="hour">
-        <item quantity="other">%d саат</item>
-    </plurals>
-    <plurals name="minute">
-        <item quantity="other">%d мүн</item>
-    </plurals>
-    <plurals name="second">
-        <item quantity="other">%d сек</item>
-    </plurals>
-    <plurals name="call">
-        <item quantity="other">%d чалуу</item>
-    </plurals>
     <string name="call_stats_detail_title">Байланыш статистикасынын чоо-жайы</string>
     <string name="call_stats_incoming">Кирүүчү: <xliff:g id="value">%s</xliff:g></string>
     <string name="call_stats_outgoing">Чыгуучу: <xliff:g id="value">%s</xliff:g></string>
@@ -40,4 +28,13 @@
     <string name="call_stats_title_count">Чалуулардын саны</string>
     <string name="call_stats_title_average_duration">Орточо чалуу узактыгы</string>
     <string name="recent_calls_no_items_in_range">Тандалган убакыт диапазонунда чалуу журналында чалуулар жок.</string>
+    <plurals name="hour">
+        <item quantity="other">%d саат</item>
+    </plurals>
+    <plurals name="minute">
+        <item quantity="other">%d мүн</item>
+    </plurals>
+    <plurals name="second">
+        <item quantity="other">%d сек</item>
+    </plurals>
 </resources>

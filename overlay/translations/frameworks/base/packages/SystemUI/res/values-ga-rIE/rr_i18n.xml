@@ -25,9 +25,9 @@
     <string name="screen_share_no_select_app_thumbnail">Roghnaigh aip le roinnt</string>
     <string name="screen_capture_a11y_toolbar_radio_button_action">roghnaigh</string>
     <string name="biometric_dialog_try_again">Bain triail eile as</string>
-    <string name="biometric_dialog_wrong_pin">PIN mícheart</string>
+    <string name="biometric_dialog_wrong_pin">UAP mícheart</string>
     <string name="biometric_dialog_wrong_pattern">Patrún mícheart</string>
-    <string name="biometric_dialog_wrong_password">Pasfhocal mícheart</string>
+    <string name="biometric_dialog_wrong_password">Focal faire mícheart</string>
     <string name="work_challenge_emergency_button_text">Éigeandála</string>
     <string name="biometric_dialog_last_attempt_before_wipe_dialog_title">Scriosfar do shonraí</string>
     <string name="biometric_re_enroll_dialog_confirm">Socraigh suas</string>
@@ -55,7 +55,7 @@
     <string name="quick_settings_flashlight_label">Tóirse</string>
     <string name="quick_settings_cellular_detail_title">Sonraí soghluaiste</string>
     <string name="quick_settings_cellular_detail_data_usage">Úsáid sonraí</string>
-    <string name="quick_settings_work_mode_paused_state">Ar sos</string>
+    <string name="quick_settings_work_mode_paused_state">Sos</string>
     <string name="quick_settings_ui_mode_night_label">Téama dorcha</string>
     <string name="quick_settings_dark_mode_secondary_label_battery_saver">Sábhálaí Ceallraí</string>
     <string name="performance">Feidhmíocht</string>

@@ -6,6 +6,12 @@
     <string name="space_trackpad_summary">Geser pada bilah spasi untuk memindahkan kursor</string>
     <string name="backspace_trackpad">Trackpad tombol hapus</string>
     <string name="backspace_trackpad_summary">Geser pada tombol hapus untuk menghapus kata</string>
+    <string name="swipe_down_for_digits">Geser ke bawah untuk angka</string>
+    <string name="swipe_down_for_digits_summary">Geser ke bawah pada tombol untuk mengetik angka yang tertera di atasnya</string>
+    <string name="show_clipboard_suggestions">Saran papan klip</string>
+    <string name="show_clipboard_suggestions_summary">Sarankan teks yang baru disalin dan kode verifikasi</string>
+    <string name="clipboard_suggestion_description">Tempel <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Tempel teks yang disalin</string>
     <string name="show_emoji_key_summary">Selalu tampilkan tombol emoji. Saat opsi ini diaktifkan, tombol ganti bahasa tidak dapat ditampilkan</string>
     <string name="enable_split_keyboard_summary">Hanya dalam mode lanskap</string>
     <string name="split_keyboard_duplicate_keys">Duplikasi tombol tengah</string>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sms_other">Testu</string>
+    <string name="missing_name">(Nissunu nòmine)</string>
+    <string name="nameLabelsGroup">Nùmene</string>
+    <string name="nicknameLabelsGroup">Nùmene</string>
+    <string name="full_name">Nùmene</string>
+    <string name="phoneLabelsGroup">Telèfonu</string>
+    <string name="emailLabelsGroup">Posta eletrònica</string>
+    <string name="imLabelsGroup">Messagìstica istantànea</string>
+    <string name="organizationLabelsGroup">Organizatzione</string>
+    <string name="sms">Messàgiu de testu</string>
+    <string name="ghostData_title">Tìtulu</string>
+    <string name="label_notes">Apuntos</string>
+    <string name="websiteLabelsGroup">Situ ìnternet</string>
+    <string name="email_other">Posta eletrònica</string>
+    <string name="email">Posta eletrònica</string>
+    <string name="postal_country">Istadu</string>
+    <string name="description_clear_search">Cantzella sa chirca</string>
+    <string name="select_account_dialog_title">Contu</string>
+</resources>

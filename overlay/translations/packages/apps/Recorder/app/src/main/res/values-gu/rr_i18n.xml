@@ -38,7 +38,7 @@
     <string name="dialog_permissions_phone_notifications">તમે કૉલ કરી રહ્યા હો ત્યારે આ ઍપને રેકોર્ડ કરતી અટકાવવા માટે ફોન સ્ટેટસનો ઍક્સેસ અને રેકોર્ડિંગ કંટ્રોલ બતાવવા માટે નોટિફિકેશનની પરવાનગી જોઈએ</string>
     <string name="dialog_permissions_mic_phone_notifications">ઑડિયો રેકોર્ડ કરવા માટે માઇક્રોફોનની પરવાનગી, તમે કૉલ કરી રહ્યા હો ત્યારે આ ઍપને રેકોર્ડ કરતી અટકાવવા માટે ફોન સ્ટેટસનો ઍક્સેસ, અને રેકોર્ડિંગ કંટ્રોલ બતાવવા માટે નોટિફિકેશનની પરવાનગી જોઈએ</string>
     <string name="dialog_permissions_location">તમારા રેકોર્ડિંગને ગોઠવવામાં મદદ માટે આપમેળે ટૅગ કરવા રેકોર્ડરને લોકેશનની પરવાનગી જોઈએ</string>
-    <string name="dialog_permissions_ask">ફરીથી પૂછો</string>
+    <string name="dialog_permissions_ask">ફરી પૂછો</string>
     <string name="dialog_permissions_dismiss">"છોડી દો"</string>
     <string name="snack_permissions_no_permission">જરૂરી પરવાનગીઓ નકારવામાં આવી છે, રેકોર્ડિંગ શરૂ કરવા માટે સેટિંગ ઍપમાંથી તે સક્ષમ કરો</string>
     <string name="snack_permissions_no_permission_location">લોકેશનની પરવાનગી નકારવામાં આવી છે, તમારા રેકોર્ડિંગને ટૅગ કરવા માટે સેટિંગ ઍપમાંથી તે સક્ષમ કરો</string>

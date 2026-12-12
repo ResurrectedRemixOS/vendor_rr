@@ -31,6 +31,8 @@
     <string name="live_display_reading_mode_title">Leesmodus</string>
     <string name="live_display_reading_mode_summary">Grysskaalmodus vir langtermyn-lees</string>
     <string name="hardware_keys_action_kill_app">Beëindig voorgrondprogram</string>
+    <string name="hardware_keys_action_partial_screenshot">Gedeeltelike skermskoot</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Wissel luidermodus</string>
     <string name="volume_panel_position_title">Volumepaneel-posisie</string>
     <string name="extras_title">Ekstras</string>
     <string name="additional_buttons_title">Addisionele knoppies</string>
@@ -75,8 +77,8 @@
     <string name="network_traffic_mode_down">Net aflaai</string>
     <string name="network_traffic_mode_all">Oplaai en aflaai</string>
     <string name="network_traffic_position_title">Posisie</string>
-    <string name="network_traffic_autohide">Versteek outomaties</string>
-    <string name="network_traffic_autohide_summary">Versteek die verkeermonitor wanneer daar geen aktiwiteit is nie</string>
+    <string name="network_traffic_autohide">Versteek wanneer onaktief</string>
+    <string name="network_traffic_autohide_summary">Onder die spoed hier ingestel</string>
     <string name="network_traffic_hide_arrows">Versteek pyltjies</string>
     <string name="network_traffic_hide_arrows_summary">Versteek oplaai- en aflaai-rigtingpyltjies</string>
     <string name="network_traffic_units_title">Verkeermetingseenhede</string>

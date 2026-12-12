@@ -15,7 +15,7 @@
     <string name="menu_fav_add">"ఫేవరెట్స్‌కు జోడించండి"</string>
     <string name="menu_share">"షేర్ చేయండి"</string>
     <string name="menu_favorites">"ఫేవరెట్స్"</string>
-    <string name="menu_history">"చరిత్ర"</string>
+    <string name="menu_history">చరిత్ర</string>
     <string name="menu_downloads">"డౌన్‌లోడ్‌లు"</string>
     <string name="menu_shortcut">"షార్ట్‌కట్‌ను జోడించండి"</string>
     <string name="menu_desktop_shortcuts">డెస్క్‌టాప్ షార్ట్‌కట్‌లు</string>
@@ -71,7 +71,7 @@
     <string name="pref_suggestions_provider">సూచనల ప్రొవైడర్</string>
     <string name="pref_reach_mode_title">రీచ్ మోడ్</string>
     <string name="pref_reach_mode_summary">ఒక చేతితో సులభంగా ఉపయోగించడానికి ఇంటర్‌ఫేస్ అంశాలను మార్చు</string>
-    <string name="history_title">"చరిత్ర"</string>
+    <string name="history_title">చరిత్ర</string>
     <string name="history_empty">ఇక్కడ ఏమీ లేదు, మీ హిస్టరీని ఇక్కడ చూడటానికి ఇంటర్నెట్‌లో బ్రౌజ్ చేయండి</string>
     <string name="history_date_format">EEEE, MMMM dd yyyy, HH:mm</string>
     <string name="history_delete_title">"హిస్టరీని క్లియర్ చేయండి"</string>
@@ -96,7 +96,7 @@
     <string name="auth_dialog_detail">%1$s కి యూజర్ పేరు మరియు పాస్‌వర్డ్ అవసరం.</string>
     <string name="auth_dialog_login">లాగిన్ అవ్వు</string>
     <string name="shortcut_new_incognito_tab">కొత్త ఇన్‌కాగ్నిటో ట్యాబ్</string>
-    <string name="suggestions_provider_history">"చరిత్ర"</string>
+    <string name="suggestions_provider_history">చరిత్ర</string>
     <string name="suggestions_provider_none">"ఏదీ వద్దు"</string>
     <string name="search_bar_hint">"సెర్చ్"</string>
     <string name="ssl_cert_dialog_title">SSL సర్టిఫికెట్ వివరాలు</string>

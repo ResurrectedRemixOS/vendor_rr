@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="default_notification_description">Sonu predefinidu (<xliff:g id="default_sound_title">%1$s</xliff:g>)</string>
+    <string name="ringtone_silent">Perunu</string>
+    <string name="ringtone_unknown">Tonu de mutida disconnotu</string>
+    <string name="dialog_continue">Sighi</string>
+</resources>

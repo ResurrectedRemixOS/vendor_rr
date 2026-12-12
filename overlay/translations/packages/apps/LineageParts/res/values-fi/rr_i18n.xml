@@ -12,7 +12,7 @@
     <string name="charging_control_mode_limit_title">Rajoita lataamista</string>
     <string name="charging_control_mode_limit_summary">Rajoita lataus tiettyyn prosenttiin</string>
     <string name="charging_control_start_time_title">"Aloitusaika"</string>
-    <string name="charging_control_start_time_summary">Latauksen ohjaus aktivoituu, kun aloitat latauksen kohteen %s jälkeen</string>
+    <string name="charging_control_start_time_summary">Latauksen ohjaus aktivoituu, kun latauksen aloitat %s jälkeen</string>
     <string name="charging_control_target_time_title">Tavoiteaika täyteen lataukseen</string>
     <string name="charging_control_target_time_summary">Akku latautuu täyteen kohteeseen %s mennessä</string>
     <string name="charging_control_limit_title">Raja</string>
@@ -21,6 +21,8 @@
     <string name="notification_light_enable_title">Ota ilmoitusvalo käyttöön</string>
     <string name="notification_light_add_apps_empty_summary">Lisätäksesi sovelluskohtaisen hallinnan, aktivoi \'%1$s\' ja paina \'Lisää\'</string>
     <string name="live_display_color_profile_preview">"Värin esikatselu"</string>
+    <string name="hardware_keys_action_partial_screenshot">Osittainen kuvakaappaus</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Vaihda soittotilaa</string>
     <string name="volume_panel_position_title">Äänenvoimakkuuspaneelin sijainti</string>
     <string name="navigation_bar_enable_taskbar_title">Ota tehtäväpalkki käyttöön</string>
     <string name="power_menu_items_title">Virtavalikon kohteet</string>

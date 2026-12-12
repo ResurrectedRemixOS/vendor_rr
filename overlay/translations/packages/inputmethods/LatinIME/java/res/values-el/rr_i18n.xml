@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="swipe_down_for_digits">Σύρετε προς τα κάτω για αριθμούς</string>
+    <string name="swipe_down_for_digits_summary">Σύρετε προς τα κάτω σε ένα πλήκτρο για να πληκτρολογήσετε τον αριθμό που εμφανίζεται πάνω του</string>
+    <string name="show_clipboard_suggestions">Προτάσεις προχείρου</string>
+    <string name="show_clipboard_suggestions_summary">Πρόταση πρόσφατα αντιγραμμένου κειμένου και κωδικών επαλήθευσης</string>
+    <string name="clipboard_suggestion_description">Επικόλληση <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Επικόλληση αντιγραμμένου κειμένου</string>
     <string name="enable_split_keyboard_summary">Μόνο σε οριζόντια λειτουργία</string>
     <string name="split_keyboard_duplicate_keys">Διπλά κεντρικά πλήκτρα</string>
     <string name="split_keyboard_duplicate_keys_summary">Εμφάνιση πλήκτρων κοντά στη μέση και στα δύο μισά</string>

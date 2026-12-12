@@ -28,6 +28,10 @@
     <string name="audio_unknown">නොදන්නා ශ්‍රව්‍යය</string>
     <string name="genre_unknown">නොදන්නා ප්‍රභේදය</string>
     <string name="playlist_unknown">නොදන්නා වාදන ලැයිස්තුව</string>
+    <plurals name="tracks_count">
+        <item quantity="one">%d ට්‍රැක්</item>
+        <item quantity="other">%d ට්‍රැක්</item>
+    </plurals>
     <string name="artist_albums_header">"ඇල්බම"</string>
     <string name="artist_appears_in_album_header">ඇල්බමයේ දිස්වේ</string>
     <string name="artist_appears_in_playlist_header">වාදන ලැයිස්තුවේ දිස්වේ</string>
@@ -101,7 +105,7 @@
     <string name="provider_argument_username">"පරිශීලක නාමය"</string>
     <string name="provider_argument_password">"මුරපදය"</string>
     <string name="provider_argument_use_legacy_authentication">පැරණි සත්‍යාපනය භාවිත කරන්න</string>
-    <string name="provider_argument_volume_name">හඬ නාමය</string>
+    <string name="provider_argument_volume_name">පරිමාවේ නම</string>
     <string name="provider_argument_validation_error_required">අගයක් අවශ්‍යයි</string>
     <string name="provider_argument_validation_error_malformed_http_uri">වලංගු HTTP හෝ HTTPS URL එකක් විය යුතුය (උදා. http://192.168.1.100 හෝ https://google.com)</string>
     <string name="no_provider">සපයන්නෙක් නැත</string>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">ವೀಡಿಯೊ ಚಲನೆ ವರ್ಧನೆ</string>
+    <string name="memc_summary">MEMC ಆಧಾರಿತ ವೀಡಿಯೊ ಫ್ರೇಮ್ ಇಂಟರ್‌ಪೋಲೇಶನ್ ತಂತ್ರಜ್ಞಾನವು ಅನಿಮೇಷನ್ ಅನ್ನು ಇನ್ನಷ್ಟು ಸುಗಮಗೊಳಿಸುತ್ತದೆ.</string>
+    <string name="memc_supported_apps">ಬೆಂಬಲಿತ ಆ್ಯಪ್‌ಗಳು</string>
+    <string name="memc_effect">ಆಪ್ಟಿಮೈಸೇಶನ್ ಪರಿಣಾಮ</string>
+    <string name="memc_effect_60">60 fps ಗೆ ಹೆಚ್ಚಿಸಿ</string>
+    <string name="memc_effect_120">120 fps ಗೆ ಹೆಚ್ಚಿಸಿ</string>
+    <string name="memc_effect_120_summary">ಸುಗಮ ಡಿಸ್‌ಪ್ಲೇ ಆದರೆ ಹೆಚ್ಚಿನ ವಿದ್ಯುತ್ ಬಳಕೆ</string>
+    <string name="memc_apps_empty">ಆ್ಯಪ್‌ನಲ್ಲಿ ವೀಡಿಯೊ ಪ್ಲೇ ಮಾಡುವಾಗ ವೀಡಿಯೊ ಚಲನೆ ವರ್ಧನೆ ಆನ್ ಆದ ನಂತರ ಆ್ಯಪ್‌ಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.</string>
+    <string name="memc_starting">ಮೋಷನ್ ಗ್ರಾಫಿಕ್ಸ್ ಸ್ಮೂದಿಂಗ್ ಆನ್ ಮಾಡಲಾಗುತ್ತಿದೆ</string>
+    <string name="memc_starting_120">ಹೈಪರ್ ಮೋಷನ್ ಸ್ಮೂದಿಂಗ್ ಆನ್ ಮಾಡಲಾಗುತ್ತಿದೆ</string>
+    <string name="memc_footer">ಪೂರ್ಣ ಪರದೆಯ ಅಡ್ಡ ಭೂದೃಶ್ಯದಲ್ಲಿ ವೀಡಿಯೊ ಪ್ಲೇ ಮಾಡುವಾಗ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ. ಬ್ಯಾಟರಿ ಬಳಕೆ ಹೆಚ್ಚಾಗುತ್ತದೆ.</string>
+</resources>

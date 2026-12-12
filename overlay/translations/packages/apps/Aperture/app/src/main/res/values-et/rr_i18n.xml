@@ -21,11 +21,11 @@
     <string name="effect_face_retouch">NÄO RETUŠŠ</string>
     <string name="effect_auto">"AUTOMAATNE"</string>
     <string name="grid_off">VÕRK VÄLJAS</string>
-    <string name="grid_on_3">VÕRK 3×3</string>
+    <string name="grid_on_3">RUUDUSTIK 3x3</string>
     <string name="grid_on_4">VÕRK 4×4</string>
-    <string name="grid_on_goldenratio">VÕRK φ</string>
+    <string name="grid_on_goldenratio">RUUDUSTIK φ</string>
     <string name="mic_off">MIKROFON VÄLJAS</string>
-    <string name="mic_on">MIKROFON SEES</string>
+    <string name="mic_on">MIC SEES</string>
     <string name="settings">"SEADED"</string>
     <string name="app_permissions_toast">Kasutaja ei andnud lube.</string>
     <string name="camcorder_unsupported_toast">Ükski kaamera ei toeta videosalvestust.</string>
@@ -68,7 +68,7 @@
     <string name="save_location_summary">Lisa GPS-asukoht metaandmetesse</string>
     <string name="save_location_toast">Kasutaja ei andnud asukohaload.</string>
     <string name="shutter_sound_title">Katikuheli</string>
-    <string name="shutter_sound_summary">Mängi pildistamisel heli</string>
+    <string name="shutter_sound_summary">Esita heli pildistamisel</string>
     <string name="leveler_title">Taseme mõõtja</string>
     <string name="leveler_summary">Näitab seadme asendit</string>
     <string name="gestures_title">Žestid</string>

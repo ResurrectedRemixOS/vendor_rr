@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="swipe_down_for_digits">Llisqueu cap avall per introduir números</string>
+    <string name="swipe_down_for_digits_summary">Llisqueu cap avall sobre una tecla per escriure el número que hi apareix</string>
+    <string name="show_clipboard_suggestions">Suggeriments del porta-retalls</string>
+    <string name="show_clipboard_suggestions_summary">Suggereix text i codis de verificació copiats recentment</string>
+    <string name="clipboard_suggestion_description">Enganxa <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Enganxa el text copiat</string>
+</resources>

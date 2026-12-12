@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Βελτίωση κίνησης βίντεο</string>
+    <string name="memc_summary">Η τεχνολογία παρεμβολής καρέ βίντεο βάσει MEMC κάνει τα κινούμενα σχέδια πιο ομαλά.</string>
+    <string name="memc_supported_apps">Υποστηριζόμενες εφαρμογές</string>
+    <string name="memc_effect">Εφέ βελτιστοποίησης</string>
+    <string name="memc_effect_60">Αύξηση σε 60 fps</string>
+    <string name="memc_effect_120">Αύξηση σε 120 fps</string>
+    <string name="memc_effect_120_summary">Ομαλότερη οθόνη αλλά υψηλότερη κατανάλωση ενέργειας</string>
+    <string name="memc_apps_empty">Οι εφαρμογές εμφανίζονται εδώ αφού ενεργοποιηθεί η βελτίωση κίνησης βίντεο ενώ παίζετε ένα βίντεο σε αυτές.</string>
+    <string name="memc_starting">Ενεργοποίηση εξομάλυνσης γραφικών κίνησης</string>
+    <string name="memc_starting_120">Ενεργοποίηση εξομάλυνσης Hyper motion</string>
+    <string name="memc_footer">Λειτουργεί κατά την αναπαραγωγή βίντεο σε πλήρη οθόνη και οριζόντιο προσανατολισμό. Η κατανάλωση μπαταρίας θα αυξηθεί.</string>
+</resources>

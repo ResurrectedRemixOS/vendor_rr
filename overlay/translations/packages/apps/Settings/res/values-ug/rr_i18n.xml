@@ -130,6 +130,7 @@
     <string name="pointer_speed">ئىسترېلكا سۈرئىتى</string>
     <string name="physical_keyboards_list_title">فىزىكىلىق ھەرپتاختا</string>
     <string name="enabled_locales_keyboard_layout">جايلاشتۇرۇش</string>
+    <string name="captions_category_title">خەتلىك</string>
     <string name="general_category_title">ئادەتتىكى</string>
     <string name="experimental_category_title">سىناق</string>
     <string name="accessibility_text_reading_confirm_dialog_reset_button">ئەسلىگە قايتۇر</string>
@@ -148,6 +149,7 @@
     <string name="accessibility_autoclick_long_summary">1 سېكۇنت</string>
     <string name="autoclick_cursor_area_size_dialog_option_large">چوڭ</string>
     <string name="autoclick_cursor_area_size_dialog_option_small">كىچىك</string>
+    <string name="accessibility_vibration_settings_title">تىترەش ۋە تېگىش ئىنكاسى</string>
     <string name="accessibility_quick_settings_tooltip_dismiss">پەرۋا قىلما</string>
     <string name="daltonizer_saturation_title">يورۇقلۇقى</string>
     <string name="reduce_bright_colors_intensity_preference_title">يورۇقلۇقى</string>

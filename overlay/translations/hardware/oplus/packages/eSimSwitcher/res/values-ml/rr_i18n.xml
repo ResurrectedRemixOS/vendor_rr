@@ -3,5 +3,12 @@
     <string name="esim_settings_title">eSIM ക്രമീകരണങ്ങൾ</string>
     <string name="esim_toggle_title">"ഇ-സിം"</string>
     <string name="esim_toggle_summary">വെർച്വൽ SIM കാർഡ് ഉപയോഗിക്കാൻ ഓപ്പറേറ്റർ പ്രൊഫൈൽ ഡൗൺലോഡ് ചെയ്ത് സജീവമാക്കുക</string>
+    <string name="esim_toggle_enabling">eSIM ഓണാക്കുന്നു…</string>
+    <string name="esim_toggle_disabling">eSIM ഓഫാക്കുന്നു…</string>
+    <string name="esim_enable_warning_single">eSIM ഓണാക്കിയാൽ SIM %1$d പ്രവർത്തനരഹിതമാകും. തുടരണോ?</string>
+    <string name="esim_enable_warning_multiple">ഈ eSIM-കൾ ഓണാക്കിയാൽ എല്ലാ ഫിസിക്കൽ SIM-കളും പ്രവർത്തനരഹിതമാകും. തുടരണോ?</string>
+    <string name="esim_enable_warning_unknown">eSIM ഓണാക്കിയാൽ ഫിസിക്കൽ SIM-കൾ പ്രവർത്തനരഹിതമായേക്കാം. തുടരണോ?</string>
+    <string name="esim_switch_failed">SIM മാറ്റാനായില്ല. വീണ്ടും ശ്രമിക്കുക.</string>
     <string name="esim_toggle_dialog_cancel">"റദ്ദാക്കുക"</string>
+    <string name="esim_toggle_dialog_continue">"ശരി"</string>
 </resources>

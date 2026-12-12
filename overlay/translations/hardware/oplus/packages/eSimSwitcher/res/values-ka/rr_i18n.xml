@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="esim_toggle_enabling">eSIM ირთვება…</string>
+    <string name="esim_toggle_disabling">eSIM ითიშება…</string>
+    <string name="esim_enable_warning_single">eSIM-ის ჩართვა SIM %1$d-ს გამორთავს. გაგრძელება?</string>
+    <string name="esim_enable_warning_multiple">ამ eSIM-ების ჩართვა ყველა ფიზიკურ SIM-ს გამორთავს. გაგრძელება?</string>
+    <string name="esim_enable_warning_unknown">eSIM-ის ჩართვამ შესაძლოა ფიზიკური SIM-ები გამორთოს. გაგრძელება?</string>
+    <string name="esim_switch_failed">SIM-ების გადართვა ვერ მოხერხდა. სცადეთ ხელახლა.</string>
+    <string name="esim_toggle_dialog_continue">"კარგი"</string>
+</resources>

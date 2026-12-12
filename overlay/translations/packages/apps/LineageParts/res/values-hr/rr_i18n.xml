@@ -23,6 +23,8 @@
     <string name="live_display_color_profile_preview">"Pregled boje"</string>
     <string name="live_display_reading_mode_title">Način čitanja</string>
     <string name="live_display_reading_mode_summary">Sivi način za dugotrajno čitanje</string>
+    <string name="hardware_keys_action_partial_screenshot">Djelomična snimka zaslona</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Promijeni način zvona</string>
     <string name="volume_panel_position_title">Položaj panela glasnoće</string>
     <string name="click_partial_screenshot_title">Snimite djelomičnu snimku zaslona</string>
     <string name="click_partial_screenshot_summary">Kratko pritisnite Volume Down i Power da biste snimili djelomičnu snimku zaslona</string>

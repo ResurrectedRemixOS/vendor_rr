@@ -56,23 +56,11 @@
     <string name="tethering_allow_vpn_upstreams_summary">Gailu honek VPN bat erabiltzen duenean, sare-gunera konektatutako gailu guztiek VPN bera erabiliko dute</string>
     <string name="max_refresh_rate_title">Gehienezko freskatze-tasa</string>
     <string name="min_refresh_rate_title">Gutxieneko freskatze-tasa</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Aurkitu hatz-marka sentsorea tabletaren aurrealdean.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Aurkitu hatz-marka sentsorea gailuaren aurrealdean.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">Aurkitu hatz-marka sentsorea telefonoaren aurrealdean.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Aurkitu hatz-marka sentsorea tabletaren atzealdean.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Aurkitu hatz-marka sentsorea gailuaren atzealdean.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Aurkitu hatz-marka sentsorea telefonoaren atzealdean.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Aurkitu hatz-marka sentsorea tabletaren alboan.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Aurkitu hatz-marka sentsorea gailuaren alboan.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">Aurkitu hatz-marka sentsorea telefonoaren alboan.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Ukitu sentsorea tabletaren aurrealdean.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Ukitu sentsorea gailuaren aurrealdean.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Ukitu sentsorea telefonoaren aurrealdean.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Ukitu sentsorea tabletaren atzealdean.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Ukitu sentsorea gailuaren atzealdean.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Ukitu sentsorea telefonoaren atzealdean.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Ukitu sentsorea tabletaren alboan.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Ukitu sentsorea gailuaren alboan.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Ukitu sentsorea telefonoaren alboan.</string>
     <string name="show_navbar_hint_title">Nabigazio-pista</string>
     <string name="show_navbar_hint_summary">Erakutsi nabigazio-pistaren barra pantailaren behealdean</string>

@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="live_display_color_profile_preview">"Pamja paraprake e ngjyrave"</string>
+    <string name="hardware_keys_action_partial_screenshot">Pamje e pjesshme e ekranit</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Ndërro mënyrën e zilës</string>
 </resources>

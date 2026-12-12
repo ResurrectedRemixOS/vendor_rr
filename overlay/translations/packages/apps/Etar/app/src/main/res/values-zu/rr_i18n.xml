@@ -47,7 +47,7 @@
     <string name="display_location">Bonisa indawo</string>
     <string name="maximum_number_of_lines">Inani eliphezulu lemigqa emcimbini</string>
     <string name="default_start_last">Ukubuka okusetshenziswe ngaphambili</string>
-    <string name="week_start_locale_default">Okuzenzakalelayo kwesifunda</string>
+    <string name="week_start_locale_default">"Okuzenzakalelayo kwezici zakhona"</string>
     <string name="preferences_days_per_week_title">Izinsuku ngesonto</string>
     <string name="preferences_days_per_week_dialog">Izinsuku ngesonto</string>
     <string name="preferences_default_event_duration_title">Isikhathi somcimbi esizenzakalelayo</string>
@@ -56,7 +56,7 @@
     <string name="preferences_alerts_custom_snooze_delay_summary_off">Sebenzisa njalo ukulibazisa okuzenzakalelayo</string>
     <string name="snooze_delay_dialog_title">Setha ukulibazisa</string>
     <string name="preferences_default_snooze_delay_title">Isikhathi sokulibazisa esizenzakalelayo</string>
-    <string name="preferences_default_snooze_delay_dialog">Ukulibaza kwesikhathi sokulala</string>
+    <string name="preferences_default_snooze_delay_dialog">Ukubambezeleka kwesikhathi sokulibazisa okuzenzakalelayo</string>
     <string name="preferences_staggered_display_title">Ukubonisa okusekelwe</string>
     <string name="preferences_staggered_display_summary">Bonisa imicimbi ehlanganayo ngesakhiwo esisekelwe</string>
     <string name="app_copyright">© 2015-<xliff:g>%1$s</xliff:g> The Etar Project. Izingxenye © 2005-<xliff:g>%1$s</xliff:g> The Android Open Source Project.</string>

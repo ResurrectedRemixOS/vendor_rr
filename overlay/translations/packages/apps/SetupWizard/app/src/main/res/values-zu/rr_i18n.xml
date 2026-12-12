@@ -21,7 +21,6 @@
     <string name="setup_euicc">Setha i-eSIM</string>
     <string name="setup_sim_missing">Ikhadi le-SIM alitholakali</string>
     <string name="esim_support_summary">Setha i-eSIM noma faka ikhadi le-SIM. Ukuze ufake ikhadi le-SIM, funda imiyalelo efakwe kudivayisi yakho.</string>
-    <string name="sim_missing_summary" product="tablet">Ikhadi le-SIM alitholakali kuthebhulethi yakho. Ukuze ufake ikhadi le-SIM, funda imiyalelo efakwe kudivayisi yakho.</string>
     <string name="sim_missing_summary" product="default">Ikhadi le-SIM alitholakali kufoni yakho. Ukuze ufake ikhadi le-SIM, funda imiyalelo efakwe kudivayisi yakho.</string>
     <string name="sim_missing_skip_title">Yeqa ukusetha i-SIM?</string>
     <string name="sim_missing_skip_message">Uma weqa lesi sinyathelo, ngeke uxhunyiwe kunethiwekhi yeselula kuze kube yilapho usetha i-SIM kuZilungiselelo.</string>

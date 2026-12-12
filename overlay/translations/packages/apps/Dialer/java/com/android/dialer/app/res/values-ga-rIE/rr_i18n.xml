@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="notification_missedCallTitle">Glao caillte</string>
+    <string name="notification_missedWorkCallTitle">Glao oibre caillte</string>
+    <string name="notification_missedCallsTitle">Glaonna caillte</string>
+    <string name="notification_missedCall_call_back">Glaoigh ar ais</string>
+    <string name="notification_missedCall_message">Teachtaireacht</string>
+    <string name="notification_voicemail_text_format">Diailigh <xliff:g id="voicemail_number">%s</xliff:g></string>
+    <string name="notification_voicemail_no_vm_number">Uimhir glórphoist anaithnid</string>
+    <string name="action_menu_overflow_description">Tuilleadh roghanna</string>
+    <string name="call_log_all_empty_action">Déan glao</string>
+    <string name="call_log_all_title">Gach</string>
+    <string name="tab_all_contacts">Teagmhálacha</string>
+    <string name="search_shortcut_create_new_contact">Cruthaigh teagmhálaí nua</string>
+    <string name="call_log_action_video_call">Glao físe</string>
+    <string name="call_log_header_today">Inniu</string>
+    <string name="call_log_header_yesterday">Inné</string>
+    <string name="display_options_title">Roghanna taispeána</string>
+    <string name="accessibility_settings_title">Inrochtaineacht</string>
+    <string name="ringtone_title">Clingthon fón</string>
+    <string name="respond_via_sms_setting_title">Freagraí tapa</string>
+    <string name="call_settings_label">Glaonna</string>
+    <string name="manage_blocked_numbers_label">Uimhreacha blocáilte</string>
+    <string name="phone_account_settings_label">Cuntais ghlaonna</string>
+    <string name="blocked_number_call_log_label">Blocáilte</string>
+</resources>

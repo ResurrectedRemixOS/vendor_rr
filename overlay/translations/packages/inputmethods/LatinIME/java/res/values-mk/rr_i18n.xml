@@ -12,6 +12,12 @@
     <string name="space_trackpad_summary">Повлечете по празното место за да го поместите курсорот</string>
     <string name="backspace_trackpad">Копчето за Backspace на трекпадот</string>
     <string name="backspace_trackpad_summary">Повлечете по копчето за бришење за да бришете зборови</string>
+    <string name="swipe_down_for_digits">Повлечи надолу за броеви</string>
+    <string name="swipe_down_for_digits_summary">Повлечи надолу на копче за да го внесеш прикажаниот број</string>
+    <string name="show_clipboard_suggestions">Предлози од клипборд</string>
+    <string name="show_clipboard_suggestions_summary">Предложи неодамна копирани текстови и кодови за верификација</string>
+    <string name="clipboard_suggestion_description">Залепи <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Залепи копиран текст</string>
     <string name="show_longpress_hints">Прикажувај подсетници при долг притисок</string>
     <string name="show_longpress_hints_summary">Прикажува подсетници при долг притисок на поддржаните копчиња</string>
     <string name="show_emoji_key">Прикажи копче за емоџи</string>

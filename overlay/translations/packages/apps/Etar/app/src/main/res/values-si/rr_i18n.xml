@@ -37,7 +37,7 @@
     <string name="display_location">ස්ථානය පෙන්වන්න</string>
     <string name="maximum_number_of_lines">සිදුවීමක උපරිම පේළි ගණන</string>
     <string name="default_start_last">පෙර භාවිත කළ දර්ශනය</string>
-    <string name="week_start_locale_default">පෙරනිමි ප්‍රදේශ සැකසුම</string>
+    <string name="week_start_locale_default">පෙදෙසියට සුපුරුදු</string>
     <string name="preferences_days_per_week_title">සතියකට දින</string>
     <string name="preferences_days_per_week_dialog">සතියකට දින</string>
     <string name="preferences_default_event_duration_title">පෙරනිමි සිදුවීම් කාලසීමාව</string>

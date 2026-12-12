@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="swipe_down_for_digits">Glisați în jos pentru numere</string>
+    <string name="swipe_down_for_digits_summary">Glisați în jos pe o tastă pentru a introduce numărul afișat pe ea</string>
+    <string name="show_clipboard_suggestions">Sugestii pentru clipboard</string>
+    <string name="show_clipboard_suggestions_summary">Sugerează textul și codurile de verificare recent copiate</string>
+    <string name="clipboard_suggestion_description">Lipire <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Lipește textul copiat</string>
+</resources>

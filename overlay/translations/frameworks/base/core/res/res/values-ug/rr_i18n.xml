@@ -17,6 +17,8 @@
     <string name="permgrouplab_notifications">ئۇقتۇرۇشلار</string>
     <string name="lockscreen_emergency_call">جىددىي ئەھۋال</string>
     <string name="lockscreen_transport_stop_description">توختا</string>
+    <string name="lockscreen_transport_rew_description">كەينىگە</string>
+    <string name="lockscreen_transport_ffw_description">تېز ئالدىغا</string>
     <string name="undo">يېنىۋال</string>
     <string name="redo">قايتىلا</string>
     <string name="input_method_ime_switch_button_desc">كىرگۈزگۈچ ئالماشتۇر</string>

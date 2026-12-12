@@ -1,4 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="call_playback_no_app_found_toast">ଚୟନିତ ରେକର୍ଡିଂ ଚଲାଇବା ପାଇଁ କୌଣସି ଆପ ମିଳିଲା ନାହିଁ।</string>
+    <string name="call_details">କଲ ବିବରଣୀ</string>
+    <string name="delete">"ଡିଲିଟ କରନ୍ତୁ"</string>
+    <string name="call_details_copy_number">ନମ୍ବର କପି କରନ୍ତୁ</string>
+    <string name="call_details_edit_number">କଲ ପୂର୍ବରୁ ନମ୍ବର ସମ୍ପାଦନା କରନ୍ତୁ</string>
+    <string name="call_details_report_call_id">ଭୁଲ ନମ୍ବର ରିପୋର୍ଟ କରନ୍ତୁ</string>
+    <string name="report_caller_id_dialog_title">ଭୁଲ ନମ୍ବର ରିପୋର୍ଟ କରନ୍ତୁ</string>
+    <string name="report_caller_id_failed">ନମ୍ବର ରିପୋର୍ଟ କରାଯାଇପାରିଲା ନାହିଁ</string>
+    <string name="report_caller_id_toast">ନମ୍ବର ରିପୋର୍ଟ ହୋଇଛି</string>
+    <string name="assisted_dialing_country_code_entry">ସହାୟକ ଡାଏଲିଂ: ଦେଶ କୋଡ +<xliff:g example="1" id="ad_country_code">%1$s</xliff:g> ବ୍ୟବହୃତ</string>
+    <string name="assisted_dialing_country_code_entry_failure">ସହାୟକ ଡାଏଲିଂ ବ୍ୟବହୃତ ହୋଇଛି</string>
+    <string name="rtt_transcript_not_available">ଟ୍ରାନ୍ସକ୍ରିପ୍ଟ କେବଳ ମେସେଜିଂ ସହିତ ହୋଇଥିବା କଲ ପାଇଁ ଉପଲବ୍ଧ</string>
+    <string name="rtt_transcript_link">ଟ୍ରାନ୍ସକ୍ରିପ୍ଟ ଦେଖନ୍ତୁ</string>
 </resources>

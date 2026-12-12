@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name">"Պատկերասրահ"</string>
-    <string name="app_permissions_toast">Օգտատիրոջ կողմից թույլտվություն չի տրվել։</string>
+    <string name="app_permissions_toast">Օգտատիրոջ կողմից թույլտվություն տրված չէ։</string>
     <string name="reels_title">Reels</string>
     <string name="albums_title">"Ալբոմներ"</string>
     <string name="categories_title">"Կատեգորիաներ"</string>

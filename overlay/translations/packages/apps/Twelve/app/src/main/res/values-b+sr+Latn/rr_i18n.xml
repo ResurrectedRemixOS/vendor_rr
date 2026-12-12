@@ -100,7 +100,7 @@
     <string name="provider_argument_username">"Korisničko ime"</string>
     <string name="provider_argument_password">"Lozinka"</string>
     <string name="provider_argument_use_legacy_authentication">Koristi naslijeđenu autentifikaciju</string>
-    <string name="provider_argument_volume_name">Naziv jačine</string>
+    <string name="provider_argument_volume_name">Naziv volumena</string>
     <string name="provider_argument_validation_error_required">Vrednost je obavezna</string>
     <string name="provider_argument_validation_error_malformed_http_uri">Mora biti važeći HTTP ili HTTPS URL (npr. http://192.168.1.100 ili https://google.com)</string>
     <string name="no_provider">Nema pružaoca</string>

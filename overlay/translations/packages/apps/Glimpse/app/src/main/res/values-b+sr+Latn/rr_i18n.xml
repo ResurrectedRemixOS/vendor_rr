@@ -11,6 +11,16 @@
     <string name="album_reels">Reels</string>
     <string name="album_photos">"Slike"</string>
     <string name="album_videos">"Videi"</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d stavka</item>
+        <item quantity="few">%d stavke</item>
+        <item quantity="other">%d stavki</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">Jeste li sigurni da želite da vratite %d datoteku iz korpe?</item>
+        <item quantity="few">Jeste li sigurni da želite da vratite %d datoteke iz korpe?</item>
+        <item quantity="other">Jeste li sigurni da želite da vratite %d datoteka iz korpe?</item>
+    </plurals>
     <string name="manage_media_permission_title">Upravljaj dozvolom za medije</string>
     <string name="manage_media_permission_message">Da biste lakše upravljali slikama i video snimcima, dozvolite aplikaciji da upravlja vašim medijskim fajlovima</string>
     <string name="media_info_unknown">"Nepoznato"</string>

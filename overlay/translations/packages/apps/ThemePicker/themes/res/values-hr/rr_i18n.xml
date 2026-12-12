@@ -2,7 +2,7 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="default_color_name">Klasično</string>
     <string name="bundle1_color_name">Carbon</string>
-    <string name="bundle2_color_name">Paper</string>
+    <string name="bundle2_color_name">Papir</string>
     <string name="bundle3_color_name">Sun</string>
     <string name="bue_color_name">Lavender</string>
     <string name="red_color_name">Berry</string>

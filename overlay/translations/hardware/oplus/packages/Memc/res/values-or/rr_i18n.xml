@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">ଭିଡିଓ ଗତି ବୃଦ୍ଧି</string>
+    <string name="memc_summary">MEMC ଆଧାରିତ ଭିଡିଓ ଫ୍ରେମ ଇଣ୍ଟରପୋଲେସନ ପ୍ରଯୁକ୍ତି ଆନିମେସନକୁ ଅଧିକ ସୁଗମ କରେ।</string>
+    <string name="memc_supported_apps">ସମର୍ଥିତ ଆପ</string>
+    <string name="memc_effect">ଅପ୍ଟିମାଇଜେସନ ପ୍ରଭାବ</string>
+    <string name="memc_effect_60">60 fps କୁ ବୃଦ୍ଧି କରନ୍ତୁ</string>
+    <string name="memc_effect_120">120 fps କୁ ବୃଦ୍ଧି କରନ୍ତୁ</string>
+    <string name="memc_effect_120_summary">ଅଧିକ ସୁଗମ ଡିସପ୍ଲେ କିନ୍ତୁ ଅଧିକ ପାୱାର ବ୍ୟବହାର</string>
+    <string name="memc_apps_empty">ଭିଡିଓ ଗତି ବୃଦ୍ଧି ଚାଲୁ ଥିଲେ ଏବଂ ସେଥିରେ ଭିଡିଓ ଚାଲିଲେ ଆପଗୁଡ଼ିକ ଏଠାରେ ଦେଖାଯିବ।</string>
+    <string name="memc_starting">ମୋସନ ଗ୍ରାଫିକ୍ସ ସୁଗମତା ଚାଲୁ ହେଉଛି</string>
+    <string name="memc_starting_120">ହାଇପର ମୋସନ ସୁଗମତା ଚାଲୁ ହେଉଛି</string>
+    <string name="memc_footer">ପୂର୍ଣ୍ଣ ସ୍କ୍ରିନ ଲ୍ୟାଣ୍ଡସ୍କେପରେ ଭିଡିଓ ଚାଲିବା ସମୟରେ କାମ କରେ। ବ୍ୟାଟେରୀ ବ୍ୟବହାର ବଢ଼ିବ।</string>
+</resources>

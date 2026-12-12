@@ -15,7 +15,7 @@
     </string-array>
     <string-array name="first_day_of_week">
         <item>"standaard"</item>
-        <item>zo</item>
+        <item>zon</item>
         <item>ma</item>
         <item>di</item>
         <item>wo</item>
@@ -42,12 +42,12 @@
         <item>de</item>
     </string-array>
     <string name="tethering_allow_vpn_upstreams_title">VPN gebruiken voor verbonden apparaten</string>
-    <string name="tethering_allow_vpn_upstreams_summary">Wanneer dit apparaat een VPN gebruikt, gebruiken alle apparaten die met de hotspot zijn verbonden dezelfde VPN</string>
+    <string name="tethering_allow_vpn_upstreams_summary">Wanneer dit apparaat een VPN gebruikt, gebruiken alle apparaten die verbonden zijn met de hotspot dezelfde VPN</string>
     <string name="face_enrolling_close_to_continue">Telefoon vouwen tijdens instellen</string>
     <string name="face_enrolling_close_to_continue_description">De telefoon moet worden gevouwen om Gezichtsontgrendeling in te stellen of te gebruiken</string>
     <string name="face_enrolling_do_it_later">"Later doen"</string>
     <string name="status_iccid">ICCID</string>
     <string name="testing_sim_toolkit">SIM-toolkit</string>
-    <string name="platform_compat_target_sdk_title">Ingeschakeld voor targetSdkVersion &gt;= <xliff:g id="number" example="29">%d</xliff:g></string>
+    <string name="platform_compat_target_sdk_title">Ingeschakeld voor targetSdkVersion >= <xliff:g id="number" example="29">%d</xliff:g></string>
     <string name="personal_context_title">Beheer van persoonlijke context</string>
 </resources>

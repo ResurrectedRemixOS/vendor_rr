@@ -1,4 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="call_playback_no_app_found_toast">নিৰ্বাচিত ৰেকৰ্ডিং চলাবলৈ কোনো এপ্‌ পোৱা নগ\'ল।</string>
+    <string name="call_details">কলৰ বিৱৰণ</string>
+    <string name="delete">"মচক"</string>
+    <string name="call_details_copy_number">নম্বৰ কপি কৰক</string>
+    <string name="call_details_edit_number">কল কৰাৰ আগে নম্বৰ সম্পাদনা কৰক</string>
+    <string name="call_details_report_call_id">ভুল নম্বৰ ৰিপৰ্ট কৰক</string>
+    <string name="report_caller_id_dialog_title">ভুল নম্বৰ ৰিপৰ্ট কৰক</string>
+    <string name="report_caller_id_failed">নম্বৰ ৰিপৰ্ট কৰিব নোৱাৰি</string>
+    <string name="report_caller_id_toast">নম্বৰ ৰিপৰ্ট কৰা হ\'ল</string>
+    <string name="assisted_dialing_country_code_entry">সহায়ক ডায়েলিং: দেশৰ কোড +<xliff:g example="1" id="ad_country_code">%1$s</xliff:g> ব্যৱহাৰ কৰা হ\'ল</string>
+    <string name="assisted_dialing_country_code_entry_failure">সহায়ক ডায়েলিং ব্যৱহাৰ কৰা হ\'ল</string>
+    <string name="rtt_transcript_not_available">কেৱল মেছেজিঙৰ সৈতে কৰা কলৰ বাবে প্ৰতিলিপি উপলব্ধ</string>
+    <string name="rtt_transcript_link">প্ৰতিলিপি চাওক</string>
 </resources>

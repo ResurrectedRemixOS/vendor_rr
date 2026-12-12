@@ -24,6 +24,7 @@
     <string name="screenshot_text">Captura de pantalla</string>
     <string name="new_window_text">Ventana nueva</string>
     <string name="desktop_mode_layout_menu_snap_text">Redimensionar</string>
+    <string name="desktop_mode_layout_menu_immersive_button_text">Inmersivu</string>
     <string name="desktop_mode_layout_menu_immersive_restore_button_text">Restaurar</string>
     <string name="desktop_mode_layout_menu_maximize_button_text">Maximizar</string>
     <string name="desktop_mode_layout_menu_restore_button_text">Restaurar</string>

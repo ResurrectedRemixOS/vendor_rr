@@ -4,6 +4,12 @@
     <string name="number_row_password_summary">Vždy zobrazovat řadu čísel pro všechna rozložení se 4 řadami kláves pro zadávání hesla</string>
     <string name="backspace_trackpad">Trackpad na klávese Backspace</string>
     <string name="backspace_trackpad_summary">Přejetím po klávese Backspace mažte slova</string>
+    <string name="swipe_down_for_digits">Přejetím dolů pro čísla</string>
+    <string name="swipe_down_for_digits_summary">Přejetím dolů na klávese napíšete číslo, které je na ní zobrazeno</string>
+    <string name="show_clipboard_suggestions">Návrhy schránky</string>
+    <string name="show_clipboard_suggestions_summary">Navrhovat nedávno zkopírovaný text a ověřovací kódy</string>
+    <string name="clipboard_suggestion_description">Vložit <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Vložit zkopírovaný text</string>
     <string name="enable_split_keyboard_summary">Pouze na šířku</string>
     <string name="split_keyboard_duplicate_keys">Duplikovat středové klávesy</string>
     <string name="split_keyboard_duplicate_keys_summary">Zobrazit klávesy blízko středu na obou polovinách</string>

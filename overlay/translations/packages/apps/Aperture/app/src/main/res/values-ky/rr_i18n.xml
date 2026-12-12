@@ -9,9 +9,9 @@
     <string name="gallery_button_description">"Галерея"</string>
     <string name="google_lens_button_description">Google Lens ачуу</string>
     <string name="image_view_description">"Сүрөттү алдын ала көрүү"</string>
-    <string name="pro_button_description">Про жөндөөлөр</string>
+    <string name="pro_button_description">Pro жөндөөлөрү</string>
     <string name="shutter_button_description">"Жапкыч"</string>
-    <string name="video_recording_state_button_description">Видео жаздырууну тындыруу/улантуу</string>
+    <string name="video_recording_state_button_description">Видео жаздырууну убактылуу токтотуу/улантуу</string>
     <string name="timer_off">"ТАЙМЕР ӨЧҮК"</string>
     <string name="timer_3">ТАЙМЕР 3s</string>
     <string name="timer_10">ТАЙМЕР 10s</string>
@@ -19,17 +19,17 @@
     <string name="video_framerate_value"><xliff:g example="60" id="fps">%d</xliff:g> FPS</string>
     <string name="effect_none">"ЭЧ НЕРСЕ ЖОК"</string>
     <string name="effect_night">"ТҮН"</string>
-    <string name="effect_face_retouch">ЖҮЗДҮ ЖУМШАТУУ</string>
+    <string name="effect_face_retouch">ЖҮЗДҮ ТЕГИЗДӨӨ</string>
     <string name="effect_auto">"АВТО"</string>
-    <string name="grid_off">ТОР ӨЧҮК</string>
+    <string name="grid_off">ТОРЧО ӨЧҮК</string>
     <string name="grid_on_3">ТОР 3x3</string>
     <string name="grid_on_4">ТОР 4x4</string>
     <string name="grid_on_goldenratio">ТОР φ</string>
     <string name="mic_off">МИКРОФОН ӨЧҮК</string>
-    <string name="mic_on">МИКРОФОН ИШТЕЙТ</string>
+    <string name="mic_on">МИКРОФОН КҮЙҮК</string>
     <string name="settings">"ЖӨНДӨӨЛӨР"</string>
     <string name="app_permissions_toast">Колдонуучу уруксат берген эмес.</string>
-    <string name="camcorder_unsupported_toast">Бир дагы камера видео жаздыра албайт.</string>
+    <string name="camcorder_unsupported_toast">Бир да камера видео жаздыра албайт.</string>
     <string name="qr_copy_description">"Алмашуу буферине көчүрүү"</string>
     <string name="qr_icon_description">"Сүрөтчө"</string>
     <string name="qr_share_description">"Бөлүшүү"</string>

@@ -21,7 +21,6 @@
     <string name="setup_euicc">eSIM ਸੈੱਟ ਅੱਪ ਕਰੋ</string>
     <string name="setup_sim_missing">SIM ਕਾਰਡ ਗਾਇਬ ਹੈ</string>
     <string name="esim_support_summary">ਇੱਕ eSIM ਸੈੱਟ ਅੱਪ ਕਰੋ ਜਾਂ SIM ਕਾਰਡ ਪਾਓ। SIM ਕਾਰਡ ਪਾਉਣ ਲਈ, ਆਪਣੇ ਡਿਵਾਈਸ ਨਾਲ ਆਏ ਨਿਰਦੇਸ਼ ਪੜ੍ਹੋ।</string>
-    <string name="sim_missing_summary" product="tablet">ਤੁਹਾਡੇ ਟੈਬਲੈੱਟ ਵਿੱਚ SIM ਕਾਰਡ ਨਹੀਂ ਮਿਲਿਆ। SIM ਕਾਰਡ ਪਾਉਣ ਲਈ, ਆਪਣੇ ਡਿਵਾਈਸ ਨਾਲ ਆਏ ਨਿਰਦੇਸ਼ ਪੜ੍ਹੋ।</string>
     <string name="sim_missing_summary" product="default">ਤੁਹਾਡੇ ਫ਼ੋਨ ਵਿੱਚ SIM ਕਾਰਡ ਨਹੀਂ ਮਿਲਿਆ। SIM ਕਾਰਡ ਪਾਉਣ ਲਈ, ਆਪਣੇ ਡਿਵਾਈਸ ਨਾਲ ਆਏ ਨਿਰਦੇਸ਼ ਪੜ੍ਹੋ।</string>
     <string name="sim_missing_skip_title">SIM ਸੈੱਟ ਅੱਪ ਛੱਡਣਾ ਹੈ?</string>
     <string name="sim_missing_skip_message">ਜੇ ਤੁਸੀਂ ਇਹ ਕਦਮ ਛੱਡ ਦਿਓਗੇ, ਤਾਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ SIM ਸੈੱਟ ਅੱਪ ਕਰਨ ਤੱਕ ਤੁਸੀਂ ਮੋਬਾਈਲ ਨੈੱਟਵਰਕ ਨਾਲ ਜੁੜੇ ਨਹੀਂ ਹੋਵੋਗੇ।</string>

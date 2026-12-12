@@ -21,7 +21,6 @@
     <string name="setup_euicc">Կարգավորել eSIM</string>
     <string name="setup_sim_missing">SIM քարտը բացակայում է</string>
     <string name="esim_support_summary">Կարգավորեք eSIM կամ տեղադրեք SIM քարտ։ SIM քարտ տեղադրելու համար կարդացեք սարքի հետ տրված հրահանգները։</string>
-    <string name="sim_missing_summary" product="tablet">Ձեր պլանշետում SIM քարտ չի հայտնաբերվել։ SIM քարտ տեղադրելու համար կարդացեք սարքի հետ տրված հրահանգները։</string>
     <string name="sim_missing_summary" product="default">Ձեր հեռախոսում SIM քարտ չի հայտնաբերվել։ SIM քարտ տեղադրելու համար կարդացեք սարքի հետ տրված հրահանգները։</string>
     <string name="sim_missing_skip_title">Բաց թողնե՞լ SIM-ի կարգավորումը։</string>
     <string name="sim_missing_skip_message">Եթե բաց թողնեք այս քայլը, մինչև Կարգավորումներում SIM-ը չկարգավորեք, բջջային ցանցին չեք միանա։</string>
@@ -54,9 +53,9 @@
     <string name="services_pp_explanation">Այս ծառայությունները աշխատում են ձեր սարքի հնարավորություններն ընդլայնելու համար։ Տվյալները կօգտագործվեն <xliff:g id="name" example="LineageOS">%1$s</xliff:g>-ի գաղտնիության քաղաքականությանը համապատասխան։</string>
     <string name="services_find_privacy_policy">Գաղտնիության քաղաքականությանը կարող եք ծանոթանալ մեկ այլ սարքից՝ այցելելով․</string>
     <string name="services_help_improve_cm">Օգնեք բարելավել <xliff:g id="name" example="LineageOS">%s</xliff:g>-ը</string>
-    <string name="services_metrics_label"><xliff:g id="name" example="Help improve LineageOS">%1$s</xliff:g>-ը ավտոմատ կերպով ուղարկում է ախտորոշիչ և օգտագործման տվյալներ <xliff:g id="name" example="LineageOS">%2$s</xliff:g>-ին։ Այս տեղեկատվությունը չի կարող օգտագործվել ձեզ նույնականացնելու համար և օգնում է թիմերին աշխատել այնպիսի բաների վրա, ինչպիսիք են մարտկոցի աշխատաժամանակը, հավելվածների աշխատանքը և <xliff:g id="name" example="LineageOS">%3$s</xliff:g>-ի նոր գործառույթները։</string>
+    <string name="services_metrics_label"><xliff:g id="name" example="Help improve LineageOS">%1$s</xliff:g>՝ ավտոմատ ուղարկելով ախտորոշիչ և օգտագործման տվյալներ <xliff:g id="name" example="LineageOS">%2$s</xliff:g>-ին։ Այս տեղեկատվությունը չի կարող օգտագործվել ձեզ նույնականացնելու համար և օգնում է մշակողներին բարելավել մարտկոցի աշխատանքը, հավելվածների արդյունավետությունը և նոր <xliff:g id="name" example="LineageOS">%3$s</xliff:g> գործառույթները։</string>
     <string name="services_metrics_title">Ուղարկել ախտորոշիչ տվյալներ</string>
-    <string name="services_os_nav_keys_label">Օգտագործել <b>էկրանի նավիգացիայի կոճակները</b> ֆիզիկական կոճակների փոխարեն։</string>
+    <string name="services_os_nav_keys_label"><b>Օգտագործել էկրանին ցուցադրվող նավիգացիայի կոճակները</b>՝ ֆիզիկական կոճակների փոխարեն։</string>
     <string name="setup_navigation">Նավիգացիա</string>
     <string name="navigation_summary">Ընտրեք նախընտրելի նավիգացիայի եղանակը</string>
     <string name="gesture_navigation">"Ժեստերով նավիգացիա"</string>

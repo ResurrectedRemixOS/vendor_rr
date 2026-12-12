@@ -6,10 +6,12 @@
     <string name="sim_done_button">Farite</string>
     <string name="date_time_done">Farite</string>
     <string name="ime_action_done">Farite</string>
+    <string name="reset">Restarigi</string>
     <string name="action_mode_done">Farite</string>
     <string name="add_account_button_label">Aldoni konton</string>
     <string name="keyboardview_keycode_done">Farite</string>
     <string name="action_menu_overflow_description">Pli opcioj</string>
+    <string name="default_audio_route_name_headphones">Kapaŭskultiloj</string>
     <string name="media_route_controller_disconnect">Malkonekti</string>
     <string name="accessibility_dialog_button_uninstall">Malinstali</string>
     <string name="done_accessibility_shortcut_menu_button">Farite</string>
@@ -25,5 +27,6 @@
     <string name="system_locale_title">Sistema implicitaĵo</string>
     <string name="profile_label_private">Privata</string>
     <string name="app_locked_notification_message">Nova mesaĝo</string>
+    <string name="keyboard_shortcut_group_applications_music">Muziko</string>
     <string name="keyboard_shortcut_group_applications_calculator">Kalkulilo</string>
 </resources>

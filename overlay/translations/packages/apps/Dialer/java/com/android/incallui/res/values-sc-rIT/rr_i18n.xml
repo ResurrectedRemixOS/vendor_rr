@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="pause_prompt_yes">Eja</string>
+    <string name="pause_prompt_no">Nono</string>
+    <string name="notification_ongoing_call">Mutida in cursu</string>
+    <string name="notification_incoming_call">Mutida in intrada</string>
+    <string name="notification_action_answer">Risponde</string>
+    <string name="notification_action_accept">Atzeta</string>
+    <string name="notification_action_dismiss">Refuda</string>
+    <string name="callFailed_simError">Peruna SIM o errore de SIM</string>
+    <string name="conference_caller_disconnect_content_description">Acabba sa mutida</string>
+    <string name="rtt_button_decline_request">No, gràtzias</string>
+</resources>

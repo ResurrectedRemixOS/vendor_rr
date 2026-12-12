@@ -5,7 +5,7 @@
     <string name="visualizer_permissions_toast">Дуу хөгжмийн визуалайзерт бичих зөвшөөрөл шаардлагатай.</string>
     <string name="main_fragment_section_activity">"Үйл ажиллагаа"</string>
     <string name="main_fragment_section_search">"Хайх"</string>
-    <string name="main_fragment_section_library">Сан</string>
+    <string name="main_fragment_section_library">Цомгийн сан</string>
     <string name="play_random_songs">Санамсаргүй дуу тоглуулах</string>
     <string name="search_hint">Хайх…</string>
     <string name="library_fragment_menu_albums">"Цомог"</string>

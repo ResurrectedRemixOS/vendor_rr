@@ -12,6 +12,12 @@
     <string name="space_trackpad_summary">អូសលើថ្ងាសដៅដើម្បីផ្លាស់ទីទស្សន៍ទ្រនិច</string>
     <string name="backspace_trackpad">បញ្ជរតាមដានប៊ូតុងថយក្រោយ</string>
     <string name="backspace_trackpad_summary">អូសលើប៊ូតុងថយក្រោយដើម្បីលុបពាក្យ</string>
+    <string name="swipe_down_for_digits">អូសចុះក្រោមសម្រាប់លេខ</string>
+    <string name="swipe_down_for_digits_summary">អូសចុះក្រោមលើគ្រាប់ចុចដើម្បីវាយលេខដែលបង្ហាញលើវា</string>
+    <string name="show_clipboard_suggestions">ការណែនាំចម្លង</string>
+    <string name="show_clipboard_suggestions_summary">ណែនាំអត្ថបទដែលបានចម្លងថ្មីៗ និងលេខកូដផ្ទៀងផ្ទាត់</string>
+    <string name="clipboard_suggestion_description">បិទភ្ជាប់ <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">បិទភ្ជាប់អត្ថបទដែលបានចម្លង</string>
     <string name="show_longpress_hints">បង្ហាញការណែនាំចុចឱ្យយូរ</string>
     <string name="show_longpress_hints_summary">បង្ហាញការណែនាំចុចឱ្យយូរសម្រាប់ប៊ូតុងដែលគាំទ្រ</string>
     <string name="show_emoji_key">បង្ហាញប៊ូតុងអារម្មណ៍</string>

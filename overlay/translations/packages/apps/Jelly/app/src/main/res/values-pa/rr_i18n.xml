@@ -24,7 +24,7 @@
     <string name="menu_download">"ਡਾਊਨਲੋਡ ਕਰੋ"</string>
     <string name="menu_in_new_tab">ਨਵੇਂ ਟੈਬ ਵਿੱਚ ਖੋਲ੍ਹੋ</string>
     <string name="menu_desktop_mode">ਡੈਸਕਟਾਪ ਸਾਈਟ</string>
-    <string name="menu_search">Find in page</string>
+    <string name="menu_search">ਪੰਨੇ ਵਿੱਚ ਲੱਭੋ</string>
     <string name="menu_print">"ਪ੍ਰਿੰਟ ਕਰੋ"</string>
     <string name="share_title">ਭੇਜੋ</string>
     <string name="dismiss">"ਖਾਰਜ ਕਰੋ"</string>
@@ -36,8 +36,11 @@
     <string name="background_shortcuts_save_action">"ਰੱਖਿਅਤ ਕਰੋ"</string>
     <string name="background_shortcuts_notification_channel">ਬੈਕਗ੍ਰਾਊਂਡ ਸ਼ਾਰਟਕੱਟ ਪ੍ਰਬੰਧਿਤ ਕਰੋ</string>
     <plurals name="background_shortcuts_notification_content">
-        <item quantity="one">%1$d ਉਦਾਹਰਣ ਚੱਲ ਰਹੀ ਹੈ</item>
-        <item quantity="other">%1$d ਉਦਾਹਰਣਾਂ ਚੱਲ ਰਹੀਆਂ ਹਨ</item>
+        <item quantity="one">%1$d ਉਦਾਹਰਨ ਚੱਲ ਰਹੀ ਹੈ</item>
+        <item quantity="two">%1$d ਉਦਾਹਰਨਾਂ ਚੱਲ ਰਹੀਆਂ ਹਨ</item>
+        <item quantity="few">%1$d ਉਦਾਹਰਨਾਂ ਚੱਲ ਰਹੀਆਂ ਹਨ</item>
+        <item quantity="many">%1$d ਉਦਾਹਰਨਾਂ ਚੱਲ ਰਹੀਆਂ ਹਨ</item>
+        <item quantity="other">%1$d ਉਦਾਹਰਨਾਂ ਚੱਲ ਰਹੀਆਂ ਹਨ</item>
     </plurals>
     <string name="settings_title">"ਸੈਟਿੰਗਾਂ"</string>
     <string name="pref_search_engine">ਖੋਜ ਇੰਜਣ</string>

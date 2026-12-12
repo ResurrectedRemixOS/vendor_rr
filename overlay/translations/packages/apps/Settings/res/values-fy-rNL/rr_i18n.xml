@@ -16,7 +16,7 @@
     <string name="radioInfo_unknown">Unbekend</string>
     <string name="preview_pager_email_title">E-mail</string>
     <string name="sleep_on_fold_title">Nea</string>
-    <string name="bluetooth_rename_button">Namme wizigje</string>
+    <string name="bluetooth_rename_button">Omneame</string>
     <string name="bluetooth_ambient_volume_control_left">Linkerkant</string>
     <string name="bluetooth_ambient_volume_control_right">Rjochterkant</string>
     <string name="bluetooth_disable_hw_offload_dialog_cancel">Annulearje</string>
@@ -25,6 +25,9 @@
     <string name="app_locale_preference_title">Taal</string>
     <string name="preference_of_system_locale_summary">Systeemstandert</string>
     <string name="locale_search_menu">Sykje</string>
+    <string name="sunday_first_day_of_week">Snein</string>
+    <string name="monday_first_day_of_week">Moandei</string>
+    <string name="saturday_first_day_of_week">Sneon</string>
     <string name="cancel">Annulearje</string>
     <string name="save">Bewarje</string>
     <string name="done">Foltôge</string>
@@ -117,7 +120,7 @@
     <string name="sim_enter_cancel">Annulearje</string>
     <string name="scanning_status_text_on">Oan</string>
     <string name="scanning_status_text_off">Ut</string>
-    <string name="storage_menu_rename">Namme wizigje</string>
+    <string name="storage_menu_rename">Omneame</string>
     <string name="storage_system_label">Systeem</string>
     <string name="when_to_show_hubmode_never">Nea</string>
     <string name="when_to_show_hubmode_charging">Wylst it opladen</string>
@@ -183,6 +186,7 @@
     <string name="accessibility_autoclick_medium_title">Gemiddeld</string>
     <string name="autoclick_cursor_area_size_dialog_option_default">Standert</string>
     <string name="autoclick_cursor_area_size_dialog_option_small">Lyts</string>
+    <string name="accessibility_vibration_settings_title">Trilje en haptyk</string>
     <string name="accessibility_quick_settings_tooltip_dismiss">Slute</string>
     <string name="accessibility_summary_shortcut_disabled">Ut</string>
     <string name="accessibility_summary_state_enabled">Oan</string>
@@ -267,7 +271,7 @@
     <string name="zen_mode_disabled_by_user">Utskeakele</string>
     <string name="zen_mode_action_deactivate">Utskeakelje</string>
     <string name="zen_mode_schedule_delete">Fuortsmite</string>
-    <string name="zen_mode_menu_rename_mode">Namme wizigje</string>
+    <string name="zen_mode_menu_rename_mode">Omneame</string>
     <string name="zen_mode_menu_delete_mode">Fuortsmite</string>
     <string name="zen_mode_rule_name_edit">Bewurkje</string>
     <string name="zen_mode_enable_dialog_turn_on">Ynskeakelje</string>
@@ -369,6 +373,7 @@
     <string name="network_protection_2g_notification_settings_btn">Ynstellingen</string>
     <string name="bluetooth_connect_access_dialog_positive">Ferbine</string>
     <string name="bluetooth_details_audio_device_type_speaker">Lûdsprekker</string>
+    <string name="bluetooth_details_audio_device_type_headphones">Koptelefoans</string>
     <string name="bluetooth_details_audio_device_type_other">Oare</string>
     <string name="screen_flash_color_blue">Blau</string>
     <string name="screen_flash_color_green">Grien</string>

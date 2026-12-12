@@ -68,23 +68,11 @@
     <string name="lockpattern_settings_enable_dots_title">ສະແດງຈຸດແພັດເທີນ</string>
     <string name="max_refresh_rate_title">ອັດຕາການສົດຊື່ນສູງສຸດ</string>
     <string name="min_refresh_rate_title">ອັດຕາການສົດຊື່ນຕ່ຳສຸດ</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">ຊອກຫາເຊັນເຊີລາຍນິ້ວມືທາງດ້ານໜ້າຂອງແທັບເລັດຂອງທ່ານ.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">ຊອກຫາເຊັນເຊີລາຍນິ້ວມືທາງດ້ານໜ້າຂອງອຸປະກອນຂອງທ່ານ.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">ຊອກຫາເຊັນເຊີລາຍນິ້ວມືທາງດ້ານໜ້າຂອງໂທລະສັບຂອງທ່ານ.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">ຊອກຫາເຊັນເຊີລາຍນິ້ວມືທາງດ້ານຫຼັງຂອງແທັບເລັດຂອງທ່ານ.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">ຊອກຫາເຊັນເຊີລາຍນິ້ວມືທາງດ້ານຫຼັງຂອງອຸປະກອນຂອງທ່ານ.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">ຊອກຫາເຊັນເຊີລາຍນິ້ວມືທາງດ້ານຫຼັງຂອງໂທລະສັບຂອງທ່ານ.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">ຊອກຫາເຊັນເຊີລາຍນິ້ວມືທາງດ້ານຂ້າງຂອງແທັບເລັດຂອງທ່ານ.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">ຊອກຫາເຊັນເຊີລາຍນິ້ວມືທາງດ້ານຂ້າງຂອງອຸປະກອນຂອງທ່ານ.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">ຊອກຫາເຊັນເຊີລາຍນິ້ວມືທາງດ້ານຂ້າງຂອງໂທລະສັບຂອງທ່ານ.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">ແຕະເຊັນເຊີທາງດ້ານໜ້າຂອງແທັບເລັດຂອງທ່ານ.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">ແຕະເຊັນເຊີທາງດ້ານໜ້າຂອງອຸປະກອນຂອງທ່ານ.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">ແຕະເຊັນເຊີທາງດ້ານໜ້າຂອງໂທລະສັບຂອງທ່ານ.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">ແຕະເຊັນເຊີທາງດ້ານຫຼັງຂອງແທັບເລັດຂອງທ່ານ.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">ແຕະເຊັນເຊີທາງດ້ານຫຼັງຂອງອຸປະກອນຂອງທ່ານ.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">ແຕະເຊັນເຊີທາງດ້ານຫຼັງຂອງໂທລະສັບຂອງທ່ານ.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">ແຕະເຊັນເຊີທາງດ້ານຂ້າງຂອງແທັບເລັດຂອງທ່ານ.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">ແຕະເຊັນເຊີທາງດ້ານຂ້າງຂອງອຸປະກອນຂອງທ່ານ.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">ແຕະເຊັນເຊີທາງດ້ານຂ້າງຂອງໂທລະສັບຂອງທ່ານ.</string>
     <string name="show_navbar_hint_title">ຄຳແນະນຳການນຳທາງ</string>
     <string name="show_navbar_hint_summary">ສະແດງແຖບຄຳແນະນຳການນຳທາງຢູ່ດ້ານລຸ່ມຂອງໜ້າຈໍ</string>

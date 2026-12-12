@@ -7,8 +7,8 @@
     <string name="charging_control_notification_channel">Laadimise juhtimine</string>
     <string name="charging_control_notification_title">Laadimise juhtimine</string>
     <string name="charging_control_notification_cancel_once">"Tühista"</string>
-    <string name="charging_control_notification_content_limit">Akut laaditakse %1$d%%-ni</string>
+    <string name="charging_control_notification_content_limit">Aku laetakse %1$d%%-ni</string>
     <string name="charging_control_notification_content_limit_reached">Aku on laetud %1$d%%-ni</string>
-    <string name="charging_control_notification_content_target">Aku laetakse täiesti kell %1$s</string>
+    <string name="charging_control_notification_content_target">Aku laetakse täis kell %1$s</string>
     <string name="charging_control_notification_content_target_reached">Aku on laetud</string>
 </resources>

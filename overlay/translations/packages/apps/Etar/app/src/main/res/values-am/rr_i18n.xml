@@ -32,7 +32,7 @@
     <string name="display_location">ቦታ አሳይ</string>
     <string name="maximum_number_of_lines">በክስተት ውስጥ ከፍተኛ የመስመሮች ብዛት</string>
     <string name="default_start_last">ቀደም ብሎ ጥቅም ላይ የዋለው እይታ</string>
-    <string name="week_start_locale_default">የአካባቢው ነባሪ</string>
+    <string name="week_start_locale_default">"የአካባቢ ነባሪ"</string>
     <string name="preferences_days_per_week_title">በሳምንት የቀናት ብዛት</string>
     <string name="preferences_days_per_week_dialog">በሳምንት የቀናት ብዛት</string>
     <string name="preferences_default_event_duration_title">ነባሪ የክስተት ቆይታ</string>

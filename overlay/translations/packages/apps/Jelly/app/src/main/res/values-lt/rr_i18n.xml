@@ -6,7 +6,7 @@
     <string name="url_bar_search_clear">"Išvalyti paiešką"</string>
     <string name="url_bar_search_previous">Ankstesnis</string>
     <string name="url_bar_search_next">Kitas</string>
-    <string name="url_bar_auto_complete_hint">Ieškoti arba įvesti URL</string>
+    <string name="url_bar_auto_complete_hint">Ieškokite arba įveskite URL</string>
     <string name="menu_go_back">"Grįžti"</string>
     <string name="menu_go_forward">Eiti pirmyn</string>
     <string name="menu_refresh">Atnaujinti puslapį</string>
@@ -19,7 +19,7 @@
     <string name="menu_downloads">"Atsisiuntimai"</string>
     <string name="menu_shortcut">"Pridėti spartųjį klavišą"</string>
     <string name="menu_desktop_shortcuts">Darbalaukio nuorodos</string>
-    <string name="menu_background_shortcuts">Fono nuorodos</string>
+    <string name="menu_background_shortcuts">Foniniai šaukiniai</string>
     <string name="menu_settings">"Nustatymai"</string>
     <string name="menu_download">"Atsisiųsti"</string>
     <string name="menu_in_new_tab">Atidaryti naujame skirtuke</string>
@@ -32,15 +32,9 @@
     <string name="download_message">Ar norite atsisiųsti %1$s?</string>
     <string name="download_positive">"Atsisiųsti"</string>
     <string name="desktop_shortcuts_title">Darbalaukio nuorodos</string>
-    <string name="background_shortcuts_title">Fono nuorodos</string>
+    <string name="background_shortcuts_title">Foniniai šaukiniai</string>
     <string name="background_shortcuts_save_action">"Išsaugoti"</string>
     <string name="background_shortcuts_notification_channel">Tvarkyti fono nuorodas</string>
-    <plurals name="background_shortcuts_notification_content">
-        <item quantity="one">%1$d egzempliorius veikia</item>
-        <item quantity="few">%1$d egzemplioriai veikia</item>
-        <item quantity="many">%1$d egzemplioriaus veikia</item>
-        <item quantity="other">%1$d egzempliorių veikia</item>
-    </plurals>
     <string name="settings_title">"Nustatymai"</string>
     <string name="pref_search_engine">Paieškos sistema</string>
     <string name="pref_start_page">Pagrindinis puslapis</string>
@@ -130,4 +124,10 @@
     <string name="protected_media_dialog_grant">Suteikti</string>
     <string name="protected_media_dialog_deny">"Atmesti"</string>
     <string name="media_session_destroy_action">"Sustabdyti"</string>
+    <plurals name="background_shortcuts_notification_content">
+        <item quantity="one">%1$d egzempliorius veikia</item>
+        <item quantity="few">%1$d egzemplioriai veikia</item>
+        <item quantity="many">%1$d egzemplioriaus veikia</item>
+        <item quantity="other">%1$d egzempliorių veikia</item>
+    </plurals>
 </resources>

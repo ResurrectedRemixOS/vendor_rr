@@ -12,6 +12,12 @@
     <string name="space_trackpad_summary">ਕਰਸਰ ਹਿਲਾਉਣ ਲਈ ਸਪੇਸ ਬਾਰ \'ਤੇ ਸਵਾਈਪ ਕਰੋ</string>
     <string name="backspace_trackpad">ਬੈਕਸਪੇਸ ਕੁੰਜੀ ਟ੍ਰੈਕਪੈਡ</string>
     <string name="backspace_trackpad_summary">ਸ਼ਬਦ ਮਿਟਾਉਣ ਲਈ ਬੈਕਸਪੇਸ ਕੁੰਜੀ \'ਤੇ ਸਵਾਈਪ ਕਰੋ</string>
+    <string name="swipe_down_for_digits">ਨੰਬਰਾਂ ਲਈ ਹੇਠਾਂ ਸਵਾਈਪ ਕਰੋ</string>
+    <string name="swipe_down_for_digits_summary">ਕਿਸੇ ਕੁੰਜੀ ਉੱਤੇ ਹੇਠਾਂ ਸਵਾਈਪ ਕਰੋ ਤਾਂ ਉਸ ਉੱਤੇ ਦਿਖਾਇਆ ਨੰਬਰ ਟਾਈਪ ਹੋਵੇਗਾ</string>
+    <string name="show_clipboard_suggestions">ਕਲਿੱਪਬੋਰਡ ਸੁਝਾਅ</string>
+    <string name="show_clipboard_suggestions_summary">ਹਾਲ ਹੀ ਵਿੱਚ ਕਾਪੀ ਕੀਤਾ ਟੈਕਸਟ ਅਤੇ ਤਸਦੀਕ ਕੋਡ ਸੁਝਾਓ</string>
+    <string name="clipboard_suggestion_description"><xliff:g id="text" example="482913">%s</xliff:g> ਪੇਸਟ ਕਰੋ</string>
+    <string name="clipboard_suggestion_sensitive_description">ਕਾਪੀ ਕੀਤਾ ਟੈਕਸਟ ਪੇਸਟ ਕਰੋ</string>
     <string name="show_longpress_hints">ਲੰਬੀ ਦਬਾਈ ਕੁੰਜੀ ਸੰਕੇਤ ਦਿਖਾਓ</string>
     <string name="show_longpress_hints_summary">ਸਪੋਰਟ ਕੀਤੀਆਂ ਕੁੰਜੀਆਂ ਲਈ ਲੰਬੀ ਦਬਾਈ ਸੰਕੇਤ ਦਿਖਾਉਂਦਾ ਹੈ</string>
     <string name="show_emoji_key">ਇਮੋਜੀ ਕੁੰਜੀ ਦਿਖਾਓ</string>

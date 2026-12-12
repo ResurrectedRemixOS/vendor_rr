@@ -19,6 +19,7 @@
     <string name="quick_settings_powershare_enabled_label">Bežično deljenje napajanja je uključeno</string>
     <string name="quick_settings_sync_label">"Sinhronizacija"</string>
     <string name="quick_settings_usb_tether_label">"USB privezivanje"</string>
+    <string name="quick_settings_vpn_label">VPN</string>
     <string name="vpn_credentials_username">"Korisničko ime"</string>
     <string name="vpn_credentials_password">"Lozinka"</string>
     <string name="vpn_credentials_dialog_connect">"Poveži"</string>

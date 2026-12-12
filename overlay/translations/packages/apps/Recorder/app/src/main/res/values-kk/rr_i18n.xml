@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="app_name">Жазба құралы</string>
+    <string name="app_name">Жазбаға алу</string>
     <string name="share">"Бөлісу"</string>
     <string name="share_selected">Таңдалғанды бөлісу</string>
     <string name="stop">"Тоқтату"</string>
@@ -12,8 +12,8 @@
     <string name="delete_selected">Таңдалғанды жою</string>
     <string name="cancel">"Бас тарту"</string>
     <string name="rename">"Атын өзгерту"</string>
-    <string name="delete_title">Жазба жойылуда</string>
-    <string name="delete_recording_message">Бұл жазбаны жойғыңыз келетініне сенімдісіз бе? Бұл әрекетті қайтару мүмкін емес</string>
+    <string name="delete_title">Жазба жойылып жатыр</string>
+    <string name="delete_recording_message">Бұл жазбаны жойғыңыз келетініне сенімдісіз бе? Бұл қайтарылмайды</string>
     <string name="confirm">"Растау"</string>
     <string name="discard">"Өшіру"</string>
     <string name="record_again">Қайтадан жазу</string>
@@ -25,7 +25,7 @@
     <string name="sound_recording_title_paused">"Кідіртілген"</string>
     <string name="sound_last_title">Соңғы жазба</string>
     <string name="sound_channel_title">Дыбыс жазбасы</string>
-    <string name="sound_channel_desc">Дыбыс жазылып жатқанда тұрақты хабарландыру, аяқталғаннан кейін хабарландыру</string>
+    <string name="sound_channel_desc">Дыбыс жазылып жатқанда тұрақты хабарлама, аяқталғаннан кейін хабарлама</string>
     <string name="settings_title">"Параметрлер"</string>
     <string name="settings_location_message">Жазбаларыңызды ағымдағы орныңызбен белгілеңіз</string>
     <string name="settings_quality_high">Жоғары сапамен жазу</string>
@@ -41,8 +41,8 @@
     <string name="dialog_permissions_ask">Қайтадан сұрау</string>
     <string name="dialog_permissions_dismiss">"Жабу"</string>
     <string name="snack_permissions_no_permission">Қажетті рұқсаттар берілмеген, жазуды бастау үшін Параметрлер қолданбасынан қосыңыз</string>
-    <string name="snack_permissions_no_permission_location">Орын рұқсаты берілмеген, жазбаларды белгілеу үшін Параметрлер қолданбасынан қосыңыз</string>
-    <string name="main_sound_action">Дыбыс жазу</string>
+    <string name="snack_permissions_no_permission_location">Орынға рұқсат берілмеді, жазбаларды белгілеу үшін Параметрлер қолданбасынан қосыңыз</string>
+    <string name="main_sound_action">Дыбысты жазу</string>
     <string name="list_title">Менің жазбаларым</string>
     <string name="list_error_empty">Барлық жазбаларыңыз осында көрсетіледі</string>
     <string name="list_edit_title">Жазба атауын өзгерту</string>
@@ -51,7 +51,7 @@
     <string name="delete_all_title">Барлығын жою</string>
     <string name="delete_all_message">Барлық жазбаларды жойғыңыз келетініне сенімдісіз бе? Бұл әрекетті қайтару мүмкін емес</string>
     <string name="delete_selected_title">Таңдалғанды жою</string>
-    <string name="delete_selected_message">Таңдалған жазбаларды жойғыңыз келетініне сенімдісіз бе? Бұл әрекетті қайтару мүмкін емес</string>
+    <string name="delete_selected_message">Таңдалған жазбаларды жойғыңыз келетініне сенімдісіз бе? Бұл қайтарылмайды</string>
     <plurals name="recording_selection_count">
         <item quantity="one">%d таңдалды</item>
         <item quantity="few">%d таңдалды</item>

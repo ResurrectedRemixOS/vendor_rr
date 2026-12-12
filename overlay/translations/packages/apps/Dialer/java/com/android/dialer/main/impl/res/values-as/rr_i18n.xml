@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="main_activity_label">"ফ’ন"</string>
+    <string name="dialpad_activity_title">ফ’ন কীপেড</string>
+    <string name="voice_search_not_available">কণ্ঠ সন্ধান উপলব্ধ নহয়</string>
+    <string name="dialpad_button_content_description">কীপেড</string>
+</resources>

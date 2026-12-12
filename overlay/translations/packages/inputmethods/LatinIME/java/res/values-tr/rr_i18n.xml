@@ -4,6 +4,12 @@
     <string name="number_row_password_summary">Parola girişi için 4 sıra tuşu olan tüm düzenlerde her zaman bir sayı satırı göster</string>
     <string name="backspace_trackpad">Geri tuşu dokunmatik paneli</string>
     <string name="backspace_trackpad_summary">Kelimeleri silmek için geri tuşunda kaydırın</string>
+    <string name="swipe_down_for_digits">Sayılar için aşağı kaydırın</string>
+    <string name="swipe_down_for_digits_summary">Üzerindeki sayıyı yazmak için bir tuşta aşağı kaydırın</string>
+    <string name="show_clipboard_suggestions">Pano önerileri</string>
+    <string name="show_clipboard_suggestions_summary">Yakın zamanda kopyalanan metinleri ve doğrulama kodlarını öner</string>
+    <string name="clipboard_suggestion_description"><xliff:g id="text" example="482913">%s</xliff:g> yapıştır</string>
+    <string name="clipboard_suggestion_sensitive_description">Kopyalanan metni yapıştır</string>
     <string name="enable_split_keyboard_summary">Yalnızca yatay modda</string>
     <string name="split_keyboard_duplicate_keys">Ortadaki tuşları çoğalt</string>
     <string name="split_keyboard_duplicate_keys_summary">Her iki yarıda ortaya yakın tuşları göster</string>

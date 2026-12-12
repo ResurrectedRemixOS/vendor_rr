@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="applicationLabel">تېلېفون</string>
+    <string name="callHistoryIconLabel">چاقىرىش خاتىرىسى</string>
+    <string name="notification_missedCallTitle">سۆزلەشمىگەن چاقىرىش</string>
+    <string name="notification_missedCallsTitle">سۆزلەشمىگەن چاقىرىشلار</string>
+    <string name="notification_missedCall_call_back">قايتۇرۇپ ئۇرۇڭ</string>
+    <string name="notification_missedCall_message">ئۇچۇر</string>
+    <string name="action_menu_call_history_description">چاقىرىش خاتىرىسى</string>
+    <string name="action_menu_overflow_description">تېخىمۇ كۆپ تاللانما</string>
+    <string name="dialer_settings_label">تەڭشەكلەر</string>
+    <string name="voicemail">ئۈنخەت</string>
+    <string name="voicemailMultiSelectDeleteConfirm">ئۆچۈر</string>
+    <string name="voicemailMultiSelectDeleteCancel">ۋاز كەچ</string>
+    <string name="dialer_hint_find_contact">ئالاقەداش ئىزدە</string>
+    <string name="tab_all_contacts">ئالاقەداشلار</string>
+    <string name="select_all">ھەممىنى تاللا</string>
+    <string name="call_log_header_today">بۈگۈن</string>
+    <string name="call_log_header_other">كونىراق</string>
+    <string name="display_options_title">كۆرسىتىش تاللانما</string>
+    <string name="accessibility_settings_title">قوشۇمچە ئىقتىدار</string>
+    <string name="ringtone_title">تېلېفون قوڭغۇراق</string>
+    <string name="respond_via_sms_setting_title">"تېز جاۋابلار"</string>
+    <string name="voicemail_settings_label">ئۈنخەت</string>
+</resources>

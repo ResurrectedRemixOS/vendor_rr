@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">የቪዲዮ እንቅስቃሴ ማሻሻል</string>
+    <string name="memc_summary">በMEMC ላይ የተመሰረተ የቪዲዮ ፍሬም ማስገባት ቴክኖሎጂ እነማውን የበለጠ ለስላሳ ያደርገዋል።</string>
+    <string name="memc_supported_apps">የሚደገፉ መተግበሪያዎች</string>
+    <string name="memc_effect">የማመቻቸት ውጤት</string>
+    <string name="memc_effect_60">ወደ 60 fps ከፍ አድርግ</string>
+    <string name="memc_effect_120">ወደ 120 fps ከፍ አድርግ</string>
+    <string name="memc_effect_120_summary">ለስላሳ ማሳያ ነገር ግን ከፍተኛ የኃይል ፍጆታ</string>
+    <string name="memc_apps_empty">የቪዲዮ እንቅስቃሴ ማሻሻል በመተግበሪያ ውስጥ ቪዲዮ ሲጫወት ከበራ በኋላ መተግበሪያዎች እዚህ ይታያሉ።</string>
+    <string name="memc_starting">የእንቅስቃሴ ግራፊክስ ማለስለስ በመብራት ላይ</string>
+    <string name="memc_starting_120">የሃይፐር እንቅስቃሴ ማለስለስ በመብራት ላይ</string>
+    <string name="memc_footer">ሙሉ ማያ ገጽ በአግድም ቪዲዮ ሲጫወት ይሰራል። የባትሪ አጠቃቀም ይጨምራል።</string>
+</resources>

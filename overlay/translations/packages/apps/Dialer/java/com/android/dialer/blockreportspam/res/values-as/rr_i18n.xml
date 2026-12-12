@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="block_number_confirmation_title"><xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g>-ক ব্লক কৰিবনে?</string>
+    <string name="block_number_confirmation_message_new_filtering">এই নম্বৰৰ পৰা আপুনি আৰু কল বা টেক্সট নাপাব।</string>
+    <string name="block_number_ok">ব্লক কৰক</string>
+    <string name="unblock_number_ok">আনব্লক কৰক</string>
+    <string name="block_report_number_alert_title"><xliff:g id="number">%1$s</xliff:g>-ক ব্লক কৰিবনে?</string>
+    <string name="block_report_number_alert_details">এই নম্বৰৰ পৰা আপুনি আৰু কল নাপাব।</string>
+    <string name="unblock_number_alert_details">এই নম্বৰটো আনব্লক কৰা হ\'ব আৰু স্পেম নহয় বুলি ৰিপৰ্ট কৰা হ\'ব। ভৱিষ্যতৰ কল স্পেম হিচাপে চিনাক্ত নহ\'ব।</string>
+    <string name="unblock_report_number_alert_title"><xliff:g id="number">%1$s</xliff:g>-ক আনব্লক কৰিবনে?</string>
+    <string name="report_not_spam_alert_button">"অভিযোগ কৰক"</string>
+    <string name="report_not_spam_alert_title">ভুল ৰিপৰ্ট কৰিবনে?</string>
+    <string name="report_not_spam_alert_details"><xliff:g id="number">%1$s</xliff:g>-ৰ পৰা ভৱিষ্যতৰ কল আৰু স্পেম হিচাপে চিনাক্ত নহ\'ব।</string>
+    <string name="checkbox_report_as_spam_action">কলক স্পেম হিচাপে ৰিপৰ্ট কৰক</string>
+    <string name="block_number_failed_toast">এই নম্বৰ ব্লক কৰোঁতে সমস্যা হৈছে</string>
+    <string name="unblock_number_failed_toast">এই নম্বৰ আনব্লক কৰোঁতে সমস্যা হৈছে</string>
+</resources>

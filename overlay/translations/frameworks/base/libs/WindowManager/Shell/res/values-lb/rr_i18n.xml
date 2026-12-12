@@ -9,6 +9,7 @@
     <string name="back_button_text">Zréck</string>
     <string name="more_button_text">Méi</string>
     <string name="screenshot_text">Schiermfoto</string>
+    <string name="desktop_mode_layout_menu_immersive_button_text">Immersiv</string>
     <string name="open_by_default_splash_dialog_checkbox_text">Mäi Choix verhalen</string>
     <string name="pip_move">Réckelen</string>
     <string name="pip_collapse">Zouklappen</string>

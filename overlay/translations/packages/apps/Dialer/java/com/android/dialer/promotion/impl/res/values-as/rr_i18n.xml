@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="rtt_promotion_title">কলৰ সময়ত ৰিয়েল-টাইম টেক্সট বাৰ্তা</string>
+    <string name="rtt_promotion_details">RTT সেইসকল কলকাৰীক সহায় কৰে যিসকল কানে নুশুনে, কম শুনে, কথা কোৱাত অসুবিধা হয়, বা কেৱল কণ্ঠস্বৰতকৈ অধিক প্ৰয়োজন। RTT বাৰ্তাৰ প্ৰতিলিপি আপোনাৰ ডিভাইচত কল ইতিহাসত সংৰক্ষিত হয়। <xliff:g exmaple="Learn More">%1$s</xliff:g></string>
+</resources>

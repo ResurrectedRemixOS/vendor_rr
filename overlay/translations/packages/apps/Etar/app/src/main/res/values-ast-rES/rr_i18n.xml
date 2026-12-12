@@ -3,6 +3,7 @@
     <string name="create_event_dialog_save">Guardar</string>
     <string name="presence_label">Apaecer como</string>
     <string name="add_calendar">Amestar</string>
+    <string name="week_start_locale_default">Lo predeterminao pola locale</string>
     <string name="preferences_alerts_vibrateWhen_title">Vibrar</string>
     <string name="preferences_alerts_ringtone_title">Soníu</string>
     <string name="accessibility_pick_start_date">Data de comienzu</string>

@@ -13,6 +13,7 @@
     <string name="more_button_text">Ugar</string>
     <string name="select_text">Fren</string>
     <string name="screenshot_text">Tuṭṭfa n wegdil</string>
+    <string name="desktop_mode_layout_menu_immersive_button_text">Immersif</string>
     <string name="desktop_mode_layout_menu_maximize_button_text">Semɣer</string>
     <string name="open_by_default_dialog_dismiss_button_text">IH</string>
     <string name="open_by_default_splash_dialog_checkbox_text">Cfu ɣef ufran-inu</string>

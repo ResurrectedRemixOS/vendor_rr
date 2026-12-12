@@ -73,7 +73,7 @@
     <string name="save_location_title">Орын деректерін сақтау</string>
     <string name="save_location_summary">Метадеректерге GPS орнын қосу</string>
     <string name="save_location_toast">Пайдаланушы орын рұқсаттарын бермеген.</string>
-    <string name="shutter_sound_title">Деректке дыбыс</string>
+    <string name="shutter_sound_title">Диафрагма дыбысы</string>
     <string name="shutter_sound_summary">Түсірген кезде дыбыс шығару</string>
     <string name="leveler_title">Деңгейлеуіш</string>
     <string name="leveler_summary">Құрылғының бағдарын көрсететін индикатор</string>

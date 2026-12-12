@@ -55,23 +55,11 @@
     <string name="tethering_allow_vpn_upstreams_summary">Калі гэта прылада выкарыстоўвае VPN, усе прылады, падключаныя да кропкі доступу, будуць выкарыстоўваць той жа VPN</string>
     <string name="max_refresh_rate_title">Пікавая частата абнаўлення</string>
     <string name="min_refresh_rate_title">Мінімальная частата абнаўлення</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Знайдзіце датчык адбітка пальца на пярэдняй панэлі планшэта.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Знайдзіце датчык адбітка пальца на пярэдняй панэлі прылады.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">Знайдзіце датчык адбітка пальца на пярэдняй панэлі тэлефона.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Знайдзіце датчык адбітка пальца на задняй панэлі планшэта.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Знайдзіце датчык адбітка пальца на задняй панэлі прылады.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Знайдзіце датчык адбітка пальца на задняй панэлі тэлефона.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Знайдзіце датчык адбітка пальца на бакавой грані планшэта.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Знайдзіце датчык адбітка пальца на бакавой грані прылады.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">Знайдзіце датчык адбітка пальца на бакавой грані тэлефона.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Дакраніцеся да датчыка на пярэдняй панэлі планшэта.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Дакраніцеся да датчыка на пярэдняй панэлі прылады.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Дакраніцеся да датчыка на пярэдняй панэлі тэлефона.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Дакраніцеся да датчыка на задняй панэлі планшэта.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Дакраніцеся да датчыка на задняй панэлі прылады.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Дакраніцеся да датчыка на задняй панэлі тэлефона.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Дакраніцеся да датчыка на бакавой грані планшэта.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Дакраніцеся да датчыка на бакавой грані прылады.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Дакраніцеся да датчыка на бакавой грані тэлефона.</string>
     <string name="show_navbar_hint_summary">Паказваць панэль падказак навігацыі ўнізу экрана</string>
     <string name="auto_brightness_one_shot_title">Прымяняць толькі тады, калі экран уключаны</string>

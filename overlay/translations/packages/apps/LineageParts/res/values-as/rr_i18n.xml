@@ -166,6 +166,8 @@
     <string name="hardware_keys_action_last_app">শেহতীয়া এপ</string>
     <string name="hardware_keys_action_split_screen">"বিভাজিত স্ক্ৰীন"</string>
     <string name="hardware_keys_action_kill_app">আগুৰীয়া এপ বন্ধ কৰক</string>
+    <string name="hardware_keys_action_partial_screenshot">আংশিক স্ক্ৰীনশ্বট</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">ৰিংগাৰ মোড পৰ্যায়ক্ৰমে সলনি কৰক</string>
     <string name="camera_sleep_on_release_title">স্ক্ৰীন পিক</string>
     <string name="camera_sleep_on_release_summary">বুটাম টিপি থকাৰ সময়ত মাথোঁ আধা টিপিলে স্ক্ৰীন অন থাকিব</string>
     <string name="camera_launch_title">কেমেৰা লান্চ্চ কৰক</string>
@@ -365,7 +367,7 @@
     <string name="status_bar_am_pm_hidden">"লুকাই আছে"</string>
     <string name="status_bar_battery_title">বেটাৰী সূচক</string>
     <string name="status_bar_battery_style_title">বেটাৰী স্থিতিৰ শৈলী</string>
-    <string name="status_bar_battery_style_icon_landscape">আইকনৰ বাওঁফালে</string>
+    <string name="status_bar_battery_style_icon_landscape">আনুভূমিক আইকন</string>
     <string name="status_bar_battery_style_circle">"পৰিচিত মানুহৰ গোট"</string>
     <string name="status_bar_battery_style_dotted_circle">বিন্দুযুক্ত বৃত্ত</string>
     <string name="status_bar_battery_style_text">"বাৰ্তা পঠিয়াওক"</string>
@@ -392,8 +394,8 @@
     <string name="network_traffic_mode_down">কেৱল ডাউনলোড</string>
     <string name="network_traffic_mode_all">আপলোড আৰু ডাউনলোড</string>
     <string name="network_traffic_position_title">স্থান</string>
-    <string name="network_traffic_autohide">স্বয়ংক্ৰিয়ভাৱে লুকাওক</string>
-    <string name="network_traffic_autohide_summary">কোনো কাৰ্যকলাপ নাথাকিলে ট্ৰেফিক মনিটৰ লুকাওক</string>
+    <string name="network_traffic_autohide">নিষ্ক্ৰিয় থাকিলে লুকাওক</string>
+    <string name="network_traffic_autohide_summary">ইয়াত দিয়া গতিৰ তলত</string>
     <string name="network_traffic_hide_arrows">কাঁড় লুকাওক</string>
     <string name="network_traffic_hide_arrows_summary">আপলোড আৰু ডাউনলোডৰ দিশৰ কাঁড় লুকাওক</string>
     <string name="network_traffic_units_title">ট্ৰেফিক পৰিমাপৰ একক</string>

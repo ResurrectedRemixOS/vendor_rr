@@ -68,23 +68,11 @@
     <string name="lockpattern_settings_enable_dots_title">پیٹرن کے نقطے دکھائیں</string>
     <string name="max_refresh_rate_title">اسکرین ریفرش ریٹ کی حد</string>
     <string name="min_refresh_rate_title">کم از کم ریفریش ریٹ</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">اپنے ٹیبلیٹ کے سامنے والے حصے پر فنگر پرنٹ سینسر تلاش کریں۔</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">اپنی ڈیوائس کے سامنے والے حصے پر فنگر پرنٹ سینسر تلاش کریں۔</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">اپنے فون کے سامنے والے حصے پر فنگر پرنٹ سینسر تلاش کریں۔</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">اپنے ٹیبلیٹ کے پچھلے حصے پر فنگر پرنٹ سینسر تلاش کریں۔</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">اپنی ڈیوائس کے پچھلے حصے پر فنگر پرنٹ سینسر تلاش کریں۔</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">اپنے فون کے پچھلے حصے پر فنگر پرنٹ سینسر تلاش کریں۔</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">اپنے ٹیبلیٹ کے کنارے پر فنگر پرنٹ سینسر تلاش کریں۔</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">اپنی ڈیوائس کے کنارے پر فنگر پرنٹ سینسر تلاش کریں۔</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">اپنے فون کے کنارے پر فنگر پرنٹ سینسر تلاش کریں۔</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">اپنے ٹیبلیٹ کے سامنے والے سینسر کو چھوئیں۔</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">اپنی ڈیوائس کے سامنے والے سینسر کو چھوئیں۔</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">اپنے فون کے سامنے والے سینسر کو چھوئیں۔</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">اپنے ٹیبلیٹ کے پچھلے سینسر کو چھوئیں۔</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">اپنی ڈیوائس کے پچھلے سینسر کو چھوئیں۔</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">اپنے فون کے پچھلے سینسر کو چھوئیں۔</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">اپنے ٹیبلیٹ کے کنارے والے سینسر کو چھوئیں۔</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">اپنی ڈیوائس کے کنارے والے سینسر کو چھوئیں۔</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">اپنے فون کے کنارے والے سینسر کو چھوئیں۔</string>
     <string name="show_navbar_hint_title">نیویگیشن اشارہ</string>
     <string name="show_navbar_hint_summary">اسکرین کے نیچے نیویگیشن اشارے کی بار دکھائیں</string>

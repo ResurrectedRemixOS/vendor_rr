@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">વિડિયો મોશન એન્હાન્સમેન્ટ</string>
+    <string name="memc_summary">MEMC-આધારિત વિડિયો ફ્રેમ ઇન્ટરપોલેશન ટેક્નોલોજી ઍનિમેશનને વધુ સરળ બનાવે છે.</string>
+    <string name="memc_supported_apps">સપોર્ટેડ ઍપ</string>
+    <string name="memc_effect">ઑપ્ટિમાઇઝેશન અસર</string>
+    <string name="memc_effect_60">60 fps સુધી વધારો</string>
+    <string name="memc_effect_120">120 fps સુધી વધારો</string>
+    <string name="memc_effect_120_summary">સ્ક્રીન વધુ સરળ, પણ પાવર વપરાશ વધુ</string>
+    <string name="memc_apps_empty">જે ઍપમાં વિડિયો ચલાવતી વખતે વિડિયો મોશન એન્હાન્સમેન્ટ ચાલુ થશે, તે ઍપ અહીં દેખાશે.</string>
+    <string name="memc_starting">મોશન ગ્રાફિક્સ સ્મૂધિંગ ચાલુ થઈ રહ્યું છે</string>
+    <string name="memc_starting_120">હાયપર મોશન સ્મૂધિંગ ચાલુ થઈ રહ્યું છે</string>
+    <string name="memc_footer">ફુલ સ્ક્રીન લેન્ડસ્કેપમાં વિડિયો ચલાવતી વખતે કામ કરે છે. બૅટરી વપરાશ વધશે.</string>
+</resources>

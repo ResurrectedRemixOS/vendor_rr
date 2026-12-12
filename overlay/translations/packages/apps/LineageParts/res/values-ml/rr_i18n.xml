@@ -158,6 +158,8 @@
     <string name="hardware_keys_action_last_app">അവസാന ആപ്പ്</string>
     <string name="hardware_keys_action_split_screen">"സ്‌ക്രീൻ വിഭജന മോഡ്"</string>
     <string name="hardware_keys_action_kill_app">മുൻവശത്തുള്ള ആപ്പ് അവസാനിപ്പിക്കുക</string>
+    <string name="hardware_keys_action_partial_screenshot">ഭാഗിക സ്ക്രീൻഷോട്ട്</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">റിംഗർ മോഡ് മാറ്റുക</string>
     <string name="camera_sleep_on_release_title">സ്ക്രീൻ പീക്ക്</string>
     <string name="camera_sleep_on_release_summary">ബട്ടൺ അമർത്തിപ്പിടിക്കുമ്പോൾ മാത്രം പകുതി അമർത്തൽ സ്ക്രീൻ ഓണാക്കി വയ്ക്കും</string>
     <string name="camera_launch_title">ക്യാമറ തുറക്കുക</string>
@@ -384,8 +386,8 @@
     <string name="network_traffic_mode_down">ഡൗൺലോഡ് മാത്രം</string>
     <string name="network_traffic_mode_all">അപ്‌ലോഡും ഡൗൺലോഡും</string>
     <string name="network_traffic_position_title">സ്ഥാനം</string>
-    <string name="network_traffic_autohide">സ്വയം മറയ്ക്കുക</string>
-    <string name="network_traffic_autohide_summary">പ്രവർത്തനമില്ലാത്തപ്പോൾ ട്രാഫിക് മോണിറ്റർ മറയ്ക്കുക</string>
+    <string name="network_traffic_autohide">നിഷ്ക്രിയമായാൽ മറയ്ക്കുക</string>
+    <string name="network_traffic_autohide_summary">ഇവിടെ സജ്ജീകരിച്ച വേഗതയ്ക്ക് താഴെ</string>
     <string name="network_traffic_hide_arrows">അമ്പടയാളങ്ങൾ മറയ്ക്കുക</string>
     <string name="network_traffic_hide_arrows_summary">അപ്‌ലോഡ്, ഡൗൺലോഡ് ദിശാ അമ്പടയാളങ്ങൾ മറയ്ക്കുക</string>
     <string name="network_traffic_units_title">ട്രാഫിക് അളവ് യൂണിറ്റുകൾ</string>

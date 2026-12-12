@@ -17,7 +17,7 @@
     <string name="accessibility_adaptive_brightness">"Ukukhanya okuguqukayo"</string>
     <string name="status_bar_icons_title">Izithonjana zebha yesimo</string>
     <string name="quick_settings_ambient_display_label">"Isibonisi esi-Ambient"</string>
-    <string name="accessibility_quick_settings_ambient_display_off">Isikrini esicimile sokulindile sivuliwe.</string>
+    <string name="accessibility_quick_settings_ambient_display_off">Isibonisi se-ambient sivaliwe.</string>
     <string name="accessibility_quick_settings_ambient_display_on">Isikrini sokulindile sivuliwe.</string>
     <string name="quick_settings_aod_label">AOD</string>
     <string name="quick_settings_aod_off_powersave_label">I-AOD icimile\nIsilondolozi sebhethri</string>

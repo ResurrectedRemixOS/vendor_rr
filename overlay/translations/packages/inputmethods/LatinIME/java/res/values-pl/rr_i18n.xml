@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="swipe_down_for_digits">Przesuń palcem w dół, aby wyświetlić liczby</string>
+    <string name="swipe_down_for_digits_summary">Przesuń palcem w dół po klawiszu, aby wpisać wyświetloną na nim liczbę</string>
+    <string name="show_clipboard_suggestions">Propozycje schowka</string>
+    <string name="show_clipboard_suggestions_summary">Proponuj ostatnio skopiowany tekst i kody weryfikacyjne</string>
+    <string name="clipboard_suggestion_description">Wklej <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Wklej skopiowany tekst</string>
+</resources>

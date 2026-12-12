@@ -87,6 +87,7 @@
     <string name="accessibility_expanded_dark_theme_title">Leudaichte</string>
     <string name="autoclick_cursor_area_size_dialog_option_large">Mòr</string>
     <string name="autoclick_cursor_area_size_dialog_option_small">Beag</string>
+    <string name="accessibility_vibration_settings_title">Crith is fios air ais suathaidh</string>
     <string name="accessibility_hearing_device_routing_title">Fuaimean</string>
     <string name="low_battery_summary">Bataraidh fann</string>
     <string name="battery_usage_system_apps">Aplacaidean an t-siostaim</string>

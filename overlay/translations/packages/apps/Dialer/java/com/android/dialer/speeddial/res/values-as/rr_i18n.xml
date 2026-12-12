@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="favorites_header">"প্ৰিয়"</string>
+    <string name="suggestions_header">বেছিকৈ ব্যৱহৃত</string>
+    <string name="speed_dial_add_button_text">যোগ কৰক</string>
+    <string name="speed_dial_remember_this_choice">এই বাছনি মনত ৰাখক</string>
+    <string name="speed_dial_disambig_dialog_title">কলৰ প্ৰকাৰ বাছক</string>
+    <string name="disambig_option_video_call">"ভিডিঅ\' কল"</string>
+    <string name="disambig_option_voice_call">কল</string>
+    <string name="contact_menu_voice_call">ভইচ কল</string>
+    <string name="contact_menu_video_call">ভিডিঅ\' কল</string>
+    <string name="contact_menu_message">"বাৰ্তা"</string>
+    <string name="contact_menu_remove">আঁতৰাওক</string>
+    <string name="contact_menu_contact_info">কন্টাক্টৰ তথ্য</string>
+    <string name="suggested_contact_bottom_sheet_add_favorite_option">"প্ৰিয় হিচাপে যোগ দিয়ক"</string>
+    <string name="speed_dial_contacts_permission_description">স্পীড ডায়েল সক্ৰিয় কৰিবলৈ কন্টাক্টৰ অনুমতি অন কৰক।</string>
+    <string name="speed_dial_turn_on_contacts_permission">"অন কৰক"</string>
+    <string name="speed_dial_no_contacts_description">আপুনি এতিয়াও কোনো প্ৰিয় যোগ কৰা নাই</string>
+    <string name="speed_dial_no_contacts_action_text">"প্ৰিয় হিচাপে যোগ দিয়ক"</string>
+    <string name="speed_dial_remove_favorites">"প্ৰিয়সমূহৰ পৰা আঁতৰাওক"</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="content_description_rtt_check_button">ଆଗକୁ ବଢ଼ନ୍ତୁ</string>
+    <string name="rtt_input_hint">ଏକ ମେସେଜ ଲେଖନ୍ତୁ</string>
+    <string name="content_description_rtt_chat_avatar">ଅବତାର</string>
+    <string name="rtt_button_back">"ପଛକୁ ଫେରନ୍ତୁ"</string>
+    <string name="rtt_status_banner_text">RTT କଲରେ <xliff:g id="name">%s</xliff:g> ଯୋଗ ଦେବା ପର୍ଯ୍ୟନ୍ତ ଅପେକ୍ଷା…</string>
+    <string name="rtt_transcript_advisory">ଅନ୍ୟ ପକ୍ଷ ଆପଣଙ୍କ ଟାଇପିଂ ଦେଖିପାରିବେ। ଟ୍ରାନ୍ସକ୍ରିପ୍ଟ ଆପଣଙ୍କ ଡିଭାଇସରେ କଲ ହିସ୍ଟ୍ରିରେ ସେଭ ହୁଏ।</string>
+</resources>

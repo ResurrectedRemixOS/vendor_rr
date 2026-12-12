@@ -5,7 +5,7 @@
     <string name="widgets_full_sheet_work_tab">Wurk</string>
     <string name="install_drop_target_label">Ynstallearje</string>
     <string name="widget_settings">Ynstellingen</string>
-    <string name="home_screen_files_context_menu_rename_label">Namme wizigje</string>
+    <string name="home_screen_files_context_menu_rename_label">Omneame</string>
     <string name="actions_popup_menu_button">Aksjes</string>
     <string name="notification_dots_desc_on">Oan</string>
     <string name="notification_dots_desc_off">Ut</string>
@@ -18,5 +18,5 @@
     <string name="ps_add_button_label">Ynstallearje</string>
     <string name="circle_shape_title">Sirkel</string>
     <string name="home_screen_files_rename_dialog_neutral_button">Annulearje</string>
-    <string name="home_screen_files_rename_dialog_positive_button">Namme wizigje</string>
+    <string name="home_screen_files_rename_dialog_positive_button">Omneame</string>
 </resources>

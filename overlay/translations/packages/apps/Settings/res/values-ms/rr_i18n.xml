@@ -68,23 +68,11 @@
     <string name="lockpattern_settings_enable_dots_title">Paparkan titik corak</string>
     <string name="max_refresh_rate_title">Kadar penyegaran puncak</string>
     <string name="min_refresh_rate_title">Kadar penyegaran minimum</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Cari penderia cap jari di bahagian hadapan tablet anda.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Cari penderia cap jari di bahagian hadapan peranti anda.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">Cari penderia cap jari di bahagian hadapan telefon anda.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Cari penderia cap jari di bahagian belakang tablet anda.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Cari penderia cap jari di bahagian belakang peranti anda.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Cari penderia cap jari di bahagian belakang telefon anda.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Cari penderia cap jari di bahagian sisi tablet anda.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Cari penderia cap jari di bahagian sisi peranti anda.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">Cari penderia cap jari di bahagian sisi telefon anda.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Sentuh penderia di bahagian hadapan tablet anda.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Sentuh penderia di bahagian hadapan peranti anda.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Sentuh penderia di bahagian hadapan telefon anda.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Sentuh penderia di bahagian belakang tablet anda.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Sentuh penderia di bahagian belakang peranti anda.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Sentuh penderia di bahagian belakang telefon anda.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Sentuh penderia di bahagian sisi tablet anda.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Sentuh penderia di bahagian sisi peranti anda.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Sentuh penderia di bahagian sisi telefon anda.</string>
     <string name="show_navbar_hint_title">Petunjuk navigasi</string>
     <string name="show_navbar_hint_summary">Paparkan bar petunjuk navigasi di bahagian bawah skrin</string>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="description_dialpad_back">"ପଛକୁ ନେଭିଗେଟ୍ କରନ୍ତୁ"</string>
+    <string name="description_dialpad_overflow">"ଅଧିକ ବିକଳ୍ପ"</string>
+    <string name="description_delete_button">"ବ୍ୟାକସ୍ପେସ୍"</string>
+    <string name="description_image_button_plus">ଡାଏଲ ପ୍ଲସ</string>
+    <string name="description_voicemail_button">ଭଏସମେଲ କଲ କରନ୍ତୁ</string>
+    <string name="description_dial_button">"ଡାଏଲ୍ କରନ୍ତୁ"</string>
+    <string name="dialog_voicemail_airplane_mode_message">ଭଏସମେଲ କଲ କରିବାକୁ, ପ୍ରଥମେ ଏରୋପ୍ଲେନ ମୋଡ ବନ୍ଦ କରନ୍ତୁ।</string>
+    <string name="dialog_voicemail_not_ready_message">ଭଏସମେଲ ସେଟ ଅପ କରିବାକୁ, ମେନୁ > ସେଟିଂସକୁ ଯାଆନ୍ତୁ।</string>
+    <string name="add_2sec_pause">୨-ସେକେଣ୍ଡ ବିରାମ ଯୋଡ଼ନ୍ତୁ</string>
+    <string name="add_wait">ଅପେକ୍ଷା ଯୋଡ଼ନ୍ତୁ</string>
+    <string name="dialer_useDtmfDialpad">ଟଚ-ଟୋନ କିପ୍ୟାଡ ବ୍ୟବହାର କରନ୍ତୁ</string>
+    <string name="dialer_returnToInCallScreen">ଚାଲୁଥିବା କଲକୁ ଫେରନ୍ତୁ</string>
+    <string name="dialer_addAnotherCall">"କଲ୍‌କୁ ଯୋଡ଼ନ୍ତୁ"</string>
+    <string name="imei">IMEI</string>
+    <string name="meid">MEID</string>
+    <string name="simContacts_emptyLoading">SIM କାର୍ଡରୁ ଲୋଡ ହେଉଛି…</string>
+    <string name="simContacts_title">SIM କାର୍ଡ କଣ୍ଟାକ୍ଟ</string>
+    <string name="menu_callNumber"><xliff:g id="number">%s</xliff:g> କୁ କଲ କରନ୍ତୁ</string>
+    <string name="dialpad_hint_emergency_calling_not_available">WiFi ଉପରେ ଜରୁରୀ କଲ କରାଯାଇପାରିବ ନାହିଁ</string>
+</resources>

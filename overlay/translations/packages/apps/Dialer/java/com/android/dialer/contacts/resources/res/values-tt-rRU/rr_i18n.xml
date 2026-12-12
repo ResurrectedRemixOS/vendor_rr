@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="call_home">Өйнекенә шалтырату</string>
+    <string name="call_mobile">Телефонныкына шалтырату</string>
+    <string name="call_work">Эшнекенә шалтырату</string>
+    <string name="call_fax_work">Эш факсына шалтырату</string>
+    <string name="call_fax_home">Өй факсына шалтырату</string>
+    <string name="call_pager">Пейджерга шалтырату</string>
+    <string name="call_car">Машинага шалтырату</string>
+    <string name="missing_name">(Исемсез)</string>
+    <string name="nameLabelsGroup">Исем</string>
+    <string name="nicknameLabelsGroup">Кушамат</string>
+    <string name="full_name">Исем</string>
+    <string name="name_phonetic">Фонетик исеме</string>
+    <string name="phoneLabelsGroup">Телефон</string>
+    <string name="organizationLabelsGroup">Оешма</string>
+    <string name="ghostData_company">Компания</string>
+    <string name="display_options_view_names_as">Исем форматы</string>
+    <string name="action_menu_back_from_search">эзләүне туктату</string>
+    <string name="description_clear_search">Эзләүне чистарту</string>
+    <string name="set_default_account">Һәрвакыт моннан шалтырату</string>
+    <string name="send_and_call_button">ҖИБӘРҮ &amp; ШАЛТЫРАТУ</string>
+</resources>

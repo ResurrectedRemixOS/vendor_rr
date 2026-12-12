@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="nearby_places">नजिकका स्थानहरू</string>
     <string name="lookup_settings_label">फोन नम्बर खोजी</string>
     <string name="enable_forward_lookup_title">अगाडि खोजी</string>
     <string name="enable_forward_lookup_summary">डायलरमा खोज्दा नजिकका स्थानहरू देखाउनुहोस्</string>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Video hareket geliştirme</string>
+    <string name="memc_summary">MEMC tabanlı video kare interpolasyonu teknolojisi animasyonu daha akıcı hale getirir.</string>
+    <string name="memc_supported_apps">Desteklenen uygulamalar</string>
+    <string name="memc_effect">Optimizasyon etkisi</string>
+    <string name="memc_effect_60">60 fps\'e yükselt</string>
+    <string name="memc_effect_120">120 fps\'e yükselt</string>
+    <string name="memc_effect_120_summary">Daha akıcı ekran ama daha yüksek güç tüketimi</string>
+    <string name="memc_apps_empty">Bir videoyu oynatırken video hareket geliştirme açıldıktan sonra uygulamalar burada görünür.</string>
+    <string name="memc_starting">Hareket grafikleri yumuşatma açılıyor</string>
+    <string name="memc_starting_120">Hiper hareket yumuşatma açılıyor</string>
+    <string name="memc_footer">Tam ekran yatay videolar oynatılırken çalışır. Pil kullanımı artar.</string>
+</resources>

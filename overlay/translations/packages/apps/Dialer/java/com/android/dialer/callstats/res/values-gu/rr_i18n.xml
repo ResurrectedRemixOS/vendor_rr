@@ -27,5 +27,5 @@
     <string name="call_stats_title_durations">કૉલ અવધિ</string>
     <string name="call_stats_title_count">કૉલ સંખ્યા</string>
     <string name="call_stats_title_average_duration">સરેરાશ કૉલ અવધિ</string>
-    <string name="recent_calls_no_items_in_range">તમારા કૉલ લૉગમાં પસંદ કરેલી સમય શ્રેણીમાં કોઈ કૉલ નથી.</string>
+    <string name="recent_calls_no_items_in_range">પસંદ કરેલા સમયગાળામાં તમારા કૉલ લૉગમાં કોઈ કૉલ નથી.</string>
 </resources>

@@ -3,5 +3,12 @@
     <string name="esim_settings_title">eSIM-indstillinger</string>
     <string name="esim_toggle_title">"eSIM-kort"</string>
     <string name="esim_toggle_summary">Hent og aktivér en operatørprofil for at bruge et virtuelt SIM-kort</string>
+    <string name="esim_toggle_enabling">Aktiverer eSIM…</string>
+    <string name="esim_toggle_disabling">Deaktiverer eSIM…</string>
+    <string name="esim_enable_warning_single">Aktivering af eSIM deaktiverer SIM %1$d. Fortsæt?</string>
+    <string name="esim_enable_warning_multiple">Aktivering af disse eSIM\'er deaktiverer alle fysiske SIM-kort. Fortsæt?</string>
+    <string name="esim_enable_warning_unknown">Aktivering af eSIM kan deaktivere fysiske SIM-kort. Fortsæt?</string>
+    <string name="esim_switch_failed">Kunne ikke skifte SIM-kort. Prøv igen.</string>
     <string name="esim_toggle_dialog_cancel">"Annuller"</string>
+    <string name="esim_toggle_dialog_continue">OK</string>
 </resources>

@@ -3,5 +3,12 @@
     <string name="esim_settings_title">eSIM параметрлері</string>
     <string name="esim_toggle_title">eSIM</string>
     <string name="esim_toggle_summary">Виртуалды SIM картасын пайдалану үшін оператор профилін жүктеп, белсендіріңіз</string>
+    <string name="esim_toggle_enabling">eSIM қосылуда…</string>
+    <string name="esim_toggle_disabling">eSIM өшірілуде…</string>
+    <string name="esim_enable_warning_single">eSIM қосу SIM %1$d өшіреді. Жалғастыру керек пе?</string>
+    <string name="esim_enable_warning_multiple">Бұл eSIM-дерді қосу барлық физикалық SIM-дерді өшіреді. Жалғастыру керек пе?</string>
+    <string name="esim_enable_warning_unknown">eSIM қосу физикалық SIM-дерді өшіруі мүмкін. Жалғастыру керек пе?</string>
+    <string name="esim_switch_failed">SIM-дерді ауыстыру мүмкін болмады. Қайталап көріңіз.</string>
     <string name="esim_toggle_dialog_cancel">"Бас тарту"</string>
+    <string name="esim_toggle_dialog_continue">"Жарайды"</string>
 </resources>

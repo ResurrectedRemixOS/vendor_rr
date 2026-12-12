@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="video_call">Glao físe</string>
+    <string name="add_to_contacts">Cuir teagmhálaí leis</string>
+    <string name="send_a_message">Teachtaireacht</string>
+    <string name="block_number">Bloc</string>
+    <string name="unblock_number">Díbhlocáil</string>
+</resources>

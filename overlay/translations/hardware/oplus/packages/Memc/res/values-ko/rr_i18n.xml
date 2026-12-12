@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">영상 모션 향상</string>
+    <string name="memc_summary">MEMC 기반 영상 프레임 보간 기술로 애니메이션이 더 부드러워집니다.</string>
+    <string name="memc_supported_apps">지원되는 앱</string>
+    <string name="memc_effect">최적화 효과</string>
+    <string name="memc_effect_60">60fps로 높이기</string>
+    <string name="memc_effect_120">120fps로 높이기</string>
+    <string name="memc_effect_120_summary">화면은 더 부드러워지지만 전력 소비가 늘어납니다</string>
+    <string name="memc_apps_empty">영상 모션 향상을 켠 상태에서 앱으로 영상을 재생하면 해당 앱이 여기에 표시됩니다.</string>
+    <string name="memc_starting">모션 그래픽 스무딩 켜는 중</string>
+    <string name="memc_starting_120">하이퍼 모션 스무딩 켜는 중</string>
+    <string name="memc_footer">전체 화면 가로 모드에서 영상을 재생할 때 작동합니다. 배터리 사용량이 늘어납니다.</string>
+</resources>

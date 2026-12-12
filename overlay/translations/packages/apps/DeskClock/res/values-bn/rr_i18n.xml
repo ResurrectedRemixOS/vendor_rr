@@ -13,10 +13,10 @@
     <string name="more_options">"আরও বিকল্প"</string>
     <string name="widget_choice_title">আপনার স্টাইল বেছে নিন</string>
     <string name="widget_name_transparent">ব্যাক-আপ ছাড়া</string>
-    <string name="widget_name_solid">ব্যাক-আপ সহ</string>
+    <string name="widget_name_solid">ব্যাক-আপ নেওয়া হয়েছে</string>
     <string name="night_mode_enabled_title">"চালু করা আছে"</string>
-    <string name="night_mode_dnd_title">বিরক্ত করবে না অবস্থা অনুসরণ করুন</string>
-    <string name="night_mode_dnd_summary">নাইট মোড বিরক্ত করবে না অবস্থা অনুসরণ করে</string>
+    <string name="night_mode_dnd_title">DND অবস্থা অনুসরণ করুন</string>
+    <string name="night_mode_dnd_summary">বিরক্ত করবে না অবস্থা অনুযায়ী নাইট মোড চলবে</string>
     <string name="show_ampm_title">AM/PM নির্দেশক দেখান</string>
     <string name="bold_text_title">ঘড়ির লেখা মোটা করুন</string>
     <string name="night_mode_brightness_text_title">"উজ্জ্বলতা"</string>

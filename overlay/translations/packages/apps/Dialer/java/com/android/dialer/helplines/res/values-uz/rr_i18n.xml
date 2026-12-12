@@ -1,26 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="helplines_name">Yordam liniyalari</string>
-    <string name="helplines_loading">"Yuklanmoqda…"</string>
-    <string name="helplines_empty">Yordam liniyalari topilmadi.\nSIM kartani o‘rnatib, qayta urinib ko‘ring</string>
-    <string name="helplines_help">"Yordam"</string>
-    <string name="helplines_help_title">Bu raqamlarga qo‘ng‘iroq qilish xavfsiz</string>
-    <string name="helplines_help_message">Bu raqamlarning hech biri qo‘ng‘iroqlar tarixida yo‘q.\nBatafsil ma’lumot olish uchun istalgan elementni bosing</string>
-    <string name="helplines_help_more_message">Yordam liniyalari ro‘yxati hissa qo‘shuvchilar tomonidan qo‘lda yangilanadigan ma’lumotlar bilan to‘ldiriladi. Agar ma’lumot yo‘q yoki noto‘g‘ri bo‘lsa, <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g> manzili orqali biz bilan bog‘laning</string>
-    <string name="helpline_button_more">"Yana"</string>
-    <string name="unknown_helpline_name">Noma’lum tashkilot</string>
-    <string name="helpline_name">"Nomi"</string>
-    <string name="helpline_org">"Tashkilot"</string>
-    <string name="helpline_categories">"Turkumlar"</string>
-    <string name="helpline_number">"Raqam"</string>
-    <string name="helpline_website">"Veb-sayt"</string>
-    <string name="helpline_language_cree">Cree</string>
-    <string name="helpline_language_english">"Ingliz tili"</string>
-    <string name="helpline_language_french">"Fransuz"</string>
-    <string name="helpline_language_german">"Nemis"</string>
-    <string name="helpline_language_inuktitut">Inuktitut</string>
-    <string name="helpline_language_ojibway">Ojibway</string>
-    <string name="helpline_language_turkish">"Turkcha"</string>
     <string name="helpline_category_abuse">Zo‘ravonlik</string>
     <string name="helpline_category_acohol">Alkogol</string>
     <string name="helpline_category_addiction">Qaramlik</string>
@@ -69,4 +48,25 @@
     <string name="helpline_category_war">Urush</string>
     <string name="helpline_category_women">Ayollar</string>
     <string name="helpline_category_youth">Yoshlar</string>
+    <string name="helplines_name">Yordam liniyalari</string>
+    <string name="helplines_loading">"Yuklanmoqda…"</string>
+    <string name="helplines_empty">Yordam liniyalari topilmadi.\nSIM kartani o‘rnatib, qayta urinib ko‘ring</string>
+    <string name="helplines_help">"Yordam"</string>
+    <string name="helplines_help_title">Bu raqamlarga qo‘ng‘iroq qilish xavfsiz</string>
+    <string name="helplines_help_message">Bu raqamlarning hech biri qo‘ng‘iroqlar tarixida yo‘q.\nBatafsil ma’lumot olish uchun istalgan elementni bosing</string>
+    <string name="helplines_help_more_message">Yordam liniyalari ro‘yxati hissa qo‘shuvchilar tomonidan qo‘lda yangilanadigan ma’lumotlar bilan to‘ldiriladi. Agar ma’lumot yo‘q yoki noto‘g‘ri bo‘lsa, <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g> manzili orqali biz bilan bog‘laning</string>
+    <string name="helpline_button_more">"Yana"</string>
+    <string name="unknown_helpline_name">Noma’lum tashkilot</string>
+    <string name="helpline_name">"Nomi"</string>
+    <string name="helpline_org">"Tashkilot"</string>
+    <string name="helpline_categories">"Turkumlar"</string>
+    <string name="helpline_number">"Raqam"</string>
+    <string name="helpline_website">"Veb-sayt"</string>
+    <string name="helpline_language_cree">Cree</string>
+    <string name="helpline_language_english">"Ingliz tili"</string>
+    <string name="helpline_language_french">"Fransuz"</string>
+    <string name="helpline_language_german">"Nemis"</string>
+    <string name="helpline_language_inuktitut">Inuktitut</string>
+    <string name="helpline_language_ojibway">Ojibway</string>
+    <string name="helpline_language_turkish">"Turkcha"</string>
 </resources>

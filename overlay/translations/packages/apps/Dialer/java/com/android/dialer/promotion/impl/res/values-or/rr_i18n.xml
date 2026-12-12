@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="rtt_promotion_title">କଲ ସମୟରେ ରିଅଲ-ଟାଇମ ଟେକ୍ସଟ ମେସେଜିଂ</string>
+    <string name="rtt_promotion_details">RTT ବଧିର, ଆଂଶିକ ଶ୍ରବଣ ଅକ୍ଷମ, ବାଚିକ ଅକ୍ଷମତା ଥିବା, କିମ୍ବା କେବଳ ସ୍ୱର ଠାରୁ ଅଧିକ ଆବଶ୍ୟକ କରୁଥିବା କଲରଙ୍କୁ ସହାୟତା କରେ। RTT ମେସେଜ ଟ୍ରାନସ୍କ୍ରିପ୍ଟ କଲ ଇତିହାସରେ ଆପଣଙ୍କ ଡିଭାଇସରେ ଷ୍ଟୋର ହୁଏ। <xliff:g exmaple="Learn More">%1$s</xliff:g></string>
+</resources>

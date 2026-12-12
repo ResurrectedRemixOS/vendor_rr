@@ -42,7 +42,7 @@
         <item>de</item>
     </string-array>
     <string name="face_enrolling_close_to_continue">Piega il telefono durante la configurazione</string>
-    <string name="face_enrolling_close_to_continue_description">Il telefono deve essere piegato per configurare o usare Sblocco con il volto</string>
+    <string name="face_enrolling_close_to_continue_description">Il telefono deve essere piegato per configurare o utilizzare il riconoscimento facciale</string>
     <string name="face_enrolling_do_it_later">"Più tardi"</string>
     <string name="status_iccid">ICCID</string>
     <string name="testing_sim_toolkit">Kit SIM</string>

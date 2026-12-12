@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Бейне қозғалысын жақсарту</string>
+    <string name="memc_summary">MEMC негізіндегі кадрлар аралық интерполяция технологиясы анимацияны жүйелі етеді.</string>
+    <string name="memc_supported_apps">Қолдау көрсетілетін қолданбалар</string>
+    <string name="memc_effect">Оңтайландыру әсері</string>
+    <string name="memc_effect_60">60 fps дейін арттыру</string>
+    <string name="memc_effect_120">120 fps дейін арттыру</string>
+    <string name="memc_effect_120_summary">Экран жақсы, бірақ қуат тұтыну жоғары</string>
+    <string name="memc_apps_empty">Қолданбада бейне ойнатылып жатқанда бейне қозғалысын жақсарту қосылғаннан кейін, қолданбалар осы жерде пайда болады.</string>
+    <string name="memc_starting">Қозғалыс графикасын жұмсарту қосылуда</string>
+    <string name="memc_starting_120">Hyper қозғалысты жұмсарту қосылуда</string>
+    <string name="memc_footer">Толық экранда көлденең бейне ойнатқанда жұмыс істейді. Батарея жұмсалуы артады.</string>
+</resources>

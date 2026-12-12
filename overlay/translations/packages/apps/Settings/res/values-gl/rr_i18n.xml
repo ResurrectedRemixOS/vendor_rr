@@ -46,23 +46,11 @@
     <string name="high_touch_polling_rate_summary">Aumentar a taxa de sondaxe da pantalla táctil</string>
     <string name="tethering_allow_vpn_upstreams_title">Usar VPN para dispositivos conectados</string>
     <string name="tethering_allow_vpn_upstreams_summary">Cando este dispositivo use unha VPN, todos os dispositivos conectados ao punto de acceso usarán a mesma VPN</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Localiza o sensor de impresión dixital na parte frontal da tableta.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Localiza o sensor de impresión dixital na parte frontal do dispositivo.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">Localiza o sensor de impresión dixital na parte frontal do teléfono.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Localiza o sensor de impresión dixital na parte posterior da tableta.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Localiza o sensor de impresión dixital na parte posterior do dispositivo.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Localiza o sensor de impresión dixital na parte posterior do teléfono.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Localiza o sensor de impresión dixital no lateral da tableta.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Localiza o sensor de impresión dixital no lateral do dispositivo.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">Localiza o sensor de impresión dixital no lateral do teléfono.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Toca o sensor na parte frontal da tableta.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Toca o sensor na parte frontal do dispositivo.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Toca o sensor na parte frontal do teléfono.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Toca o sensor na parte posterior da tableta.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Toca o sensor na parte posterior do dispositivo.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Toca o sensor na parte posterior do teléfono.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Toca o sensor no lateral da tableta.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Toca o sensor no lateral do dispositivo.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Toca o sensor no lateral do teléfono.</string>
     <string name="storage_warning_internal">Aviso: esta opción pode non funcionar correctamente ou provocar perda de datos, polo que non se recomenda.</string>
     <string name="assisted_gps">Usar GPS asistido</string>

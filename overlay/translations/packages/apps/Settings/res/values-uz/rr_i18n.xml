@@ -43,48 +43,36 @@
     </string-array>
     <string name="keyboard_extras_title">Qo‘shimchalar</string>
     <string name="advanced_keyboard_settings_title">"Kengaytirilgan sozlamalar"</string>
-    <string name="adb_enable_root">Root bilan nosozliklarni tuzatish</string>
-    <string name="adb_enable_summary_root">Android nosozliklarni tuzatishni root huquqi bilan ishga tushirishga ruxsat berish</string>
+    <string name="adb_enable_root">Root huquqli nosozliklarni tuzatish</string>
+    <string name="adb_enable_summary_root">Android nosozliklarni tuzatishni root huquqi bilan bajarishga ruxsat berish</string>
     <string name="backup_transport_setting_label">Zaxiralash provayderini o‘zgartirish</string>
     <string name="backup_transport_title">Zaxiralash provayderini tanlang</string>
     <string name="berry_black_theme_title">Sof qora</string>
     <string name="berry_black_theme_summary">Qorong‘i mavzu uchun sof qora fon</string>
-    <string name="lineagelicense_title">LineageOS huquqiy ma‘lumotlari</string>
-    <string name="show_dev_countdown_cm">{count, plural, =1 {Ishlab chiquvchi sozlamalarini yoqishga endi # qadam qoldi.} other {Ishlab chiquvchi sozlamalarini yoqishga endi # qadam qoldi.} }</string>
-    <string name="show_dev_on_cm">Siz ishlab chiquvchi sozlamalarini yoqdingiz!</string>
+    <string name="lineagelicense_title">LineageOS huquqiy ma’lumotlari</string>
+    <string name="show_dev_countdown_cm">{count, plural, =1 {Ishlab chiquvchi sozlamalarini yoqishga yana # qadam qoldi.} other {Ishlab chiquvchi sozlamalarini yoqishga yana # qadam qoldi.} }</string>
+    <string name="show_dev_on_cm">Ishlab chiquvchi sozlamalari yoqildi!</string>
     <string name="show_dev_already_cm">Kerak emas, ishlab chiquvchi sozlamalari allaqachon yoqilgan.</string>
-    <string name="status_bar_double_tap_to_sleep_title">Uyqu uchun teging</string>
-    <string name="status_bar_double_tap_to_sleep_summary">Displeyni o‘chirish uchun holat qatori yoki ekran qulfini ikki marta bosing</string>
-    <string name="high_touch_polling_rate_title">Yuqori sensor so‘rov tezligi</string>
-    <string name="high_touch_polling_rate_summary">Sensorli ekranning so‘rov tezligini oshirish</string>
-    <string name="heads_up_notifications_enabled_title">Yuqori ogohlantirish</string>
+    <string name="status_bar_double_tap_to_sleep_title">Uyg‘otish uchun ikki marta bosing</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Ekranni o‘chirish uchun holat qatori yoki ekran qulfida ikki marta bosing</string>
+    <string name="high_touch_polling_rate_title">Yuqori sensor chastotasi</string>
+    <string name="high_touch_polling_rate_summary">Sensorli ekran so‘rov chastotasini oshirish</string>
+    <string name="heads_up_notifications_enabled_title">Bosh oyna</string>
     <string name="heads_up_notifications_enabled_summary">Muhim bildirishnomalarni kichik suzuvchi oynada ko‘rsatish</string>
-    <string name="high_touch_sensitivity_title">Yuqori sensorlik sezgirligi</string>
-    <string name="high_touch_sensitivity_summary">Qo‘lqop kiyilganda ham ishlashi uchun sensorli ekran sezgirligini oshirish</string>
-    <string name="tethering_allow_vpn_upstreams_title">Ulangan qurilmalar uchun VPN‘dan foydalanish</string>
-    <string name="tethering_allow_vpn_upstreams_summary">Bu qurilma VPN‘dan foydalanganda, nuqtaga ulangan barcha qurilmalar xuddi shu VPN‘dan foydalanadi</string>
+    <string name="high_touch_sensitivity_title">Yuqori sensor sezgirligi</string>
+    <string name="high_touch_sensitivity_summary">Qo‘lqop kiygan holda ishlatish uchun sensorli ekran sezgirligini oshirish</string>
+    <string name="tethering_allow_vpn_upstreams_title">Ulangan qurilmalar uchun VPN ishlatish</string>
+    <string name="tethering_allow_vpn_upstreams_summary">Ushbu qurilma VPN ishlatganda, nuqtaga ulangan barcha qurilmalar xuddi shu VPN’dan foydalanadi</string>
     <string name="lock_settings_picker_pattern_size_message">Chizma o‘lchamini tanlang</string>
     <string name="lockpattern_settings_enable_error_path_title">Chizma xatosini ko‘rsatish</string>
     <string name="lockpattern_settings_enable_dots_title">Chizma nuqtalarini ko‘rsatish</string>
     <string name="max_refresh_rate_title">Eng yuqori yangilanish chastotasi</string>
-    <string name="min_refresh_rate_title">Eng past yangilanish chastotasi</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Barmoq izi sensorini planshetingizning old tomonida toping.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Barmoq izi sensorini qurilmangizning old tomonida toping.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="default">Barmoq izi sensorini telefoningizning old tomonida toping.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Barmoq izi sensorini planshetingizning orqa tomonida toping.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Barmoq izi sensorini qurilmangizning orqa tomonida toping.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Barmoq izi sensorini telefoningizning orqa tomonida toping.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Barmoq izi sensorini planshetingizning yon tomonida toping.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Barmoq izi sensorini qurilmangizning yon tomonida toping.</string>
+    <string name="min_refresh_rate_title">Minimal yangilanish chastotasi</string>
+    <string name="fingerprint_enroll_find_sensor_message_front" product="default">Barmoq izi sensori telefoningizning old tomonida joylashgan.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Barmoq izi sensori telefoningizning orqa tomonida joylashgan.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">Barmoq izi sensorini telefoningizning yon tomonida toping.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Planshetingizning old tomonidagi sensorga teging.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Qurilmangizning old tomonidagi sensorga teging.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Telefoningizning old tomonidagi sensorga teging.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Planshetingizning orqa tomonidagi sensorga teging.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Qurilmangizning orqa tomonidagi sensorga teging.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Telefoningizning orqa tomonidagi sensorga teging.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Planshetingizning yon tomonidagi sensorga teging.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Qurilmangizning yon tomonidagi sensorga teging.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Telefoningizning yon tomonidagi sensorga teging.</string>
     <string name="show_navbar_hint_title">Navigatsiya maslahati</string>
     <string name="show_navbar_hint_summary">Ekranning pastki qismida navigatsiya maslahat panelini ko‘rsatish</string>

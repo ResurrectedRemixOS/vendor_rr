@@ -12,7 +12,7 @@
     <string name="preferences_system_theme">"ค่าเริ่มต้นของระบบ"</string>
     <string name="preferences_real_event_colors">ใช้สีกิจกรรมจริง</string>
     <string name="preferences_pure_black_night_mode">โหมดกลางคืนสีดำสนิท</string>
-    <string name="week_start_locale_default">ค่าเริ่มต้นของโลแคล</string>
+    <string name="week_start_locale_default">"ตามท้องถิ่น"</string>
     <string name="preferences_alerts_custom_snooze_delay_title">ถามระยะเวลาเลื่อนการเตือน</string>
     <string name="preferences_alerts_custom_snooze_delay_summary_on">ถามระยะเวลาเลื่อนทุกครั้งที่เลื่อนการเตือน</string>
     <string name="preferences_alerts_custom_snooze_delay_summary_off">ใช้ระยะเวลาเลื่อนเริ่มต้นเสมอ</string>

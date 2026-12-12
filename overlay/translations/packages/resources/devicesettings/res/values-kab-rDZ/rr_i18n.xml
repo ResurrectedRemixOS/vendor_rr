@@ -5,6 +5,7 @@
     <string name="stylus_vibrate_title">Senhez</string>
     <string name="popup_calibration_title">Aseggem</string>
     <string name="popup_camera_tip">Ɣur-k</string>
+    <string name="popup_sound_title">Isemda n yimesli</string>
     <string name="alert_slider_mode_none">Ulac</string>
     <string name="alert_slider_mode_silent">Ulac sut</string>
     <string name="alert_slider_mode_vibration">Argigi</string>

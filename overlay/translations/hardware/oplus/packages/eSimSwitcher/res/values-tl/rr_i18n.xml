@@ -3,5 +3,12 @@
     <string name="esim_settings_title">Mga setting ng eSIM</string>
     <string name="esim_toggle_title">eSIM</string>
     <string name="esim_toggle_summary">I-download at i-activate ang operator profile para gumamit ng virtual SIM card</string>
+    <string name="esim_toggle_enabling">Ina-enable ang eSIM…</string>
+    <string name="esim_toggle_disabling">Dina-disable ang eSIM…</string>
+    <string name="esim_enable_warning_single">Made-disable ng pag-enable sa eSIM ang SIM %1$d. Magpatuloy?</string>
+    <string name="esim_enable_warning_multiple">Made-disable ng pag-enable ng mga eSIM na ito ang lahat ng pisikal na SIM. Magpatuloy?</string>
+    <string name="esim_enable_warning_unknown">Maaaring ma-disable ng pag-enable ng eSIM ang mga pisikal na SIM. Magpatuloy?</string>
+    <string name="esim_switch_failed">Hindi mapalitan ang mga SIM. Subukan ulit.</string>
     <string name="esim_toggle_dialog_cancel">"Kanselahin"</string>
+    <string name="esim_toggle_dialog_continue">OK</string>
 </resources>

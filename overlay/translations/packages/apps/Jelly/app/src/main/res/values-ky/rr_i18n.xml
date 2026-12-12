@@ -15,7 +15,7 @@
     <string name="menu_fav_add">"Тандалмаларга кошуу"</string>
     <string name="menu_share">"Бөлүшүү"</string>
     <string name="menu_favorites">"Тандалмалар"</string>
-    <string name="menu_history">"Таржымал"</string>
+    <string name="menu_history">Таржымал</string>
     <string name="menu_downloads">"Жүктөлүп алынгандар"</string>
     <string name="menu_shortcut">"Ыкчам баскыч кошуу"</string>
     <string name="menu_desktop_shortcuts">Иш тактасынын төмөнкү жолдору</string>
@@ -66,8 +66,8 @@
     <string name="pref_fullscreen_shortcuts_summary">Жолдорду толук экран режиминде ачууга мажбурлоо</string>
     <string name="pref_suggestions_provider">Сунуштарды берүүчү</string>
     <string name="pref_reach_mode_title">Reach режими</string>
-    <string name="pref_reach_mode_summary">Бир колдон оңой пайдалануу үчүн интерфейс элементтерин which жылдыруу</string>
-    <string name="history_title">"Таржымал"</string>
+    <string name="pref_reach_mode_summary">Интерфейс элементтерин бир колдуу колдонууга ыңгайлуу кылып жылдыруу</string>
+    <string name="history_title">Таржымал</string>
     <string name="history_empty">Бул жерде эч нерсе жок, таржымалды көрүү үчүн интернетте сёрфинг кылыңыз</string>
     <string name="history_date_format">EEEE MMMM dd yyyy, HH:mm</string>
     <string name="history_delete_title">"Таржымалды тазалоо"</string>
@@ -92,7 +92,7 @@
     <string name="auth_dialog_detail">%1$s колдонуучу аты жана сырсөздү талап кылат.</string>
     <string name="auth_dialog_login">Кирүү</string>
     <string name="shortcut_new_incognito_tab">Жаңы инкогнито өтмөгү</string>
-    <string name="suggestions_provider_history">"Таржымал"</string>
+    <string name="suggestions_provider_history">Таржымал</string>
     <string name="suggestions_provider_none">"Жок"</string>
     <string name="search_bar_hint">"Издөө"</string>
     <string name="ssl_cert_dialog_title">SSL сертификатынын чоо-жайы</string>

@@ -3,7 +3,7 @@
     <string name="app_name">سیٹ اپ وزرڈ</string>
     <string name="cancel">"منسوخ کریں"</string>
     <string name="next">اگلا</string>
-    <string name="finish">ہو گیا</string>
+    <string name="finish">ختم کرنا</string>
     <string name="skip">چھوڑیں</string>
     <string name="start">"شروع کریں"</string>
     <string name="done">"ہو گیا"</string>
@@ -21,7 +21,6 @@
     <string name="setup_euicc">eSIM سیٹ اپ کریں</string>
     <string name="setup_sim_missing">SIM کارڈ موجود نہیں</string>
     <string name="esim_support_summary">ایک eSIM سیٹ اپ کریں یا SIM کارڈ داخل کریں۔ SIM کارڈ داخل کرنے کے لیے، آپ کے آلے کے ساتھ آئی ہدایات پڑھیں۔</string>
-    <string name="sim_missing_summary" product="tablet">آپ کے ٹیبلیٹ میں SIM کارڈ کا پتا نہیں چل سکا۔ SIM کارڈ داخل کرنے کے لیے، آپ کے آلے کے ساتھ آئی ہدایات پڑھیں۔</string>
     <string name="sim_missing_summary" product="default">آپ کے فون میں SIM کارڈ کا پتا نہیں چل سکا۔ SIM کارڈ داخل کرنے کے لیے، آپ کے آلے کے ساتھ آئی ہدایات پڑھیں۔</string>
     <string name="sim_missing_skip_title">SIM سیٹ اپ چھوڑیں؟</string>
     <string name="sim_missing_skip_message">اگر آپ یہ مرحلہ چھوڑ دیتے ہیں تو ترتیبات میں SIM سیٹ اپ کرنے تک آپ موبائل نیٹ ورک سے منسلک نہیں ہوں گے۔</string>

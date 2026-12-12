@@ -3,5 +3,12 @@
     <string name="esim_settings_title">إعدادات eSIM</string>
     <string name="esim_toggle_title">eSIM</string>
     <string name="esim_toggle_summary">نزّل فعّل ملف تعريف مشغّل لاستخدام بطاقة SIM افتراضية</string>
+    <string name="esim_toggle_enabling">جارٍ تفعيل eSIM…</string>
+    <string name="esim_toggle_disabling">جارٍ تعطيل eSIM…</string>
+    <string name="esim_enable_warning_single">سيؤدي تفعيل eSIM إلى تعطيل الشريحة %1$d. هل تريد المتابعة؟</string>
+    <string name="esim_enable_warning_multiple">سيؤدي تفعيل هذه الشرائح الإلكترونية إلى تعطيل جميع الشرائح الفعلية. هل تريد المتابعة؟</string>
+    <string name="esim_enable_warning_unknown">قد يؤدي تفعيل eSIM إلى تعطيل الشرائح الفعلية. هل تريد المتابعة؟</string>
+    <string name="esim_switch_failed">تعذّر تبديل الشرائح. حاول مرة أخرى.</string>
     <string name="esim_toggle_dialog_cancel">"إلغاء"</string>
+    <string name="esim_toggle_dialog_continue">"حسنًا"</string>
 </resources>

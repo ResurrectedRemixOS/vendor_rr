@@ -58,23 +58,11 @@
     <string name="tethering_allow_vpn_upstreams_summary">Wanneer hierdie toestel \'n VPN gebruik, sal alle toestelle wat aan die warmkol gekoppel is, dieselfde VPN gebruik</string>
     <string name="max_refresh_rate_title">Piek-verversingstempo</string>
     <string name="min_refresh_rate_title">Minimum verversingstempo</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Soek die vingerafdruksensor op die voorkant van jou tablet.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Soek die vingerafdruksensor op die voorkant van jou toestel.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">Soek die vingerafdruksensor op die voorkant van jou foon.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Soek die vingerafdruksensor op die agterkant van jou tablet.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Soek die vingerafdruksensor op die agterkant van jou toestel.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Soek die vingerafdruksensor op die agterkant van jou foon.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Soek die vingerafdruksensor aan die kant van jou tablet.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Soek die vingerafdruksensor aan die kant van jou toestel.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">Soek die vingerafdruksensor aan die kant van jou foon.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Raak die sensor op die voorkant van jou tablet aan.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Raak die sensor op die voorkant van jou toestel aan.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Raak die sensor op die voorkant van jou foon aan.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Raak die sensor op die agterkant van jou tablet aan.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Raak die sensor op die agterkant van jou toestel aan.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Raak die sensor op die agterkant van jou foon aan.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Raak die sensor aan die kant van jou tablet aan.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Raak die sensor aan die kant van jou toestel aan.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Raak die sensor aan die kant van jou foon aan.</string>
     <string name="show_navbar_hint_title">Navigasiewenk</string>
     <string name="show_navbar_hint_summary">Wys navigasiewenkbalk onderaan die skerm</string>

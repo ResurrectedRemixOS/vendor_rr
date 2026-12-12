@@ -3,5 +3,12 @@
     <string name="esim_settings_title">Nastavení eSIM</string>
     <string name="esim_toggle_title">"eSIM karta"</string>
     <string name="esim_toggle_summary">Stáhněte a aktivujte profil operátora pro použití virtuální SIM karty</string>
+    <string name="esim_toggle_enabling">Zapínání eSIM…</string>
+    <string name="esim_toggle_disabling">Vypínání eSIM…</string>
+    <string name="esim_enable_warning_single">Zapnutím eSIM se vypne SIM %1$d. Pokračovat?</string>
+    <string name="esim_enable_warning_multiple">Zapnutím těchto eSIM se vypnou všechny fyzické SIM karty. Pokračovat?</string>
+    <string name="esim_enable_warning_unknown">Zapnutí eSIM může vypnout fyzické SIM karty. Pokračovat?</string>
+    <string name="esim_switch_failed">SIM karty nelze přepnout. Zkuste to znovu.</string>
     <string name="esim_toggle_dialog_cancel">"Zrušit"</string>
+    <string name="esim_toggle_dialog_continue">OK</string>
 </resources>

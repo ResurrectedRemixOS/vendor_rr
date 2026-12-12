@@ -3,5 +3,12 @@
     <string name="esim_settings_title">eSIM ဆက်တင်များ</string>
     <string name="esim_toggle_title">eSIM</string>
     <string name="esim_toggle_summary">ဗာချူအယ်ဆim ကတ်ကို သုံးရန် ဝန်ဆောင်မှုပရိုဖိုင်ကို ဒေါင်းလုဒ်လုပ်ပြီး ဖွင့်ပါ</string>
+    <string name="esim_toggle_enabling">eSIM ဖွင့်နေသည်…</string>
+    <string name="esim_toggle_disabling">eSIM ပိတ်နေသည်…</string>
+    <string name="esim_enable_warning_single">eSIM ဖွင့်ပါက SIM %1$d ကို ပိတ်မည်။ ဆက်လုပ်မလား။</string>
+    <string name="esim_enable_warning_multiple">ဤ eSIM များကို ဖွင့်ပါက ရုပ်ပိုင်း SIM အားလုံး ပိတ်မည်။ ဆက်လုပ်မလား။</string>
+    <string name="esim_enable_warning_unknown">eSIM ဖွင့်ပါက ရုပ်ပိုင်း SIM များ ပိတ်သွားနိုင်သည်။ ဆက်လုပ်မလား။</string>
+    <string name="esim_switch_failed">SIM များ ပြောင်း၍မရပါ။ ထပ်ကြိုးစားပါ။</string>
     <string name="esim_toggle_dialog_cancel">"မလုပ်တော့"</string>
+    <string name="esim_toggle_dialog_continue">ကောင်းပြီ</string>
 </resources>

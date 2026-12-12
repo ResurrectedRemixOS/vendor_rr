@@ -82,7 +82,7 @@
     <string name="audio_output_device_type_headphones">"Hodetelefoner"</string>
     <string name="audio_output_device_type_external_speakers">Eksterne høyttalere</string>
     <string name="audio_output_device_type_hdmi">HDMI</string>
-    <string name="audio_output_device_type_remote">Fjernkontroll</string>
+    <string name="audio_output_device_type_remote">Fjernstyrt</string>
     <string name="audio_output_device_type_hearing_aid">Høreapparat</string>
     <string name="audio_format_compression_unknown">"Ukjent"</string>
     <string name="audio_format_compression_lossy">Tapsbasert</string>

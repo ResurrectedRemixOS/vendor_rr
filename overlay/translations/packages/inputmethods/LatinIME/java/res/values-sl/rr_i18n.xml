@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="swipe_down_for_digits">Poteg navzdol za številke</string>
+    <string name="swipe_down_for_digits_summary">Potegnite navzdol na tipko, da napišete številko prikazano na njej</string>
+    <string name="show_clipboard_suggestions">Predlogi odložišča</string>
+    <string name="show_clipboard_suggestions_summary">Predlagaj nedavno kopirano besedilo in kode za preverjanje</string>
+    <string name="clipboard_suggestion_description">Prilepi <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Prilepi kopirano besedilo</string>
+</resources>

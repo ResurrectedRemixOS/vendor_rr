@@ -56,6 +56,7 @@
     <string name="accessibility_expanded_dark_theme_title">Yettusnefli</string>
     <string name="autoclick_cursor_area_size_dialog_option_large">Ameqran</string>
     <string name="autoclick_cursor_area_size_dialog_option_small">Meẓẓi</string>
+    <string name="accessibility_vibration_settings_title">Asenhez d tririt n umaḍes</string>
     <string name="accessibility_summary_state_enabled">Irmed</string>
     <string name="accessibility_feature_state_on">Irmed</string>
     <string name="print_feature_state_on">Irmed</string>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Павышэнне плыўнасці відэа</string>
+    <string name="memc_summary">Тэхналогія інтэрпаляцыі кадраў відэа на аснове MEMC робіць анімацыю плыўнейшай.</string>
+    <string name="memc_supported_apps">Падтрымліваныя праграмы</string>
+    <string name="memc_effect">Эфект аптымізацыі</string>
+    <string name="memc_effect_60">Павысіць да 60 fps</string>
+    <string name="memc_effect_120">Павысіць да 120 fps</string>
+    <string name="memc_effect_120_summary">Плыўнейшы экран, але большае энергаспажыванне</string>
+    <string name="memc_apps_empty">Праграмы з\'яўляюцца тут, калі павышэнне плыўнасці відэа ўключана падчас прайгравання відэа ў іх.</string>
+    <string name="memc_starting">Уключэнне згладжвання графікі</string>
+    <string name="memc_starting_120">Уключэнне згладжвання Hyper motion</string>
+    <string name="memc_footer">Працуе пры прайграванні відэа ў поўнаэкранным альбомным рэжыме. Выкарыстанне батарэі павялічыцца.</string>
+</resources>

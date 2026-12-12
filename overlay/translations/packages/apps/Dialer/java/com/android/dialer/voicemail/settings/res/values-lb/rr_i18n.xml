@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="voicemail_settings_title">Sproochopnam</string>
+    <string name="voicemail_notifications_preference_title">Notifikatiounen</string>
+    <string name="save_button_text">Späicheren</string>
+    <string name="voicemail_change_pin_preference_title">PIN änneren</string>
+    <string name="change_pin_continue_label">Weider</string>
+    <string name="change_pin_enter_new_pin_header">Neie PIN setzen</string>
+</resources>

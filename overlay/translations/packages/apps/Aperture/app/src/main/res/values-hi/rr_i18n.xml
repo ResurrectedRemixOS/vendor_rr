@@ -11,10 +11,10 @@
     <string name="image_view_description">"इमेज की झलक"</string>
     <string name="pro_button_description">प्रो सेटिंग</string>
     <string name="shutter_button_description">"शटर"</string>
-    <string name="video_recording_state_button_description">वीडियो रिकॉर्डिंग रोकें/फिर से शुरू करें</string>
+    <string name="video_recording_state_button_description">वीडियो रिकॉर्डिंग रोकें/फिर शुरू करें</string>
     <string name="timer_off">"टाइमर बंद"</string>
-    <string name="timer_3">टाइमर 3s</string>
-    <string name="timer_10">टाइमर 10s</string>
+    <string name="timer_3">टाइमर 3 सेकंड</string>
+    <string name="timer_10">टाइमर 10 सेकंड</string>
     <string name="video_framerate_auto">ऑटो FPS</string>
     <string name="video_framerate_value"><xliff:g example="60" id="fps">%d</xliff:g> FPS</string>
     <string name="effect_none">"कोई नहीं"</string>
@@ -28,13 +28,13 @@
     <string name="mic_off">माइक बंद</string>
     <string name="mic_on">माइक चालू</string>
     <string name="settings">"सेटिंग"</string>
-    <string name="app_permissions_toast">उपयोगकर्ता ने अनुमतियां नहीं दी हैं।</string>
+    <string name="app_permissions_toast">उपयोगकर्ता द्वारा अनुमतियां नहीं दी गईं।</string>
     <string name="camcorder_unsupported_toast">कोई भी कैमरा वीडियो रिकॉर्डिंग को सपोर्ट नहीं करता।</string>
     <string name="qr_copy_description">"क्‍लिपबोर्ड में कॉपी करें"</string>
     <string name="qr_icon_description">"आइकॉन"</string>
     <string name="qr_share_description">"शेयर करें"</string>
     <string name="qr_share_with_action">"इसके साथ शेयर करें:"</string>
-    <string name="qr_no_app_available_for_action">इस कार्रवाई को संभालने के लिए कोई ऐप उपलब्ध नहीं है</string>
+    <string name="qr_no_app_available_for_action">इस कार्रवाई को संभालने वाला कोई ऐप उपलब्ध नहीं है</string>
     <string name="qr_address_title">"संपर्क जोड़ें"</string>
     <string name="qr_address_content_description">"संपर्क जोड़ें"</string>
     <string name="qr_calendar_title">कैलेंडर में इवेंट जोड़ें</string>
@@ -68,12 +68,12 @@
     <string name="photos_header">"फ़ोटो"</string>
     <string name="video_header">वीडियो</string>
     <string name="advanced_header">"ऐडवांस"</string>
-    <string name="bright_screen_title">तेज़ स्क्रीन</string>
+    <string name="bright_screen_title">स्क्रीन चमकीली रखें</string>
     <string name="bright_screen_summary" formatted="false">चमक को 100% पर लॉक करता है</string>
     <string name="save_location_title">लोकेशन डेटा सेव करें</string>
     <string name="save_location_summary">मेटाडेटा में GPS लोकेशन शामिल करें</string>
-    <string name="save_location_toast">उपयोगकर्ता ने लोकेशन अनुमतियां नहीं दी हैं।</string>
-    <string name="shutter_sound_title">शटर ध्वनि</string>
+    <string name="save_location_toast">उपयोगकर्ता द्वारा स्थान की अनुमतियां नहीं दी गईं।</string>
+    <string name="shutter_sound_title">शटर की आवाज़</string>
     <string name="shutter_sound_summary">कैप्चर पर ध्वनि चलाएं</string>
     <string name="leveler_title">लेवलर</string>
     <string name="leveler_summary">डिवाइस की दिशा दिखाने वाला संकेतक</string>
@@ -94,7 +94,7 @@
     <string name="photo_capture_mode_maximize_quality">अधिकतम गुणवत्ता</string>
     <string name="photo_capture_mode_minimize_latency">न्यूनतम विलंब</string>
     <string name="enable_zsl_title">उपलब्ध होने पर ZSL सक्षम करें</string>
-    <string name="enable_zsl_summary">जब कैमरा सपोर्ट करता हो तो ज़ीरो-शटर लैग मोड का उपयोग करें। इस मोड में फ़ोटो इफ़ेक्ट बंद रहते हैं। ध्यान दें कि यह मोड अभी प्रायोगिक है</string>
+    <string name="enable_zsl_summary">कैमरा समर्थन करता हो तो Zero-Shutter Lag मोड का उपयोग करें। इस मोड में फ़ोटो इफ़ेक्ट बंद रहते हैं। ध्यान दें कि यह मोड अभी प्रायोगिक है।</string>
     <string name="use_photo_jpeg_ultra_hdr_title">इमेज को JPEG Ultra HDR में सेव करें</string>
     <string name="use_photo_jpeg_ultra_hdr_summary">उपलब्ध होने पर HDR इमेज बेहतर बनाने के लिए इमेज को JPEG Ultra HDR में सेव करें</string>
     <string name="enable_raw_image_capture_title">RAW इमेज कैप्चर सक्षम करें</string>
@@ -106,7 +106,7 @@
     <string name="video_stabilization_title">वीडियो स्टेबिलाइज़ेशन सक्षम करें</string>
     <string name="video_stabilization_summary">उपलब्ध होने पर रिकॉर्डिंग के दौरान कैमरा के कंपन कम करने के लिए वीडियो स्टेबिलाइज़ेशन सक्षम करें</string>
     <string name="video_mirror_mode_title">वीडियो मिररिंग सक्षम करें</string>
-    <string name="processing_title">प्रोसेसिंग</string>
+    <string name="processing_title">प्रोसेस हो रहा है</string>
     <string name="processing_info">फ़ोटो मोड में, जब ZSL मोड उपयोग होता है, तब केवल डिफ़ॉल्ट और बंद मान ही लागू होंगे। वीडियो मोड में, केवल डिफ़ॉल्ट, बंद और तेज़ मान ही लागू होंगे।</string>
     <string name="edge_mode_title">शार्पनेस</string>
     <string name="edge_mode_summary">एज एन्हांसमेंट कैप्चर की गई इमेज में तीखापन और बारीकियां बढ़ाता है।</string>
@@ -140,7 +140,7 @@
     <string name="distortion_correction_mode_fast">"तेज़"</string>
     <string name="distortion_correction_mode_high_quality">उच्च गुणवत्ता</string>
     <string name="hot_pixel_mode_title">हॉट पिक्सल सुधार</string>
-    <string name="hot_pixel_mode_summary">हॉट पिक्सल सुधार उन पिक्सलों को इंटरपोलेट करके या अन्यथा हटाता है जो आने वाली रोशनी को सटीक रूप से नहीं मापते (यानी जो किसी मनमाने मान पर अटके रहते हैं या अत्यधिक संवेदनशील होते हैं)।</string>
+    <string name="hot_pixel_mode_summary">हॉट पिक्सेल सुधार उन पिक्सेलों को इंटरपोलेट करके हटा देता है जो आने वाली रोशनी को सही तरीके से नहीं मापते (यानी जो किसी मनमाने मान पर अटके रहते हैं या बहुत अधिक संवेदनशील होते हैं)।</string>
     <string name="hot_pixel_mode_default">"डिफ़ॉल्ट"</string>
     <string name="hot_pixel_mode_off">"बंद है"</string>
     <string name="hot_pixel_mode_fast">"तेज़"</string>
@@ -153,7 +153,7 @@
     <string name="location_permission_dialog_later">"बाद में रीस्टार्ट करें"</string>
     <string name="location_permission_dialog_turn_on">"चालू करें"</string>
     <string name="error_max_cameras_in_use">खुले कैमरों की अधिकतम संख्या पहुंच गई है, डिवाइस के कैमरों का उपयोग करने वाले अन्य ऐप्स बंद करने का प्रयास करें।</string>
-    <string name="error_camera_in_use">यह कैमरा पहले से उपयोग में है, इसका उपयोग करने वाला ऐप बंद करने का प्रयास करें।</string>
+    <string name="error_camera_in_use">यह कैमरा पहले से उपयोग में है, उसका उपयोग करने वाला ऐप बंद करने का प्रयास करें।</string>
     <string name="error_stream_config">स्ट्रीम तैयार करते समय त्रुटि हुई। कृपया इसकी सूचना डेवलपर्स को दें।</string>
     <string name="error_other_recoverable_error">सेशन सेट करने में त्रुटि हुई। ऐप ठीक होने का प्रयास करेगा।</string>
     <string name="error_camera_disabled">कैमरा अक्षम है। यह डिवाइस नीति के कारण हो सकता है।</string>

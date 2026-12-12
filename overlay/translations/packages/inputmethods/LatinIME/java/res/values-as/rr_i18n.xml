@@ -11,6 +11,12 @@
     <string name="space_trackpad_summary">কাৰ্চাৰ স্থানান্তৰ কৰিবলে স্পেচ বাৰত ছুৱাইপ কৰক</string>
     <string name="backspace_trackpad">বেকস্পেচ কী ট্ৰ্যাকপেড</string>
     <string name="backspace_trackpad_summary">শব্দ মচিবলে বেকস্পেচ কীত ছুৱাইপ কৰক</string>
+    <string name="swipe_down_for_digits">সংখ্যাৰ বাবে তললৈ ছুৱাইপ কৰক</string>
+    <string name="swipe_down_for_digits_summary">কিবৰ্ডৰ এটা কীত তললৈ ছুৱাইপ কৰি তাত দেখুওৱা সংখ্যা টাইপ কৰক</string>
+    <string name="show_clipboard_suggestions">ক্লিপবৰ্ড পৰামৰ্শ</string>
+    <string name="show_clipboard_suggestions_summary">শেহতীয়াভাৱে কপি কৰা লিখনি আৰু যাচাইকৰণ ক\'ড পৰামৰ্শ দিয়ক</string>
+    <string name="clipboard_suggestion_description"><xliff:g id="text" example="482913">%s</xliff:g> পেষ্ট কৰক</string>
+    <string name="clipboard_suggestion_sensitive_description">কপি কৰা লিখনি পেষ্ট কৰক</string>
     <string name="show_longpress_hints">দীঘল-টিপা কীৰ ইংগিত দেখুৱাওক</string>
     <string name="show_longpress_hints_summary">সমৰ্থিত কীৰ বাবে দীঘল-টিপা ইংগিত দেখুৱায়</string>
     <string name="show_emoji_key">ইমোজি কী দেখুৱাওক</string>

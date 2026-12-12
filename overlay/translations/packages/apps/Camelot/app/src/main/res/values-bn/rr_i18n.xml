@@ -3,7 +3,7 @@
     <string name="app_name">PDF ভিউয়ার</string>
     <string name="find_in_page">পৃষ্ঠায় খুঁজুন</string>
     <string name="share">"শেয়ার করুন"</string>
-    <string name="open_with">এর মাধ্যমে খুলুন…</string>
+    <string name="open_with">এর সাথে খুলুন…</string>
     <string name="download">"ডাউনলোড করুন"</string>
     <string name="pdf_document">PDF নথি</string>
     <string name="print">"প্রিন্ট করুন"</string>

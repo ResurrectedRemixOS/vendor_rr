@@ -3,5 +3,12 @@
     <string name="esim_settings_title">Tetapan eSIM</string>
     <string name="esim_toggle_title">eSIM</string>
     <string name="esim_toggle_summary">Muat turun dan aktifkan profil pengendali untuk menggunakan kad SIM maya</string>
+    <string name="esim_toggle_enabling">Mendayakan eSIM…</string>
+    <string name="esim_toggle_disabling">Menyahdayakan eSIM…</string>
+    <string name="esim_enable_warning_single">Mendayakan eSIM akan menyahdayakan SIM %1$d. Teruskan?</string>
+    <string name="esim_enable_warning_multiple">Mendayakan eSIM ini akan menyahdayakan semua SIM fizikal. Teruskan?</string>
+    <string name="esim_enable_warning_unknown">Mendayakan eSIM mungkin menyahdayakan SIM fizikal. Teruskan?</string>
+    <string name="esim_switch_failed">Tidak dapat menukar SIM. Cuba lagi.</string>
     <string name="esim_toggle_dialog_cancel">"Batal"</string>
+    <string name="esim_toggle_dialog_continue">OK</string>
 </resources>

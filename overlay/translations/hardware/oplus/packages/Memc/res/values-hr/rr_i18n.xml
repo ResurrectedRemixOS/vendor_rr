@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Poboljšanje pokreta videa</string>
+    <string name="memc_summary">Animacija je glađa zahvaljujući interpolaciji kadrova temeljenoj na MEMC tehnologiji.</string>
+    <string name="memc_supported_apps">Podržane aplikacije</string>
+    <string name="memc_effect">Učinak optimizacije</string>
+    <string name="memc_effect_60">Pojačaj na 60 fps</string>
+    <string name="memc_effect_120">Pojačaj na 120 fps</string>
+    <string name="memc_effect_120_summary">Glatiji prikaz, ali veća potrošnja energije</string>
+    <string name="memc_apps_empty">Aplikacije se pojavljuju ovdje nakon što se poboljšanje pokreta videa uključi dok u njima reproducirate video.</string>
+    <string name="memc_starting">Uključivanje Izglađivanja pokreta grafike</string>
+    <string name="memc_starting_120">Uključivanje Hyper izglađivanja pokreta</string>
+    <string name="memc_footer">Radi tijekom reprodukcije videa na cijelom zaslonu u vodoravnom položaju. Potrošnja baterije će se povećati.</string>
+</resources>

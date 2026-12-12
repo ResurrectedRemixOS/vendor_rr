@@ -10,8 +10,8 @@
     </string-array>
     <string-array name="temperature_units">
         <item>"zadano"</item>
-        <item>celzijus</item>
-        <item>farenhajt</item>
+        <item>Celzijus</item>
+        <item>Farenhajt</item>
     </string-array>
     <string-array name="first_day_of_week">
         <item>"zadano"</item>
@@ -26,8 +26,8 @@
     <string-array name="measurement_system">
         <item>"zadano"</item>
         <item>metrički</item>
-        <item>američki sistem</item>
-        <item>britanski sistem</item>
+        <item>američki</item>
+        <item>britanski</item>
     </string-array>
     <string-array name="terms_of_address">
         <item>"Nije navedeno"</item>
@@ -50,11 +50,11 @@
     <string name="berry_black_theme_title">Potpuno crna</string>
     <string name="berry_black_theme_summary">Potpuno crna pozadina za tamnu temu</string>
     <string name="lineagelicense_title">LineageOS pravne informacije</string>
-    <string name="show_dev_countdown_cm">{count, plural, =1 {Sada si # korak od omogućavanja opcija za programere.} one {Sada si # korak od omogućavanja opcija za programere.} few {Sada si # koraka od omogućavanja opcija za programere.} other {Sada si # koraka od omogućavanja opcija za programere.} }</string>
+    <string name="show_dev_countdown_cm">{count, plural, =1 {Još # korak do omogućavanja postavki za programere.} few {Još # koraka do omogućavanja postavki za programere.} other {Još # koraka do omogućavanja postavki za programere.} }</string>
     <string name="show_dev_on_cm">Omogućio si opcije za programere!</string>
     <string name="show_dev_already_cm">Nije potrebno, opcije za programere su već omogućene.</string>
     <string name="status_bar_double_tap_to_sleep_title">Dodirni za spavanje</string>
-    <string name="status_bar_double_tap_to_sleep_summary">Dvaput dodirni statusnu traku ili zaključani ekran da isključiš ekran</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Dvaput dodirni statusnu traku ili zaključani ekran za isključivanje ekrana</string>
     <string name="high_touch_polling_rate_title">Visoka brzina očitavanja dodira</string>
     <string name="high_touch_polling_rate_summary">Povećaj brzinu očitavanja ekrana osjetljivog na dodir</string>
     <string name="heads_up_notifications_enabled_title">Skočna obavještenja</string>
@@ -62,29 +62,17 @@
     <string name="high_touch_sensitivity_title">Visoka osjetljivost dodira</string>
     <string name="high_touch_sensitivity_summary">Pojačaj osjetljivost ekrana da se može koristiti i sa rukavicama</string>
     <string name="tethering_allow_vpn_upstreams_title">Koristi VPN za povezane uređaje</string>
-    <string name="tethering_allow_vpn_upstreams_summary">Kada ovaj uređaj koristi VPN, svi uređaji povezani na hotspot koristiće isti VPN</string>
+    <string name="tethering_allow_vpn_upstreams_summary">Kada ovaj uređaj koristi VPN, svi uređaji povezani na hotspot koristit će isti VPN</string>
     <string name="lock_settings_picker_pattern_size_message">Odaberi veličinu uzorka</string>
     <string name="lockpattern_settings_enable_error_path_title">Prikaži grešku uzorka</string>
-    <string name="lockpattern_settings_enable_dots_title">Prikaži tačke uzorka</string>
+    <string name="lockpattern_settings_enable_dots_title">Prikaži tačkice uzorka</string>
     <string name="max_refresh_rate_title">Najveća brzina osvježavanja</string>
     <string name="min_refresh_rate_title">Najmanja brzina osvježavanja</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Pronađi senzor otiska prsta na prednjoj strani tvog tableta.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Pronađi senzor otiska prsta na prednjoj strani uređaja.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">Pronađi senzor otiska prsta na prednjoj strani telefona.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Pronađi senzor otiska prsta na zadnjoj strani tvog tableta.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Pronađi senzor otiska prsta na zadnjoj strani uređaja.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Pronađi senzor otiska prsta na zadnjoj strani telefona.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Pronađi senzor otiska prsta na bočnoj strani tvog tableta.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Pronađi senzor otiska prsta na bočnoj strani uređaja.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="default">Pronađi senzor otiska prsta na bočnoj strani telefona.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Dodirni senzor na prednjoj strani tvog tableta.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Dodirni senzor na prednjoj strani uređaja.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="default">Pronađi senzor otiska prsta na boku telefona.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Dodirni senzor na prednjoj strani telefona.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Dodirni senzor na zadnjoj strani tvog tableta.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Dodirni senzor na zadnjoj strani uređaja.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Dodirni senzor na zadnjoj strani telefona.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Dodirni senzor na bočnoj strani tvog tableta.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Dodirni senzor na bočnoj strani uređaja.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Dodirni senzor na bočnoj strani telefona.</string>
     <string name="show_navbar_hint_title">Savjet za navigaciju</string>
     <string name="show_navbar_hint_summary">Prikaži traku sa savjetom za navigaciju na dnu ekrana</string>

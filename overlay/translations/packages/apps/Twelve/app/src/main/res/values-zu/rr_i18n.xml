@@ -182,7 +182,7 @@
     <string name="play_all">"Dlala konke"</string>
     <string name="shuffle_play">Dlala ngokuxubana</string>
     <string name="library_item_no_permissions">"Akukho zimvume"</string>
-    <string name="library_item_no_permissions_description">Ilungelo elidingekayo alikho kuhhovisi</string>
+    <string name="library_item_no_permissions_description">Uhlelo alunazo izimvume ezidingekayo</string>
     <string name="library_item_albums">"Ama-albhamu"</string>
     <string name="library_item_artists">"Abaculi"</string>
     <string name="library_item_genres">Izinhlobo</string>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">ការកែលម្អចលនាវីដេអូ</string>
+    <string name="memc_summary">បច្ចេកវិទ្យាបំពេញស៊ុមវីដេអូ MEMC ធ្វើឱ្យចលនាមានភាពរលូនជាងមុន។</string>
+    <string name="memc_supported_apps">កម្មវិធីដែលគាំទ្រ</string>
+    <string name="memc_effect">ឥទ្ធិពលបង្កើនប្រសិទ្ធភាព</string>
+    <string name="memc_effect_60">បង្កើនទៅ 60 fps</string>
+    <string name="memc_effect_120">បង្កើនទៅ 120 fps</string>
+    <string name="memc_effect_120_summary">បង្ហាញរលូនជាងមុន ប៉ុន្តែប្រើថាមពលច្រើនជាង</string>
+    <string name="memc_apps_empty">កម្មវិធីនឹងបង្ហាញនៅទីនេះបន្ទាប់ពីការកែលម្អចលនាវីដេអូបើក ខណៈពេលចាក់វីដេអូក្នុងពួកវា។</string>
+    <string name="memc_starting">កំពុងបើកការធ្វើឱ្យក្រាហ្វិកចលនារលូន</string>
+    <string name="memc_starting_120">កំពុងបើកការធ្វើឱ្យចលនា Hyper រលូន</string>
+    <string name="memc_footer">ដំណើរការពេលចាក់វីដេអូពេញអេក្រង់ផ្តេក។ ការប្រើប្រាស់ថ្មនឹងកើនឡើង។</string>
+</resources>

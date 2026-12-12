@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="app_name">පිහිටුවීම් විශාරද</string>
+    <string name="app_name">පිහිටුවීමේ විශාරදයා</string>
     <string name="cancel">"අවලංගු කරන්න"</string>
     <string name="next">ඊළඟ</string>
     <string name="finish">අවසන්</string>
@@ -10,23 +10,22 @@
     <string name="ok">"හරි"</string>
     <string name="loading">"තත්පරයක් ඉන්න…"</string>
     <string name="setup_welcome_message"><xliff:g id="name" example="LineageOS">%1$s</xliff:g> වෙත සාදරයෙන් පිළිගනිමු</string>
-    <string name="setup_managed_profile_welcome_message">ඔබේ කාර්ය පැතිකඩ සකසන්න</string>
+    <string name="setup_managed_profile_welcome_message">ඔබේ වැඩ පැතිකඩ සකසන්න</string>
     <string name="emergency_call">"හදිසි ඇමතුම"</string>
     <string name="accessibility_settings">"ළඟාවීමේ සැකසීම්"</string>
     <string name="device_info">"උපාංග තතු"</string>
     <string name="device_information">"උපාංග තොරතුරු"</string>
     <string name="device_info_serial">"අනුක්‍රමික අංකය"</string>
     <string name="setup_locale">"භාෂාව"</string>
-    <string name="sim_locale_changed">%1$s SIM හඳුනා ගෙන ඇත</string>
+    <string name="sim_locale_changed">%1$s SIM හඳුනාගෙන ඇත</string>
     <string name="setup_euicc">eSIM සකසන්න</string>
-    <string name="setup_sim_missing">SIM කාඩ්පත නොමැත</string>
-    <string name="esim_support_summary">eSIM එකක් සකසන්න හෝ SIM කාඩ්පතක් ඇතුළු කරන්න. SIM කාඩ්පතක් ඇතුළු කිරීමට, ඔබේ උපාංගය සමග ලබා දුන් උපදෙස් කියවන්න.</string>
-    <string name="sim_missing_summary" product="tablet">ඔබේ ටැබ්ලටයේ SIM කාඩ්පතක් හඳුනාගෙන නැත. SIM කාඩ්පතක් ඇතුළු කිරීමට, ඔබේ උපාංගය සමග ලබා දුන් උපදෙස් කියවන්න.</string>
-    <string name="sim_missing_summary" product="default">ඔබේ දුරකථනයේ SIM කාඩ්පතක් හඳුනාගෙන නැත. SIM කාඩ්පතක් ඇතුළු කිරීමට, ඔබේ උපාංගය සමග ලබා දුන් උපදෙස් කියවන්න.</string>
-    <string name="sim_missing_skip_title">SIM සැකසීම අතහරින්නද?</string>
-    <string name="sim_missing_skip_message">මෙම පියවර මඟ හැරියහොත්, සැකසීම් තුළ SIM එකක් සකසන තුරු ඔබ ජංගම ජාලයකට සම්බන්ධ නොවනු ඇත.</string>
+    <string name="setup_sim_missing">SIM කාඩ්පත නැත</string>
+    <string name="esim_support_summary">eSIM එකක් සකසන්න හෝ SIM කාඩ්පතක් ඇතුළු කරන්න. SIM කාඩ්පතක් ඇතුළු කිරීමට, ඔබේ උපාංගය සමඟ ලැබුණු උපදෙස් කියවන්න.</string>
+    <string name="sim_missing_summary" product="default">ඔබේ දුරකථනයේ SIM කාඩ්පතක් හඳුනාගෙන නැත. SIM කාඩ්පතක් ඇතුළු කිරීමට, ඔබේ උපාංගය සමඟ ලැබුණු උපදෙස් කියවන්න.</string>
+    <string name="sim_missing_skip_title">SIM සැකසීම මඟහරින්නද?</string>
+    <string name="sim_missing_skip_message">මෙම පියවර මඟහරිනවා නම්, සැකසීම් තුළ SIM එකක් සකසන තුරු ඔබ ජංගම ජාලයට සම්බන්ධ නොවේ.</string>
     <string name="setup_datetime">"දිනය සහ වේලාව"</string>
-    <string name="date_time_summary">ඔබේ වේලා කලාපය සකසා අවශ්‍ය නම් වර්තමාන දිනය සහ වේලාව සීරුමාරු කරන්න</string>
+    <string name="date_time_summary">ඔබේ වේලා කලාපය සකසා අවශ්‍ය නම් වර්තමාන දිනය සහ වේලාව සීරු මාරු කරන්න</string>
     <string name="setup_current_date">වර්තමාන දිනය</string>
     <string name="setup_current_time">වර්තමාන වේලාව</string>
     <string name="setup_datetime_section_date">"දිනය"</string>
@@ -37,7 +36,7 @@
     <string name="date_format_year">"වසර"</string>
     <string name="setup_time_zone">"කාල කලාපය"</string>
     <string name="setup_24_hour_format">"පැය 24 ආකාරය භාවිත කරන්න"</string>
-    <string name="intro_restore_title">යෙදුම් සහ දත්ත ප්‍රතිෂ්ඨාපනය කරන්න</string>
+    <string name="intro_restore_title">යෙදුම් සහ දත්ත ප්‍රතිස්ථාපනය කරන්න</string>
     <string name="intro_restore_subtitle"><xliff:g id="name" example="LineageOS">%s</xliff:g> හෝ වෙනත් OS එකකින් ඔබට Seedvault උපස්ථයක් තිබේ නම්, එය මෙහි ප්‍රතිෂ්ඨාපනය කළ හැක.</string>
     <string name="intro_restore_button">උපස්ථයෙන් ප්‍රතිෂ්ඨාපනය කරන්න</string>
     <string name="setup_location">"ස්ථාන සේවා"</string>

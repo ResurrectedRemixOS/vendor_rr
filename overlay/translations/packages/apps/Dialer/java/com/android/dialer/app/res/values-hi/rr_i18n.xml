@@ -3,7 +3,7 @@
     <string name="incall_category_title">कॉल के दौरान</string>
     <string name="incall_enable_dnd_title">कॉल के दौरान परेशान न करें सक्षम करें</string>
     <string name="incall_vibrate_outgoing_title">उत्तर देने पर वाइब्रेट करें</string>
-    <string name="incall_vibrate_call_waiting_title">कॉल वेटिंग पर वाइब्रेट करें</string>
+    <string name="incall_vibrate_call_waiting_title">कॉल वेटिंग पर कंपन करें</string>
     <string name="incall_vibrate_hangup_title">कॉल काटने पर वाइब्रेट करें</string>
     <string name="incall_vibrate_45_title">हर मिनट वाइब्रेट करें</string>
     <string name="incall_vibrate_45_summary">आउटगोइंग कॉल के दौरान हर मिनट के 45वें सेकंड पर वाइब्रेट करता है</string>

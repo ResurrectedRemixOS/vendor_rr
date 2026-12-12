@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="esim_toggle_enabling">eSIM 활성화 중…</string>
+    <string name="esim_toggle_disabling">eSIM 비활성화 중…</string>
+    <string name="esim_enable_warning_single">eSIM을 활성화하면 SIM %1$d이(가) 비활성화됩니다. 계속하시겠습니까?</string>
+    <string name="esim_enable_warning_multiple">이 eSIM들을 활성화하면 모든 물리 SIM이 비활성화됩니다. 계속하시겠습니까?</string>
+    <string name="esim_enable_warning_unknown">eSIM을 활성화하면 물리 SIM이 비활성화될 수 있습니다. 계속하시겠습니까?</string>
+    <string name="esim_switch_failed">SIM을 전환할 수 없습니다. 다시 시도하세요.</string>
+    <string name="esim_toggle_dialog_continue">"확인"</string>
+</resources>

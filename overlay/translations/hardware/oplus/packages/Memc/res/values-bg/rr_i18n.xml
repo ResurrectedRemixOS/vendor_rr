@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Подобряване на движението във видеото</string>
+    <string name="memc_summary">Технологията за интерполация на кадри на видео, базирана на MEMC, прави анимациите по-плавни.</string>
+    <string name="memc_supported_apps">Поддържани приложения</string>
+    <string name="memc_effect">Ефект на оптимизацията</string>
+    <string name="memc_effect_60">Повишаване до 60 к/с</string>
+    <string name="memc_effect_120">Увеличаване до 120 fps</string>
+    <string name="memc_effect_120_summary">По-плавен дисплей, но по-висок разход на енергия</string>
+    <string name="memc_apps_empty">Приложенията се показват тук, след като подобряването на движението се включи при възпроизвеждане на видео в тях.</string>
+    <string name="memc_starting">Включване на изглаждане на движението в графиката</string>
+    <string name="memc_starting_120">Включване на Hyper изглаждане на движението</string>
+    <string name="memc_footer">Работи при възпроизвеждане на видео на цял екран в хоризонтално положение. Разходът на батерия ще се увеличи.</string>
+</resources>

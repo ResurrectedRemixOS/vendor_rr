@@ -54,7 +54,7 @@
     <string name="lineage_api_level">Resurrected Remix API මට්ටම</string>
     <string name="lineage_updates">Resurrected Remix යාවත්කාලීන</string>
     <string name="lineage_version">Resurrected Remix අනුවාදය</string>
-    <string name="lineage_vendor_security_patch">වෙන්දේසි ආරක්ෂක පැච් මට්ටම</string>
+    <string name="lineage_vendor_security_patch">වෙන්දේසි ආරක්ෂණ පැච් මට්ටම</string>
     <string name="unknown">"නොදනී"</string>
     <string name="app_killed_message">යෙදුම අවසන් කරන ලදී</string>
     <string name="kilobitspersecond_short">kb/s</string>

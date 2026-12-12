@@ -7,4 +7,51 @@
     <string name="onscreenStopCallRecordText">"ରେକର୍ଡିଂ ବନ୍ଦ କରନ୍ତୁ"</string>
     <string name="recording_warning_title">କଲ ରେକର୍ଡିଂ ସକ୍ଷମ କରିବେ?</string>
     <string name="recording_warning_text">ସୂଚନା: କଲ ରେକର୍ଡିଂ ଓ ସେହି ରେକର୍ଡିଂଗୁଡ଼ିକର ବ୍ୟବହାର ବା ବଣ୍ଟନ ସମ୍ବନ୍ଧିତ ଯେକୌଣସି ଆଇନ, ନିୟମ ଏବଂ ବିଧିର ପାଳନ ପାଇଁ ଆପଣ ନିଜେ ଦାୟୀ ରହିବେ।</string>
+    <string name="wait_prompt_str">"ନିମ୍ନଲିଖିତ ଟୋନ୍ ପଠାନ୍ତୁ?\n"</string>
+    <string name="pause_prompt_yes">"ହଁ"</string>
+    <string name="pause_prompt_no">"ନା"</string>
+    <string name="notification_dialing">"ଡାଏଲ୍ କରାଯାଉଛି"</string>
+    <string name="notification_ongoing_call">"ଚାଲିଥିବା କଲ୍"</string>
+    <string name="notification_ongoing_video_call">ଚାଲୁଥିବା ଭିଡିଓ କଲ</string>
+    <string name="notification_ongoing_paused_video_call">ଚାଲୁଥିବା ଭିଡିଓ କଲ ‑ ଭିଡିଓ ବିରତ</string>
+    <string name="notification_ongoing_work_call">ଚାଲୁଥିବା କାର୍ଯ୍ୟ କଲ</string>
+    <string name="notification_ongoing_call_wifi_template">ଚାଲୁଥିବା <xliff:g id="brand_name">%1$s</xliff:g></string>
+    <string name="notification_incoming_call_wifi_template">ଆସୁଥିବା <xliff:g id="brand_name">%1$s</xliff:g></string>
+    <string name="notification_call_wifi_brand">Wi‑Fi କଲ</string>
+    <string name="notification_call_wifi_work_brand">Wi‑Fi କାର୍ଯ୍ୟ କଲ</string>
+    <string name="notification_on_hold">"ହୋଲ୍ଡରେ ଅଛି"</string>
+    <string name="notification_incoming_call">"ଇନକମିଂ କଲ୍"</string>
+    <string name="notification_incoming_video_call">ଇନକମିଙ୍ଗ ଭିଡିଓ କଲ</string>
+    <string name="notification_incoming_call_mutli_sim"><xliff:g id="sim_label" example="SIM 1">%1$s</xliff:g> ମାଧ୍ୟମରେ ଆସୁଥିବା କଲ</string>
+    <string name="notification_incoming_work_call">ଆସୁଥିବା କାର୍ଯ୍ୟ କଲ</string>
+    <string name="notification_incoming_spam_call">ଆସୁଥିବା ସନ୍ଦେହଜନକ ସ୍ପାମ କଲ</string>
+    <string name="notification_requesting_video_call">ଆସୁଥିବା ଭିଡିଓ ଅନୁରୋଧ</string>
+    <string name="notification_action_answer">"ଉତ୍ତର ଦିଅନ୍ତୁ"</string>
+    <string name="notification_action_end_call">"କଲ ସମାପ୍ତ କରନ୍ତୁ"</string>
+    <string name="notification_action_answer_video">ଭିଡିଓ</string>
+    <string name="notification_action_accept">"ଗ୍ରହଣ କରନ୍ତୁ"</string>
+    <string name="notification_action_dismiss">"ଅଗ୍ରାହ୍ୟ କରନ୍ତୁ"</string>
+    <string name="notification_action_speaker_on">ସ୍ପିକର ଚାଲୁ କରନ୍ତୁ</string>
+    <string name="notification_action_speaker_off">ସ୍ପିକର ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="notification_external_call">ଅନ୍ୟ ଡିଭାଇସରେ ଚାଲୁଥିବା କଲ</string>
+    <string name="notification_external_video_call">ଅନ୍ୟ ଡିଭାଇସରେ ଚାଲୁଥିବା ଭିଡିଓ କଲ</string>
+    <string name="notification_take_call">କଲ ନିଅନ୍ତୁ</string>
+    <string name="notification_take_video_call">ଭିଡିଓ କଲ ନିଅନ୍ତୁ</string>
+    <string name="incall_error_supp_service_unknown">ସେବା ସମର୍ଥିତ ନୁହେଁ।</string>
+    <string name="goPrivate">"ବ୍ୟକ୍ତିଗତ ହୁଅନ୍ତୁ"</string>
+    <string name="manageConferenceLabel">"କନଫରେନ୍ସ କଲ୍‌କୁ ପରିଚାଳନା କରନ୍ତୁ"</string>
+    <string name="child_number"><xliff:g example="650-555-1212" id="child_number">%s</xliff:g> ମାଧ୍ୟମରେ</string>
+    <string name="callFailed_simError">"କୌଣସି SIM ନାହିଁ କିମ୍ବା SIMରେ ତ୍ରୁଟି ଅଛି"</string>
+    <string name="conference_caller_disconnect_content_description">"କଲ ସମାପ୍ତ କରନ୍ତୁ"</string>
+    <string name="conference_call_name">"କନ୍‌ଫରେନ୍ସ କଲ୍‍"</string>
+    <string name="generic_conference_call_name">"କଲ୍‌ରେ ଅଛନ୍ତି"</string>
+    <string name="video_call_wifi_to_lte_handover_toast">ମୋବାଇଲ ଡାଟା ବ୍ୟବହାର କରି କଲ ଜାରି ରହିଛି…</string>
+    <string name="video_call_lte_to_wifi_failed_title">Wi‑Fi ନେଟୱାର୍କକୁ ସ୍ୱିଚ କରିପାରିଲା ନାହିଁ</string>
+    <string name="video_call_lte_to_wifi_failed_message">ଭିଡିଓ କଲ ମୋବାଇଲ ନେଟୱାର୍କରେ ରହିବ। ସାଧାରଣ ଡାଟା ଶୁଳ୍କ ଲାଗିପାରେ।</string>
+    <string name="video_call_lte_to_wifi_failed_do_not_show">ଏହା ପୁନର୍ବାର ଦେଖାନ୍ତୁ ନାହିଁ</string>
+    <string name="rtt_request_dialog_title">RTT କଲରେ ଯୋଗ ଦେବେ କି?</string>
+    <string name="rtt_request_dialog_details"><xliff:g id="caller">%1$s</xliff:g> ଆପଣଙ୍କ ଭଏସ କଲ ଭିତରେ ମେସେଜିଂ ବ୍ୟବହାର କରିବାକୁ ଚାହୁଁଛନ୍ତି।</string>
+    <string name="rtt_request_dialog_more_information">RTT ଶୁଣିବାରେ ଅସୁବିଧା ଥିବା, ବଧିର, ବାକ୍ୟ ସମସ୍ୟା ଥିବା କିମ୍ବା କେବଳ ଭଏସ ଠାରୁ ଅଧିକ ଆବଶ୍ୟକ କରୁଥିବା ଲୋକଙ୍କୁ ସାହାଯ୍ୟ କରେ।</string>
+    <string name="rtt_button_decline_request">"ନା, ଧନ୍ୟବାଦ"</string>
+    <string name="rtt_button_accept_request">RTT ରେ ଯୋଗ ଦିଅନ୍ତୁ</string>
 </resources>

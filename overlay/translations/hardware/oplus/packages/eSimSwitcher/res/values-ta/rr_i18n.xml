@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="esim_toggle_enabling">eSIM இயக்குகிறது…</string>
+    <string name="esim_toggle_disabling">eSIM முடக்குகிறது…</string>
+    <string name="esim_enable_warning_single">eSIM இயக்கினால் SIM %1$d முடக்கப்படும். தொடரவா?</string>
+    <string name="esim_enable_warning_multiple">இந்த eSIMகளை இயக்கினால் அனைத்து இயற்பியல் SIMகளும் முடக்கப்படும். தொடரவா?</string>
+    <string name="esim_enable_warning_unknown">eSIM இயக்கினால் இயற்பியல் SIMகள் முடக்கப்படலாம். தொடரவா?</string>
+    <string name="esim_switch_failed">சிம்மை மாற்ற முடியவில்லை. மீண்டும் முயலவும்.</string>
+    <string name="esim_toggle_dialog_continue">"சரி"</string>
+</resources>

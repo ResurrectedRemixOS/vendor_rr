@@ -174,6 +174,8 @@
     <string name="hardware_keys_action_last_app">Վերջին հավելվածը</string>
     <string name="hardware_keys_action_split_screen">"Տրոհված էկրան"</string>
     <string name="hardware_keys_action_kill_app">Փակել առաջին պլանի հավելվածը</string>
+    <string name="hardware_keys_action_partial_screenshot">Մասնակի սքրինշոթ</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Փոխել զանգի ռեժիմը</string>
     <string name="camera_sleep_on_release_title">Էկրանի նայում</string>
     <string name="camera_sleep_on_release_summary">Կիսով չափ սեղմումը պահում է էկրանը միացված միայն այնքան, քանի դեռ կոճակը սեղմված է</string>
     <string name="camera_launch_title">Բացել տեսախցիկը</string>
@@ -400,8 +402,8 @@
     <string name="network_traffic_mode_down">Միայն ներբեռնում</string>
     <string name="network_traffic_mode_all">Վերբեռնում և ներբեռնում</string>
     <string name="network_traffic_position_title">Դիրք</string>
-    <string name="network_traffic_autohide">Ավտոմատ թաքցնել</string>
-    <string name="network_traffic_autohide_summary">Թաքցնել թրաֆիկի մոնիտորը, երբ ակտիվություն չկա</string>
+    <string name="network_traffic_autohide">Թաքցնել պարապ վիճակում</string>
+    <string name="network_traffic_autohide_summary">Սահմանված արագությունից ցածր</string>
     <string name="network_traffic_hide_arrows">Թաքցնել սլաքները</string>
     <string name="network_traffic_hide_arrows_summary">Թաքցնել վերբեռնման և ներբեռնման ուղղության սլաքները</string>
     <string name="network_traffic_units_title">Թրաֆիկի չափման միավորներ</string>

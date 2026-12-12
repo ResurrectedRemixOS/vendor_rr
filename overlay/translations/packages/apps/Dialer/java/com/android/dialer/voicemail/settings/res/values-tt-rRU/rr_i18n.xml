@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="voicemail_settings_title">Тавыш почтасы</string>
+    <string name="save_button_text">Саклау</string>
+    <string name="change_pin_continue_label">Дәвам итү</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="type_incoming">Mutida in intrada</string>
+    <string name="type_missed">Mutida pèrdida</string>
+    <string name="type_voicemail">Segreteria telefònica</string>
+    <string name="voicemail_string">Segreteria telefònica</string>
+    <string name="new_call_log_unknown">Disconnotu</string>
+    <string name="new_call_log_secondary_blocked">Blocadu</string>
+</resources>

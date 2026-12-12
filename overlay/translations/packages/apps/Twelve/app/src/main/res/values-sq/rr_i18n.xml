@@ -30,8 +30,8 @@
     <string name="provider_argument_volume_name">Emri i volumit</string>
     <string name="rescan_media_store">Nis rikontrollimin e bazës së MediaStore</string>
     <string name="rescan_media_store_confirm_title">Rikontrollo bazën e MediaStore</string>
-    <string name="rescan_media_store_confirm_message">Dëshiron të nisësh rikontrollimin e bazës së MediaStore? Kjo mund të rregullojë artikujt e mediave lokale që mungojnë</string>
-    <string name="rescan_media_store_confirm_positive">Rikontrollo</string>
+    <string name="rescan_media_store_confirm_message">Dëshiron të nisësh një riskanim të bazës së të dhënave MediaStore? Kjo mund të rregullojë artikujt e mediave lokale që mungojnë</string>
+    <string name="rescan_media_store_confirm_positive">Riskano</string>
     <string name="rescan_media_store_started">Rikontrollimi i MediaStore filloi</string>
     <string name="activity_most_played_artists">Artistët më të luajtur</string>
     <string name="activity_most_played_genres">Zhanret më të luajtura</string>

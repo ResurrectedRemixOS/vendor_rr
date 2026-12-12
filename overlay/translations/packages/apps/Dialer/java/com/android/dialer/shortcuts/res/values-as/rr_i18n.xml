@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="dialer_shortcut_add_contact_short">নতুন সম্পৰ্ক</string>
+    <string name="dialer_shortcut_add_contact_long">নতুন সম্পৰ্ক</string>
+    <string name="dialer_shortcut_disabled_message">শ্ৰৰ্টকাট কাম কৰা নাই। আঁতৰাবলৈ টানি নিয়ক।</string>
+    <string name="dialer_shortcut_contact_not_found_or_has_no_number">সম্পৰ্ক আৰু উপলব্ধ নহয়।</string>
+    <string name="dialer_shortcut_no_permissions">অনুমতি অবিহনে কল কৰিব নোৱাৰি।</string>
+</resources>

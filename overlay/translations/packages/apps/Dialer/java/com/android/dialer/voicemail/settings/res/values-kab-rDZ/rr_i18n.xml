@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="voicemail_settings_title">Izen aɣectan</string>
+    <string name="voicemail_notifications_preference_title">Ilɣa</string>
+    <string name="save_button_text">Sekles</string>
+    <string name="redo_button_text">Eɛreḍ tikkelt-nniḍen</string>
+    <string name="change_pin_continue_label">Kemmel</string>
+    <string name="change_pin_confirm_pin_header">Sentem PIN inek·inem</string>
+    <string name="change_pin_confirm_pins_dont_match">PINs ur mṣadan ara</string>
+</resources>

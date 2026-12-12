@@ -82,7 +82,7 @@
     <string name="camera_button_action_title">إجراء زر الكاميرا</string>
     <string name="focus_button_action_title">إجراء زر التركيز</string>
     <string name="mute_button_action_title">إجراء زر الكتم</string>
-    <string name="volume_buttons_title">أزرار الصوت</string>
+    <string name="volume_buttons_title">أزرار مستوى الصوت</string>
     <string name="volume_buttons_action_title">إجراء أزرار الصوت</string>
     <string name="volume_buttons_invert_title">عكس أزرار الصوت</string>
     <string name="volume_buttons_invert_summary">عكس سلوك رفع الصوت وخفضه</string>

@@ -2,6 +2,7 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="loading">Ŝarĝado</string>
     <string name="cancel">Nuligi</string>
+    <string name="reset">Restarigi</string>
     <string name="settings">Agordoj</string>
     <string name="name">Nomo</string>
     <string name="yes">Jes</string>
@@ -31,9 +32,11 @@
     <string name="profile_menu_delete_title">Forigi</string>
     <string name="profile_action_system">Sistema implicitaĵo</string>
     <string name="profile_name_title">Nomo</string>
+    <string name="profile_reset_title">Restarigi</string>
     <string name="profile_airplanemode_title">Aviadila reĝimo</string>
     <string name="toggleLocation">Loko</string>
     <string name="ring_mode_vibrate">Vibri</string>
+    <string name="incoming_call_volume_title">Sonoro</string>
     <string name="notification_volume_title">Sciigo</string>
     <string name="status_bar_clock_title">Horloĝo</string>
     <string name="network_traffic_mode_disable">Malŝaltita</string>

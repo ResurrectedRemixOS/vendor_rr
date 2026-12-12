@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Amélioration du mouvement vidéo</string>
+    <string name="memc_summary">La technologie d\'interpolation d\'images vidéo basée sur MEMC rend les animations plus fluides.</string>
+    <string name="memc_supported_apps">Applications prises en charge</string>
+    <string name="memc_effect">Effet d\'optimisation</string>
+    <string name="memc_effect_60">Passer à 60 ips</string>
+    <string name="memc_effect_120">Passer à 120 ips</string>
+    <string name="memc_effect_120_summary">Affichage plus fluide, mais consommation d\'énergie plus élevée</string>
+    <string name="memc_apps_empty">Les applications apparaissent ici une fois l\'amélioration du mouvement vidéo activée pendant la lecture d\'une vidéo dans celles-ci.</string>
+    <string name="memc_starting">Activation du lissage des graphismes en mouvement</string>
+    <string name="memc_starting_120">Activation du lissage hyper-mouvement</string>
+    <string name="memc_footer">Fonctionne pendant la lecture de vidéos en plein écran en mode paysage. La consommation de batterie augmentera.</string>
+</resources>

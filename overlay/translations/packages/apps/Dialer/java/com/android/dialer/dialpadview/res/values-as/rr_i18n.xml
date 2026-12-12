@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="description_dialpad_back">"পিছলৈ যাওক"</string>
+    <string name="description_dialpad_overflow">"অধিক বিকল্প"</string>
+    <string name="description_delete_button">"বেকস্পেচ"</string>
+    <string name="description_image_button_plus">ডায়েল প্লাছ</string>
+    <string name="description_voicemail_button">কল ভইচমেইল</string>
+    <string name="description_dial_button">"ডায়েল"</string>
+    <string name="dialog_voicemail_airplane_mode_message">ভইচমেইলে কল কৰিবলৈ, প্ৰথমে এয়াৰপ্লেন মোড বন্ধ কৰক।</string>
+    <string name="dialog_voicemail_not_ready_message">ভইচমেইল ছেট আপ কৰিবলৈ, মেনু &gt; ছেটিঙলৈ যাওক।</string>
+    <string name="add_2sec_pause">2-ছেকেণ্ডৰ বিৰতি যোগ কৰক</string>
+    <string name="add_wait">অপেক্ষা যোগ কৰক</string>
+    <string name="dialer_useDtmfDialpad">টোন-টাচ কীপেড ব্যৱহাৰ কৰক</string>
+    <string name="dialer_returnToInCallScreen">চলি থকা কললৈ ঘূৰি যাওক</string>
+    <string name="dialer_addAnotherCall">"কল যোগ কৰক"</string>
+    <string name="imei">IMEI</string>
+    <string name="meid">MEID</string>
+    <string name="simContacts_emptyLoading">SIM কাৰ্ডৰ পৰা লোড কৰা হৈছে…</string>
+    <string name="simContacts_title">SIM কাৰ্ডৰ কন্টেক্ট</string>
+    <string name="menu_callNumber"><xliff:g id="number">%s</xliff:g>-ক কল কৰক</string>
+    <string name="dialpad_hint_emergency_calling_not_available">WiFi ৰ জৰিয়তে জৰুৰীকালীন কল কৰিব নোৱাৰি</string>
+</resources>

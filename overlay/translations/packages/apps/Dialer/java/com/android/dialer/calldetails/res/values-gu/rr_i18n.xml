@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <plurals name="play_recordings">
+        <item quantity="one">રેકોર્ડિંગ ચલાવો</item>
+        <item quantity="other">રેકોર્ડિંગ ચલાવો</item>
+    </plurals>
     <string name="call_playback_no_app_found_toast">પસંદ કરેલ રેકોર્ડિંગ વગાડવા માટે કોઈ ઍપ મળી નથી.</string>
 </resources>

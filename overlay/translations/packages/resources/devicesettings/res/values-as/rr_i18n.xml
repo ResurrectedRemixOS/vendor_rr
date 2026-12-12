@@ -92,7 +92,7 @@
     <string name="popup_camera_calibrate_success">সফলতাৰে ক্বেলিব্ৰেট হ\'ল। আপুনি এতিয়া ফ্ৰণ্ট কেমেৰা খুলিব পাৰে।</string>
     <string name="popup_led_title">কেমেৰা LED</string>
     <string name="popup_led_summary">ফ্ৰণ্ট কেমেৰা ওলোৱা আৰু সোমাই যোৱাৰ সময়ত LED পোহৰ সক্ৰিয় কৰক</string>
-    <string name="popup_sound_title">ধ্বনি প্ৰভাৱ</string>
+    <string name="popup_sound_title">ধ্বনি প্ৰভাৱসমূহ</string>
     <string name="popup_sound_muqin">জাইলোফন</string>
     <string name="popup_sound_yingyan">কণ্ডৰ</string>
     <string name="popup_sound_mofa">"যাদু"</string>

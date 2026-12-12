@@ -68,23 +68,11 @@
     <string name="lockpattern_settings_enable_dots_title">ပုံစံအချက်များကို ပြရန်</string>
     <string name="max_refresh_rate_title">အမြင့်ဆုံး refresh rate</string>
     <string name="min_refresh_rate_title">အနိမ့်ဆုံး refresh rate</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">တက်ဘလက်၏ ရှေ့ဘက်ရှိ လက်ဗွေအာရုံခံကိရိယာကို ရှာပါ။</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">စက်၏ ရှေ့ဘက်ရှိ လက်ဗွေအာရုံခံကိရိယာကို ရှာပါ။</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">ဖုန်း၏ ရှေ့ဘက်ရှိ လက်ဗွေအာရုံခံကိရိယာကို ရှာပါ။</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">တက်ဘလက်၏ နောက်ဘက်ရှိ လက်ဗွေအာရုံခံကိရိယာကို ရှာပါ။</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">စက်၏ နောက်ဘက်ရှိ လက်ဗွေအာရုံခံကိရိယာကို ရှာပါ။</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">ဖုန်း၏ နောက်ဘက်ရှိ လက်ဗွေအာရုံခံကိရိယာကို ရှာပါ။</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">တက်ဘလက်၏ ဘေးဘက်ရှိ လက်ဗွေအာရုံခံကိရိယာကို ရှာပါ။</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">စက်၏ ဘေးဘက်ရှိ လက်ဗွေအာရုံခံကိရိယာကို ရှာပါ။</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">ဖုန်း၏ ဘေးဘက်ရှိ လက်ဗွေအာရုံခံကိရိယာကို ရှာပါ။</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">တက်ဘလက်၏ ရှေ့ဘက်ရှိ အာရုံခံကိရိယာကို တို့ပါ။</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">စက်၏ ရှေ့ဘက်ရှိ အာရုံခံကိရိယာကို တို့ပါ။</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">ဖုန်း၏ ရှေ့ဘက်ရှိ အာရုံခံကိရိယာကို တို့ပါ။</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">တက်ဘလက်၏ နောက်ဘက်ရှိ အာရုံခံကိရိယာကို တို့ပါ။</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">စက်၏ နောက်ဘက်ရှိ အာရုံခံကိရိယာကို တို့ပါ။</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">ဖုန်း၏ နောက်ဘက်ရှိ အာရုံခံကိရိယာကို တို့ပါ။</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">တက်ဘလက်၏ ဘေးဘက်ရှိ အာရုံခံကိရိယာကို တို့ပါ။</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">စက်၏ ဘေးဘက်ရှိ အာရုံခံကိရိယာကို တို့ပါ။</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">ဖုန်း၏ ဘေးဘက်ရှိ အာရုံခံကိရိယာကို တို့ပါ။</string>
     <string name="show_navbar_hint_title">လမ်းညွှန် အရိပ်အမြွက်</string>
     <string name="show_navbar_hint_summary">ဖန်သားပြင်အောက်ခြေတွင် လမ်းညွှန်အရိပ်အမြွက်ဘားကို ပြရန်</string>
@@ -118,7 +106,7 @@
     <string name="battery_health_cold">"အေးသည်"</string>
     <string name="battery_health_unknown">"မသိ"</string>
     <string name="battery_temperature">"အပူချိန်"</string>
-    <string name="battery_voltage">voltage</string>
+    <string name="battery_voltage">Voltage</string>
     <string name="battery_charge_counter_summary">%1$d mAh</string>
     <string name="battery_design_capacity">ဒီဇိုင်း စွမ်းရည်</string>
     <string name="battery_design_capacity_summary">%1$d mAh</string>

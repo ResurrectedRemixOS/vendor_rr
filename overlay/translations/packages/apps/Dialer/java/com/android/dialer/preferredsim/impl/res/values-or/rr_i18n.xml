@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="pre_call_permission_check_no_phone_permission">ଫୋନ ଅନୁମତି ବିନା କଲ କରାଯାଇପାରିବ ନାହିଁ</string>
+    <string name="pre_call_select_phone_account">ଏହି କଲ ପାଇଁ SIM ବାଛନ୍ତୁ</string>
+    <string name="pre_call_select_phone_account_remember">ଏହି ପସନ୍ଦ ମନେରଖନ୍ତୁ</string>
+    <string name="pre_call_select_phone_account_hint_other_sim_in_use"><xliff:g example="SIM 1" id="other_sim">%1$s</xliff:g> ବ୍ୟବହାର ସମୟରେ ଉପଲବ୍ଧ ନାହିଁ</string>
+</resources>

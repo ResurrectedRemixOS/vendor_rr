@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="nameLabelsGroup">Numm</string>
+    <string name="nicknameLabelsGroup">Spëtznumm</string>
+    <string name="full_name">Numm</string>
+    <string name="phoneLabelsGroup">Telefon</string>
+    <string name="emailLabelsGroup">E-Mail</string>
+    <string name="organizationLabelsGroup">Organisatioun</string>
+    <string name="ghostData_title">Titel</string>
+    <string name="websiteLabelsGroup">Websäit</string>
+    <string name="email_other">E-Mail</string>
+    <string name="email">E-Mail</string>
+    <string name="select_account_dialog_title">Kont</string>
+    <string name="set_default_account">Dës SIM ëmmer fir Uriff benotzen</string>
+    <string name="description_search_video_call">Videouruff</string>
+</resources>

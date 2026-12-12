@@ -174,6 +174,8 @@
     <string name="hardware_keys_action_last_app">Сүүлийн апп</string>
     <string name="hardware_keys_action_split_screen">"Дэлгэцийг хуваах"</string>
     <string name="hardware_keys_action_kill_app">Урд талын аппыг хаах</string>
+    <string name="hardware_keys_action_partial_screenshot">Хэсэгчилсэн дэлгэцийн зураг дарах</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Чимээгүй/чичиргээ/дуут горим солих</string>
     <string name="camera_sleep_on_release_title">Дэлгэц харах</string>
     <string name="camera_sleep_on_release_summary">Хагас дарахад товчийг барьж байх үед л дэлгэц асаалттай байна</string>
     <string name="camera_launch_title">Камер нээх</string>
@@ -354,7 +356,7 @@
     <string name="status_bar_quick_qs_pulldown_right">"Баруун"</string>
     <string name="status_bar_double_tap_to_sleep_title">Хоёр удаа дарж унтраах</string>
     <string name="status_bar_double_tap_to_sleep_summary">Статус самбар дээр хоёр удаа дарж дэлгэцийг унтраана</string>
-    <string name="status_bar_icons_title">Статус самбарын дүрс тэмдгүүд</string>
+    <string name="status_bar_icons_title">Статус самбарын дүрсүүд</string>
     <string name="status_bar_system_icons_title">Системийн дүрс тэмдэг</string>
     <string name="status_bar_system_icons_summary">Статус самбарт харуулах дүрс тэмдгийг удирдах</string>
     <string name="status_bar_clock_title">"Цаг"</string>
@@ -400,8 +402,8 @@
     <string name="network_traffic_mode_down">Зөвхөн татах</string>
     <string name="network_traffic_mode_all">Илгээх ба татах</string>
     <string name="network_traffic_position_title">Байрлал</string>
-    <string name="network_traffic_autohide">Автоматаар нуух</string>
-    <string name="network_traffic_autohide_summary">Идэвхгүй үед хяналтыг нуух</string>
+    <string name="network_traffic_autohide">Идэвхгүй үед нуух</string>
+    <string name="network_traffic_autohide_summary">Энд тохируулсан хурдаас доош</string>
     <string name="network_traffic_hide_arrows">Сумыг нуух</string>
     <string name="network_traffic_hide_arrows_summary">Илгээх, татах чиглэлийн сумыг нуух</string>
     <string name="network_traffic_units_title">Хурдны хэмжих нэгж</string>
@@ -424,7 +426,7 @@
     <string name="contributor_info_menu">Оролцогчийн мэдээлэл</string>
     <string name="contributor_info_msg"><b>Нэр:</b> <xliff:g id="name">%1$s</xliff:g><br/><br/> <b>Ник:</b> <xliff:g id="nick">%2$s</xliff:g><br/><br/> <b>Коммит:</b> <xliff:g id="commits">%3$s</xliff:g></string>
     <string name="contributions_info_menu">Оролцооны мэдээлэл</string>
-    <string name="contributions_info_msg"><b>Нийт оролцогч:</b> <xliff:g id="total_contributors">%1$s</xliff:g><br/><br/> <b>Нийт коммит:</b> <xliff:g id="total_commits">%2$s</xliff:g><br/><br/> <b>Сүүлд шинэчилсэн:</b> <xliff:g id="date">%3$s</xliff:g></string>
+    <string name="contributions_info_msg"><b>Нийт хувь нэмэр оруулагчид:</b> <xliff:g id="total_contributors">%1$s</xliff:g><br/><br/> <b>Нийт commit-ууд:</b> <xliff:g id="total_commits">%2$s</xliff:g><br/><br/> <b>Сүүлийн шинэчлэлт:</b> <xliff:g id="date">%3$s</xliff:g></string>
     <string name="anonymous_statistics_title">LineageOS статистик</string>
     <string name="anonymous_statistics_summary">Нууцлалгүй статистик илгээхийг зөвшөөрч LineageOS-ийг сайжруулахад тусал</string>
     <string name="anonymous_statistics_warning_title">"Тухай"</string>
@@ -433,7 +435,7 @@
     <string name="preview_data_title">Өгөгдлийг урьдчилан харах</string>
     <string name="view_stats_title">Статистикийг харах</string>
     <string name="anonymous_learn_more">"Нэмэлт мэдээлэл авах"</string>
-    <string name="preview_id_title">Өвөрмөц ID</string>
+    <string name="preview_id_title">Онцгой ID</string>
     <string name="preview_device_title">"Төхөөрөмж"</string>
     <string name="preview_version_title">"Хувилбар"</string>
     <string name="preview_country_title">"Улс"</string>
@@ -441,7 +443,7 @@
     <string name="stats_collection_title">Статистик цуглуулах</string>
     <string name="stats_collection_summary">Суулгалтын хэмжүүр болон төхөөрөмжийн статистикийг цуглуулахыг зөвшөөрөх</string>
     <string name="accelerometer_title">"Дэлгэцийг автоматаар эргүүлэх"</string>
-    <string name="display_rotation_title">Эргүүлгийн тохиргоо</string>
+    <string name="display_rotation_title">Эргэлтийн тохиргоо</string>
     <string name="display_rotation_enabled">Автомат эргүүлэг идэвхтэй байна</string>
     <string name="display_rotation_disabled">Автомат эргүүлэг идэвхгүй байна</string>
     <string name="display_rotation_unit">градус</string>
@@ -452,9 +454,9 @@
     <string name="display_rotation_180_title">180 градус</string>
     <string name="display_rotation_270_title">270 градус</string>
     <string name="long_screen_settings_title">Бүтэн дэлгэцийн аппууд</string>
-    <string name="long_screen_settings_summary">Хуучин аппуудыг бүтэн дэлгэцийн харьцаанд ашиглахыг албадах</string>
+    <string name="long_screen_settings_summary">Хуучин аппуудад бүтэн дэлгэцийн харьцаа ашиглахыг албадах</string>
     <string name="long_screen_settings_no_apps">"Апп алга"</string>
-    <string name="charging_sounds_settings_title">Цэнэглэлтийн дуу</string>
+    <string name="charging_sounds_settings_title">Цэнэглэх дуу</string>
     <string name="charging_sounds_enable_title">Цэнэглэлтийн дуу идэвхжүүлэх</string>
     <string name="charging_sounds_summary">Цахилгаан эх үүсвэртэй холбогдох эсвэл салгахад дуу тоглуулах</string>
     <string name="power_notifications_vibrate_title">"Чичиргэх"</string>
@@ -462,14 +464,14 @@
     <string name="charging_sounds_notification_category_title">"Мэдэгдлийн дуу"</string>
     <string name="wired_charging_sounds_title">Утастай цэнэглэлт</string>
     <string name="wireless_charging_sounds_title">Утасгүй цэнэглэлт</string>
-    <string name="touchscreen_gesture_settings_title">Дэлгэцийн зангаанууд</string>
+    <string name="touchscreen_gesture_settings_title">Тач дэлгэцийн зангаа</string>
     <string name="touchscreen_gesture_settings_summary">Шуурхай үйлдлүүдийг хийхэд дэлгэцийн янз бүрийн зангааг ашиглах</string>
     <string name="touchscreen_gestures_haptic_feedback_title">Хариу чичиргээ</string>
     <string name="touchscreen_gestures_haptic_feedback_summary">Дэлгэцийн зангаа илэрвэл чичрэх</string>
     <string name="touchscreen_gesture_two_fingers_down_swipe_title">Хоёр хурууг доош шудрах</string>
     <string name="touchscreen_gesture_one_finger_up_swipe_title">Нэг хурууг дээш шудрах</string>
-    <string name="touchscreen_gesture_one_finger_up_swipe_home_title">Үндсэн товчноос дээш шудрах</string>
-    <string name="touchscreen_gesture_one_finger_down_swipe_title">Нэг хурууг доош шудрах</string>
+    <string name="touchscreen_gesture_one_finger_up_swipe_home_title">Үндсэн товчноос дээш шударна</string>
+    <string name="touchscreen_gesture_one_finger_down_swipe_title">Нэг хуруугаар доош шударна</string>
     <string name="touchscreen_gesture_one_finger_left_swipe_title">Нэг хурууг зүүн тийш шудрах</string>
     <string name="touchscreen_gesture_one_finger_right_swipe_title">Нэг хурууг баруун тийш шудрах</string>
     <string name="touchscreen_gesture_single_tap_title">Нэг удаа товших</string>
@@ -485,7 +487,7 @@
     <string name="touchscreen_gesture_letter_v_title">\"V\" үсгийг зур</string>
     <string name="touchscreen_gesture_letter_w_title">\"W\" үсгийг зур</string>
     <string name="touchscreen_gesture_letter_z_title">\"Z\" үсгийг зур</string>
-    <string name="touchscreen_gesture_swipe_up_stylus_title">Стилусаар дээш шудрах</string>
+    <string name="touchscreen_gesture_swipe_up_stylus_title">Стилусаар дээш шударна</string>
     <string name="touchscreen_gesture_swipe_down_stylus_title">Стилусаар доош шудрах</string>
     <string name="touchscreen_gesture_swipe_left_stylus_title">Стилусаар зүүн тийш шудрах</string>
     <string name="touchscreen_gesture_swipe_right_stylus_title">Стилусаар баруун тийш шудрах</string>
@@ -503,40 +505,40 @@
     <string name="touchscreen_gesture_action_next_track">Дараагийн хөгжмийн трэк рүү шилжих</string>
     <string name="touchscreen_gesture_action_volume_down">Медиа дууг багасгах</string>
     <string name="touchscreen_gesture_action_volume_up">Медиа дууг нэмэгдүүлэх</string>
-    <string name="touchscreen_gesture_action_ambient_display">Орчны дэлгэцийг харуулах</string>
+    <string name="touchscreen_gesture_action_ambient_display">Ambient дэлгэцийг харуулах</string>
     <string name="trust_category_features">"Төлөв"</string>
     <string name="trust_feature_selinux">SELinux</string>
     <string name="trust_feature_selinux_value_enforcing">"Албадан хэрэгжүүлэх"</string>
     <string name="trust_feature_selinux_value_disabled">"Идэвхгүй болгосон"</string>
-    <string name="trust_feature_selinux_explain">SELinux нь төхөөрөмжийн аль процесс ямар файл/замд хандах эрхтэйг тодорхойлдог.\nЭнэ нь апп болон үйлчилгээг хориотой файлд хандахаас сэргийлж, боломжит хортой процессыг хязгаарлаж, таны аюулгүй байдлыг хадгална.</string>
+    <string name="trust_feature_selinux_explain">SELinux нь төхөөрөмжийнхөө аль процесс аль файл, замд хандах эрхтэйг тодорхойлдог.\nЭнэ нь аппууд болон үйлчилгээнүүдийг хэрэггүй файлд хандахаас сэргийлж, хортой процессыг хязгаарлаж, аюулгүй байдлыг хадгална.</string>
     <string name="trust_feature_security_patches">Android-ийн аюулгүй байдлын засвар</string>
     <string name="trust_feature_security_patches_value_base">Платформ: %1$s\nНийлүүлэгч: %2$s</string>
     <string name="trust_feature_security_patches_value_new">Шинэчлэгдсэн</string>
-    <string name="trust_feature_security_patches_value_medium">Хэдэн сар хуучирсан</string>
+    <string name="trust_feature_security_patches_value_medium">Хэдэн сарын хугацаанд шинэчлэгдээгүй</string>
     <string name="trust_feature_security_patches_value_old">Хуучирсан</string>
-    <string name="trust_feature_security_patches_explain">Сар бүр Google болон SoC үйлдвэрлэгчидтэй хамтран аюулгүй байдлын засвараа гаргадаг бөгөөд эдгээр нь зарим хортой аппуудын төхөөрөмжийн хамгаалалтыг тойрч, байнгын хохирол учруулах алдааг засдаг. Google-ийн гаргасан засварууд бүх дэмжигдсэн төхөөрөмжид сар бүр суулгагдах боловч өмчийн кодын засварыг зөвхөн төхөөрөмжийн үйлдвэрлэгч суулгах боломжтой. Төхөөрөмжөө аюулгүй байлгахын тулд LineageOS-ийн хувилбараа үргэлж шинэчлэгдсэн байлгаж, (хамааралтай бол) вендор дүрсээ LineageOS-ийн зөвлөсөн хамгийн сүүлийн хувилбарт шинэчлэгдсэн байлгаарай.</string>
+    <string name="trust_feature_security_patches_explain">Аюулгүй байдлын засвар Google-ээс SoC үйлдвэрлэгчидтэй хамтран сар бүр гаргадаг бөгөөд хортой аппуудад аюулгүй байдлын хязгаарлалтыг тойрч, төхөөрөмжид удаан хугацааны хохирол учруулах боломжтой алдаануудыг засдаг. Google-ийн гаргасан засварууд бүх дэмжигдсэн төхөөрөмжид сар бүр суулгагдах боловч өмчлөгч кодын засварыг зөвхөн төхөөрөмжийн үйлдвэрлэгч хийж чадна. Төхөөрөмжөө аюулгүй байлгахын тулд LineageOS-ийн build-аа үргэлж шинэчилж байгаарай, мөн (хэрэв боломжтой бол) vendor image-ээ LineageOS-ийн санал болгосон хамгийн сүүлийн хувилбарт шинэчлээрэй.</string>
     <string name="trust_feature_encryption">"Шифрлэлт"</string>
     <string name="trust_feature_encryption_value_enabled">"Идэвхжүүлсэн"</string>
     <string name="trust_feature_encryption_value_nolock">Аюулгүй түгжээтэй дэлгэц шаардлагатай</string>
     <string name="trust_feature_encryption_value_disabled">"Идэвхгүй болгосон"</string>
-    <string name="trust_feature_encryption_explain">Төхөөрөмжөө шифрлэх нь Android ачаалагдаагүй үед таны өгөгдөлд хандахаас сэргийлнэ. Энэ нь утас хулгайлагдсан тохиолдолд онцгой чухал бөгөөд нууц үггүйгээр таны мессеж, харилцагч болон бусад хувийн мэдээллийг унших боломжгүй болгоно.\nШифрлэлтийг илүү үр дүнтэй болгохын тулд аюулгүй түгжээтэй дэлгэцийн нууц үг тавих хэрэгтэй.</string>
+    <string name="trust_feature_encryption_explain">Төхөөрөмжөө шифрлэх нь утсаа Android-д асаагаагүй үед өгөгдөлд хандахыг хаадаг. Утсыг хулгайлсан тохиолдолд нууц үггүйгээр мессеж, харилцагч болон бусад хувийн мэдээлэлд хүн хандахаас сэргийлэх тул энэ нь маш чухал.\nШифрлэлтийг илүү үр дүнтэй болгохын тулд аюулгүй түгжээтэй дэлгэцийн нууц үг тохируулах шаардлагатай.</string>
     <string name="trust_category_tools">"Нууцлал"</string>
     <string name="trust_notification_alerts_title">Аюулгүй байдлын сэрэмжлүүлэг</string>
-    <string name="trust_warnings_alerts_intro">Та анхааруулга авахыг хүссэн аюулгүй байдлын асуудлуудаа сонгож болно. Аюулгүй байдлаа хангах үүднээс бүх сэрэмжлүүлгийг идэвхжүүлэхийг зөвлөж байна</string>
+    <string name="trust_warnings_alerts_intro">Аль аюулгүй байдлын асуудлын тухай анхааруулга авахыг хүсэж байгаагаа сонгоно уу. Аюулгүй байдлын үүднээс бүх анхааруулгыг идэвхжүүлэхийг зөвлөж байна</string>
     <string name="trust_warnings_selinux">"SELinux төлөв"</string>
-    <string name="trust_warnings_keys">Бүтээгчийн гарын үсэг</string>
+    <string name="trust_warnings_keys">Build гарын үсэг</string>
     <string name="trust_onboarding_title">Trust-тай танилц</string>
-    <string name="trust_onboarding_description">Trust нь төхөөрөмжөө аюулгүй байлгаж, хувийн нууцаа хамгаалахад тусалдаг.\nTrust дүрс зөвхөн хуудасны агуулгыг баталгаажуулсан үед харагдана.</string>
+    <string name="trust_onboarding_description">Trust нь төхөөрөмжийг аюулгүй байлгаж, хувийн нууцыг хамгаалахад тусалдаг.\nTrust дүрс зөвхөн хуудасны агуулгыг баталгаажуулсан үед харагдана.</string>
     <string name="trust_onboarding_learn_more">"Нэмэлт мэдээлэл авах"</string>
     <string name="trust_onboarding_done">"Ойлголоо"</string>
     <string name="trust_restrict_usb_title">USB-г хязгаарлах</string>
-    <string name="trust_restrict_usb_summary">Чихэвч, хадгалах төхөөрөмж, оруулах хэрэгсэл (хулгана, гар, joystick) болон ADB зэрэг USB холболтыг удирдах</string>
+    <string name="trust_restrict_usb_summary">USB холболтыг хянах: чихэвч, санах ойн төхөөрөмж, оруулах хэрэгсэл (хулгана, гар, joystick) болон ADB</string>
     <string name="trust_restrict_usb_always">USB холболтыг хориглох</string>
     <string name="trust_restrict_usb_keyguard">Түгжээ тайлагдсан үед USB холболтыг зөвшөөрөх</string>
     <string name="trust_restrict_usb_disabled">USB холболтыг үргэлж зөвшөөрөх</string>
     <string name="trust_summary">Төхөөрөмжөө аюулгүй байлгаж, хувийн нууцаа хамгаалаарай</string>
     <string name="sms_security_check_limit_title">SMS мессежийн хязгаар</string>
-    <string name="sms_security_check_limit_summary">Аппууд 1 минутанд %s мессеж баталгаажуулалтгүйгээр илгээж болно</string>
+    <string name="sms_security_check_limit_summary">Аппууд 1 минутын дотор %s мессеж илгээж болно, баталгаажуулалт шаардана</string>
     <string name="sms_security_check_limit_summary_none">Аппууд баталгаажуулалтгүйгээр ямар ч мессеж илгээхийг зөвшөөрөхгүй</string>
     <string name="sms_security_check_limit_always_confirm">Үргэлж баталгаажуулах</string>
 </resources>

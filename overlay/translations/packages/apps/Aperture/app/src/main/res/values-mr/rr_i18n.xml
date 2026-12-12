@@ -128,7 +128,7 @@
     <string name="shading_mode_fast">"जलद"</string>
     <string name="shading_mode_high_quality">उच्च गुणवत्ता</string>
     <string name="color_correction_aberration_mode_title">रंग विपथन सुधारणा</string>
-    <string name="color_correction_aberration_mode_summary">क्रोमॅटिक (रंग) विपथन हे होते कारण लेन्समधून बाहेर पडल्यानंतर प्रकाशाच्या वेगवेगळ्या तरंगलांबी एकाच बिंदूवर केंद्रित होऊ शकत नाहीत.</string>
+    <string name="color_correction_aberration_mode_summary">क्रोमॅटिक (रंगीत) ॲबरेशन हे होते कारण भिंगातून बाहेर पडल्यानंतर प्रकाशाच्या वेगवेगळ्या तरंगलांबी एकाच बिंदूवर केंद्रित होऊ शकत नाहीत.</string>
     <string name="color_correction_aberration_mode_default">"डीफॉल्ट"</string>
     <string name="color_correction_aberration_mode_off">"बंद आहे"</string>
     <string name="color_correction_aberration_mode_fast">"जलद"</string>
@@ -140,7 +140,7 @@
     <string name="distortion_correction_mode_fast">"जलद"</string>
     <string name="distortion_correction_mode_high_quality">उच्च गुणवत्ता</string>
     <string name="hot_pixel_mode_title">हॉट पिक्सेल सुधारणा</string>
-    <string name="hot_pixel_mode_summary">हॉट पिक्सेल सुधारणा अचूकपणे येणारा प्रकाश मोजत नसलेले पिक्सेल काढून टाकते किंवा त्यांची जागा इंटरपोलेट करते (म्हणजे जे पिक्सेल अनियंत्रित मूल्यावर अडकलेले असतात किंवा अति संवेदनशील असतात).</string>
+    <string name="hot_pixel_mode_summary">हॉट पिक्सेल दुरुस्ती अशा पिक्सेलना इंटरपोलेट करून किंवा इतर मार्गांनी काढून टाकते जे येणारा प्रकाश अचूकपणे मोजत नाहीत (म्हणजे जे एखाद्या मनमानी मूल्यावर अडकलेले असतात किंवा अतिसंवेदनशील असतात).</string>
     <string name="hot_pixel_mode_default">"डीफॉल्ट"</string>
     <string name="hot_pixel_mode_off">"बंद आहे"</string>
     <string name="hot_pixel_mode_fast">"जलद"</string>
@@ -152,7 +152,7 @@
     <string name="location_permission_dialog_description">प्रत्येक कॅप्चरसोबत स्थान मेटाडेटा समाविष्ट करून तुमच्या आठवणींचा नकाशा तयार करा.</string>
     <string name="location_permission_dialog_later">"नंतर"</string>
     <string name="location_permission_dialog_turn_on">"सुरू करा"</string>
-    <string name="error_max_cameras_in_use">उघडलेल्या कॅमेऱ्यांची कमाल संख्या गाठली आहे, डिव्हाइसचे कॅमेरे वापरणारी इतर ॲप्स बंद करून पहा.</string>
+    <string name="error_max_cameras_in_use">उघड्या कॅमेऱ्यांची कमाल संख्या गाठली आहे, डिव्हाइसचे कॅमेरे वापरणारी इतर ॲप्स बंद करून पहा.</string>
     <string name="error_camera_in_use">हा कॅमेरा आधीपासून वापरात आहे, तो वापरणारे ॲप बंद करून पहा.</string>
     <string name="error_stream_config">स्ट्रीम तयार करताना त्रुटी आली. कृपया हे डेव्हलपर्सना कळवा.</string>
     <string name="error_other_recoverable_error">सेशन सेट करताना त्रुटी आली. ॲप पुन्हा प्रयत्न करेल.</string>
@@ -161,23 +161,23 @@
     <string name="error_do_not_disturb_mode_enabled">व्यत्यय आणू नका मोड सक्षम आहे. तो बंद करा आणि ॲप पुन्हा उघडा.</string>
     <string name="error_unknown_recoverable">पुनर्प्राप्त करता येणारी अज्ञात त्रुटी आढळली. कृपया हे डेव्हलपर्सना कळवा.</string>
     <string name="error_unknown_critical">गंभीर अज्ञात त्रुटी आढळली. कृपया हे डेव्हलपर्सना कळवा.</string>
-    <string name="error_no_cameras_available">डिव्हाइसवर कॅमेरे आढळले नाहीत, ॲप सुरू करता येत नाही.</string>
+    <string name="error_no_cameras_available">डिव्हाइसवर कोणताही कॅमेरा आढळला नाही, ॲप सुरू करता येत नाही.</string>
     <string name="gesture_action_shutter">"शटर"</string>
     <string name="gesture_action_focus">फोकस</string>
     <string name="gesture_action_mic_mute">मायक्रोफोन म्यूट</string>
     <string name="gesture_action_zoom">"झूम करा"</string>
-    <string name="gesture_action_default">Android चा डीफॉल्ट</string>
+    <string name="gesture_action_default">Android चा डिफॉल्ट</string>
     <string name="gesture_action_nothing">"काहीही नाही"</string>
     <string name="thermal_status_moderate">मध्यम थर्मल थ्रॉटलिंग, डिव्हाइस थेट सूर्यप्रकाशात नाही याची खात्री करा.</string>
     <string name="thermal_status_severe">तीव्र थर्मल थ्रॉटलिंग, डिव्हाइस थोडे थंड होऊ द्यावे अशी शिफारस आहे.</string>
     <string name="thermal_status_critical">गंभीर थर्मल थ्रॉटलिंग, ॲप लवकरच बंद होऊ शकते.</string>
     <string name="thermal_status_emergency">आणीबाणी थर्मल थ्रॉटलिंग, ॲप आता बंद होईल.</string>
     <string name="thermal_status_shutdown">शटडाउन थर्मल थ्रॉटलिंग, डिव्हाइस बंद होईल.</string>
-    <string name="force_torch_help">फोटो मोडमध्ये, फ्लॅश बटण दाबून धरल्यास टॉर्च मोडमध्ये जाता येते.</string>
+    <string name="force_torch_help">फोटो मोडमध्ये फ्लॅश बटण दाबून धरल्यास टॉर्च मोडवर स्विच करता येते.</string>
     <string name="camera_mode_photo">"फोटो"</string>
     <string name="camera_mode_video">व्हिडिओ</string>
     <string name="camera_mode_qr">स्कॅन करा</string>
     <string name="video_mirror_mode_off">"बंद आहे"</string>
     <string name="video_mirror_mode_on">"सुरू आहे"</string>
-    <string name="video_mirror_mode_on_ffc_only">फक्त पुढील कॅमेरा</string>
+    <string name="video_mirror_mode_on_ffc_only">फक्त समोरचा कॅमेरा</string>
 </resources>

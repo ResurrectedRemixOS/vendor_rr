@@ -11,6 +11,12 @@
     <string name="space_trackpad_summary">Brūkštelėkite tarpo klavišu, kad perkeltumėte žymeklį</string>
     <string name="backspace_trackpad">Trynimo klavišo jutiklinė juosta</string>
     <string name="backspace_trackpad_summary">Brūkštelėkite trynimo klavišu, kad ištrintumėte žodžius</string>
+    <string name="swipe_down_for_digits">Braukite žemyn, kad įvestumėte skaičius</string>
+    <string name="swipe_down_for_digits_summary">Braukite žemyn ant klavišo, kad įvestumėte jame rodomą skaičių</string>
+    <string name="show_clipboard_suggestions">Mainų srities pasiūlymai</string>
+    <string name="show_clipboard_suggestions_summary">Siūlyti neseniai nukopijuotą tekstą ir patvirtinimo kodus</string>
+    <string name="clipboard_suggestion_description">Įklijuoti <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Įklijuoti nukopijuotą tekstą</string>
     <string name="show_longpress_hints">Rodyti ilgo paspaudimo klavišų užuominas</string>
     <string name="show_longpress_hints_summary">Rodo ilgo paspaudimo užuominas palaikomiems klavišams</string>
     <string name="show_emoji_key">Rodyti jaustukų klavišą</string>

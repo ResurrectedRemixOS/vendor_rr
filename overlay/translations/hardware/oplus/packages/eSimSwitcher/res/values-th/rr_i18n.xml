@@ -3,5 +3,12 @@
     <string name="esim_settings_title">การตั้งค่า eSIM</string>
     <string name="esim_toggle_title">eSIM</string>
     <string name="esim_toggle_summary">ดาวน์โหลดและเปิดใช้งานโปรไฟล์ผู้ให้บริการเพื่อใช้งานซิมการ์ดเสมือน</string>
+    <string name="esim_toggle_enabling">กำลังเปิดใช้ eSIM…</string>
+    <string name="esim_toggle_disabling">กำลังปิดใช้ eSIM…</string>
+    <string name="esim_enable_warning_single">การเปิดใช้ eSIM จะปิดซิม %1$d ดำเนินการต่อใช่หรือไม่?</string>
+    <string name="esim_enable_warning_multiple">การเปิดใช้ eSIM เหล่านี้จะปิดซิมจริงทั้งหมด ดำเนินการต่อใช่หรือไม่?</string>
+    <string name="esim_enable_warning_unknown">การเปิดใช้ eSIM อาจปิดซิมจริง ดำเนินการต่อใช่หรือไม่?</string>
+    <string name="esim_switch_failed">ไม่สามารถสลับซิมได้ ลองอีกครั้ง</string>
     <string name="esim_toggle_dialog_cancel">"ยกเลิก"</string>
+    <string name="esim_toggle_dialog_continue">"ตกลง"</string>
 </resources>

@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="nearby_places">નજીકના સ્થળો</string>
     <string name="lookup_settings_label">ફોન નંબર શોધ</string>
-    <string name="enable_forward_lookup_title">ફૉરવર્ડ શોધ</string>
+    <string name="enable_forward_lookup_title">ફૉરવર્ડ લુકઅપ</string>
     <string name="enable_forward_lookup_summary">ડાયલરમાં શોધતી વખતે નજીકના સ્થાનો બતાવો</string>
     <string name="enable_reverse_lookup_title">રિવર્સ શોધ</string>
     <string name="enable_reverse_lookup_summary">અજાણ્યા નંબરો પરથી આવતા કૉલ પર વ્યક્તિ અથવા સ્થાન વિશે માહિતી શોધો</string>

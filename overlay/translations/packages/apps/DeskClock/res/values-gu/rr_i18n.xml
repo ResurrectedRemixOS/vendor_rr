@@ -15,11 +15,11 @@
     <string name="timer_channel">ટાઇમર</string>
     <string name="add_label">લેબલ ઉમેરો</string>
     <string name="dialog_permissions_title">"પરવાનગીઓ"</string>
-    <string name="dialog_permissions_ask">ફરીથી પૂછો</string>
+    <string name="dialog_permissions_ask">ફરી પૂછો</string>
     <string name="dialog_permissions_dismiss">"છોડી દો"</string>
     <string name="dialog_permissions_settings">"સેટિંગ"</string>
-    <string name="dialog_permissions_power_off_alarm">આ પરવાનગી વિના, અલાર્મ વગાડવા માટે તમારું ડિવાઇસ જાતે ચાલુ થઈ શકશે નહીં</string>
-    <string name="dialog_permissions_no_permission">જરૂરી પરવાનગીઓ નકારવામાં આવી છે, સેટિંગ્સ ઍપમાંથી તેમને સક્ષમ કરો</string>
+    <string name="dialog_permissions_power_off_alarm">આ પરવાનગી વિના તમારું ડિવાઇસ અલાર્મ વગાડવા માટે જાતે ચાલુ થઈ શકશે નહીં</string>
+    <string name="dialog_permissions_no_permission">જરૂરી પરવાનગીઓ નકારવામાં આવી છે, સેટિંગ ઍપમાંથી તેને ચાલુ કરો</string>
     <string name="dialog_permissions_post_notifications">આ ઍપ નોટિફિકેશન પર આધારિત છે. તેમના વિના તે ચલાવી શકાતી નથી!</string>
     <string name="selected">"પસંદ કરેલી"</string>
     <string name="more_options">"વધુ વિકલ્પો"</string>
@@ -27,7 +27,7 @@
     <string name="widget_name_transparent">અનબૅક્ડ</string>
     <string name="widget_name_solid">બૅક્ડ</string>
     <string name="night_mode_enabled_title">"ચાલુ છે"</string>
-    <string name="night_mode_dnd_title">ખલેલ પાડશો નહીં સ્થિતિ અનુસરો</string>
+    <string name="night_mode_dnd_title">DND સ્થિતિ અનુસરો</string>
     <string name="night_mode_dnd_summary">રાત્રિ મોડ ખલેલ પાડશો નહીં સ્થિતિને અનુસરે છે</string>
     <string name="show_ampm_title">AM/PM સૂચક બતાવો</string>
     <string name="bold_text_title">ઘડિયાળનું લખાણ બોલ્ડ કરો</string>

@@ -158,6 +158,8 @@
     <string name="hardware_keys_action_last_app">చివరి యాప్</string>
     <string name="hardware_keys_action_split_screen">"స్ప్లిట్ స్క్రీన్"</string>
     <string name="hardware_keys_action_kill_app">ముందుభాగంలోని యాప్‌ను ఆపివేయి</string>
+    <string name="hardware_keys_action_partial_screenshot">పాక్షిక స్క్రీన్‌షాట్</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">రింగర్ మోడ్‌ను మార్చండి</string>
     <string name="camera_sleep_on_release_title">స్క్రీన్ పీక్</string>
     <string name="camera_sleep_on_release_summary">బటన్‌ను పట్టుకుని ఉన్నప్పుడు మాత్రమే సగం నొక్కితే స్క్రీన్ ఆన్‌లో ఉంటుంది</string>
     <string name="camera_launch_title">కెమెరా ఆన్</string>
@@ -384,8 +386,8 @@
     <string name="network_traffic_mode_down">డౌన్‌లోడ్ మాత్రమే</string>
     <string name="network_traffic_mode_all">అప్‌లోడ్ మరియు డౌన్‌లోడ్</string>
     <string name="network_traffic_position_title">స్థానం</string>
-    <string name="network_traffic_autohide">ఆటో హైడ్</string>
-    <string name="network_traffic_autohide_summary">ఎటువంటి కార్యాచరణ లేనప్పుడు ట్రాఫిక్ మానిటర్‌ను దాచండి</string>
+    <string name="network_traffic_autohide">నిష్క్రియంగా ఉన్నప్పుడు దాచండి</string>
+    <string name="network_traffic_autohide_summary">ఇక్కడ సెట్ చేసిన వేగం కంటే తక్కువ</string>
     <string name="network_traffic_hide_arrows">బాణాలను దాచండి</string>
     <string name="network_traffic_hide_arrows_summary">అప్‌లోడ్ మరియు డౌన్‌లోడ్ దిశ బాణాలను దాచండి</string>
     <string name="network_traffic_units_title">ట్రాఫిక్ కొలత యూనిట్లు</string>

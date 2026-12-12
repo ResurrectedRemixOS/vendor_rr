@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="nearby_places">අවට ස්ථාන</string>
     <string name="lookup_settings_label">දුරකථන අංක සෙවීම</string>
     <string name="enable_forward_lookup_title">ඉදිරි සෙවීම</string>
     <string name="enable_forward_lookup_summary">ඩයලරයේදී සොයන විට අවට ස්ථාන පෙන්වන්න</string>

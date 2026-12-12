@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="swipe_down_for_digits">החלקה כלפי מטה למספרים</string>
+    <string name="swipe_down_for_digits_summary">החלקה כלפי מטה על מקש להקלדת המספר המוצג עליו</string>
+    <string name="show_clipboard_suggestions">הצעות להדבקה מהלוח</string>
+    <string name="show_clipboard_suggestions_summary">הצעת טקסט שהועתק לאחרונה וקודי אימות</string>
+    <string name="clipboard_suggestion_description">הדבק <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">הדבק טקסט שהועתק</string>
+</resources>

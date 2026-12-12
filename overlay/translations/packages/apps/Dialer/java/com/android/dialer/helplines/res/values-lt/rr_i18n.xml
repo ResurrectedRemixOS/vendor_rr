@@ -1,26 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="helplines_name">Pagalbos linijos</string>
-    <string name="helplines_loading">"Įkeliama…"</string>
-    <string name="helplines_empty">Pagalbos linijų nerasta.\nĮdėkite SIM kortelę ir bandykite dar kartą.</string>
-    <string name="helplines_help">"Pagalba"</string>
-    <string name="helplines_help_title">Šiais numeriais skambinti saugu</string>
-    <string name="helplines_help_message">Nė vienas iš šių numerių nerodomas jūsų skambučių istorijoje.\nSpustelėkite bet kurį elementą, kad gautumėte daugiau informacijos.</string>
-    <string name="helplines_help_more_message">Pagalbos linijų sąrašą pildo savanoriai, informaciją atnaujina rankiniu būdu. Jei pastebėjote trūkstamos ar klaidingos informacijos, susisiekite su mumis: <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g></string>
-    <string name="helpline_button_more">"Daugiau"</string>
-    <string name="unknown_helpline_name">Nežinoma organizacija</string>
-    <string name="helpline_name">"Pavadinimas"</string>
-    <string name="helpline_org">"Organizacija"</string>
-    <string name="helpline_categories">"Kategorijos"</string>
-    <string name="helpline_number">"Numeris"</string>
-    <string name="helpline_website">"Svetainė"</string>
-    <string name="helpline_language_cree">Cree</string>
-    <string name="helpline_language_english">"Anglų"</string>
-    <string name="helpline_language_french">"Prancūzų k."</string>
-    <string name="helpline_language_german">"Vokiečių k."</string>
-    <string name="helpline_language_inuktitut">Inuktitut</string>
-    <string name="helpline_language_ojibway">Ojibway</string>
-    <string name="helpline_language_turkish">"Turkų k."</string>
     <string name="helpline_category_abuse">Piktnaudžiavimas</string>
     <string name="helpline_category_acohol">Alkoholis</string>
     <string name="helpline_category_addiction">Priklausomybė</string>
@@ -57,7 +36,7 @@
     <string name="helpline_category_psychological">Psichologinė pagalba</string>
     <string name="helpline_category_religion">Religija</string>
     <string name="helpline_category_senior">Senjorai</string>
-    <string name="helpline_category_sexual_abuse">Seksualinė prievarta</string>
+    <string name="helpline_category_sexual_abuse">Seksualinis smurtas</string>
     <string name="helpline_category_sexual_assault">Seksualinis smurtas</string>
     <string name="helpline_category_sexual_rights">Seksualinės teisės</string>
     <string name="helpline_category_sexuality">Seksualumas</string>
@@ -69,4 +48,25 @@
     <string name="helpline_category_war">Karas</string>
     <string name="helpline_category_women">Moterys</string>
     <string name="helpline_category_youth">Jaunimas</string>
+    <string name="helplines_name">Pagalbos linijos</string>
+    <string name="helplines_loading">"Įkeliama…"</string>
+    <string name="helplines_empty">Pagalbos linijų nerasta.\nĮdėkite SIM kortelę ir bandykite dar kartą</string>
+    <string name="helplines_help">"Pagalba"</string>
+    <string name="helplines_help_title">Šiais numeriais skambinti saugu</string>
+    <string name="helplines_help_message">Nė vienas iš šių numerių nėra jūsų skambučių istorijoje.\nBet kurį elementą galite spustelėti, kad gautumėte daugiau informacijos</string>
+    <string name="helplines_help_more_message">Pagalbos linijų sąrašą rankiniu būdu atnaujina bendradarbiai. Jei pastebėjote trūkstamos ar neteisingos informacijos, susisiekite su mumis adresu <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g></string>
+    <string name="helpline_button_more">"Daugiau"</string>
+    <string name="unknown_helpline_name">Nežinoma organizacija</string>
+    <string name="helpline_name">"Pavadinimas"</string>
+    <string name="helpline_org">"Organizacija"</string>
+    <string name="helpline_categories">"Kategorijos"</string>
+    <string name="helpline_number">"Numeris"</string>
+    <string name="helpline_website">"Svetainė"</string>
+    <string name="helpline_language_cree">Cree</string>
+    <string name="helpline_language_english">"Anglų"</string>
+    <string name="helpline_language_french">"Prancūzų k."</string>
+    <string name="helpline_language_german">"Vokiečių k."</string>
+    <string name="helpline_language_inuktitut">Inuktitut</string>
+    <string name="helpline_language_ojibway">Ojibway</string>
+    <string name="helpline_language_turkish">"Turkų k."</string>
 </resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Video liikumise täiustamine</string>
+    <string name="memc_summary">MEMC-põhine kaadrite vahelduse tehnoloogia muudab animatsiooni sujuvamaks.</string>
+    <string name="memc_supported_apps">Toetatud rakendused</string>
+    <string name="memc_effect">Optimeerimise efekt</string>
+    <string name="memc_effect_60">Tõsta 60 kaadrini sekundis</string>
+    <string name="memc_effect_120">Tõsta 120 kaadrini sekundis</string>
+    <string name="memc_effect_120_summary">Sujuvam kuva, aga suurem energiatarbimine</string>
+    <string name="memc_apps_empty">Rakendused kuvatakse siin pärast seda, kui video liikumise täiustamine on videot esitades neis sisse lülitatud.</string>
+    <string name="memc_starting">Liikumisgraafika silumise sisselülitamine</string>
+    <string name="memc_starting_120">Hüpereliikumise silumise sisselülitamine</string>
+    <string name="memc_footer">Töötab täisekraanil horisontaalse videot esitades. Akukasutus suureneb.</string>
+</resources>

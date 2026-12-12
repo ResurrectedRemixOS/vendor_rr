@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name">"Երաժշտություն"</string>
-    <string name="app_permissions_toast">Օգտատիրոջ կողմից թույլտվություն չի տրվել։</string>
+    <string name="app_permissions_toast">Օգտատիրոջ կողմից թույլտվություն տրված չէ։</string>
     <string name="visualizer_permissions_toast">Վիզուալիզատորի համար անհրաժեշտ է ձայնագրման թույլտվություն։</string>
     <string name="main_fragment_section_activity">"Գործունեություն"</string>
     <string name="main_fragment_section_search">"Որոնել"</string>
@@ -122,7 +122,7 @@
     <string name="general_header">"Ընդհանուր"</string>
     <string name="experimental_header">"Փորձնական"</string>
     <string name="fullscreen_mode">Լիաէկրան ռեժիմ</string>
-    <string name="fullscreen_mode_summary">Միացնել լիաէկրան ռեժիմը։ Սա կթաքցնի նավիգացիայի գոտին և կարգավիճակի գոտին, բայց կապահովի, որ ոչ մի snertelի ենթակա բովանդակություն չծածկվի էկրանի կտրվածքներով</string>
+    <string name="fullscreen_mode_summary">Միացնել լիաէկրան ռեժիմը։ Սա կթաքցնի նավիգացիայի գոտին և կարգավիճակի գոտին, բայց կապահովի, որ հպելի բովանդակությունը չհատվի էկրանի կտրվածքների հետ։</string>
     <string name="enable_offload">Միացնել բեռնաթափումը</string>
     <string name="enable_offload_summary">Օգտագործել աուդիո բեռնաթափման ուղին նվագարկման համար։ Սա անջատելը կարող է մեծացնել էներգիայի սպառումը, բայց օգտակար է, եթե աուդիո նվագարկման կամ հետմշակման հետ խնդիրներ ունեք</string>
     <string name="enable_float_output">Միացնել 32-բիթանոց լողակետային ելքը</string>

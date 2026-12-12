@@ -37,7 +37,7 @@
     <string name="display_location">បង្ហាញទីតាំង</string>
     <string name="maximum_number_of_lines">ចំនួនបន្ទាត់អតិបរមាក្នុងព្រឹត្តិការណ៍</string>
     <string name="default_start_last">ទិដ្ឋភាពដែលបានប្រើមុនគេ</string>
-    <string name="week_start_locale_default">លំនាំដើមតាមភាសា</string>
+    <string name="week_start_locale_default">លំនាំដើម​មូលដ្ឋាន</string>
     <string name="preferences_days_per_week_title">ថ្ងៃក្នុងមួយសប្តាហ៍</string>
     <string name="preferences_days_per_week_dialog">ថ្ងៃក្នុងមួយសប្តាហ៍</string>
     <string name="preferences_default_event_duration_title">រយៈពេលព្រឹត្តិការណ៍លំនាំដើម</string>

@@ -141,7 +141,7 @@
     <string name="thermal_status_critical">Kriittinen lämpörajoitus. Sovellus voidaan pian sulkea.</string>
     <string name="thermal_status_emergency">Hätätilanteen lämpörajoitus. Sovellus suljetaan nyt.</string>
     <string name="thermal_status_shutdown">Sammutuksen lämpörajoitus. Laite sammuu.</string>
-    <string name="force_torch_help">Pidä virtapainiketta pitkään painettuna kuvatilassa, jolloin vaihdat taskulamppu-tilaan.</string>
+    <string name="force_torch_help">Valokuvatilassa voit pitää salamapainiketta painettuna vaihtaaksesi taskulampputilaan.</string>
     <string name="camera_mode_photo">"Kuva"</string>
     <string name="camera_mode_video">Video</string>
     <string name="camera_mode_qr">Hae kanavia</string>

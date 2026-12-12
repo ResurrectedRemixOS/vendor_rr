@@ -3,5 +3,12 @@
     <string name="esim_settings_title">eSIM-asetukset</string>
     <string name="esim_toggle_title">eSIM</string>
     <string name="esim_toggle_summary">Lataa ja aktivoi operaattoriprofiili virtuaalisen SIM-kortin käyttämiseksi</string>
+    <string name="esim_toggle_enabling">Otetaan eSIM käyttöön…</string>
+    <string name="esim_toggle_disabling">Poistetaan eSIM käytöstä…</string>
+    <string name="esim_enable_warning_single">eSIM-kortin käyttöönotto poistaa SIM-kortin %1$d käytöstä. Jatketaanko?</string>
+    <string name="esim_enable_warning_multiple">Näiden eSIM-korttien käyttöönotto poistaa kaikki fyysiset SIM-kortit käytöstä. Jatketaanko?</string>
+    <string name="esim_enable_warning_unknown">eSIM-kortin käyttöönotto voi poistaa fyysiset SIM-kortit käytöstä. Jatketaanko?</string>
+    <string name="esim_switch_failed">SIM-kortteja ei voitu vaihtaa. Yritä uudelleen.</string>
     <string name="esim_toggle_dialog_cancel">"Peru"</string>
+    <string name="esim_toggle_dialog_continue">OK</string>
 </resources>

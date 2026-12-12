@@ -14,6 +14,7 @@
         <item>256K</item>
         <item>1M</item>
     </string-array>
+    <string name="wifi_security_none">Euweuh</string>
     <string name="speed_label_okay">Okéh</string>
     <string name="bluetooth_talkback_phone">Telepon</string>
     <string name="unknown">Teu dipikanyaho</string>

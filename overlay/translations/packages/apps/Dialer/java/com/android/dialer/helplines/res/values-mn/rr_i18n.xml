@@ -1,26 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="helplines_name">Туслах утсууд</string>
-    <string name="helplines_loading">"Ачаалж байна…"</string>
-    <string name="helplines_empty">Туслах утас олдсонгүй.\nSIM карт оруулаад дахин оролдоно уу</string>
-    <string name="helplines_help">"Тусламж"</string>
-    <string name="helplines_help_title">Эдгээр дугаарт залгахад аюулгүй</string>
-    <string name="helplines_help_message">Эдгээр дугааруудаас дуудлагын түүхэнд байгаа дугаар байхгүй.\nДэлгэрэнгүй мэдээлэл авахын тулд аль ч зүйлийг дарна уу</string>
-    <string name="helplines_help_more_message">Туслах утсын жагсаалтыг хувь нэмэр оруулагчид гараар шинэчилдэг мэдээллээр бөглөдөг. Дутуу эсвэл буруу мэдээлэл олвол <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g>-р холбогдоно уу</string>
-    <string name="helpline_button_more">"Бусад"</string>
-    <string name="unknown_helpline_name">Тодорхойгүй байгууллага</string>
-    <string name="helpline_name">"Нэр"</string>
-    <string name="helpline_org">"Байгууллага"</string>
-    <string name="helpline_categories">"Ангилал"</string>
-    <string name="helpline_number">"Дугаар"</string>
-    <string name="helpline_website">"Вебсайт"</string>
-    <string name="helpline_language_cree">Кри</string>
-    <string name="helpline_language_english">"Англи"</string>
-    <string name="helpline_language_french">"Франц"</string>
-    <string name="helpline_language_german">"Герман"</string>
-    <string name="helpline_language_inuktitut">Инуктитут</string>
-    <string name="helpline_language_ojibway">Оджибвэй</string>
-    <string name="helpline_language_turkish">"Турк"</string>
     <string name="helpline_category_abuse">Хүчирхийлэл</string>
     <string name="helpline_category_acohol">Архи</string>
     <string name="helpline_category_addiction">Донтолт</string>
@@ -69,4 +48,25 @@
     <string name="helpline_category_war">Дайн</string>
     <string name="helpline_category_women">Эмэгтэйчүүд</string>
     <string name="helpline_category_youth">Залуучууд</string>
+    <string name="helplines_name">Туслах утсууд</string>
+    <string name="helplines_loading">"Ачаалж байна…"</string>
+    <string name="helplines_empty">Туслах утас олдсонгүй.\nSIM карт оруулаад дахин оролдоно уу</string>
+    <string name="helplines_help">"Тусламж"</string>
+    <string name="helplines_help_title">Эдгээр дугаарт залгахад аюулгүй</string>
+    <string name="helplines_help_message">Эдгээр дугааруудаас дуудлагын түүхэнд байгаа дугаар байхгүй.\nДэлгэрэнгүй мэдээлэл авахын тулд аль ч зүйлийг дарна уу</string>
+    <string name="helplines_help_more_message">Туслах утсын жагсаалтыг хувь нэмэр оруулагчид гараар шинэчилдэг мэдээллээр бөглөдөг. Дутуу эсвэл буруу мэдээлэл олвол <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g>-р холбогдоно уу</string>
+    <string name="helpline_button_more">"Бусад"</string>
+    <string name="unknown_helpline_name">Тодорхойгүй байгууллага</string>
+    <string name="helpline_name">"Нэр"</string>
+    <string name="helpline_org">"Байгууллага"</string>
+    <string name="helpline_categories">"Ангилал"</string>
+    <string name="helpline_number">"Дугаар"</string>
+    <string name="helpline_website">"Вебсайт"</string>
+    <string name="helpline_language_cree">Кри</string>
+    <string name="helpline_language_english">"Англи"</string>
+    <string name="helpline_language_french">"Франц"</string>
+    <string name="helpline_language_german">"Герман"</string>
+    <string name="helpline_language_inuktitut">Инуктитут</string>
+    <string name="helpline_language_ojibway">Оджибвэй</string>
+    <string name="helpline_language_turkish">"Турк"</string>
 </resources>

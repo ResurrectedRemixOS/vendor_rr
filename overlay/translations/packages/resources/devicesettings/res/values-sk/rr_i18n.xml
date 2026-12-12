@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="ambient_display_enable_title">Použiť okolitý displej</string>
+    <string name="ambient_display_enable_title">Použiť zobrazenie na pozadí</string>
     <string name="device_gestures_panel_summary">Špeciálne gestá zariadenia</string>
     <string name="moto_gestures_panel_title">Gestá Moto</string>
     <string name="none">"Žiadne"</string>
@@ -15,7 +15,7 @@
     <string name="stylus_vibrate_title">"Vibrovať"</string>
     <string name="stylus_vibrate_when_removed_summary">Vibrovať pri vybratí pera</string>
     <string name="stylus_vibrate_when_inserted_summary">Vibrovať pri vložení pera</string>
-    <string name="stylus_launch_app_title">Spustiť aplikáciu po vybratí</string>
+    <string name="stylus_launch_app_title">Spustiť aplikáciu po odstránení</string>
     <string name="popup_title">Nastavenia predného fotoaparátu</string>
     <string name="popup_calibration_title">"Kalibrácia"</string>
     <string name="popup_calibration_summary">Kalibrovať motorček vyskakovacej kamery</string>
@@ -29,15 +29,15 @@
     <string name="popup_camera_calibrate_failed">Kalibrácia sa nepodarila</string>
     <string name="popup_camera_calibrate_success">Kalibrácia bola úspešná. Predný fotoaparát teraz môžete otvoriť.</string>
     <string name="popup_led_title">LED kamery</string>
-    <string name="popup_led_summary">Zapnúť LED svetlo počas vysúvania a zasúvania predného fotoaparátu</string>
+    <string name="popup_led_summary">Zapnúť LED svetlo, keď sa predný fotoaparát objavuje a zasúva</string>
     <string name="popup_sound_title">"Zvukové efekty"</string>
     <string name="popup_sound_muqin">Xylofón</string>
     <string name="popup_sound_yingyan">Kondor</string>
     <string name="popup_sound_mofa">"Mágia"</string>
     <string name="popup_sound_jijia">Mecha</string>
-    <string name="popup_sound_chilun">Ozubené koleso</string>
+    <string name="popup_sound_chilun">Ozubené koliesko</string>
     <string name="popup_sound_cangmen">Dvere kabíny</string>
-    <string name="doze_brightness_title">Jas v režime Vždy zapnutý</string>
+    <string name="doze_brightness_title">Jas pri stálom zobrazení</string>
     <string name="doze_brightness_summary">Režim <xliff:g id="mode" example="Low brightness">%s</xliff:g> je zapnutý</string>
     <string name="doze_brightness_low">Nízky jas</string>
     <string name="doze_brightness_high">Vysoký jas</string>
@@ -59,5 +59,5 @@
     <string name="alert_slider_mute_media_title">Stlmiť médiá</string>
     <string name="alert_slider_mute_media_summary">Stlmiť médiá pri prepnutí na tiché</string>
     <string name="alert_slider_notification_dialog_title">Zobrazovať dialóg posuvníka</string>
-    <string name="alert_slider_notification_dialog_summary">Zobraziť dialóg pri zmene polohy posuvníka upozornení</string>
+    <string name="alert_slider_notification_dialog_summary">Zobraziť dialóg, keď sa zmení poloha posuvníka upozornení</string>
 </resources>

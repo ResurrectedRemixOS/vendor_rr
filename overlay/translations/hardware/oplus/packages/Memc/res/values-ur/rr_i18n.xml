@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">ویڈیو موشن بہتری</string>
+    <string name="memc_summary">MEMC پر مبنی ویڈیو فریم انٹرپولیشن ٹیکنالوجی اینی میشن کو مزید ہموار بناتی ہے۔</string>
+    <string name="memc_supported_apps">معاون ایپس</string>
+    <string name="memc_effect">آپٹیمائزیشن اثر</string>
+    <string name="memc_effect_60">60 fps تک بڑھائیں</string>
+    <string name="memc_effect_120">120 fps تک بڑھائیں</string>
+    <string name="memc_effect_120_summary">ڈسپلے ہموار ہو گا لیکن بیٹری کا استعمال زیادہ ہوگا</string>
+    <string name="memc_apps_empty">جب کسی ایپ میں ویڈیو چلاتے ہوئے ویڈیو موشن بہتری فعال ہوگی تو وہ ایپس یہاں ظاہر ہوں گی۔</string>
+    <string name="memc_starting">موشن گرافکس ہمواری فعال ہو رہی ہے</string>
+    <string name="memc_starting_120">ہائپر موشن ہمواری فعال ہو رہی ہے</string>
+    <string name="memc_footer">فل اسکرین لینڈ اسکیپ میں ویڈیو چلانے پر کام کرتا ہے۔ بیٹری کا استعمال بڑھ جائے گا۔</string>
+</resources>

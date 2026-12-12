@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="add_to_contacts">Agiunghe cuntatu</string>
+    <string name="block_number">Bloca</string>
+    <string name="unblock_number">Isbloca</string>
+</resources>

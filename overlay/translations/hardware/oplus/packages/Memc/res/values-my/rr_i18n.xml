@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">ဗီဒီယို လှုပ်ရှားမှု မြှင့်တင်ခြင်း</string>
+    <string name="memc_summary">MEMC အခြေခံ ဗီဒီယိုဘောင် ထည့်သွင်းခြင်း နည်းပညာဖြင့် အန်နီမေးရှင်းကို ပိုချောမွေ့စေသည်။</string>
+    <string name="memc_supported_apps">ထောက်ပံ့သော အက်ပ်များ</string>
+    <string name="memc_effect">အကျိုးသက်ရောက်မှု</string>
+    <string name="memc_effect_60">60 fps သို့ မြှင့်ရန်</string>
+    <string name="memc_effect_120">120 fps သို့ မြှင့်ရန်</string>
+    <string name="memc_effect_120_summary">ဖန်သားပြင် ပိုချောမွေ့သော်လည်း ပါဝါသုံးစွဲမှု ပိုများသည်</string>
+    <string name="memc_apps_empty">ဗီဒီယိုကြည့်နေစဉ် ဤအက်ပ်များတွင် ဗီဒီယို လှုပ်ရှားမှု မြှင့်တင်ခြင်း ဖွင့်ထားပါက ဤနေရာတွင် ပေါ်ပါမည်။</string>
+    <string name="memc_starting">Motion graphics smoothing ကို ဖွင့်နေသည်</string>
+    <string name="memc_starting_120">Hyper motion smoothing ကို ဖွင့်နေသည်</string>
+    <string name="memc_footer">ဖုန်းကို အလျားလိုက် မျက်နှာပြင်အပြည့်ဖြင့် ဗီဒီယိုကြည့်နေစဉ် အလုပ်လုပ်သည်။ ဘက်ထရီ အသုံးပြုမှု ပိုများလာမည်။</string>
+</resources>

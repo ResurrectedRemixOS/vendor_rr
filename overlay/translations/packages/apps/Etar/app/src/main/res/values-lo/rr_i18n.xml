@@ -37,7 +37,7 @@
     <string name="display_location">ສະແດງສະຖານທີ່</string>
     <string name="maximum_number_of_lines">ຈຳນວນແຖວສູງສຸດໃນເຫດການ</string>
     <string name="default_start_last">ມຸມມອງທີ່ໃຊ້ຫຼ້າສຸດ</string>
-    <string name="week_start_locale_default">ຄ່າເລີ່ມຕົ້ນຂອງພາສາ</string>
+    <string name="week_start_locale_default">ຕາມທ້ອງຖິ່ນ</string>
     <string name="preferences_days_per_week_title">ມື້ຕໍ່ອາທິດ</string>
     <string name="preferences_days_per_week_dialog">ມື້ຕໍ່ອາທິດ</string>
     <string name="preferences_default_event_duration_title">ໄລຍະເວລາເຫດການເລີ່ມຕົ້ນ</string>

@@ -2,7 +2,7 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="share_selected">Partekatu hautatuak</string>
     <string name="pause">Pausatu</string>
-    <string name="resume">"Berrekin"</string>
+    <string name="resume">Berrekin</string>
     <string name="delete_all">Ezabatu dena</string>
     <string name="delete_selected">Ezabatu hautatuak</string>
     <string name="rename">"Aldatu izena"</string>

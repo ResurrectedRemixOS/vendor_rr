@@ -5,7 +5,7 @@
     <string name="no_calendars_found">Før du kan legge til en hendelse, må du legge til minst én kalender på enheten</string>
     <string name="add_calendar">Legg til kalender</string>
     <string name="duplicate_label">Dupliser</string>
-    <string name="week_start_locale_default">Standard for språkinnstilling</string>
+    <string name="week_start_locale_default">"Språkstandard"</string>
     <string name="preferences_staggered_display_title">Forskjøvet visning</string>
     <string name="preferences_staggered_display_summary">Vis overlappende hendelser i et forskjøvet oppsett</string>
     <string name="cal_export_error">Kunne ikke eksportere hendelsen</string>

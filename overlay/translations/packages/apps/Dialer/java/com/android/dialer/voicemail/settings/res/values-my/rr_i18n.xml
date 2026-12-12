@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="current_voicemail_greeting_record_instruction">နှုတ်ဆက်စာသား မှတ်တမ်းတင်ရန်</string>
+    <string name="current_voicemail_greeting_recording_title">ကျွန်ုပ်၏ အသံမေးလ် နှုတ်ဆက်စာသား</string>
+</resources>

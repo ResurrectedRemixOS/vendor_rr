@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="week_start_locale_default">Parazgjedhja e gjuhës</string>
+    <string name="week_start_locale_default">Vendndodhja e paracaktuar</string>
     <string name="preferences_staggered_display_title">Ekran i shkallëzuar</string>
     <string name="preferences_staggered_display_summary">Shfaq ngjarjet e mbivendosura në një pamje të shkallëzuar</string>
     <string name="cal_export_event_title">Eksporto ngjarjen</string>

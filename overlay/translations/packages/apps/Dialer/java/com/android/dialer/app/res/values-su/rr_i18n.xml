@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="applicationLabel">Telepon</string>
+    <string name="action_menu_overflow_description">Opsi leuwih</string>
+    <string name="dialer_settings_label">Sétingan</string>
+    <string name="voicemail">Surélékswara</string>
+    <string name="tab_all_contacts">Kontak</string>
+    <string name="voicemail_settings_label">Surélékswara</string>
+</resources>

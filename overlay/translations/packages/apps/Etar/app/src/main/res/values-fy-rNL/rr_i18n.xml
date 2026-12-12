@@ -14,6 +14,7 @@
     <string name="new_event_dialog_option">"Nije ôfspraak"</string>
     <string name="preferences_title">"Ynstellingen"</string>
     <string name="preferences_system_theme">Systeemstandert</string>
+    <string name="week_start_locale_default">Standertlânynstelling</string>
     <string name="preferences_alerts_vibrateWhen_title">Trille</string>
     <string name="accessibility_pick_start_date">Startdatum</string>
     <string name="accessibility_pick_end_date">Eindatum</string>

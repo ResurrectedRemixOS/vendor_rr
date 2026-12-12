@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="incall_category_title">Tijekom poziva</string>
-    <string name="incall_enable_dnd_title">Omogući način Ne uznemiravaj tijekom poziva</string>
+    <string name="incall_enable_dnd_title">Omogući Ne uznemiravaj tijekom poziva</string>
     <string name="incall_dnd_dialog_message">Da bi se omogućio način Ne uznemiravaj, aplikaciji Telefon je potrebno dopustiti upravljanje stanjem načina Ne uznemiravaj.\nDopustite to.</string>
     <string name="allow">"Dopusti"</string>
     <string name="deny">"Odbij"</string>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="notification_light_add_apps_empty_summary">ஒரு பயன்பாட்டுக் கட்டுப்பாட்டைச் சேர்க்க, \'%1$s\'-ஐ இயக்கி \'சேர்\' என்பதை அழுத்தவும்</string>
+    <string name="notification_light_add_apps_empty_summary">ஒவ்வொரு பயன்பாட்டுக் கட்டுப்பாட்டைச் சேர்க்க, \\\'%1$s\\\' ஐச் செயல்படுத்தி, \\\'சேர்\\\' என்பதை அழுத்தவும்</string>
     <string name="live_display_color_profile_preview">"வண்ண மாதிரிக்காட்சி"</string>
     <string name="live_display_color_profile_dynamic_title">"டைனமிக்"</string>
     <string name="live_display_color_profile_dynamic_summary">மேம்படுத்தப்பட்ட வண்ணங்களும் பிரகாசமான வெள்ளையும்</string>
@@ -18,6 +18,8 @@
     <string name="color_calibration_summary">திரையிலுள்ள வண்ணங்களை அளவிடுங்கள்</string>
     <string name="picture_adjustment_summary">சாயல், செறிவு, தீவிரம் மற்றும் மாறுபாட்டைச் சரிசெய்யவும்</string>
     <string name="adj_intensity_title">"ஒளிச்செறிவு"</string>
+    <string name="hardware_keys_action_partial_screenshot">பகுதி ஸ்கிரீன்ஷாட்</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">ரிங்கர் பயன்முறையை மாற்று</string>
     <string name="button_backlight_enabled">பொத்தான்களை ஒளிரசெய்</string>
     <string name="button_backlight_only_when_pressed_title">அழுதப்படுபோது மட்டும் பொத்தான்களை ஒளிரசெய்</string>
     <string name="keyboard_backlight_enabled">விசைப்பலகையை ஒளிரச்செய்</string>
@@ -27,7 +29,7 @@
     <string name="backlight_summary_enabled_with_timeout"><xliff:g id="timeout">%s</xliff:g>க்காக இயக்கப்பட்டுள்ளது</string>
     <string name="disable_navkeys_title">திரையிலுள்ள வழிசெலுத்தல் பட்டியை இயக்கு</string>
     <string name="disable_navkeys_summary">திரையிலுள்ள வழிசெலுத்தல் பட்டியை இயக்கி வன்பொருள் பொத்தான்களை முடக்கவும்</string>
-    <string name="swap_capacitive_keys_title">தொடு பொத்தான்களை மாற்று</string>
+    <string name="swap_capacitive_keys_title">கொள்ளளவு பொத்தான்களை மாற்றவும்</string>
     <string name="swap_capacitive_keys_summary">அண்மை, பின்செல்லும் பொத்தான்களின் வரிசையை இடமாற்றுக</string>
     <string name="navigation_bar_left_summary">நிலப்பரப்பு பயன்முறையில் வழிசெலுத்தல் பட்டியைத் திரையின் இடது பக்கத்தில் வைக்கவும்</string>
     <string name="navigation_bar_back_long_press_title">பின் பொத்தானை நீண்ட நேரம் அழுத்தும் செயல்</string>
@@ -139,7 +141,7 @@
     <string name="touchscreen_gesture_action_browser">உலாவியைத் திற</string>
     <string name="touchscreen_gesture_action_email">உங்கள் மின்னஞ்சல்களைப் பார்</string>
     <string name="touchscreen_gesture_action_messages">உங்கள் செய்திகளைப் பார்</string>
-    <string name="touchscreen_gesture_action_play_pause_music">இசை இயக்கத்தை இயக்கு/இடைநிறுத்து</string>
+    <string name="touchscreen_gesture_action_play_pause_music">இசையை இயக்கவும்/இடைநிறுத்தவும்</string>
     <string name="touchscreen_gesture_action_previous_track">முந்தைய இசைப் பாடலுக்குச் செல்</string>
     <string name="touchscreen_gesture_action_next_track">அடுத்த இசைப் பாடலுக்குச் செல்</string>
     <string name="touchscreen_gesture_action_volume_down">மீடியா ஒலியளவைக் குறை</string>

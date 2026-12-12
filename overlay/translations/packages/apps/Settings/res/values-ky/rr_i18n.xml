@@ -15,17 +15,17 @@
     </string-array>
     <string-array name="first_day_of_week">
         <item>"демейки"</item>
-        <item>жк</item>
-        <item>дш</item>
-        <item>шш</item>
-        <item>шр</item>
-        <item>бш</item>
-        <item>жм</item>
-        <item>иш</item>
+        <item>Жек.</item>
+        <item>Дүй.</item>
+        <item>Шей.</item>
+        <item>Шар.</item>
+        <item>Бей.</item>
+        <item>Жум.</item>
+        <item>Ишм.</item>
     </string-array>
     <string-array name="measurement_system">
         <item>"демейки"</item>
-        <item>метрикалык</item>
+        <item>Метрикалык</item>
         <item>АКШ системасы</item>
         <item>Улуу Британия системасы</item>
     </string-array>
@@ -62,29 +62,17 @@
     <string name="high_touch_sensitivity_title">Сенсордук экрандын сезгичтиги жогору</string>
     <string name="high_touch_sensitivity_summary">Калдыктарды кийип туруп колдонуу үчүн сенсордук экрандын сезгичтигин жогорулатуу</string>
     <string name="tethering_allow_vpn_upstreams_title">Туташкан түзмөктөр үчүн VPN колдонуу</string>
-    <string name="tethering_allow_vpn_upstreams_summary">Бул түзмөк VPN колдонуп жатканда, байланыш түйүнүнө туташкан бардык түзмөктөр ошол эле VPNди колдонот</string>
+    <string name="tethering_allow_vpn_upstreams_summary">Бул түзмөк VPN колдонгондо, чекитке туташкан бардык түзмөктөр ошол эле VPN\'ди колдонот</string>
     <string name="lock_settings_picker_pattern_size_message">Үлгү өлчөмүн тандаңыз</string>
     <string name="lockpattern_settings_enable_error_path_title">Үлгү катасын көрсөтүү</string>
-    <string name="lockpattern_settings_enable_dots_title">Үлгү чекитлерин көрсөтүү</string>
-    <string name="max_refresh_rate_title">Эң жогорку жаңыртуу жыштыгы</string>
+    <string name="lockpattern_settings_enable_dots_title">Үлгү чекиттерин көрсөтүү</string>
+    <string name="max_refresh_rate_title">Эң жогорку жаңыртуу ылдамдыгы</string>
     <string name="min_refresh_rate_title">Эң төмөнкү жаңыртуу жыштыгы</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Планшетиңиздин алдыңкы жагындагы манжа изинин сенсорун табыңыз.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Түзмөгүңүздүн алдыңкы жагындагы манжа изинин сенсорун табыңыз.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">Телефонуңуздун алдыңкы жагындагы манжа изинин сенсорун табыңыз.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Планшетиңиздин арткы жагындагы манжа изинин сенсорун табыңыз.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Түзмөгүңүздүн арткы жагындагы манжа изинин сенсорун табыңыз.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Телефонуңуздун арткы жагындагы манжа изинин сенсорун табыңыз.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Планшетиңиздин капталындагы манжа изинин сенсорун табыңыз.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Түзмөгүңүздүн капталындагы манжа изинин сенсорун табыңыз.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">Телефонуңуздун капталындагы манжа изинин сенсорун табыңыз.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Планшетиңиздин алдыңкы жагындагы сенсорго тийиңиз.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Түзмөгүңүздүн алдыңкы жагындагы сенсорго тийиңиз.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Телефонуңуздун алдыңкы жагындагы сенсорго тийиңиз.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Планшетиңиздин арткы жагындагы сенсорго тийиңиз.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Түзмөгүңүздүн арткы жагындагы сенсорго тийиңиз.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Телефонуңуздун арткы жагындагы сенсорго тийиңиз.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Планшетиңиздин капталындагы сенсорго тийиңиз.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Түзмөгүңүздүн капталындагы сенсорго тийиңиз.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Телефонуңуздун капталындагы сенсорго тийиңиз.</string>
     <string name="show_navbar_hint_title">Чабыттоо маслаатчысы</string>
     <string name="show_navbar_hint_summary">Экрандын ылдый жагында чабыттоонун маслаат тилкесин көрсөтүү</string>
@@ -108,7 +96,7 @@
     <string name="wake_when_plugged_or_unplugged_summary">Кубат булагы туташканда же ажыратылганда экранды күйгүзүү</string>
     <string name="storage_warning_internal">Эскертүү: Бул параметр туура иштебеши же маалымат жоголушуна алып келиши мүмкүн, ошондуктан сунушталбайт!</string>
     <string name="assisted_gps">Жардамчы GPSти колдонуу</string>
-    <string name="assisted_gps_summary">Канагаттуу жардам маалыматтарын интернеттен жүктөп алуу, бул GPS\'тин ишке кириш ылдамдыгын бир топ жакшыртат. Шашылыш чалууларда жардамчы GPS ар дайым иштетилет.</string>
+    <string name="assisted_gps_summary">Интернеттен GPS баштоо ылдамдыгын жакшырта турган спутниктик жардам маалыматын жүктөө. Шашылыш чалуулар үчүн жардамчы GPS дайыма уруксат берилет.</string>
     <string name="battery_technology">Технология</string>
     <string name="battery_health">"Абал"</string>
     <string name="battery_health_good">"Жакшы"</string>

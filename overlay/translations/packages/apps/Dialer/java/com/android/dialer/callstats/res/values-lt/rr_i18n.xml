@@ -1,29 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <plurals name="hour">
-        <item quantity="one">%d val.</item>
-        <item quantity="few">%d val.</item>
-        <item quantity="many">%d val.</item>
-        <item quantity="other">%d val.</item>
-    </plurals>
-    <plurals name="minute">
-        <item quantity="one">%d min.</item>
-        <item quantity="few">%d min.</item>
-        <item quantity="many">%d min.</item>
-        <item quantity="other">%d min.</item>
-    </plurals>
-    <plurals name="second">
-        <item quantity="one">%d s.</item>
-        <item quantity="few">%d s.</item>
-        <item quantity="many">%d s.</item>
-        <item quantity="other">%d s.</item>
-    </plurals>
-    <plurals name="call">
-        <item quantity="one">%d skambutis</item>
-        <item quantity="few">%d skambučiai</item>
-        <item quantity="many">%d skambučio</item>
-        <item quantity="other">%d skambučių</item>
-    </plurals>
     <string name="call_stats_detail_title">Kontaktų statistikos išsami informacija</string>
     <string name="call_stats_incoming">Gaunami: <xliff:g id="value">%s</xliff:g></string>
     <string name="call_stats_outgoing">Išeinami: <xliff:g id="value">%s</xliff:g></string>
@@ -52,4 +28,22 @@
     <string name="call_stats_title_count">Skambučių skaičius</string>
     <string name="call_stats_title_average_duration">Vidutinė skambučio trukmė</string>
     <string name="recent_calls_no_items_in_range">Jūsų skambučių žurnale pasirinktame laikotarpyje skambučių nėra.</string>
+    <plurals name="hour">
+        <item quantity="one">%d val.</item>
+        <item quantity="few">%d val.</item>
+        <item quantity="many">%d val.</item>
+        <item quantity="other">%d val.</item>
+    </plurals>
+    <plurals name="minute">
+        <item quantity="one">%d min.</item>
+        <item quantity="few">%d min.</item>
+        <item quantity="many">%d min.</item>
+        <item quantity="other">%d min.</item>
+    </plurals>
+    <plurals name="second">
+        <item quantity="one">%d s.</item>
+        <item quantity="few">%d s.</item>
+        <item quantity="many">%d s.</item>
+        <item quantity="other">%d s.</item>
+    </plurals>
 </resources>

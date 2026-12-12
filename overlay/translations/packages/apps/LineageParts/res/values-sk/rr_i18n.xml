@@ -21,6 +21,8 @@
     <string name="notification_light_enable_title">Povoliť LED indikátor notifikácií</string>
     <string name="notification_light_add_apps_empty_summary">Ak chcete pridať ovládanie podľa aplikácie, stlačte \'%1$s\' a použite tlačidlo \'\' v ponuke\'</string>
     <string name="live_display_color_profile_preview">"Ukážka farby"</string>
+    <string name="hardware_keys_action_partial_screenshot">Čiastočná snímka obrazovky</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Prepínať režim zvonenia</string>
     <string name="volume_panel_position_title">Poloha ovládania hlasitosti</string>
     <string name="navigation_bar_enable_taskbar_title">Povoliť panel úloh</string>
     <string name="power_menu_items_title">Položky ponuky vypínača</string>

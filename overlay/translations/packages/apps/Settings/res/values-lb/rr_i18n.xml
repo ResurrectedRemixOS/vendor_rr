@@ -20,6 +20,9 @@
     <string name="language_picker_title">Sproochen</string>
     <string name="preference_of_system_locale_summary">Systemstandard</string>
     <string name="button_label_confirmation_of_system_locale_change">Änneren</string>
+    <string name="sunday_first_day_of_week">Sonndeg</string>
+    <string name="monday_first_day_of_week">Méindeg</string>
+    <string name="saturday_first_day_of_week">Samschdeg</string>
     <string name="apply">Applizéieren</string>
     <string name="share">Deelen</string>
     <string name="dismiss">Verwerfen</string>
@@ -100,6 +103,7 @@
     <string name="accessibility_autoclick_long_summary">1 Sekonn</string>
     <string name="autoclick_cursor_area_size_dialog_option_large">Grouss</string>
     <string name="autoclick_cursor_area_size_dialog_option_small">Kleng</string>
+    <string name="accessibility_vibration_settings_title">Vibratioun an Haptik</string>
     <string name="accessibility_quick_settings_tooltip_dismiss">Verwerfen</string>
     <string name="accessibility_dialog_button_stop">Ausschalten</string>
     <string name="power_camera">Fotoapparat</string>
@@ -227,6 +231,7 @@
     <string name="supervision_generic_error_page_message">Probéier méi spéit nees</string>
     <string name="identity_check_issue_card_button_text">Detailer ukucken</string>
     <string name="identity_check_view_details">Detailer ukucken</string>
+    <string name="safety_center_blocked_label">Blockéiert</string>
     <string name="satellite_phone_summary">Just Noutriff</string>
     <string name="satellite_apps_see_less_text">Manner gesinn</string>
 </resources>

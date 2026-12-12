@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="incall_label_videocall">"ভিডিঅ\' কল"</string>
+    <string name="incall_label_rttcall">RTT</string>
+    <string name="incall_label_hold">"হ\'ল্ড কৰক"</string>
+    <string name="incall_label_add_call">"কল যোগ কৰক"</string>
+    <string name="incall_label_mute">নীৰৱ</string>
+    <string name="incall_label_dialpad">"কীপেড"</string>
+    <string name="incall_talkback_speaker_on">, অন আছে</string>
+    <string name="incall_talkback_speaker_off">, অফ আছে</string>
+    <string name="incall_label_merge">একত্ৰ কৰক</string>
+    <string name="incall_label_manage">"পৰিচালনা কৰক"</string>
+    <string name="a11y_description_incall_label_manage_content">কলাৰ পৰিচালনা কৰক</string>
+    <string name="incall_label_swap">সলনি কৰক</string>
+    <string name="incall_label_swap_sim">SIM সলনি কৰক</string>
+    <string name="incall_note_sent">টোকা পঠোৱা হ’ল</string>
+</resources>

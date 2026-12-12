@@ -105,7 +105,7 @@
     <string name="photo_ffc_mirror_summary">ఫ్రంట్ కెమెరా ఫోటోలను ప్రివ్యూలో కనిపించినట్లుగానే సేవ్ చేయండి</string>
     <string name="video_stabilization_title">వీడియో స్టెబిలైజేషన్‌ను ప్రారంభించండి</string>
     <string name="video_stabilization_summary">అందుబాటులో ఉన్నప్పుడు, రికార్డింగ్ సమయంలో కెమెరా కంపనాలను తగ్గించడానికి వీడియో స్టెబిలైజేషన్‌ను ప్రారంభించండి</string>
-    <string name="video_mirror_mode_title">వీడియో మిర్రరింగ్‌ను ప్రారంభించండి</string>
+    <string name="video_mirror_mode_title">వీడియో మిర్రరింగ్‌ను ప్రారంభించు</string>
     <string name="processing_title">ప్రాసెసింగ్</string>
     <string name="processing_info">ఫోటో మోడ్‌లో, ZSL మోడ్ ఉపయోగించినప్పుడు, డిఫాల్ట్ మరియు ఆఫ్ విలువలు మాత్రమే పరిగణనలోకి తీసుకోబడతాయి. వీడియో మోడ్‌లో, డిఫాల్ట్, ఆఫ్ మరియు ఫాస్ట్ విలువలు మాత్రమే పరిగణనలోకి తీసుకోబడతాయి.</string>
     <string name="edge_mode_title">షార్ప్‌నెస్</string>
@@ -115,7 +115,7 @@
     <string name="edge_mode_fast">"వేగవంతం"</string>
     <string name="edge_mode_high_quality">అధిక నాణ్యత</string>
     <string name="noise_reduction_mode_title">డినాయిజింగ్</string>
-    <string name="noise_reduction_mode_summary">నాయిస్ తగ్గింపు అల్గారిథమ్ క్యాప్చర్ ప్రక్రియ వల్ల చేరే అధిక నాయిస్‌ను తొలగించడం ద్వారా చిత్ర నాణ్యతను మెరుగుపరచడానికి ప్రయత్నిస్తుంది, ముఖ్యంగా చీకటి పరిస్థితుల్లో.</string>
+    <string name="noise_reduction_mode_summary">క్యాప్చర్ ప్రక్రియలో జోడించబడిన అధిక నాయిస్‌ను తొలగించి, ముఖ్యంగా చీకటి పరిస్థితుల్లో చిత్ర నాణ్యతను మెరుగుపరచడానికి నాయిస్ రిడక్షన్ అల్గారిథం ప్రయత్నిస్తుంది.</string>
     <string name="noise_reduction_mode_default">"ఆటోమేటిక్"</string>
     <string name="noise_reduction_mode_off">"ఆఫ్‌లో ఉంది"</string>
     <string name="noise_reduction_mode_fast">"వేగవంతం"</string>
@@ -179,5 +179,5 @@
     <string name="camera_mode_qr">స్కాన్ చేయి</string>
     <string name="video_mirror_mode_off">"ఆఫ్‌లో ఉంది"</string>
     <string name="video_mirror_mode_on">"ఆన్‌లో ఉంది"</string>
-    <string name="video_mirror_mode_on_ffc_only">ఫ్రంట్ ఫేసింగ్ కెమెరా మాత్రమే</string>
+    <string name="video_mirror_mode_on_ffc_only">ముందు వైపు కెమెరా మాత్రమే</string>
 </resources>

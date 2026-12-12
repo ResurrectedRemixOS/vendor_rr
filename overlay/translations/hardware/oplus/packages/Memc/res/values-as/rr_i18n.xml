@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">ভিডিঅ\' গতি উন্নতকরণ</string>
+    <string name="memc_summary">MEMC-ভিত্তিক ভিডিঅ\' ফ্ৰেম ইণ্টাৰপ’লেশ্বন প্ৰযুক্তিয়ে এনিমেশ্বনক অধিক মসৃণ কৰে।</string>
+    <string name="memc_supported_apps">সমৰ্থিত এপ্</string>
+    <string name="memc_effect">উন্নতকৰণৰ প্ৰভাৱ</string>
+    <string name="memc_effect_60">60 fps লৈ বৃদ্ধি কৰক</string>
+    <string name="memc_effect_120">120 fps লৈ বৃদ্ধি কৰক</string>
+    <string name="memc_effect_120_summary">অধিক মসৃণ ডিছপ্লে কিন্তু বেছি পাৱাৰ খৰচ হয়</string>
+    <string name="memc_apps_empty">এটা ভিডিঅ\' চলোৱাৰ সময়ত ভিডিঅ\' গতি উন্নতকরণ অন কৰাৰ পিছত এপবোৰ ইয়াত দেখা যাব।</string>
+    <string name="memc_starting">মোশ্বন গ্ৰাফিক্স মসৃণকৰণ অন কৰা হৈছে</string>
+    <string name="memc_starting_120">হাইপাৰ মোশ্বন মসৃণকৰণ অন কৰা হৈছে</string>
+    <string name="memc_footer">পূৰ্ণ স্ক্ৰীন লেণ্ডস্কেপ মোডত ভিডিঅ\' চলোৱাৰ সময়ত কাম কৰে। বেটাৰী ব্যৱহাৰ বৃদ্ধি পাব।</string>
+</resources>

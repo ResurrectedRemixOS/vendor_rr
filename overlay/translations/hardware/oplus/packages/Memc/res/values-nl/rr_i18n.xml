@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Verbetering van videobeweging</string>
+    <string name="memc_summary">MEMC-gebaseerde videoframe-interpolatie maakt animaties soepeler.</string>
+    <string name="memc_supported_apps">Ondersteunde apps</string>
+    <string name="memc_effect">Optimalisatie-effect</string>
+    <string name="memc_effect_60">Verhogen naar 60 fps</string>
+    <string name="memc_effect_120">Verhogen naar 120 fps</string>
+    <string name="memc_effect_120_summary">Soepeler beeld maar hoger energieverbruik</string>
+    <string name="memc_apps_empty">Apps verschijnen hier nadat verbetering van videobeweging is ingeschakeld tijdens het afspelen van een video erin.</string>
+    <string name="memc_starting">Verzachting van bewegingsgrafiek wordt ingeschakeld</string>
+    <string name="memc_starting_120">Verzachting van hypergebaar wordt ingeschakeld</string>
+    <string name="memc_footer">Werkt tijdens het afspelen van video\'s op volledig scherm in liggende stand. Het batterijverbruik neemt toe.</string>
+</resources>

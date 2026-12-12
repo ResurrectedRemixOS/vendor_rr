@@ -2,6 +2,13 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="esim_settings_title">eSIM-instellingen</string>
     <string name="esim_toggle_title">"E-simkaart"</string>
-    <string name="esim_toggle_summary">Download en activeer een providerprofiel om een virtuele simkaart te gebruiken</string>
+    <string name="esim_toggle_summary">Download en activeer een operatorprofiel om een virtuele simkaart te gebruiken</string>
+    <string name="esim_toggle_enabling">eSIM wordt ingeschakeld…</string>
+    <string name="esim_toggle_disabling">eSIM wordt uitgeschakeld…</string>
+    <string name="esim_enable_warning_single">Het inschakelen van eSIM schakelt SIM %1$d uit. Doorgaan?</string>
+    <string name="esim_enable_warning_multiple">Het inschakelen van deze eSIM\'s schakelt alle fysieke SIM\'s uit. Doorgaan?</string>
+    <string name="esim_enable_warning_unknown">Het inschakelen van eSIM kan fysieke SIM\'s uitschakelen. Doorgaan?</string>
+    <string name="esim_switch_failed">SIM\'s wisselen mislukt. Probeer het opnieuw.</string>
     <string name="esim_toggle_dialog_cancel">"Annuleren"</string>
+    <string name="esim_toggle_dialog_continue">OK</string>
 </resources>

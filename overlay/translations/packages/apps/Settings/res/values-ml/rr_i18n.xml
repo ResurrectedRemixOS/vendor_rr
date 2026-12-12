@@ -61,23 +61,11 @@
     <string name="lock_settings_picker_pattern_size_message">പാറ്റേണിന്റെ വലുപ്പം തിരഞ്ഞെടുക്കുക</string>
     <string name="max_refresh_rate_title">പരമാവധി റിഫ്രഷ് നിരക്ക്</string>
     <string name="min_refresh_rate_title">കുറഞ്ഞ റിഫ്രഷ് നിരക്ക്</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">നിങ്ങളുടെ ടാബ്‌ലെറ്റിന്റെ മുൻവശത്തുള്ള ഫിംഗർപ്രിന്റ് സെൻസർ കണ്ടെത്തുക.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">നിങ്ങളുടെ ഉപകരണത്തിന്റെ മുൻവശത്തുള്ള ഫിംഗർപ്രിന്റ് സെൻസർ കണ്ടെത്തുക.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">നിങ്ങളുടെ ഫോണിന്റെ മുൻവശത്തുള്ള ഫിംഗർപ്രിന്റ് സെൻസർ കണ്ടെത്തുക.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">നിങ്ങളുടെ ടാബ്‌ലെറ്റിന്റെ പിൻവശത്തുള്ള ഫിംഗർപ്രിന്റ് സെൻസർ കണ്ടെത്തുക.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">നിങ്ങളുടെ ഉപകരണത്തിന്റെ പിൻവശത്തുള്ള ഫിംഗർപ്രിന്റ് സെൻസർ കണ്ടെത്തുക.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">നിങ്ങളുടെ ഫോണിന്റെ പിൻവശത്തുള്ള ഫിംഗർപ്രിന്റ് സെൻസർ കണ്ടെത്തുക.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">നിങ്ങളുടെ ടാബ്‌ലെറ്റിന്റെ വശത്തുള്ള ഫിംഗർപ്രിന്റ് സെൻസർ കണ്ടെത്തുക.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">നിങ്ങളുടെ ഉപകരണത്തിന്റെ വശത്തുള്ള ഫിംഗർപ്രിന്റ് സെൻസർ കണ്ടെത്തുക.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">നിങ്ങളുടെ ഫോണിന്റെ വശത്തുള്ള ഫിംഗർപ്രിന്റ് സെൻസർ കണ്ടെത്തുക.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">നിങ്ങളുടെ ടാബ്‌ലെറ്റിന്റെ മുൻവശത്തുള്ള സെൻസറിൽ സ്പർശിക്കുക.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">നിങ്ങളുടെ ഉപകരണത്തിന്റെ മുൻവശത്തുള്ള സെൻസറിൽ സ്പർശിക്കുക.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">നിങ്ങളുടെ ഫോണിന്റെ മുൻവശത്തുള്ള സെൻസറിൽ സ്പർശിക്കുക.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">നിങ്ങളുടെ ടാബ്‌ലെറ്റിന്റെ പിൻവശത്തുള്ള സെൻസറിൽ സ്പർശിക്കുക.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">നിങ്ങളുടെ ഉപകരണത്തിന്റെ പിൻവശത്തുള്ള സെൻസറിൽ സ്പർശിക്കുക.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">നിങ്ങളുടെ ഫോണിന്റെ പിൻവശത്തുള്ള സെൻസറിൽ സ്പർശിക്കുക.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">നിങ്ങളുടെ ടാബ്‌ലെറ്റിന്റെ വശത്തുള്ള സെൻസറിൽ സ്പർശിക്കുക.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">നിങ്ങളുടെ ഉപകരണത്തിന്റെ വശത്തുള്ള സെൻസറിൽ സ്പർശിക്കുക.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">നിങ്ങളുടെ ഫോണിന്റെ വശത്തുള്ള സെൻസറിൽ സ്പർശിക്കുക.</string>
     <string name="show_navbar_hint_title">നാവിഗേഷൻ സൂചന</string>
     <string name="show_navbar_hint_summary">സ്ക്രീനിന്റെ അടിയിൽ നാവിഗേഷൻ സൂചനാ ബാർ കാണിക്കുക</string>

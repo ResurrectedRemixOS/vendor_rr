@@ -61,23 +61,11 @@
     <string name="lock_settings_picker_pattern_size_message">ପ୍ୟାଟର୍ନ ଆକାର ବାଛନ୍ତୁ</string>
     <string name="max_refresh_rate_title">ସର୍ବାଧିକ ରିଫ୍ରେସ ରେଟ</string>
     <string name="min_refresh_rate_title">ନ୍ୟୁନତମ ରିଫ୍ରେସ ରେଟ</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">ଆପଣଙ୍କ ଟାବଲେଟର ସାମନା ପାର୍ଶ୍ୱରେ ଥିବା ଫିଙ୍ଗରପ୍ରିଣ୍ଟ ସେନସର ଖୋଜନ୍ତୁ।</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">ଆପଣଙ୍କ ଡିଭାଇସର ସାମନା ପାର୍ଶ୍ୱରେ ଥିବା ଫିଙ୍ଗରପ୍ରିଣ୍ଟ ସେନସର ଖୋଜନ୍ତୁ।</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">ଆପଣଙ୍କ ଫୋନର ସାମନା ପାର୍ଶ୍ୱରେ ଥିବା ଫିଙ୍ଗରପ୍ରିଣ୍ଟ ସେନସର ଖୋଜନ୍ତୁ।</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">ଆପଣଙ୍କ ଟାବଲେଟର ପଛ ପାର୍ଶ୍ୱରେ ଥିବା ଫିଙ୍ଗରପ୍ରିଣ୍ଟ ସେନସର ଖୋଜନ୍ତୁ।</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">ଆପଣଙ୍କ ଡିଭାଇସର ପଛ ପାର୍ଶ୍ୱରେ ଥିବା ଫିଙ୍ଗରପ୍ରିଣ୍ଟ ସେନସର ଖୋଜନ୍ତୁ।</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">ଆପଣଙ୍କ ଫୋନର ପଛ ପାର୍ଶ୍ୱରେ ଥିବା ଫିଙ୍ଗରପ୍ରିଣ୍ଟ ସେନସର ଖୋଜନ୍ତୁ।</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">ଆପଣଙ୍କ ଟାବଲେଟର ପାର୍ଶ୍ୱରେ ଥିବା ଫିଙ୍ଗରପ୍ରିଣ୍ଟ ସେନସର ଖୋଜନ୍ତୁ।</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">ଆପଣଙ୍କ ଡିଭାଇସର ପାର୍ଶ୍ୱରେ ଥିବା ଫିଙ୍ଗରପ୍ରିଣ୍ଟ ସେନସର ଖୋଜନ୍ତୁ।</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">ଆପଣଙ୍କ ଫୋନର ପାର୍ଶ୍ୱରେ ଥିବା ଫିଙ୍ଗରପ୍ରିଣ୍ଟ ସେନସର ଖୋଜନ୍ତୁ।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">ଆପଣଙ୍କ ଟାବଲେଟର ସାମନା ପାର୍ଶ୍ୱରେ ସେନସରକୁ ସ୍ପର୍ଶ କରନ୍ତୁ।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">ଆପଣଙ୍କ ଡିଭାଇସର ସାମନା ପାର୍ଶ୍ୱରେ ସେନସରକୁ ସ୍ପର୍ଶ କରନ୍ତୁ।</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">ଆପଣଙ୍କ ଫୋନର ସାମନା ପାର୍ଶ୍ୱରେ ସେନସରକୁ ସ୍ପର୍ଶ କରନ୍ତୁ।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">ଆପଣଙ୍କ ଟାବଲେଟର ପଛ ପାର୍ଶ୍ୱରେ ସେନସରକୁ ସ୍ପର୍ଶ କରନ୍ତୁ।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">ଆପଣଙ୍କ ଡିଭାଇସର ପଛ ପାର୍ଶ୍ୱରେ ସେନସରକୁ ସ୍ପର୍ଶ କରନ୍ତୁ।</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">ଆପଣଙ୍କ ଫୋନର ପଛ ପାର୍ଶ୍ୱରେ ସେନସରକୁ ସ୍ପର୍ଶ କରନ୍ତୁ।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">ଆପଣଙ୍କ ଟାବଲେଟର ପାର୍ଶ୍ୱରେ ସେନସରକୁ ସ୍ପର୍ଶ କରନ୍ତୁ।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">ଆପଣଙ୍କ ଡିଭାଇସର ପାର୍ଶ୍ୱରେ ସେନସରକୁ ସ୍ପର୍ଶ କରନ୍ତୁ।</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">ଆପଣଙ୍କ ଫୋନର ପାର୍ଶ୍ୱରେ ସେନସରକୁ ସ୍ପର୍ଶ କରନ୍ତୁ।</string>
     <string name="show_navbar_hint_title">ନେଭିଗେସନ ସୂଚନା</string>
     <string name="show_navbar_hint_summary">ସ୍କ୍ରିନର ତଳେ ନେଭିଗେସନ ସୂଚନା ବାର ଦେଖାନ୍ତୁ</string>
@@ -91,7 +79,7 @@
     <string name="data_usage_app_restrict_vpn_summary">VPN ଡାଟା ବ୍ୟବହାର ସକ୍ଷମ କରନ୍ତୁ</string>
     <string name="data_usage_app_restrict_wifi">"ୱାଇ-ଫାଇ ଡାଟା"</string>
     <string name="data_usage_app_restrict_wifi_summary">Wi‑Fi ଡାଟା ବ୍ୟବହାର ସକ୍ଷମ କରନ୍ତୁ</string>
-    <string name="proximity_wake_summary">ସ୍କ୍ରିନ ଜାଗ୍ରତ କରିବା ପୂର୍ବରୁ ପ୍ରୋଏକ୍ସିମିଟି ସେନସର ଯାଞ୍ଚ କରନ୍ତୁ</string>
+    <string name="proximity_wake_summary">ସ୍କ୍ରିନ ଜାଗ୍ରତ କରିବା ପୂର୍ବରୁ ପ୍ରୟୋଗିକ ସେନ୍ସର ଯାଞ୍ଚ କରନ୍ତୁ</string>
     <string name="storage_warning_internal">ଚେତାବନୀ: ଏହି ବିକଳ୍ପ ସଠିକ ଭାବରେ କାମ ନକରିପାରେ କିମ୍ବା ଡାଟା ହଜିଯାଇପାରେ, ତେଣୁ ଏହା ସୁପାରିଶ କରାଯାଉନାହିଁ!</string>
     <string name="assisted_gps">ଆସିଷ୍ଟେଡ GPS ବ୍ୟବହାର କରନ୍ତୁ</string>
     <string name="assisted_gps_summary">ଇଣ୍ଟରନେଟରୁ ସାଟେଲାଇଟ ସହାୟତା ଡାଟା ଡାଉନଲୋଡ କରନ୍ତୁ, ଯାହା GPS ଆରମ୍ଭ କାର୍ଯ୍ୟଦକ୍ଷତାକୁ ବହୁତ ଉନ୍ନତ କରିପାରେ। ଜରୁରୀ କଲ ପାଇଁ, ଆସିଷ୍ଟେଡ GPS ସର୍ବଦା ଅନୁମତିପ୍ରାପ୍ତ।</string>
@@ -112,7 +100,7 @@
     <string name="battery_maximum_capacity">ସର୍ବାଧିକ କ୍ଷମତା</string>
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
     <string name="face_enrolling_close_to_continue">ସେଟଅପ ସମୟରେ ଫୋନ ଫୋଲ୍ଡ କରନ୍ତୁ</string>
-    <string name="face_enrolling_close_to_continue_description">ଫେସ ଅନଲକ ସେଟ କିମ୍ବା ବ୍ୟବହାର କରିବା ପାଇଁ ଫୋନକୁ ଫୋଲ୍ଡ କରିବା ଆବଶ୍ୟକ</string>
+    <string name="face_enrolling_close_to_continue_description">ଫେସ ଅନଲକ ସେଟ କରିବା କିମ୍ବା ବ୍ୟବହାର କରିବା ପାଇଁ ଫୋନ ଫୋଲ୍ଡ କରିବା ଆବଶ୍ୟକ</string>
     <string name="face_enrolling_do_it_later">"ଏହାକୁ ପରେ କରନ୍ତୁ"</string>
     <string name="status_iccid">ICCID</string>
     <string name="testing_sim_toolkit">SIM ଟୁଲକିଟ</string>

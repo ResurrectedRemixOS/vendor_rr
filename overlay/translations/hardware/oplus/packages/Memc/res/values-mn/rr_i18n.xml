@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Видеоны хөдөлгөөний сайжруулалт</string>
+    <string name="memc_summary">MEMC дээр суурилсан видео фрэйм интерполяцийн технологи анимейшнийг илүү жигд болгоно.</string>
+    <string name="memc_supported_apps">Дэмжигдсэн аппууд</string>
+    <string name="memc_effect">Сайжруулалтын үр дүн</string>
+    <string name="memc_effect_60">60 fps хүртэл нэмэгдүүлэх</string>
+    <string name="memc_effect_120">120 fps хүртэл нэмэгдүүлэх</string>
+    <string name="memc_effect_120_summary">Дэлгэц илүү жигд боловч батарейны зарцуулалт ихэснэ</string>
+    <string name="memc_apps_empty">Видео тоглуулах үед энэ сайжруулалтыг асаасны дараа аппууд энд харагдана.</string>
+    <string name="memc_starting">Хөдөлгөөний график жигдрүүлэлтийг асааж байна</string>
+    <string name="memc_starting_120">Hyper хөдөлгөөний жигдрүүлэлтийг асааж байна</string>
+    <string name="memc_footer">Видеог бүтэн дэлгэцээр хөндлөнгөөр тоглуулах үед ажиллана. Батарейны зарцуулалт нэмэгдэнэ.</string>
+</resources>

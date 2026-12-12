@@ -15,7 +15,7 @@
     <string name="menu_fav_add">"প্ৰিয়সমূহত যোগ কৰক"</string>
     <string name="menu_share">"শ্বেয়াৰ কৰক"</string>
     <string name="menu_favorites">"প্ৰিয়"</string>
-    <string name="menu_history">"ইতিহাস"</string>
+    <string name="menu_history">ইতিহাস</string>
     <string name="menu_downloads">"ডাউনল\'ডসমূহ"</string>
     <string name="menu_shortcut">"শ্বৰ্টকাট যোগ দিয়ক"</string>
     <string name="menu_desktop_shortcuts">ডেস্কটপ শ্বৰ্টকাট</string>
@@ -75,7 +75,7 @@
     <string name="pref_suggestions_provider">পৰামৰ্শ প্ৰদানকাৰী</string>
     <string name="pref_reach_mode_title">ৰীচ মোড</string>
     <string name="pref_reach_mode_summary">এক হাতে সহজে ব্যৱহাৰৰ বাবে ইন্টাৰফেচ উপাদান স্থানান্তৰ কৰক</string>
-    <string name="history_title">"ইতিহাস"</string>
+    <string name="history_title">ইতিহাস</string>
     <string name="history_empty">ইয়াত একো নাই, আপোনাৰ ইতিহাস চাবলৈ ইণ্টাৰনেটত ব্ৰাউজ কৰক</string>
     <string name="history_date_format">EEEE, dd MMMM yyyy, HH:mm</string>
     <string name="history_delete_title">"ইতিহাস মচক"</string>
@@ -100,7 +100,7 @@
     <string name="auth_dialog_detail">%1$s ৰ বাবে ব্যৱহাৰকাৰী নাম আৰু পাছৱৰ্ডৰ প্ৰয়োজন।</string>
     <string name="auth_dialog_login">লগ ইন কৰক</string>
     <string name="shortcut_new_incognito_tab">নতুন ইনকognিটো টেব</string>
-    <string name="suggestions_provider_history">"ইতিহাস"</string>
+    <string name="suggestions_provider_history">ইতিহাস</string>
     <string name="suggestions_provider_none">"নাই"</string>
     <string name="search_bar_hint">"সন্ধান কৰক"</string>
     <string name="ssl_cert_dialog_title">SSL প্ৰমাণপত্ৰৰ বিৱৰণ</string>

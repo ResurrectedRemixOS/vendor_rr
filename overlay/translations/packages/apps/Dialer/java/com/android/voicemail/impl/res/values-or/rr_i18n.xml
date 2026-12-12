@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="vvm_unsupported_message_format">ସମର୍ଥିତ ନଥିବା ବାର୍ତ୍ତା ପ୍ରକାର, ଶୁଣିବା ପାଇଁ <xliff:g example="*86" id="number">%s</xliff:g> କୁ କଲ କରନ୍ତୁ।</string>
+</resources>

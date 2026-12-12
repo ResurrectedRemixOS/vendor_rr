@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="live_display_color_profile_preview">"Farbvorschau"</string>
+    <string name="hardware_keys_action_partial_screenshot">Teil-Screenshot</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Klingelmodus umschalten</string>
 </resources>

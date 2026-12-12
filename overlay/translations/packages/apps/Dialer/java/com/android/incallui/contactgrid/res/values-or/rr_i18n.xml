@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="incall_calling_via_template">"<xliff:g id="PROVIDER_NAME">%s</xliff:g> ମାଧ୍ୟମରେ କଲ୍ କରନ୍ତୁ"</string>
+    <string name="incall_calling_on_same_carrier_template">ସମାନ କ୍ୟାରିଅରରେ କଲ ହେଉଛି <xliff:g id="provider_name">%s</xliff:g></string>
+    <string name="incall_calling_on_recent_choice_template">ସାମ୍ପ୍ରତିକ ପସନ୍ଦ ଅନୁସାରେ କଲ ହେଉଛି <xliff:g id="provider_name">%s</xliff:g></string>
+    <string name="incall_connecting">କଲ ହେଉଛି…</string>
+    <string name="incall_connecting_assited_dialed">+<xliff:g example="1" id="ad_country_code">%1$s</xliff:g> (<xliff:g example="1" id="ad_user_home_locale">%2$s</xliff:g>) ବ୍ୟବହାର କରି କଲ ହେଉଛି…</string>
+    <string name="incall_connecting_assited_dialed_component">+<xliff:g example="1" id="ad_country_code">%1$s</xliff:g> (<xliff:g example="1" id="ad_user_home_locale">%2$s</xliff:g>) ବ୍ୟବହାର ହେଉଛି…</string>
+    <string name="incall_transferring">ସ୍ଥାନାନ୍ତର ହେଉଛି…</string>
+    <string name="incall_video_call_requesting">କ୍ୟାରିଅର ଭିଡିଓ କଲ ହେଉଛି…</string>
+    <string name="incall_wifi_video_call_requesting">ୱାଇ-ଫାଇ କ୍ୟାରିଅର ଭିଡିଓ କଲ ହେଉଛି…</string>
+    <string name="incall_video_call_upgrade_request">କ୍ୟାରିଅର ଭିଡିଓକୁ ସୁଇଚ କରାଯାଉଛି…</string>
+    <string name="incall_video_call_request_failed">ସଂଯୋଗ କରିପାରିଲା ନାହିଁ</string>
+    <string name="incall_video_call_request_rejected">କଲ ପ୍ରତ୍ୟାଖ୍ୟାନ ହେଲା</string>
+    <string name="incall_video_call_request_timed_out">କଲର ସମୟ ସମାପ୍ତ ହେଲା</string>
+    <string name="incall_video_call_operation_failed">ଚାଲୁ କରିପାରିଲା ନାହିଁ</string>
+    <string name="incall_hanging_up">"କଲ୍ ସମାପ୍ତ ହେଉଛି"</string>
+    <string name="incall_call_ended">"କଲ୍ ସମାପ୍ତ ହେଲା"</string>
+    <string name="incall_remotely_held">"ହୋଲ୍ଡରେ ଅଛି"</string>
+    <string name="contact_grid_incoming_video_call">କ୍ୟାରିଅର ଭିଡିଓ କଲ ଠାରୁ</string>
+    <string name="contact_grid_incoming_wifi_video_call">ୱାଇ-ଫାଇ କ୍ୟାରିଅର ଭିଡିଓ କଲ ଠାରୁ</string>
+    <string name="contact_grid_incoming_voice_call">କଲ ଠାରୁ</string>
+    <string name="contact_grid_incoming_work_call">କାର୍ଯ୍ୟ କଲ ଠାରୁ</string>
+    <string name="contact_grid_incoming_via_template"><xliff:g id="provider_name">%s</xliff:g> ମାଧ୍ୟମରେ କଲ ଠାରୁ</string>
+    <string name="contact_grid_incoming_suspected_spam">ସନ୍ଦେହଜନକ ସ୍ପାମ କଲର</string>
+    <string name="contact_grid_callback_number">ଏହି ଫୋନର ନମ୍ବର: <xliff:g id="light_number">%1$s</xliff:g></string>
+</resources>

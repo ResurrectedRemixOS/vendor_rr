@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="sms_other">Téacs</string>
+    <string name="missing_name">(Gan ainm)</string>
+    <string name="nameLabelsGroup">Ainm</string>
+    <string name="nicknameLabelsGroup">Leasainm</string>
+    <string name="full_name">Ainm</string>
+    <string name="name_given">Céadainm</string>
+    <string name="name_family">Sloinne</string>
+    <string name="emailLabelsGroup">Ríomhphost</string>
+    <string name="postalLabelsGroup">Seoladh</string>
+    <string name="organizationLabelsGroup">Eagraíocht</string>
+    <string name="sms">Teachtaireacht téacs</string>
+    <string name="postal_address">Seoladh</string>
+    <string name="ghostData_title">Teideal</string>
+    <string name="label_notes">Nótaí</string>
+    <string name="websiteLabelsGroup">Suíomh Gréasáin</string>
+    <string name="email_other">Ríomhphost</string>
+    <string name="email">Ríomhphost</string>
+    <string name="postal_country">Tír</string>
+</resources>

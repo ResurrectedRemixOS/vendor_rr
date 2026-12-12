@@ -73,7 +73,7 @@
     <string name="save_location_title">Байршлын өгөгдлийг хадгалах</string>
     <string name="save_location_summary">Мэдээлэлд GPS байршлыг оруулах</string>
     <string name="save_location_toast">Хэрэглэгч байршлын зөвшөөрөл олгоогүй байна.</string>
-    <string name="shutter_sound_title">Харааны дуу</string>
+    <string name="shutter_sound_title">Шутерын дуу</string>
     <string name="shutter_sound_summary">Зураг авахад дуу тоглуулах</string>
     <string name="leveler_title">Түвшин хэмжигч</string>
     <string name="leveler_summary">Төхөөрөмжийн чиглэлийг харуулах үзүүлэлт</string>

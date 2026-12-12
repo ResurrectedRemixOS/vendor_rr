@@ -9,6 +9,12 @@
     <string name="space_trackpad_summary">Desliza sobre a barra espazadora para mover o cursor</string>
     <string name="backspace_trackpad">Trackpad na tecla de retroceso</string>
     <string name="backspace_trackpad_summary">Desliza sobre a tecla de retroceso para borrar palabras</string>
+    <string name="swipe_down_for_digits">Desliza cara abaixo para números</string>
+    <string name="swipe_down_for_digits_summary">Desliza cara abaixo sobre unha tecla para escribir o número que mostra</string>
+    <string name="show_clipboard_suggestions">Suxestións do portapapeis</string>
+    <string name="show_clipboard_suggestions_summary">Suxire texto copiado recentemente e códigos de verificación</string>
+    <string name="clipboard_suggestion_description">Pegar <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Pegar texto copiado</string>
     <string name="show_longpress_hints">Mostrar suxestións de pulsación longa</string>
     <string name="show_longpress_hints_summary">Mostra suxestións de pulsación longa para as teclas compatibles</string>
     <string name="show_emoji_key">Mostrar a tecla de emoji</string>

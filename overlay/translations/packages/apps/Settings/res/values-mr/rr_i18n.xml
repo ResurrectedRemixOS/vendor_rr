@@ -61,23 +61,11 @@
     <string name="lock_settings_picker_pattern_size_message">पॅटर्नचा आकार निवडा</string>
     <string name="max_refresh_rate_title">कमाल रिफ्रेश रेट</string>
     <string name="min_refresh_rate_title">किमान रिफ्रेश रेट</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">टॅबलेटच्या समोरील फिंगरप्रिंट सेन्सर शोधा.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">डिव्हाइसच्या समोरील फिंगरप्रिंट सेन्सर शोधा.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">फोनच्या समोरील फिंगरप्रिंट सेन्सर शोधा.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">टॅबलेटच्या मागील बाजूस फिंगरप्रिंट सेन्सर शोधा.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">डिव्हाइसच्या मागील बाजूस फिंगरप्रिंट सेन्सर शोधा.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">फोनच्या मागील बाजूस फिंगरप्रिंट सेन्सर शोधा.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">टॅबलेटच्या बाजूला फिंगरप्रिंट सेन्सर शोधा.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">डिव्हाइसच्या बाजूला फिंगरप्रिंट सेन्सर शोधा.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">फोनच्या बाजूला फिंगरप्रिंट सेन्सर शोधा.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">टॅबलेटच्या समोरील सेन्सरला स्पर्श करा.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">डिव्हाइसच्या समोरील सेन्सरला स्पर्श करा.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">फोनच्या समोरील सेन्सरला स्पर्श करा.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">टॅबलेटच्या मागील बाजूचा सेन्सरला स्पर्श करा.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">डिव्हाइसच्या मागील बाजूचा सेन्सरला स्पर्श करा.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">फोनच्या मागील बाजूचा सेन्सरला स्पर्श करा.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">टॅबलेटच्या बाजूचा सेन्सरला स्पर्श करा.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">डिव्हाइसच्या बाजूचा सेन्सरला स्पर्श करा.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">फोनच्या बाजूचा सेन्सरला स्पर्श करा.</string>
     <string name="show_navbar_hint_title">नेव्हिगेशन सूचना</string>
     <string name="show_navbar_hint_summary">स्क्रीनच्या तळाशी नेव्हिगेशन सूचना बार दाखवा</string>

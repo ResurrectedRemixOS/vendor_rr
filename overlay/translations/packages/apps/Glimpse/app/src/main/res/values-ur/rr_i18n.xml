@@ -21,7 +21,7 @@
     <string name="intent_action_not_supported">یہ عمل سپورٹ نہیں ہے</string>
     <string name="intent_media_not_found">میڈیا نہیں ملا</string>
     <string name="intent_media_type_not_found">میڈیا کی قسم نہیں ملی</string>
-    <string name="intent_media_type_not_supported">میڈیا کی قسم سپورٹ نہیں ہے</string>
+    <string name="intent_media_type_not_supported">میڈیا کی قسم تعاون یافتہ نہیں ہے</string>
     <string name="intent_no_system_wallpaper_cropper_available">کوئی سسٹم کراپر دستیاب نہیں</string>
     <string name="intent_wallpaper_cannot_be_changed">وال پیپر تبدیل نہیں ہو سکتا</string>
     <string name="file_action_add_to_favorites">"پسندیدہ میں شامل کریں"</string>
@@ -56,7 +56,7 @@
     <string name="edge_tap_navigation_enabled_description">میڈیا کے درمیان جانے کے لیے اسکرین کے بائیں یا دائیں کنارے پر ٹیپ کریں</string>
     <string name="double_tap_to_seek_enabled_title">ڈبل ٹیپ سے تلاش فعال کریں</string>
     <string name="double_tap_to_seek_enabled_description">ویڈیو کے بائیں یا دائیں جانب ڈبل ٹیپ کریں تاکہ پیچھے یا آگے جایا جا سکے</string>
-    <string name="double_tap_to_seek_seconds_title">ڈبل ٹیپ پر چھوڑنے کا دورانیہ</string>
+    <string name="double_tap_to_seek_seconds_title">سیک کے لیے چھوڑنے کا دورانیہ دو بار ٹیپ کریں</string>
     <string name="double_tap_to_seek_seconds_description">ویڈیو پر ڈبل ٹیپ کرنے پر چھوڑے جانے والے سیکنڈ</string>
     <string name="hide_native_seek_buttons_title">بلٹ ان سیک بٹن چھپائیں</string>
     <string name="hide_native_seek_buttons_description">ویڈیو پلیئر کنٹرولز سے ریوائنڈ اور فاسٹ فارورڈ بٹن ہٹائیں</string>

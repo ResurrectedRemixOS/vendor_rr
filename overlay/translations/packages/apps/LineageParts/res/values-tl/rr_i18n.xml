@@ -164,6 +164,8 @@
     <string name="hardware_keys_action_last_app">Huling app</string>
     <string name="hardware_keys_action_split_screen">Split screen</string>
     <string name="hardware_keys_action_kill_app">Isara ang app sa harapan</string>
+    <string name="hardware_keys_action_partial_screenshot">Partial na screenshot</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">I-cycle ang ringer mode</string>
     <string name="camera_sleep_on_release_title">Silipin ang screen</string>
     <string name="camera_sleep_on_release_summary">Ang kalahating pindot ay magpapanatiling bukas ang screen habang nakapindot ang button</string>
     <string name="camera_launch_title">Ilunsad ang camera</string>
@@ -390,8 +392,8 @@
     <string name="network_traffic_mode_down">Download lang</string>
     <string name="network_traffic_mode_all">Upload at download</string>
     <string name="network_traffic_position_title">Posisyon</string>
-    <string name="network_traffic_autohide">Awtomatikong itago</string>
-    <string name="network_traffic_autohide_summary">Itago ang traffic monitor kapag walang aktibidad</string>
+    <string name="network_traffic_autohide">Itago kapag idle</string>
+    <string name="network_traffic_autohide_summary">Sa ibaba ng bilis na itinakda dito</string>
     <string name="network_traffic_hide_arrows">Itago ang mga arrow</string>
     <string name="network_traffic_hide_arrows_summary">Itago ang mga arrow ng direksyon ng upload at download</string>
     <string name="network_traffic_units_title">Mga yunit ng pagsukat ng traffic</string>

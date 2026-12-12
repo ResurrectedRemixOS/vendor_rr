@@ -1,12 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="swipe_down_for_digits">Scorri verso il basso per digitare le cifre</string>
+    <string name="swipe_down_for_digits_summary">Scorri verso il basso su una tasto per digitare la cifra corrispondente</string>
+    <string name="show_clipboard_suggestions">Suggerimenti dagli appunti</string>
+    <string name="show_clipboard_suggestions_summary">Suggerisci testo e codici di verifica copiati di recente</string>
+    <string name="clipboard_suggestion_description">Incolla <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Incolla testo copiato</string>
     <string name="enable_split_keyboard_summary">Solo in orizzontale</string>
-    <string name="split_keyboard_duplicate_keys">Duplica i tasti centrali</string>
-    <string name="split_keyboard_duplicate_keys_summary">Mostra i tasti vicino al centro su entrambe le metà</string>
-    <string name="spoken_description_split_keyboard">Tastiera divisa</string>
-    <string name="spoken_description_merge_keyboard">Tastiera unita</string>
-    <string name="spoken_description_float_keyboard">Tastiera mobile</string>
-    <string name="spoken_description_dock_keyboard">Tastiera ancorata</string>
+    <string name="split_keyboard_duplicate_keys">Duplica tasti centrali</string>
+    <string name="split_keyboard_duplicate_keys_summary">Mostra i tasti vicini al centro su entrambe le metà</string>
+    <string name="spoken_description_split_keyboard">Dividi tastiera</string>
+    <string name="spoken_description_merge_keyboard">Unisci tastiera</string>
+    <string name="spoken_description_float_keyboard">Tastiera fluttuante</string>
+    <string name="spoken_description_dock_keyboard">Riaggancia tastiera</string>
     <string name="floating_keyboard_drag_handle">Sposta tastiera</string>
     <string name="floating_keyboard_resize_handle">Ridimensiona tastiera</string>
     <string name="floating_keyboard_reset">"Reimposta"</string>

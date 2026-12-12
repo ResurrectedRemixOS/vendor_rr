@@ -3,5 +3,12 @@
     <string name="esim_settings_title">Stillingar eSIM</string>
     <string name="esim_toggle_title">eSIM</string>
     <string name="esim_toggle_summary">Sæktu og virkjaðu símafyrirtækjasnið til að nota sýndar-SIM-kort</string>
+    <string name="esim_toggle_enabling">Virkja eSIM…</string>
+    <string name="esim_toggle_disabling">Slökkva á eSIM…</string>
+    <string name="esim_enable_warning_single">Með því að virkja eSIM verður SIM %1$d óvirkt. Halda áfram?</string>
+    <string name="esim_enable_warning_multiple">Með því að virkja þessi eSIM verða öll líkamleg SIM óvirk. Halda áfram?</string>
+    <string name="esim_enable_warning_unknown">Virkjun eSIM gæti slökkt á líkamlegum SIM. Halda áfram?</string>
+    <string name="esim_switch_failed">Ekki tókst að skipta um SIM. Reyndu aftur.</string>
     <string name="esim_toggle_dialog_cancel">"Hætta við"</string>
+    <string name="esim_toggle_dialog_continue">"Í lagi"</string>
 </resources>

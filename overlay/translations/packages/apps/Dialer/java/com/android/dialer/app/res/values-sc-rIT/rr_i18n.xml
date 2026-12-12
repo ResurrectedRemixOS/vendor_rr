@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="applicationLabel">Telèfonu</string>
+    <string name="notification_missedCallTitle">Mutida pèrdida</string>
+    <string name="action_menu_overflow_description">Àteras optziones</string>
+    <string name="dialer_settings_label">Cunfiguratziones</string>
+    <string name="voicemail">Segreteria telefònica</string>
+    <string name="voicemailMultiSelectDeleteConfirm">Cantzella</string>
+    <string name="voicemailMultiSelectDeleteCancel">Annulla</string>
+    <string name="dialer_hint_find_contact">Chirca cuntatos</string>
+    <string name="call_log_all_title">Totu</string>
+    <string name="tab_all_contacts">Cuntatos</string>
+    <string name="search_shortcut_create_new_contact">Crea unu cuntatu nou</string>
+    <string name="select_all">Seletziona totu</string>
+    <string name="call_log_header_today">Oe</string>
+    <string name="call_log_header_other">Prus betzu</string>
+    <string name="display_options_title">Optziones de s\'ischermu</string>
+    <string name="accessibility_settings_title">Atzessibilidade</string>
+    <string name="ringtone_title">Tonu de mutida</string>
+    <string name="respond_via_sms_setting_title">Rispostas lestras</string>
+    <string name="call_settings_label">Mutidas</string>
+    <string name="voicemail_settings_label">Segreteria telefònica</string>
+    <string name="blocked_number_call_log_label">Blocadu</string>
+</resources>

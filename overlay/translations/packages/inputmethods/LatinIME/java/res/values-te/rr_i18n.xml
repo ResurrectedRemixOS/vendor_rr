@@ -11,6 +11,12 @@
     <string name="space_trackpad_summary">కర్సర్‌ను కదిలించడానికి స్పేస్ బార్‌పై స్వైప్ చేయండి</string>
     <string name="backspace_trackpad">బ్యాక్‌స్పేస్ కీ ట్రాక్‌ప్యాడ్</string>
     <string name="backspace_trackpad_summary">పదాలను తొలగించడానికి బ్యాక్‌స్పేస్ కీపై స్వైప్ చేయండి</string>
+    <string name="swipe_down_for_digits">సంఖ్యల కోసం కిందికి స్వైప్ చేయండి</string>
+    <string name="swipe_down_for_digits_summary">కీపై కిందికి స్వైప్ చేసి దానిపై చూపిన సంఖ్యను టైప్ చేయండి</string>
+    <string name="show_clipboard_suggestions">క్లిప్‌బోర్డ్ సూచనలు</string>
+    <string name="show_clipboard_suggestions_summary">ఇటీవల కాపీ చేసిన టెక్స్ట్ మరియు ధృవీకరణ కోడ్‌లను సూచించండి</string>
+    <string name="clipboard_suggestion_description"><xliff:g id="text" example="482913">%s</xliff:g>ను అతికించండి</string>
+    <string name="clipboard_suggestion_sensitive_description">కాపీ చేసిన టెక్స్ట్‌ను అతికించండి</string>
     <string name="show_longpress_hints">లాంగ్-ప్రెస్ కీ సూచనలను చూపు</string>
     <string name="show_longpress_hints_summary">మద్దతు ఉన్న కీల కోసం లాంగ్-ప్రెస్ సూచనలను చూపుతుంది</string>
     <string name="show_emoji_key">ఎమోజి కీని చూపు</string>

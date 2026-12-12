@@ -19,7 +19,7 @@
     <string name="video_framerate_value"><xliff:g example="60" id="fps">%d</xliff:g> FPS</string>
     <string name="effect_none">"කිසිවක් නැත"</string>
     <string name="effect_night">"රාත්‍රිය"</string>
-    <string name="effect_face_retouch">මුහුණු නිර්මාණය</string>
+    <string name="effect_face_retouch">මුහුණ නිවැරදි කිරීම</string>
     <string name="effect_auto">"ස්වයං"</string>
     <string name="grid_off">ජාලකය අක්‍රියයි</string>
     <string name="grid_on_3">ජාලකය 3x3</string>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">വീഡിയോ ചലന മെച്ചപ്പെടുത്തൽ</string>
+    <string name="memc_summary">MEMC അടിസ്ഥാനമാക്കിയ വീഡിയോ ഫ്രെയിം ഇന്റർപോളേഷൻ സാങ്കേതികവിദ്യ ആനിമേഷൻ കൂടുതൽ സുഗമമാക്കുന്നു.</string>
+    <string name="memc_supported_apps">പിന്തുണയ്ക്കുന്ന ആപ്പുകൾ</string>
+    <string name="memc_effect">ഒപ്റ്റിമൈസേഷൻ ഫലം</string>
+    <string name="memc_effect_60">60 fps ആയി ഉയർത്തുക</string>
+    <string name="memc_effect_120">120 fps ആയി ഉയർത്തുക</string>
+    <string name="memc_effect_120_summary">ഡിസ്പ്ലേ കൂടുതൽ സുഗമമാകും, പക്ഷേ പവർ ഉപഭോഗം കൂടും</string>
+    <string name="memc_apps_empty">ഒരു വീഡിയോ പ്ലേ ചെയ്യുമ്പോൾ വീഡിയോ ചലന മെച്ചപ്പെടുത്തൽ ഓണാക്കിയാൽ ആപ്പുകൾ ഇവിടെ കാണിക്കും.</string>
+    <string name="memc_starting">മോഷൻ ഗ്രാഫിക്സ് സ്മൂത്തിങ് ഓണാക്കുന്നു</string>
+    <string name="memc_starting_120">ഹൈപ്പർ മോഷൻ സ്മൂത്തിങ് ഓണാക്കുന്നു</string>
+    <string name="memc_footer">ഫുൾ സ്ക്രീൻ ലാൻഡ്സ്കേപ്പിൽ വീഡിയോകൾ പ്ലേ ചെയ്യുമ്പോൾ പ്രവർത്തിക്കും. ബാറ്ററി ഉപയോഗം വർദ്ധിക്കും.</string>
+</resources>

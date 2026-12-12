@@ -3,5 +3,12 @@
     <string name="esim_settings_title">eSIM կարգավորումներ</string>
     <string name="esim_toggle_title">"eSIM քարտ"</string>
     <string name="esim_toggle_summary">Ներբեռնեք և ակտիվացրեք օպերատորի պրոֆիլ՝ վիրտուալ SIM քարտը օգտագործելու համար</string>
+    <string name="esim_toggle_enabling">eSIM-ը միացվում է…</string>
+    <string name="esim_toggle_disabling">eSIM-ը անջատվում է…</string>
+    <string name="esim_enable_warning_single">eSIM-ը միացնելը կանջատի SIM %1$d-ը։ Շարունակե՞լ։</string>
+    <string name="esim_enable_warning_multiple">Այս eSIM-ները միացնելը կանջատի բոլոր ֆիզիկական SIM-երը։ Շարունակե՞լ։</string>
+    <string name="esim_enable_warning_unknown">eSIM-ը միացնելը կարող է անջատել ֆիզիկական SIM-երը։ Շարունակե՞լ։</string>
+    <string name="esim_switch_failed">Չհաջողվեց փոխել SIM-երը։ Փորձեք կրկին։</string>
     <string name="esim_toggle_dialog_cancel">"Չեղարկել"</string>
+    <string name="esim_toggle_dialog_continue">"Եղավ"</string>
 </resources>

@@ -36,7 +36,7 @@
     <string name="display_location">Ipakita ang lokasyon</string>
     <string name="maximum_number_of_lines">Pinakamaraming linya sa event</string>
     <string name="default_start_last">Dating ginamit na view</string>
-    <string name="week_start_locale_default">Default ng locale</string>
+    <string name="week_start_locale_default">"Lokal na default"</string>
     <string name="preferences_days_per_week_title">Mga araw kada linggo</string>
     <string name="preferences_days_per_week_dialog">Mga araw kada linggo</string>
     <string name="preferences_default_event_duration_title">Default na tagal ng event</string>
@@ -117,7 +117,7 @@
     <string name="preferences_list_add_offline_cancel">"Kanselahin"</string>
     <string name="preferences_menu_about">Tungkol sa Etar</string>
     <string name="offline_account_name">Offline na Calendar</string>
-    <string name="preferences_do_not_check_battery_optimization">Huwag tingnan ang battery optimization</string>
+    <string name="preferences_do_not_check_battery_optimization">Huwag suriin ang battery optimization</string>
     <string name="preferences_do_not_check_battery_optimization_summary">Gamitin nang may sariling panganib! Hindi na gagana ang mga notification, hindi na mag-a-update ang widget, at magka-crash ang mga background service. Pero hindi ka na tatanungin ulit kung gusto mong i-enable ang background service.</string>
     <string name="calendars">Mga Calendar</string>
     <string name="discard_event_changes">Gusto mo bang itapon ang mga pagbabago?</string>

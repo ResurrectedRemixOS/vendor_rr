@@ -11,6 +11,8 @@
     <string name="charging_control_start_time_title">"Upphafstími"</string>
     <string name="charging_control_limit_title">Takmörk</string>
     <string name="charging_control_limit_summary">Núverandi mörk: %d%%</string>
+    <string name="hardware_keys_action_partial_screenshot">Hluti skjámyndar</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Skipta um hringistillingu</string>
     <string name="volume_panel_position_title">Staðsetning hljóðstyrkssvæðis</string>
     <string name="status_bar_battery_style_icon_landscape">Tákn lárétt</string>
     <string name="status_bar_battery_style_dotted_circle">Punktahringur</string>

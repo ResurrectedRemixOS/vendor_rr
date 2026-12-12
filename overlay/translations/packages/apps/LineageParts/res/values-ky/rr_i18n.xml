@@ -158,6 +158,8 @@
     <string name="hardware_keys_action_last_app">Акыркы колдонмо</string>
     <string name="hardware_keys_action_split_screen">"Экранды бөлүү"</string>
     <string name="hardware_keys_action_kill_app">Алдыңкы колдонмону токтотуу</string>
+    <string name="hardware_keys_action_partial_screenshot">Экрандын бир бөлүгүнүн скриншоту</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Шыңгырооның режимин которуу</string>
     <string name="camera_sleep_on_release_title">Экранды көрүү</string>
     <string name="camera_sleep_on_release_summary">Жарым басуу баскыч басылып турганда гана экранды күйүк кармайт</string>
     <string name="camera_launch_title">Камераны иштетүү</string>
@@ -384,8 +386,8 @@
     <string name="network_traffic_mode_down">Жөн гана жүктөп алуу</string>
     <string name="network_traffic_mode_all">Жүктөө жана жүктөп алуу</string>
     <string name="network_traffic_position_title">Жайгашуу</string>
-    <string name="network_traffic_autohide">Автоматтык жашыруу</string>
-    <string name="network_traffic_autohide_summary">Активдүүлүк жок болгондо трафик мониторун жашыруу</string>
+    <string name="network_traffic_autohide">Бош турганда жашыруу</string>
+    <string name="network_traffic_autohide_summary">Бул жерде көрсөтүлгөн ылдамдыктан төмөн</string>
     <string name="network_traffic_hide_arrows">Жебелерди жашыруу</string>
     <string name="network_traffic_hide_arrows_summary">Жүктөө жана жүктөп алуу багыт жебелерин жашыруу</string>
     <string name="network_traffic_units_title">Трафикти өлчөө бирдиктери</string>
@@ -399,14 +401,14 @@
     <string name="network_traffic_show_units_on">"Күйүк"</string>
     <string name="network_traffic_show_units_compact">Ихчам</string>
     <string name="network_traffic_show_units_summary">Абал тилкесинде трафикти өлчөө бирдиктерин көрсөтүү же көрсөтпөө</string>
-    <string name="network_traffic_disabled_clock">Саат позициясына байланыштуу тармак трафиги өчүрүлгөн</string>
+    <string name="network_traffic_disabled_clock">Саат позициясына байланыштуу тармак трафиги өчүк</string>
     <string name="protected_apps_manager_title">Корголгон колдонмолор</string>
     <string name="protected_apps_manager_summary">Коопсуз кулпунун артында жашырылган колдонмолорду башкаруу</string>
     <string name="contributors_cloud_fragment_title">"Салым кошуучулар"</string>
     <string name="contributors_cloud_loading_message">Салым кошкондордун маалыматтары жүктөлүүдө…</string>
     <string name="contributors_cloud_failed_message">Салым кошкондордун маалыматтарын жүктөө мүмкүн эмес</string>
     <string name="contributor_info_menu">Салым кошкон адам жөнүндө маалымат</string>
-    <string name="contributor_info_msg"><![CDATA[<b>Аты:</b> <xliff:g id="name">%1$s</xliff:g><br/><br/> <b>Лакап аты:</b> <xliff:g id="nick">%2$s</xliff:g><br/><br/> <b>Коммиттер:</b> <xliff:g id="commits">%3$s</xliff:g>]]></string>
+    <string name="contributor_info_msg"><![CDATA[<b>Аты:</b> <xliff:g id="name">%1$s</xliff:g><br/><br/> <b>Лакап аты:</b> <xliff:g id="nick">%2$s</xliff:g><br/><br/> <b>Commits:</b> <xliff:g id="commits">%3$s</xliff:g>]]></string>
     <string name="contributions_info_menu">Салымдар жөнүндө маалымат</string>
     <string name="contributions_info_msg"><![CDATA[<b>Жалпы салым кошкондор:</b> <xliff:g id="total_contributors">%1$s</xliff:g><br/><br/> <b>Жалпы коммиттер:</b> <xliff:g id="total_commits">%2$s</xliff:g><br/><br/> <b>Акыркы жаңылоо:</b> <xliff:g id="date">%3$s</xliff:g>]]></string>
     <string name="anonymous_statistics_title">LineageOS статистикасы</string>

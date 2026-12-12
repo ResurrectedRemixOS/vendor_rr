@@ -41,35 +41,22 @@
         <item>it</item>
         <item>de</item>
     </string-array>
-    <string name="show_dev_countdown_cm">{count, plural, =1 {Olet nyt # askeleen päässä kehittäjäasetusten käyttöönotosta.} other {Olet nyt # askeleen päässä kehittäjäasetusten käyttöönotosta.} }</string>
     <string name="high_touch_polling_rate_title">Suuri kosketusnäytön päivitysnopeus</string>
     <string name="high_touch_polling_rate_summary">Lisää kosketusnäytön päivitysnopeutta</string>
     <string name="tethering_allow_vpn_upstreams_title">Käytä VPN:ää yhdistetyille laitteille</string>
     <string name="tethering_allow_vpn_upstreams_summary">Kun tämä laite käyttää VPN:ää, kaikki yhteyspisteeseen yhdistetyt laitteet käyttävät samaa VPN:ää</string>
     <string name="max_refresh_rate_title">Korkein virkistystaajuus</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Etsi sormenjälkitunnistin tabletin etupuolelta.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Etsi sormenjälkitunnistin laitteesi etupuolelta.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">Etsi sormenjälkitunnistin puhelimesi etupuolelta.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Etsi sormenjälkitunnistin tabletin takapuolelta.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Etsi sormenjälkitunnistin laitteesi takapuolelta.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Etsi sormenjälkitunnistin puhelimesi takapuolelta.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Etsi sormenjälkitunnistin tabletin sivusta.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Etsi sormenjälkitunnistin laitteesi sivusta.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">Etsi sormenjälkitunnistin puhelimesi sivusta.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Kosketa tabletin etupuolen tunnistinta.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Kosketa laitteesi etupuolen tunnistinta.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Kosketa puhelimesi etupuolen tunnistinta.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Kosketa tabletin takapuolen tunnistinta.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Kosketa laitteesi takapuolen tunnistinta.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Kosketa puhelimesi takapuolen tunnistinta.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Kosketa tabletin sivun tunnistinta.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Kosketa laitteesi sivun tunnistinta.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Kosketa puhelimesi sivun tunnistinta.</string>
-    <string name="auto_brightness_one_shot_title">Kertakirkkaussäätö</string>
+    <string name="auto_brightness_one_shot_title">Yhden laukauksen automaattinen kirkkaus</string>
     <string name="auto_brightness_one_shot_summary">Kirkkauden säätö tapahtuu vain sillä hetkellä, kun näyttö kytketään päälle</string>
-    <string name="storage_warning_internal">Varoitus: tämä asetus ei ehkä toimi kunnolla tai voi aiheuttaa tietojen menetyksen, eikä sitä siksi suositella.</string>
+    <string name="storage_warning_internal">Varoitus: tämä asetus ei ehkä toimi kunnolla tai voi aiheuttaa tietojen menetyksen, joten sitä ei suositella.</string>
     <string name="assisted_gps">Käytä avustettua GPS:ää</string>
-    <string name="assisted_gps_summary">Lataa satelliittien avustusdataa internetistä, mikä voi parantaa GPS:n käynnistymistä huomattavasti. Hätäpuheluissa avustettu GPS on aina sallittu.</string>
+    <string name="assisted_gps_summary">Lataa satelliittiavustusdata internetistä, mikä voi nopeuttaa GPS:n käynnistymistä huomattavasti. Hätäpuheluissa avustettu GPS on aina sallittu.</string>
     <string name="battery_technology">Tekniikka</string>
     <string name="battery_health">"Kunto"</string>
     <string name="battery_health_good">"Hyvä"</string>
@@ -87,10 +74,11 @@
     <string name="battery_maximum_capacity">Enimmäiskapasiteetti</string>
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d %%)</string>
     <string name="face_enrolling_close_to_continue">Taita puhelin asennuksen aikana</string>
-    <string name="face_enrolling_close_to_continue_description">Puhelin on taitettava, jotta kasvojentunnistusta voi määrittää tai käyttää</string>
+    <string name="face_enrolling_close_to_continue_description">Puhelin on taitettava, jotta kasvojentunnistus voidaan ottaa käyttöön tai sitä voidaan käyttää</string>
     <string name="face_enrolling_do_it_later">"Tee myöhemmin"</string>
     <string name="status_iccid">ICCID</string>
     <string name="testing_sim_toolkit">SIM-työkalupakki</string>
     <string name="platform_compat_target_sdk_title">Käytössä targetSdkVersion &gt;= <xliff:g id="number" example="29">%d</xliff:g></string>
     <string name="personal_context_title">Henkilökohtaisen kontekstin hallinta</string>
+    <string name="show_dev_countdown_cm">{count, plural, =1 {Olet nyt # askeleen päässä kehittäjäasetusten käyttöönotosta.} other {Olet nyt # askeleen päässä kehittäjäasetusten käyttöönotosta.} }</string>
 </resources>

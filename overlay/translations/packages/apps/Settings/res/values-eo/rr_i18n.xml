@@ -45,6 +45,7 @@
     <string name="night_display_end_time_title">Fina tempo</string>
     <string name="dark_ui_auto_mode_never">Nenio</string>
     <string name="storage_menu_forget">Forgesi</string>
+    <string name="reset_bluetooth_wifi_button_text">Restarigi</string>
     <string name="license_title">Permesilo</string>
     <string name="settings_license_activity_loading">Ŝarĝado</string>
     <string name="settings_safetylegal_activity_loading">Ŝarĝado</string>
@@ -53,17 +54,21 @@
     <string name="languages_settings">Lingvoj</string>
     <string name="phone_language">Lingvoj</string>
     <string name="keyboard_default_layout">Defaŭlte</string>
+    <string name="game_controller_reset_dialog_button">Restarigi</string>
     <string name="pointer_stroke_style_name_black">Nigra</string>
     <string name="pointer_stroke_style_name_none">Nenio</string>
     <string name="gesture_button_done">Farite</string>
     <string name="action_corner_action_none">Nenio</string>
     <string name="modifier_keys_default_summary">Defaŭlte</string>
     <string name="modifier_keys_done">Farite</string>
+    <string name="modifier_keys_reset">Restarigi</string>
     <string name="user_dict_settings_add_dialog_more_options">Pli opcioj</string>
     <string name="user_dict_settings_add_word_option_name">Vorto:</string>
     <string name="user_dict_settings_edit_dialog_title">Redakti vorton</string>
     <string name="experimental_category_title">Eksperimentaĵoj</string>
+    <string name="accessibility_text_reading_confirm_dialog_reset_button">Restarigi</string>
     <string name="accessibility_tutorial_dialog_configure_software_shortcut_type">Pli opcioj</string>
+    <string name="accessibility_text_cursor_blink_rate_reset_button_label">Restarigi</string>
     <string name="accessibility_timeout_default">Defaŭlte</string>
     <string name="accessibility_timeout_10secs">10 sekundoj</string>
     <string name="accessibility_timeout_30secs">30 sekundoj</string>
@@ -73,6 +78,7 @@
     <string name="accessibility_autoclick_medium_title">Meza</string>
     <string name="accessibility_autoclick_long_summary">1 sekundo</string>
     <string name="autoclick_cursor_area_size_dialog_option_default">Defaŭlte</string>
+    <string name="accessibility_vibration_settings_title">Vibrado kaj haptiko</string>
     <string name="captioning_more_options_title">Pli opcioj</string>
     <string name="locale_default">Defaŭlte</string>
     <string name="color_title">Koloro</string>
@@ -82,6 +88,7 @@
     <string name="accessibility_dialog_button_allow">Permesi</string>
     <string name="accessibility_dialog_button_deny">Malpermesi</string>
     <string name="print_menu_item_add_service">Aldoni servon</string>
+    <string name="tts_reset">Restarigi</string>
     <string name="request_manage_credentials_allow">Permesi</string>
     <string name="no_certificate_management_app">Nenio</string>
     <string name="add_account_label">Aldoni konton</string>
@@ -98,6 +105,7 @@
     <string name="user_owner">Posedanto</string>
     <string name="device_dashboard_title">Aparato</string>
     <string name="keywords_app_default">Malfermi per</string>
+    <string name="sim_ringtone_title">Sonoro</string>
     <string name="zen_mode_disabled_by_user">Malŝaltita</string>
     <string name="mode_display_options_section">Montradaj opcioj</string>
     <string name="lock_screen_notifications_title">Privateco</string>
@@ -146,6 +154,8 @@
     <string name="virtual_device_connected">Konektita</string>
     <string name="virtual_device_disconnected">Malkonektita</string>
     <string name="virtual_device_forget_dialog_confirm_button">Forgesi</string>
+    <string name="bluetooth_details_audio_device_type_speaker">Laŭtparolilo</string>
+    <string name="bluetooth_details_audio_device_type_headphones">Kapaŭskultiloj</string>
     <string name="contrast_default">Defaŭlte</string>
     <string name="contrast_medium">Meza</string>
     <string name="contrast_high">Alta</string>

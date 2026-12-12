@@ -5,6 +5,7 @@
     <string name="stylus_screen_off_when_inserted_title">Troi\'r sgrin i ffwrdd</string>
     <string name="stylus_vibrate_title">Dirgrynu</string>
     <string name="popup_camera_tip">Rhybudd</string>
+    <string name="popup_sound_title">Effeithiau sain</string>
     <string name="doze_brightness_adaptive">Disgleirdeb addasedig</string>
     <string name="alert_slider_mode_none">Dim</string>
 </resources>

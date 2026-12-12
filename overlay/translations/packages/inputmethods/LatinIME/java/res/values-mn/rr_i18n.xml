@@ -12,6 +12,12 @@
     <string name="space_trackpad_summary">Курсорыг зөөхийн тулд зайны товчоор шудрах</string>
     <string name="backspace_trackpad">Backspace товчны трекпад</string>
     <string name="backspace_trackpad_summary">Үгийг устгахын тулд backspace товчоор шудрах</string>
+    <string name="swipe_down_for_digits">Тоо харахын тулд доош шударна уу</string>
+    <string name="swipe_down_for_digits_summary">Товчлуур дээр доош шудвал дээрх тоог оруулна</string>
+    <string name="show_clipboard_suggestions">Clipboard санал болгох</string>
+    <string name="show_clipboard_suggestions_summary">Саяхан хуулсан текст болон баталгаажуулах кодуудыг санал болгох</string>
+    <string name="clipboard_suggestion_description"><xliff:g id="text" example="482913">%s</xliff:g>-г буулгах</string>
+    <string name="clipboard_suggestion_sensitive_description">Хуулсан текстийг буулгах</string>
     <string name="show_longpress_hints">Урт дарсан товчны зөвлөмжийг харуулах</string>
     <string name="show_longpress_hints_summary">Дэмжигдсэн товчнуудын урт дарах зөвлөмжийг харуулна</string>
     <string name="show_emoji_key">Эможи товчийг харуулах</string>

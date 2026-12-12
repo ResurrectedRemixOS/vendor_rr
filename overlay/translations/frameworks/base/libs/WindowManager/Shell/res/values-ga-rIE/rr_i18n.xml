@@ -25,6 +25,7 @@
     <string name="manage_windows_text">Bainistigh Windows</string>
     <string name="change_aspect_ratio_text">Athraigh cóimheas gné</string>
     <string name="desktop_mode_layout_menu_snap_text">Athraigh méid</string>
+    <string name="desktop_mode_layout_menu_immersive_button_text">Tumthach</string>
     <string name="desktop_mode_layout_menu_immersive_restore_button_text">Athchóirigh</string>
     <string name="desktop_mode_layout_menu_restore_button_text">Athchóirigh</string>
     <string name="open_by_default_dialog_subheader_text">Roghnaigh conas naisc ghréasáin a oscailt don aip seo</string>

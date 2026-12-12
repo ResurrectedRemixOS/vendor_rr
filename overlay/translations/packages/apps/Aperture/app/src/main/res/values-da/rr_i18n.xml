@@ -33,7 +33,7 @@
     <string name="camera_button_action_title">Handling for kameraknap</string>
     <string name="focus_button_action_title">Handling for fokusknap</string>
     <string name="mute_button_action_title">Handling for lydløsknap</string>
-    <string name="volume_buttons_title">Lydstyrke-knapper</string>
+    <string name="volume_buttons_title">Lydstyrkeknapper</string>
     <string name="volume_buttons_action_title">Handling for lydstyrkeknapper</string>
     <string name="volume_buttons_invert_title">Byt om på lydstyrkeknapper</string>
     <string name="volume_buttons_invert_summary">Byt om på adfærd for lydstyrke op og ned</string>

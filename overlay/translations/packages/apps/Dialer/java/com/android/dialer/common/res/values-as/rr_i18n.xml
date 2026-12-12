@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="content_description_overflow">"অধিক বিকল্প"</string>
+    <string name="snackbar_undo">পূৰ্বাৱস্থালৈ</string>
+    <string name="ok_got_it">ঠিক আছে, বুজি পালোঁ</string>
+</resources>

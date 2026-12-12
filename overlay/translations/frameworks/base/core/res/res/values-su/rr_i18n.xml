@@ -7,12 +7,15 @@
     <string name="ok">Okéh</string>
     <string name="yes">Okéh</string>
     <string name="force_close">Okéh</string>
+    <string name="ringtone_silent">Euweuh</string>
     <string name="dlg_ok">Okéh</string>
     <string name="sync_binding_label">Singkronan</string>
     <string name="action_menu_overflow_description">Opsi leuwih</string>
     <string name="default_audio_route_name" product="default">Telepon</string>
+    <string name="default_audio_route_name_headphones">Headphone</string>
     <string name="media_route_chooser_extended_settings">Sétingan</string>
     <string name="kg_invalid_sim_pin_hint">Ketikkeun PIN anu 4 nika 8 nomer.</string>
     <string name="zen_mode_feature_name">Ulah ngaganggu</string>
     <string name="floating_toolbar_open_overflow_description">Opsi leuwih</string>
+    <string name="keyboard_shortcut_group_applications_music">Musik</string>
 </resources>

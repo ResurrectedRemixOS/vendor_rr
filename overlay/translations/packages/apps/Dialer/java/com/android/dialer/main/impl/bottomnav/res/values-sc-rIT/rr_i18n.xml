@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="tab_title_call_history">Reghentes</string>
+    <string name="tab_title_speed_dial">Preferidos</string>
+    <string name="tab_title_voicemail">Segreteria telefònica</string>
+</resources>

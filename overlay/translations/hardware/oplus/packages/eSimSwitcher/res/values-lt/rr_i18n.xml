@@ -3,5 +3,12 @@
     <string name="esim_settings_title">eSIM nustatymai</string>
     <string name="esim_toggle_title">"„eSIM“ kortelė"</string>
     <string name="esim_toggle_summary">Atsisiųskite ir aktyvinkite operatoriaus profilį, kad galėtumėte naudoti virtualią SIM kortelę</string>
+    <string name="esim_toggle_enabling">Įjungiama eSIM…</string>
+    <string name="esim_toggle_disabling">Išjungiama eSIM…</string>
+    <string name="esim_enable_warning_single">Įjungus eSIM, SIM %1$d bus išjungta. Tęsti?</string>
+    <string name="esim_enable_warning_multiple">Įjungus šias eSIM, visos fizinės SIM kortelės bus išjungtos. Tęsti?</string>
+    <string name="esim_enable_warning_unknown">Įjungus eSIM, fizinės SIM kortelės gali būti išjungtos. Tęsti?</string>
+    <string name="esim_switch_failed">Nepavyko perjungti SIM kortelių. Bandykite dar kartą.</string>
     <string name="esim_toggle_dialog_cancel">"Atšaukti"</string>
+    <string name="esim_toggle_dialog_continue">"Gerai"</string>
 </resources>

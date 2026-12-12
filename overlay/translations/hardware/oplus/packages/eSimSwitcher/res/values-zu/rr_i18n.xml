@@ -3,5 +3,12 @@
     <string name="esim_settings_title">Izilungiselelo ze-eSIM</string>
     <string name="esim_toggle_title">"I-eSIM"</string>
     <string name="esim_toggle_summary">Landa futhi usebenzise iphrofayli yomhlinzeki ukuze usebenzise ikhadi le-SIM elingokomfanekiso</string>
+    <string name="esim_toggle_enabling">Iyavula i-eSIM…</string>
+    <string name="esim_toggle_disabling">Iyavala i-eSIM…</string>
+    <string name="esim_enable_warning_single">Ukunika amandla i-eSIM kuzovala i-SIM %1$d. Qhubeka?</string>
+    <string name="esim_enable_warning_multiple">Ukuvula lezi zi-eSIM kuzovala zonke ii-SIM ezibonakalayo. Qhubeka?</string>
+    <string name="esim_enable_warning_unknown">Ukuvula i-eSIM kungavala ii-SIM ezibonakalayo. Qhubeka?</string>
+    <string name="esim_switch_failed">Asikwazanga ukushintsha ama-SIM. Zama futhi.</string>
     <string name="esim_toggle_dialog_cancel">"Khansela"</string>
+    <string name="esim_toggle_dialog_continue">"KULUNGILE"</string>
 </resources>

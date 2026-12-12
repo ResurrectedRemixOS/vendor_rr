@@ -3,5 +3,12 @@
     <string name="esim_settings_title">eSIM-instellings</string>
     <string name="esim_toggle_title">"e-SIM"</string>
     <string name="esim_toggle_summary">Laai \'n operateurprofiel af en aktiveer dit om \'n virtuele SIM-kaart te gebruik</string>
+    <string name="esim_toggle_enabling">eSIM word aangeskakel…</string>
+    <string name="esim_toggle_disabling">eSIM word afgeskakel…</string>
+    <string name="esim_enable_warning_single">Deur eSIM aan te skakel, word SIM %1$d afgeskakel. Gaan voort?</string>
+    <string name="esim_enable_warning_multiple">Deur hierdie eSIM\'s aan te skakel, word alle fisiese SIM\'s afgeskakel. Gaan voort?</string>
+    <string name="esim_enable_warning_unknown">Deur eSIM aan te skakel, kan fisiese SIM\'s afgeskakel word. Gaan voort?</string>
+    <string name="esim_switch_failed">Kon nie SIM\'s wissel nie. Probeer weer.</string>
     <string name="esim_toggle_dialog_cancel">"Kanselleer"</string>
+    <string name="esim_toggle_dialog_continue">OK</string>
 </resources>

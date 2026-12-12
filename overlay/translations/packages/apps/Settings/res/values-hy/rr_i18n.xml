@@ -68,23 +68,11 @@
     <string name="lockpattern_settings_enable_dots_title">Ցույց տալ նախշի կետերը</string>
     <string name="max_refresh_rate_title">Առավելագույն թարմացման հաճախականություն</string>
     <string name="min_refresh_rate_title">Նվազագույն թարմացման հաճախականություն</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Գտեք մատնահետքի սենսորը ձեր պլանշետի առջևի մասում։</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Գտեք մատնահետքի սենսորը ձեր սարքի առջևի մասում։</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">Գտեք մատնահետքի սենսորը ձեր հեռախոսի առջևի մասում։</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Գտեք մատնահետքի սենսորը ձեր պլանշետի հետևի մասում։</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Գտեք մատնահետքի սենսորը ձեր սարքի հետևի մասում։</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Գտեք մատնահետքի սենսորը ձեր հեռախոսի հետևի մասում։</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Գտեք մատնահետքի սենսորը ձեր պլանշետի կողքին։</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Գտեք մատնահետքի սենսորը ձեր սարքի կողքին։</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">Գտեք մատնահետքի սենսորը ձեր հեռախոսի կողքին։</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Դիպչեք սենսորին ձեր պլանշետի առջևի մասում։</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Դիպչեք սենսորին ձեր սարքի առջևի մասում։</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Դիպչեք սենսորին ձեր հեռախոսի առջևի մասում։</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Դիպչեք սենսորին ձեր պլանշետի հետևի մասում։</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Դիպչեք սենսորին ձեր սարքի հետևի մասում։</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Դիպչեք սենսորին ձեր հեռախոսի հետևի մասում։</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Դիպչեք սենսորին ձեր պլանշետի կողքին։</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Դիպչեք սենսորին ձեր սարքի կողքին։</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Դիպչեք սենսորին ձեր հեռախոսի կողքին։</string>
     <string name="show_navbar_hint_title">Նավիգացիայի հուշում</string>
     <string name="show_navbar_hint_summary">Ցույց տալ նավիգացիայի հուշման գիծը էկրանի ներքևում</string>

@@ -51,23 +51,11 @@
     <string name="tethering_allow_vpn_upstreams_summary">När den här enheten använder ett VPN används samma VPN av alla enheter som är anslutna till hotspoten</string>
     <string name="max_refresh_rate_title">Högsta uppdateringsfrekvens</string>
     <string name="min_refresh_rate_title">Lägsta uppdateringsfrekvens</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Hitta fingeravtryckssensorn på framsidan av surfplattan.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Hitta fingeravtryckssensorn på framsidan av enheten.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">Hitta fingeravtryckssensorn på framsidan av telefonen.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Hitta fingeravtryckssensorn på baksidan av surfplattan.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Hitta fingeravtryckssensorn på baksidan av enheten.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Hitta fingeravtryckssensorn på baksidan av telefonen.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Hitta fingeravtryckssensorn på sidan av surfplattan.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Hitta fingeravtryckssensorn på sidan av enheten.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">Hitta fingeravtryckssensorn på sidan av telefonen.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Rör sensorn på framsidan av surfplattan.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Rör sensorn på framsidan av enheten.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Rör sensorn på framsidan av telefonen.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Rör sensorn på baksidan av surfplattan.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Rör sensorn på baksidan av enheten.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Rör sensorn på baksidan av telefonen.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Rör sensorn på sidan av surfplattan.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Rör sensorn på sidan av enheten.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Rör sensorn på sidan av telefonen.</string>
     <string name="show_navbar_hint_title">Navigeringstips</string>
     <string name="show_navbar_hint_summary">Visa fältet med navigeringstips längst ned på skärmen</string>

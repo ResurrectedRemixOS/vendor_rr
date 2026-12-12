@@ -28,6 +28,7 @@
     <string name="manage_windows_text">Rheoli Ffenestri</string>
     <string name="change_aspect_ratio_text">Newid cymhareb agwedd</string>
     <string name="desktop_mode_layout_menu_snap_text">Ailfeintio</string>
+    <string name="desktop_mode_layout_menu_immersive_button_text">Trochol</string>
     <string name="desktop_mode_layout_menu_immersive_restore_button_text">Adfer</string>
     <string name="desktop_mode_layout_menu_maximize_button_text">Mwyhau</string>
     <string name="desktop_mode_layout_menu_restore_button_text">Adfer</string>

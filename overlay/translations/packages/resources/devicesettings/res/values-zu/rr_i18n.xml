@@ -135,7 +135,7 @@
     <string name="popup_sound_mofa">"Umlingo"</string>
     <string name="popup_sound_jijia">I-Mecha</string>
     <string name="popup_sound_chilun">I-Gearwheel</string>
-    <string name="popup_sound_cangmen">Isicabha sekhabhethi</string>
+    <string name="popup_sound_cangmen">Umnyango wekebe</string>
     <string name="doze_brightness_title">Ukukhanya okuhlala kukhona</string>
     <string name="doze_brightness_summary">Imodi ye-<xliff:g id="mode" example="Low brightness">%s</xliff:g> ivuliwe</string>
     <string name="doze_brightness_low">Ukukhanya okuphansi</string>

@@ -12,6 +12,12 @@
     <string name="space_trackpad_summary">Cursor ရွှေ့ရန် spacebar ပေါ်တွင် ပွတ်ဆွဲပါ</string>
     <string name="backspace_trackpad">Backspace trackpad</string>
     <string name="backspace_trackpad_summary">စကားလုံးများ ဖျက်ရန် backspace ခလုတ်ပေါ်တွင် ပွတ်ဆွဲပါ</string>
+    <string name="swipe_down_for_digits">နံပါတ်များအတွက် အောက်သို့ပွတ်ပါ</string>
+    <string name="swipe_down_for_digits_summary">ကီးတစ်ခုပေါ်တွင် အောက်သို့ပွတ်၍ ၎င်းပေါ်ရှိ နံပါတ်ကို ရိုက်ပါ</string>
+    <string name="show_clipboard_suggestions">Clipboard အကြံပြုချက်များ</string>
+    <string name="show_clipboard_suggestions_summary">မကြာသေးမီက ကူးထားသော စာသားနှင့် အတည်ပြုကုဒ်များကို အကြံပြုရန်</string>
+    <string name="clipboard_suggestion_description"><xliff:g id="text" example="482913">%s</xliff:g> ကို ကူးထည့်ရန်</string>
+    <string name="clipboard_suggestion_sensitive_description">ကူးထားသော စာသားကို ကူးထည့်ရန်</string>
     <string name="show_longpress_hints">ခလုတ်ကို ဖိထားသည့် အရိပ်အမြွက်များ ပြရန်</string>
     <string name="show_longpress_hints_summary">ထောက်ပံ့သော ခလုတ်များအတွက် ဖိထားသည့် အရိပ်အမြွက်များ ပြသည်</string>
     <string name="show_emoji_key">Emoji ခလုတ် ပြရန်</string>

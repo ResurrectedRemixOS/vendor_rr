@@ -5,7 +5,6 @@
     <string name="security_settings_fingerprint_enroll_introduction_message_unlock_disabled" product="default">Imprea s\'imprenta tua de pòddighes pro isblocare su telèfono o aprovare is còmporas.\n\nNota: non podes impreare s\'imprenta digitale pro isblocare custu dispositivu. Pro àteras informatziones, cuntata a s\'amministradore de s\'organizatzione tua.</string>
     <string name="setup_fingerprint_enroll_enrolling_skip_message" product="default">As seberadu de impreare s\'imprenta de pòddighe comente a manera pro isblocare su telèfonu tuo. Si brincas immoe, t\'at a tocare de ddu cunfigurare luego. Sa cunfiguratzione at a istentare prus o mancu unu minutu.</string>
     <string name="status_number" product="default">Nùmeru de telèfonu</string>
-    <string name="main_clear_button_text" product="tablet">Cantzella totu is datos</string>
     <string name="main_clear_button_text" product="default">Cantzella totu is datos</string>
     <string name="top_intro_region_title" product="default">Su sèberu de una regione càmbiat comente su telèfonu tuo mustrat s\'ora, is datas, sa temperadura e àteru</string>
     <string name="private_space_fingerprint_enroll_introduction_footer_message" product="default">S\'ispàtziu riservadu tuo podet èssere isblocadu cando non boles, pro esèmpiu si una persone acùrtziat su telèfonu a su pòddighe tuo.</string>

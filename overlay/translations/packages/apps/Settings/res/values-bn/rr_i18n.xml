@@ -55,8 +55,8 @@
     <string name="max_refresh_rate_title">সর্বোচ্চ রিফ্রেশ রেট</string>
     <string name="show_navbar_hint_title">নেভিগেশন ইঙ্গিত</string>
     <string name="show_navbar_hint_summary">স্ক্রিনের নিচে নেভিগেশন ইঙ্গিত বার দেখান</string>
-    <string name="auto_brightness_one_shot_title">একবারের স্বয়ংক্রিয় উজ্জ্বলতা</string>
-    <string name="auto_brightness_one_shot_summary">স্ক্রিন চালু হওয়ার মুহূর্তেই শুধু উজ্জ্বলতা সমন্বয় হবে</string>
+    <string name="auto_brightness_one_shot_title">এক শট স্বয়ংক্রিয় উজ্জ্বলতা</string>
+    <string name="auto_brightness_one_shot_summary">উজ্জ্বলতা সামঞ্জস্য শুধুমাত্র স্ক্রীন চালু করার মুহুর্তে ঘটবে</string>
     <string name="data_usage_app_restrict_all">নেটওয়ার্ক অ্যাক্সেসের অনুমতি দিন</string>
     <string name="data_usage_app_restrict_all_summary">নেটওয়ার্ক ব্যবহার চালু করুন</string>
     <string name="data_usage_app_restrict_wifi">"ওয়াই-ফাই ডেটা"</string>

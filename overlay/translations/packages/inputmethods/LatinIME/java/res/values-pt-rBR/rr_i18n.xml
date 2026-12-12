@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="swipe_down_for_digits">Deslize para baixo para números</string>
+    <string name="swipe_down_for_digits_summary">Deslize para baixo em uma tecla para digitar o número mostrado nela</string>
+    <string name="show_clipboard_suggestions">Sugestões da área de transferência</string>
+    <string name="show_clipboard_suggestions_summary">Sugerir textos copiados recentemente e códigos de verificação</string>
+    <string name="clipboard_suggestion_description">Colar <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Colar texto copiado</string>
+</resources>

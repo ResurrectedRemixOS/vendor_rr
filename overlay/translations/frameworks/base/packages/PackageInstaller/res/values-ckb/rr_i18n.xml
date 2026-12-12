@@ -6,13 +6,8 @@
     <string name="title_restore_error_less_storage">شوێنی بیرگە بەس نییە</string>
     <string name="title_restore_error_offline">هێڵت نییە</string>
     <string name="title_restore_error_generic">هەڵەیەک ڕوویدا</string>
-    <string name="message_external_source_blocked" product="tablet">بۆ پاراستنی تۆ، لە ئێستادا ڕێگە بە تابلێتەکەت نادرێت ئەپی نەناسراو لەم سەرچاوەیەوە دابەزێنێت. دەتوانیت ئەمە لە ڕێکخستنەکاندا بگۆڕیت.</string>
-    <string name="message_external_source_blocked" product="tv">بۆ پاراستنی تۆ، لە ئێستادا ڕێگە بە تەلەفزیۆنەکەت نادرێت ئەپی نەناسراو لەم سەرچاوەیەوە دابەزێنێت. دەتوانیت ئەمە لە ڕێکخستنەکاندا بگۆڕیت.</string>
-    <string name="message_external_source_blocked" product="watch">بۆ پاراستنی تۆ، لە ئێستادا ڕێگە بە کاتژمێرەکەت نادرێت ئەپی نەناسراو لەم سەرچاوەیەوە دابەزێنێت. دەتوانیت ئەمە لە ڕێکخستنەکاندا بگۆڕیت.</string>
     <string name="message_external_source_blocked" product="default">بۆ پاراستنی تۆ، لە ئێستادا ڕێگە بە تەلەفۆنەکەت نادرێت ئەپی نەناسراو لەم سەرچاوەیەوە دابەزێنێت. دەتوانیت ئەمە لە ڕێکخستنەکاندا بگۆڕیت.</string>
     <string name="message_anonymous_source_warning" product="default">تەلەفۆن و داتای کەسیت زیاتر بەرەوڕووی هێرشی ئەپە نەناسراوەکان دەبنەوە. بە دابەزاندنی ئەم ئەپە، ڕازی دەبیت بەوەی خۆت بەرپرسیاری لە هەر زیانێک بۆ سەر تەلەفۆنەکەت یان لەدەستچوونی داتاکان کە بەهۆی بەکارهێنانیەوە ڕووبدات.</string>
-    <string name="message_anonymous_source_warning" product="tablet">تابلێت و داتای کەسیت زیاتر بەرەوڕووی هێرشی ئەپە نەناسراوەکان دەبنەوە. بە دابەزاندنی ئەم ئەپە، ڕازی دەبیت بەوەی خۆت بەرپرسیاری لە هەر زیانێک بۆ سەر تابلێتەکەت یان لەدەستچوونی داتاکان کە بەهۆی بەکارهێنانیەوە ڕووبدات.</string>
-    <string name="message_anonymous_source_warning" product="tv">تەلەفزیۆن و داتای کەسیت زیاتر بەرەوڕووی هێرشی ئەپە نەناسراوەکان دەبنەوە. بە دابەزاندنی ئەم ئەپە، ڕازی دەبیت بەوەی خۆت بەرپرسیاری لە هەر زیانێک بۆ سەر تەلەفزیۆنەکەت یان لەدەستچوونی داتاکان کە بەهۆی بەکارهێنانیەوە ڕووبدات.</string>
     <string name="message_restore_error_offline">بۆ گەڕاندنەوەی ئەم ئەپە، هێڵی ئینتەرنێتەکەت بپشکنە و دووبارە هەوڵبدەرەوە</string>
     <string name="message_restore_error_installer_disabled">بۆ گەڕاندنەوەی ئەم ئەپە، <xliff:g id="installername" example="App Store">%1$s</xliff:g> لە ڕێکخستنەکاندا چالاک بکە</string>
     <string name="message_restore_error_generic">کێشەیەک ڕوویدا لە کاتی هەوڵدان بۆ گەڕاندنەوەی ئەم ئەپە</string>

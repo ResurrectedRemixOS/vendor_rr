@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="swipe_down_for_digits">Rrëshqit poshtë për numra</string>
+    <string name="swipe_down_for_digits_summary">Rrëshqit poshtë te një tast për të shkruar numrin që shfaqet mbi të</string>
+    <string name="show_clipboard_suggestions">Sugjerime nga e kopjuara</string>
+    <string name="show_clipboard_suggestions_summary">Sugjero tekstin e kopjuar së fundmi dhe kodet e verifikimit</string>
+    <string name="clipboard_suggestion_description">Ngjit <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Ngjit tekstin e kopjuar</string>
     <string name="enable_split_keyboard_summary">Vetëm në orientim horizontal</string>
     <string name="split_keyboard_duplicate_keys">Dyfisho tastet qendrore</string>
     <string name="split_keyboard_duplicate_keys_summary">Shfaq tastet afër mesit në të dyja anët</string>

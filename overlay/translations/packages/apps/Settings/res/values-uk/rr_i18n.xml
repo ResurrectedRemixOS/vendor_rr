@@ -52,14 +52,8 @@
     <string name="tethering_allow_vpn_upstreams_summary">Коли цей пристрій використовує VPN, усі пристрої, підключені до точки доступу, використовуватимуть той самий VPN</string>
     <string name="max_refresh_rate_title">Максимальна частота оновлення</string>
     <string name="min_refresh_rate_title">Мінімальна частота оновлення</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Торкніться сенсора на передній панелі планшета.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Торкніться сенсора на передній панелі пристрою.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Торкніться сенсора на передній панелі телефону.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Торкніться сенсора на задній панелі планшета.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Торкніться сенсора на задній панелі пристрою.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Торкніться сенсора на задній панелі телефону.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Торкніться сенсора на боковій грані планшета.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Торкніться сенсора на боковій грані пристрою.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Торкніться сенсора на боковій грані телефону.</string>
     <string name="auto_brightness_one_shot_title">Автояскравість одного знімка</string>
     <string name="auto_brightness_one_shot_summary">Регулювання яскравості відбудеться тільки в той момент, коли екран увімкнено</string>

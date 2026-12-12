@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="add_to_contacts">Контакт өстәү</string>
+    <string name="send_a_message">Язу</string>
+    <string name="not_spam">Спам түгел</string>
+    <string name="unblock_number">Блоктан алу</string>
+    <string name="copy_number">Номерны күчереп алу</string>
+</resources>

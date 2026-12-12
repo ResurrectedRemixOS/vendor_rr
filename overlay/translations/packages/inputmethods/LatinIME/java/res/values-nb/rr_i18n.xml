@@ -10,6 +10,12 @@
     <string name="space_trackpad_summary">Sveip på mellomromstasten for å flytte markøren</string>
     <string name="backspace_trackpad">Styreflate på slettetasten</string>
     <string name="backspace_trackpad_summary">Sveip på slettetasten for å slette ord</string>
+    <string name="swipe_down_for_digits">Sveip ned for tall</string>
+    <string name="swipe_down_for_digits_summary">Sveip ned på en tast for å skrive inn tallet som vises på den</string>
+    <string name="show_clipboard_suggestions">Forslag til utklippstavle</string>
+    <string name="show_clipboard_suggestions_summary">Foreslå nylig kopiert tekst og bekreftelseskoder</string>
+    <string name="clipboard_suggestion_description">Lim inn <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Lim inn kopiert tekst</string>
     <string name="show_longpress_hints">Vis hint for langt trykk på taster</string>
     <string name="show_longpress_hints_summary">Viser hint for langt trykk på støttede taster</string>
     <string name="show_emoji_key">Vis emoji-tast</string>

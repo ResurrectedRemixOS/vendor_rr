@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="pulse_length_blink">閃爍</string>
     <string name="live_display_color_profile_preview">"顏色預覽"</string>
     <string name="status_bar_battery_style_dotted_circle">虛線圓圈</string>
     <string name="status_bar_brightness_slider_position_top">頂部</string>

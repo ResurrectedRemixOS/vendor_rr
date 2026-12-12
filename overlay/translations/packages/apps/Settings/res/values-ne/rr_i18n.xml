@@ -68,23 +68,11 @@
     <string name="lockpattern_settings_enable_dots_title">ढाँचाका थोप्लाहरू देखाउनुहोस्</string>
     <string name="max_refresh_rate_title">उच्चतम रिफ्रेस दर</string>
     <string name="min_refresh_rate_title">न्यूनतम रिफ्रेस दर</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">तपाईंको ट्याब्लेटको अगाडिपट्टि फिंगरप्रिन्ट सेन्सर खोज्नुहोस्।</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">तपाईंको डिभाइसको अगाडिपट्टि फिंगरप्रिन्ट सेन्सर खोज्नुहोस्।</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">तपाईंको फोनको अगाडिपट्टि फिंगरप्रिन्ट सेन्सर खोज्नुहोस्।</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">तपाईंको ट्याब्लेटको पछाडिपट्टि फिंगरप्रिन्ट सेन्सर खोज्नुहोस्।</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">तपाईंको डिभाइसको पछाडिपट्टि फिंगरप्रिन्ट सेन्सर खोज्नुहोस्।</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">तपाईंको फोनको पछाडिपट्टि फिंगरप्रिन्ट सेन्सर खोज्नुहोस्।</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">तपाईंको ट्याब्लेटको छेउमा फिंगरप्रिन्ट सेन्सर खोज्नुहोस्।</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">तपाईंको डिभाइसको छेउमा फिंगरप्रिन्ट सेन्सर खोज्नुहोस्।</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">तपाईंको फोनको छेउमा फिंगरप्रिन्ट सेन्सर खोज्नुहोस्।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">तपाईंको ट्याब्लेटको अगाडिपट्टिको सेन्सर छुनुहोस्।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">तपाईंको डिभाइसको अगाडिपट्टिको सेन्सर छुनुहोस्।</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">तपाईंको फोनको अगाडिपट्टिको सेन्सर छुनुहोस्।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">तपाईंको ट्याब्लेटको पछाडिपट्टिको सेन्सर छुनुहोस्।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">तपाईंको डिभाइसको पछाडिपट्टिको सेन्सर छुनुहोस्।</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">तपाईंको फोनको पछाडिपट्टिको सेन्सर छुनुहोस्।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">तपाईंको ट्याब्लेटको छेउको सेन्सर छुनुहोस्।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">तपाईंको डिभाइसको छेउको सेन्सर छुनुहोस्।</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">तपाईंको फोनको छेउको सेन्सर छुनुहोस्।</string>
     <string name="show_navbar_hint_title">नेभिगेसन संकेत</string>
     <string name="show_navbar_hint_summary">स्क्रिनको तलपट्टि नेभिगेसन संकेत पट्टी देखाउनुहोस्</string>

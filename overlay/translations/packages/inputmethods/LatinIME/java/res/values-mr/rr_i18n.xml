@@ -11,6 +11,12 @@
     <string name="space_trackpad_summary">कर्सर हलवण्यासाठी स्पेस बारवर स्वाइप करा</string>
     <string name="backspace_trackpad">बॅकस्पेस की ट्रॅकपॅड</string>
     <string name="backspace_trackpad_summary">शब्द हटवण्यासाठी बॅकस्पेस कीवर स्वाइप करा</string>
+    <string name="swipe_down_for_digits">खाली स्वाइप करून नंबर दाखवा</string>
+    <string name="swipe_down_for_digits_summary">कीवर खाली स्वाइप करून त्यावर दाखवलेला नंबर टाइप करा</string>
+    <string name="show_clipboard_suggestions">क्लिपबोर्ड सूचना</string>
+    <string name="show_clipboard_suggestions_summary">अलीकडे कॉपी केलेला मजकूर आणि पडताळणी कोड सुचवा</string>
+    <string name="clipboard_suggestion_description"><xliff:g id="text" example="482913">%s</xliff:g> पेस्ट करा</string>
+    <string name="clipboard_suggestion_sensitive_description">कॉपी केलेला मजकूर पेस्ट करा</string>
     <string name="show_longpress_hints">लाँग-प्रेस की सूचना दाखवा</string>
     <string name="show_longpress_hints_summary">समर्थित कीसाठी लाँग-प्रेस सूचना दाखवते</string>
     <string name="show_emoji_key">इमोजी की दाखवा</string>

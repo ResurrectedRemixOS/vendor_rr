@@ -58,6 +58,8 @@
     <string name="hardware_keys_double_tap_title">Падвойны націск</string>
     <string name="hardware_keys_action_launch_camera">Запуск камеры</string>
     <string name="hardware_keys_action_kill_app">Закрыць праграму на пярэднім плане</string>
+    <string name="hardware_keys_action_partial_screenshot">Частковы здымак экрана</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Пераключаць рэжым званка</string>
     <string name="camera_launch_title">Запуск камеры</string>
     <string name="volbtn_music_controls_summary">Перамотка трэкаў доўгім націскам клавіш гучнасці, калі экран выключаны</string>
     <string name="volbtn_cursor_control_on">Гучнасць больш/меньш перасоўвае курсор улева/управа</string>
@@ -73,14 +75,14 @@
     <string name="navigation_bar_home_double_tap_title">Дзеянне двайнога націску «Галоўны экран»</string>
     <string name="navigation_bar_edge_long_swipe_title">Дзеянне доўгага свайпу па краі</string>
     <string name="power_menu_items_title">Элементы меню кнопкі сілкавання</string>
-    <string name="power_menu_screenshot_summary">Утрымлівайце, каб вылучыць вобласць для здымка 
+    <string name="power_menu_screenshot_summary">Утрымлівайце, каб вылучыць вобласць для здымка
  экрана</string>
     <string name="power_menu_bug_report_title">"Справаздача пра памылкі"</string>
     <string name="power_menu_bug_report_devoptions_unavailable">Справаздачы пра памылкі адключаны, бо не ўключаны параметры распрацоўшчыка</string>
     <string name="power_menu_bug_report_unavailable_for_user">Справаздачы пра памылкі адключаны для карыстальнікаў, якія не з\'яўляюцца асноўнымі.</string>
     <string name="power_menu_advanced_restart_title">Варыянты перазагрузкі</string>
     <string name="power_menu_advanced_restart_summary">Калі прылада разблакавана, у меню сілкавання даступны опцыі перазагрузкі ў рэжым аднаўлення і ў загрузнік</string>
-    <string name="power_menu_emergency_affordance_enabled">Экстранны выклік уключаны</string>
+    <string name="power_menu_emergency_affordance_enabled">Экстранаму ўключана</string>
     <string name="camera_double_tap_power_gesture_title">Двойчы націсніце кнопку сілкавання для камеры</string>
     <string name="camera_double_tap_power_gesture_desc">Хутка адкрываць камеру без разблакіроўкі экрана</string>
     <string name="torch_long_press_power_gesture_title">Доўгі нац. для укл. ліхтарыка</string>
@@ -136,7 +138,7 @@
     <string name="network_traffic_settings_title">Індыкатар сеткавага трафіку</string>
     <string name="network_traffic_mode_down">Толькі ўваходны трафік</string>
     <string name="network_traffic_position_title">Пазіцыя</string>
-    <string name="network_traffic_autohide_summary">Хаваць манітор трафіку, калі няма актыўнасці</string>
+    <string name="network_traffic_autohide_summary">Ніжэй за хуткасць, зададзеную тут</string>
     <string name="network_traffic_hide_arrows">Схаваць стрэлкі</string>
     <string name="network_traffic_hide_arrows_summary">Хаваць стрэлкі напрамку выгрузкі і загрузкі</string>
     <string name="network_traffic_units_kilobits">Кілабіт у секунду (кБ/с)</string>
@@ -189,7 +191,7 @@
     <string name="touchscreen_gesture_action_browser">Адкрыць браузэр</string>
     <string name="touchscreen_gesture_action_email">Прагляд эл. пошты</string>
     <string name="touchscreen_gesture_action_messages">Прагляд паведамленняў</string>
-    <string name="touchscreen_gesture_action_play_pause_music">Прайграць/прыпыніць музыку</string>
+    <string name="touchscreen_gesture_action_play_pause_music">Прайграванне/паўза музыкі</string>
     <string name="touchscreen_gesture_action_previous_track">Перайсці да папярэдняга трэка</string>
     <string name="touchscreen_gesture_action_next_track">Перайсці да наступнага трэка</string>
     <string name="touchscreen_gesture_action_ambient_display">Паказваць Актыўны экран</string>

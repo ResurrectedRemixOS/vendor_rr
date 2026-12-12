@@ -2,7 +2,7 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="user_rejected_calendar_write_permission_lineage">Kalender vajab korrektseks toimimiseks kalendri lugemis- ja kirjutamisõigusi. Palun proovi uuesti.</string>
     <string name="preferences_menu_about_lineage">Kalendri teave</string>
-    <string name="week_start_locale_default">Keele vaikeseade</string>
+    <string name="week_start_locale_default">"Lokaadi vaikeseade"</string>
     <string name="preferences_staggered_display_title">Nihutatud kuvamine</string>
     <string name="preferences_staggered_display_summary">Kuva kattuvad sündmused nihutatud paigutuses</string>
     <string name="cal_export_error">Sündmuse eksportimine ebaõnnestus</string>

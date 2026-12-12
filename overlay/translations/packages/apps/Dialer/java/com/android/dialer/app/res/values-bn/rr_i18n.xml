@@ -7,7 +7,7 @@
     <string name="incall_vibrate_hangup_title">কল কাটলে ভাইব্রেট করুন</string>
     <string name="incall_vibrate_45_title">প্রতি মিনিটে ভাইব্রেট করুন</string>
     <string name="incall_vibrate_45_summary">প্রতিটি মিনিটের ৪৫ সেকেন্ডে আউটগোয়িং কলের সময় ভাইব্রেট হবে</string>
-    <string name="incall_dnd_dialog_message">বিরক্ত করবে না চালু করতে, ফোন অ্যাপকে বিরক্ত করবে না অবস্থা নিয়ন্ত্রণের অনুমতি দিতে হবে।\nঅনুগ্রহ করে অনুমতি দিন।</string>
+    <string name="incall_dnd_dialog_message">বিরক্ত করবে না চালু করতে, Phone অ্যাপকে বিরক্ত করবে না অবস্থা নিয়ন্ত্রণের অনুমতি দিতে হবে।\nঅনুগ্রহ করে অনুমতি দিন।</string>
     <string name="allow">"অনুমতি দিন"</string>
     <string name="deny">"অস্বীকার করুন"</string>
     <string name="call_recording_category_title">কল রেকর্ডিং</string>

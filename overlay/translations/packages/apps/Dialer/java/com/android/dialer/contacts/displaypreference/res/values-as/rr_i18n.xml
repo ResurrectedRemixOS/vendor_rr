@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="display_options_sort_list_by">"এই অনুসৰি সজাওক"</string>
+    <string name="display_options_sort_by_given_name">"প্ৰথম নাম"</string>
+    <string name="display_options_sort_by_family_name">"অন্তিম নাম"</string>
+    <string name="display_options_view_names_as">"নামৰ ফৰ্মেট"</string>
+    <string name="display_options_view_given_name_first">"প্ৰথম নামটো প্ৰথমতে"</string>
+    <string name="display_options_view_family_name_first">"অন্তিম নামটো প্ৰথমে"</string>
+</resources>

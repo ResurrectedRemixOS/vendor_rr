@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">भिडियो गति सुधार</string>
+    <string name="memc_summary">MEMC मा आधारित भिडियो फ्रेम इन्टरपोलेसन प्रविधिले एनिमेसनलाई अझ सहज बनाउँछ।</string>
+    <string name="memc_supported_apps">समर्थित एपहरू</string>
+    <string name="memc_effect">अप्टिमाइजेसन प्रभाव</string>
+    <string name="memc_effect_60">६० fps मा बढाउनुहोस्</string>
+    <string name="memc_effect_120">१२० fps मा बढाउनुहोस्</string>
+    <string name="memc_effect_120_summary">अझ सहज डिस्प्ले तर बढी पावर खपत</string>
+    <string name="memc_apps_empty">तिनमा भिडियो चलाउँदा भिडियो गति सुधार सक्रिय भएपछि एपहरू यहाँ देखिनेछन्।</string>
+    <string name="memc_starting">मोसन ग्राफिक्स स्मुदिङ सक्रिय गर्दै</string>
+    <string name="memc_starting_120">हाइपर मोसन स्मुदिङ सक्रिय गर्दै</string>
+    <string name="memc_footer">पूर्ण स्क्रिन ल्यान्डस्केपमा भिडियो चलाउँदा काम गर्छ। ब्याट्री खपत बढ्नेछ।</string>
+</resources>

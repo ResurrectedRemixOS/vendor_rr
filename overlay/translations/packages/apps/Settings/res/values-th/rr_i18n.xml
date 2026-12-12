@@ -50,23 +50,11 @@
     <string name="tethering_allow_vpn_upstreams_title">ใช้ VPN สำหรับอุปกรณ์ที่เชื่อมต่อ</string>
     <string name="tethering_allow_vpn_upstreams_summary">เมื่ออุปกรณ์นี้ใช้ VPN อุปกรณ์ทั้งหมดที่เชื่อมต่อกับฮอตสปอตจะใช้ VPN เดียวกัน</string>
     <string name="max_refresh_rate_title">อัตราการรีเฟรชสูงสุด</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">ระบุตำแหน่งเซนเซอร์ลายนิ้วมือที่ด้านหน้าของแท็บเล็ต</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">ระบุตำแหน่งเซนเซอร์ลายนิ้วมือที่ด้านหน้าของอุปกรณ์</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">ระบุตำแหน่งเซนเซอร์ลายนิ้วมือที่ด้านหน้าของโทรศัพท์</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">ระบุตำแหน่งเซนเซอร์ลายนิ้วมือที่ด้านหลังของแท็บเล็ต</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">ระบุตำแหน่งเซนเซอร์ลายนิ้วมือที่ด้านหลังของอุปกรณ์</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">ระบุตำแหน่งเซนเซอร์ลายนิ้วมือที่ด้านหลังของโทรศัพท์</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">ระบุตำแหน่งเซนเซอร์ลายนิ้วมือที่ด้านข้างของแท็บเล็ต</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">ระบุตำแหน่งเซนเซอร์ลายนิ้วมือที่ด้านข้างของอุปกรณ์</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">ระบุตำแหน่งเซนเซอร์ลายนิ้วมือที่ด้านข้างของโทรศัพท์</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">แตะเซนเซอร์ที่ด้านหน้าของแท็บเล็ต</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">แตะเซนเซอร์ที่ด้านหน้าของอุปกรณ์</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">แตะเซนเซอร์ที่ด้านหน้าของโทรศัพท์</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">แตะเซนเซอร์ที่ด้านหลังของแท็บเล็ต</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">แตะเซนเซอร์ที่ด้านหลังของอุปกรณ์</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">แตะเซนเซอร์ที่ด้านหลังของโทรศัพท์</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">แตะเซนเซอร์ที่ด้านข้างของแท็บเล็ต</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">แตะเซนเซอร์ที่ด้านข้างของอุปกรณ์</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">แตะเซนเซอร์ที่ด้านข้างของโทรศัพท์</string>
     <string name="show_navbar_hint_title">คำแนะนำการนำทาง</string>
     <string name="show_navbar_hint_summary">แสดงแถบคำแนะนำการนำทางที่ด้านล่างของหน้าจอ</string>

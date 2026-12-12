@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Förbättring av videorörelse</string>
+    <string name="memc_summary">Videobildinterpolation baserad på MEMC gör animationer jämnare.</string>
+    <string name="memc_supported_apps">Støttade appar</string>
+    <string name="memc_effect">Optimeringseffekt</string>
+    <string name="memc_effect_60">Höj till 60 fps</string>
+    <string name="memc_effect_120">Höj till 120 fps</string>
+    <string name="memc_effect_120_summary">Jämnare bild men högre energiförbrukning</string>
+    <string name="memc_apps_empty">Appar visas här när förbättring av videorörelse har aktiverats medan en video spelas upp i dem.</string>
+    <string name="memc_starting">Aktiverar utjämning av rörelsegrafik</string>
+    <string name="memc_starting_120">Aktiverar Hyper-utjämning av rörelse</string>
+    <string name="memc_footer">Fungerar när videor spelas upp i helskärm i liggande läge. Batteriförbrukningen ökar.</string>
+</resources>

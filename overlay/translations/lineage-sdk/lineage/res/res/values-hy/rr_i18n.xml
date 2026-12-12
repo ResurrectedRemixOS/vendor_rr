@@ -40,7 +40,7 @@
     <string name="accessibility_quick_settings_live_display_auto">LiveDisplay․ ավտոմատ ռեժիմ։</string>
     <string name="accessibility_quick_settings_live_display_day">LiveDisplay․ ցերեկային ռեժիմ։</string>
     <string name="accessibility_quick_settings_live_display_night">LiveDisplay․ գիշերային ռեժիմ։</string>
-    <string name="accessibility_quick_settings_live_display_outdoor">LiveDisplay․ արտաքին ռեժիմ։</string>
+    <string name="accessibility_quick_settings_live_display_outdoor">LiveDisplay՝ արտաքին լուսավորության ռեժիմ։</string>
     <string name="accessibility_quick_settings_live_display_changed_off">LiveDisplay-ն անջատվեց։</string>
     <string name="accessibility_quick_settings_live_display_changed_auto">LiveDisplay-ը փոխվեց ավտոմատ ռեժիմի։</string>
     <string name="accessibility_quick_settings_live_display_changed_day">LiveDisplay-ը փոխվեց ցերեկային ռեժիմի։</string>
@@ -51,12 +51,12 @@
     <string name="permlab_manageRemotePrefs">կառավարել հեռակա կարգավորումները</string>
     <string name="permdesc_manageRemotePrefs">Թույլատրում է հավելվածին կառավարել հեռակա կարգավորումները</string>
     <string name="build_date">Կառուցման ամսաթիվ</string>
-    <string name="lineage_api_level">Resurrected Remix-ի API մակարդակ</string>
+    <string name="lineage_api_level">Resurrected Remix API մակարդակ</string>
     <string name="lineage_updates">Resurrected Remix-ի թարմացումներ</string>
     <string name="lineage_version">Resurrected Remix-ի տարբերակ</string>
     <string name="lineage_vendor_security_patch">Վաճառողի անվտանգության թարմացման մակարդակ</string>
     <string name="unknown">"Անհայտ"</string>
-    <string name="app_killed_message">Հավելվածը փակվել է</string>
+    <string name="app_killed_message">Հավելվածն ավարտվեց</string>
     <string name="kilobitspersecond_short">կբ/վ</string>
     <string name="megabitspersecond_short">Մբ/վ</string>
     <string name="kilobytespersecond_short">կԲ/վ</string>
@@ -66,8 +66,8 @@
     <string name="permdesc_trustInterface">Թույլատրում է հավելվածին ցուցադրել Trust զգուշացումներ և առաջարկություններ</string>
     <string name="trust_notification_channel">Trust ծանուցումներ</string>
     <string name="trust_notification_title_security">Trust • Համակարգի անվտանգություն</string>
-    <string name="trust_notification_content_selinux">SELinux-ն չի կիրառվում, ձեր անվտանգությունը թուլացել է</string>
-    <string name="trust_notification_content_keys">Այս կառուցումը ստորագրվել է հանրային բանալիներով</string>
+    <string name="trust_notification_content_selinux">SELinux-ն ակտիվ չէ, ձեր անվտանգությունը թուլացել է</string>
+    <string name="trust_notification_content_keys">Այս build-ը ստորագրված է հանրային բանալիներով</string>
     <string name="trust_notification_title_onboarding">Ծանոթացեք Trust-ին</string>
     <string name="trust_notification_content_onboarding">Իմացեք, թե ինչպես ապահովել ձեր սարքի անվտանգությունը</string>
     <string name="trust_notification_action_manage">Կառավարել ծանուցումները</string>
@@ -76,6 +76,6 @@
     <string name="charging_control_notification_cancel_once">"Չեղարկել"</string>
     <string name="charging_control_notification_content_limit">Մարտկոցը կլիցքավորվի մինչև %1$d%%</string>
     <string name="charging_control_notification_content_limit_reached">Մարտկոցը լիցքավորված է մինչև %1$d%%</string>
-    <string name="charging_control_notification_content_target">Մարտկոցը կլիցքավորվի լրիվ՝ %1$s-ին</string>
+    <string name="charging_control_notification_content_target">Մարտկոցը լրիվ կլիցքավորվի՝ %1$s-ին</string>
     <string name="charging_control_notification_content_target_reached">Մարտկոցը լիցքավորված է</string>
 </resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="voicemail_settings_title">ئۈنخەت</string>
+    <string name="voicemail_notifications_preference_title">ئۇقتۇرۇشلار</string>
+    <string name="save_button_text">ساقلا</string>
+    <string name="voicemail_change_pin_preference_title">PIN ئۆزگەرت</string>
+    <string name="change_pin_continue_label">داۋاملاشتۇر</string>
+</resources>

@@ -49,39 +49,27 @@
     <string name="backup_transport_title">બૅકઅપ પ્રદાતા પસંદ કરો</string>
     <string name="berry_black_theme_title">પ્યોર બ્લેક</string>
     <string name="berry_black_theme_summary">ડાર્ક થીમ માટે પ્યોર બ્લેક બૅકગ્રાઉન્ડ</string>
-    <string name="show_dev_countdown_cm">{count, plural, =1 {ડેવલપર સેટિંગ્સ ચાલુ કરવા માટે તમે હવે # પગલું દૂર છો.} other {ડેવલપર સેટિંગ્સ ચાલુ કરવા માટે તમે હવે # પગલાં દૂર છો.} }</string>
-    <string name="status_bar_double_tap_to_sleep_title">સ્લીપ કરવા ટૅપ કરો</string>
+    <string name="show_dev_countdown_cm">{count, plural, =1 {હવે તમે ડેવલપમેન્ટ સેટિંગ ચાલુ કરવાથી # પગલું દૂર છો.} other {હવે તમે ડેવલપમેન્ટ સેટિંગ ચાલુ કરવાથી # પગલાં દૂર છો.} }</string>
+    <string name="status_bar_double_tap_to_sleep_title">સ્લીપ માટે ટૅપ કરો</string>
     <string name="status_bar_double_tap_to_sleep_summary">ડિસ્પ્લે બંધ કરવા સ્ટેટસ બાર અથવા લૉક સ્ક્રીન પર ડબલ-ટૅપ કરો</string>
     <string name="high_touch_polling_rate_title">ઊંચો ટચ પોલિંગ રેટ</string>
     <string name="high_touch_polling_rate_summary">ટચસ્ક્રીન પોલિંગ રેટ વધારો</string>
     <string name="heads_up_notifications_enabled_title">હેડ્સ-અપ</string>
-    <string name="heads_up_notifications_enabled_summary">મહત્ત્વની નોટિફિકેશન નાની ફ્લોટિંગ વિન્ડોમાં બતાવો</string>
+    <string name="heads_up_notifications_enabled_summary">મહત્વની નોટિફિકેશન નાની ફ્લોટિંગ વિન્ડોમાં બતાવો</string>
     <string name="tethering_allow_vpn_upstreams_title">કનેક્ટેડ ડિવાઇસ માટે VPN વાપરો</string>
     <string name="tethering_allow_vpn_upstreams_summary">જ્યારે આ ડિવાઇસ VPN વાપરે, ત્યારે હૉટસ્પોટ સાથે જોડાયેલા બધા ડિવાઇસ એ જ VPN વાપરશે</string>
     <string name="lock_settings_picker_pattern_size_message">પૅટર્નનું કદ પસંદ કરો</string>
     <string name="max_refresh_rate_title">મહત્તમ રિફ્રેશ રેટ</string>
     <string name="min_refresh_rate_title">ન્યૂનતમ રિફ્રેશ રેટ</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">તમારા ટેબ્લેટના આગળના ભાગે ફિંગરપ્રિન્ટ સેન્સર શોધો.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">તમારા ડિવાઇસના આગળના ભાગે ફિંગરપ્રિન્ટ સેન્સર શોધો.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">તમારા ફોનના આગળના ભાગે ફિંગરપ્રિન્ટ સેન્સર શોધો.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">તમારા ટેબ્લેટના પાછળના ભાગે ફિંગરપ્રિન્ટ સેન્સર શોધો.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">તમારા ડિવાઇસના પાછળના ભાગે ફિંગરપ્રિન્ટ સેન્સર શોધો.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">તમારા ફોનના પાછળના ભાગે ફિંગરપ્રિન્ટ સેન્સર શોધો.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">તમારા ટેબ્લેટની બાજુએ ફિંગરપ્રિન્ટ સેન્સર શોધો.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">તમારા ડિવાઇસની બાજુએ ફિંગરપ્રિન્ટ સેન્સર શોધો.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">તમારા ફોનની બાજુએ ફિંગરપ્રિન્ટ સેન્સર શોધો.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">તમારા ટેબ્લેટના આગળના ભાગે સેન્સરને સ્પર્શ કરો.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">તમારા ડિવાઇસના આગળના ભાગે સેન્સરને સ્પર્શ કરો.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">તમારા ફોનના આગળના ભાગે સેન્સરને સ્પર્શ કરો.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">તમારા ટેબ્લેટના પાછળના ભાગે સેન્સરને સ્પર્શ કરો.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">તમારા ડિવાઇસના પાછળના ભાગે સેન્સરને સ્પર્શ કરો.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">તમારા ફોનના પાછળના ભાગે સેન્સરને સ્પર્શ કરો.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">તમારા ટેબ્લેટની બાજુએ સેન્સરને સ્પર્શ કરો.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">તમારા ડિવાઇસની બાજુએ સેન્સરને સ્પર્શ કરો.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">તમારા ફોનની બાજુએ સેન્સરને સ્પર્શ કરો.</string>
     <string name="show_navbar_hint_title">નૅવિગેશન હિન્ટ</string>
     <string name="show_navbar_hint_summary">સ્ક્રીનના નીચેના ભાગે નૅવિગેશન હિન્ટ બાર બતાવો</string>
-    <string name="auto_brightness_one_shot_title">એક વખતની ઑટો-બ્રાઇટનેસ</string>
+    <string name="auto_brightness_one_shot_title">વન શૉટ ઑટો-બ્રાઇટનેસ</string>
     <string name="auto_brightness_one_shot_summary">સ્ક્રીન ચાલુ થાય તે ક્ષણે જ બ્રાઇટનેસ ગોઠવણ થશે</string>
     <string name="data_usage_app_restrict_all">નેટવર્ક ઍક્સેસની મંજૂરી આપો</string>
     <string name="data_usage_app_restrict_all_summary">નેટવર્ક ઉપયોગ ચાલુ કરો</string>

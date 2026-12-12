@@ -129,7 +129,7 @@
     <string name="popup_camera_calibrate_success">सफलतापूर्वक क्यालिब्रेट भयो। अब तपाईं अगाडिको क्यामेरा खोल्न सक्नुहुन्छ।</string>
     <string name="popup_led_title">क्यामेरा LED</string>
     <string name="popup_led_summary">अगाडिको क्यामेरा देखिँदा र भित्र जाँदा LED बत्ती सक्षम गर्नुहोस्</string>
-    <string name="popup_sound_title">ध्वनि प्रभावहरू</string>
+    <string name="popup_sound_title">साउन्ड इफेक्टहरू</string>
     <string name="popup_sound_muqin">जाइलोफोन</string>
     <string name="popup_sound_yingyan">कन्डोर</string>
     <string name="popup_sound_mofa">"जादु"</string>

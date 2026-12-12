@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="custom_message_hint">ନିଜସ୍ବ ମେସେଜ ଲେଖନ୍ତୁ</string>
+    <string name="toolbar_close">ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="all_contacts_empty">ଆପଣଙ୍କ ପାଖରେ ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି କଣ୍ଟାକ୍ଟ ନାହିଁ</string>
+    <string name="all_contacts_empty_add_contact_action">"ନୂଆ ଯୋଗାଯୋଗ ତିଆରି କରନ୍ତୁ"</string>
+    <string name="permission_single_turn_on">"ଚାଲୁ କରନ୍ତୁ"</string>
+    <string name="permission_no_contacts">ଆପଣଙ୍କ କଣ୍ଟାକ୍ଟ ଦେଖିବାକୁ, କଣ୍ଟାକ୍ଟ ଅନୁମତି ଚାଲୁ କରନ୍ତୁ।</string>
+    <string name="add_contact_not_available">କୌଣସି କଣ୍ଟାକ୍ଟ ଆପ ଉପଲବ୍ଧ ନାହିଁ</string>
+</resources>

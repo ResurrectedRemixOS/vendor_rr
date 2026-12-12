@@ -5,9 +5,11 @@
     <string name="live_display_color_profile_preview">"Forhåndsvisning af farve"</string>
     <string name="live_display_color_profile_dci_p3_summary">Farver, der er nøjagtige i DCI-P3-farverummet</string>
     <string name="live_display_reading_mode_summary">Gråtonetilstand til langvarig læsning</string>
+    <string name="hardware_keys_action_partial_screenshot">Delvis screenshot</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Skift ringetilstand</string>
     <string name="volume_panel_position_title">Position for lydstyrkepanel</string>
-    <string name="click_partial_screenshot_title">Klik for delvis screenshot</string>
-    <string name="click_partial_screenshot_summary">Tryk kort på lydstyrke ned og tænd/sluk-knappen for at tage et delvist screenshot</string>
+    <string name="click_partial_screenshot_title">Klik for delvist skærmbillede</string>
+    <string name="click_partial_screenshot_summary">Kort klik på Volume Down og Power for at tage delvist skærmbillede</string>
     <string name="navigation_bar_edge_long_swipe_title">Handling ved lang swipe fra kanten</string>
     <string name="toggleLocation">"Lokation"</string>
     <string name="status_bar_battery_style_icon_landscape">Ikon i liggende tilstand</string>
@@ -16,8 +18,8 @@
     <string name="status_bar_brightness_slider_show_always">Vis altid</string>
     <string name="status_bar_brightness_slider_position_title">Position for lysstyrkeskyder</string>
     <string name="status_bar_brightness_slider_position_top">Top</string>
-    <string name="status_bar_brightness_slider_position_bottom">Nederst</string>
-    <string name="network_traffic_autohide_summary">Skjul trafikmåleren, når der ingen aktivitet er</string>
+    <string name="status_bar_brightness_slider_position_bottom">Bund</string>
+    <string name="network_traffic_autohide_summary">Under hastigheden angivet her</string>
     <string name="network_traffic_hide_arrows">Skjul pile</string>
     <string name="network_traffic_hide_arrows_summary">Skjul pile for upload- og download-retning</string>
     <string name="network_traffic_units_auto">Automatisk (kB/s eller MB/s)</string>

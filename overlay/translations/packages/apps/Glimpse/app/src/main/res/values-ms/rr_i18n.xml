@@ -11,10 +11,6 @@
     <string name="album_reels">Reel</string>
     <string name="album_photos">"Foto"</string>
     <string name="album_videos">"Video"</string>
-    <plurals name="album_thumbnail_items">
-        <item quantity="one">%d item</item>
-        <item quantity="other">%d item</item>
-    </plurals>
     <plurals name="delete_file_forever_confirm_message">
         <item quantity="one">Adakah anda pasti mahu memadam %d fail secara kekal?</item>
         <item quantity="other">Adakah anda pasti mahu memadam %d fail secara kekal?</item>
@@ -47,10 +43,6 @@
         <item quantity="one">%d fail dipulihkan daripada tong sampah</item>
         <item quantity="other">%d fail dipulihkan daripada tong sampah</item>
     </plurals>
-    <plurals name="restore_file_from_trash_unsuccessful">
-        <item quantity="one">%d fail tidak dapat dipulihkan daripada tong sampah</item>
-        <item quantity="other">%d fail tidak dapat dipulihkan daripada tong sampah</item>
-    </plurals>
     <string name="manage_media_permission_title">Urus kebenaran media</string>
     <string name="manage_media_permission_message">Untuk mengurus imej dan video anda dengan lebih baik, benarkan apl mengurus fail media anda</string>
     <string name="media_info_unknown">"Tidak diketahui"</string>
@@ -71,7 +63,7 @@
     <string name="file_action_information">"Maklumat"</string>
     <string name="file_action_move_to_trash">"Alihkan kepada sampah"</string>
     <string name="file_action_remove_from_favorites">Alih keluar daripada kegemaran</string>
-    <string name="file_action_restore_from_trash">Pulihkan daripada tong sampah</string>
+    <string name="file_action_restore_from_trash">Pulihkan daripada sampah</string>
     <string name="file_action_share">"Kongsi"</string>
     <string name="file_action_use_as">Guna sebagai</string>
     <string name="file_action_undo_action">"Buat asal"</string>
@@ -106,4 +98,12 @@
     <string name="hide_native_seek_buttons_description">Sembunyikan butang undur dan laju ke hadapan daripada kawalan pemain video</string>
     <string name="remember_video_playback_position_enabled_title">Ingat kedudukan main semula</string>
     <string name="remember_video_playback_position_enabled_description">Sambung semula video dari kedudukan terakhir dihentikan</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d item</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">%d fail tidak dapat dipulihkan daripada tong sampah</item>
+        <item quantity="other">%d fail tidak dapat dipulihkan daripada tong sampah</item>
+    </plurals>
 </resources>

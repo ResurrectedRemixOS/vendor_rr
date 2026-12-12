@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Përmirësimi i lëvizjes së videove</string>
+    <string name="memc_summary">Teknologjia e ndërmjetësimit të kornizave të videos bazuar në MEMC e bën animacionin më të rrjedhshëm.</string>
+    <string name="memc_supported_apps">Aplikacionet e mbështetura</string>
+    <string name="memc_effect">Efekti i optimizimit</string>
+    <string name="memc_effect_60">Rrit në 60 fps</string>
+    <string name="memc_effect_120">Rrit në 120 fps</string>
+    <string name="memc_effect_120_summary">Ekran më i qetë, por konsum më i lartë energjie</string>
+    <string name="memc_apps_empty">Aplikacionet shfaqen këtu pasi përmirësimi i lëvizjes së videos aktivizohet gjatë luajtjes së një videoje në to.</string>
+    <string name="memc_starting">Duke aktivizuar Lëmimin e grafikës së lëvizjes</string>
+    <string name="memc_starting_120">Duke aktivizuar Lëmimin hiper të lëvizjes</string>
+    <string name="memc_footer">Funksionon gjatë luajtjes së videove në ekran të plotë, orientim horizontal. Përdorimi i baterisë do të rritet.</string>
+</resources>

@@ -53,12 +53,14 @@
     <string name="quick_settings_bluetooth_device_connected">باغلاندى</string>
     <string name="quick_settings_bluetooth_secondary_label_audio">ئۈن</string>
     <string name="quick_settings_bluetooth_secondary_label_headset">تىڭشىغۇچ</string>
+    <string name="quick_settings_bluetooth_secondary_label_input">كىرگۈز</string>
     <string name="quick_settings_bluetooth_secondary_label_hearing_aids">ئاڭلاتقۇ</string>
     <string name="quick_settings_camera_mic_available">ئىشلىتىلىشچان</string>
     <string name="quick_settings_user_title">ئىشلەتكۈچى</string>
     <string name="quick_settings_wifi_label">Wi-Fi</string>
     <string name="quick_settings_cast_detail_title">ئالمىشىش ئېكرانىدىن ئۈسكۈنىگە</string>
     <string name="quick_settings_cast_disconnect">ئۈز</string>
+    <string name="quick_settings_audio_input_section_title">كىرگۈز</string>
     <string name="quick_settings_audio_effects_section_title">ئالاھىدە ئۈنۈم</string>
     <string name="quick_settings_font_scaling_label">خەت چوڭلۇقى</string>
     <string name="quick_settings_done">تامام</string>
@@ -126,11 +128,14 @@
     <string name="notification_inline_disable_promotion">تاقا</string>
     <string name="snooze_undo">يېنىۋال</string>
     <string name="keyboard_key_media_stop">توختا</string>
+    <string name="keyboard_key_media_rewind">كەينىگە</string>
     <string name="keyboard_key_forward_del">ئۆچۈر</string>
     <string name="keyboard_shortcut_group_system">سىستېما</string>
     <string name="keyboard_shortcut_search_category_system">سىستېما</string>
+    <string name="keyboard_shortcut_search_category_input">كىرگۈز</string>
     <string name="group_system_go_back">قايت</string>
     <string name="group_system_lock_screen">قۇلۇپ ئېكران</string>
+    <string name="keyboard_shortcut_group_input">كىرگۈز</string>
     <string name="keyboard_shortcut_group_applications_assist">ياردەمچى</string>
     <string name="keyboard_shortcut_group_applications_browser">تور كۆرگۈچ</string>
     <string name="keyboard_shortcut_group_applications_contacts">ئالاقەداشلار</string>
@@ -199,6 +204,7 @@
     <string name="media_transfer_undo">يېنىۋال</string>
     <string name="media_output_item_connected_state">باغلاندى</string>
     <string name="media_output_dialog_accessibility_seekbar">ئاۋاز مىقدارى</string>
+    <string name="media_input_group_title">كىرگۈز</string>
     <string name="build_number_clip_data_label">نەشر نومۇرى</string>
     <string name="birthday_status">تۇغۇلغان كۈن</string>
     <string name="anniversary_status">يىللىق خاتىرە كۈن</string>
@@ -224,6 +230,7 @@
     <string name="shortcut_helper_category_system_apps">سىستېما ئەپ</string>
     <string name="shortcutHelper_category_split_screen">ئېكراننى بۆل</string>
     <string name="shortcutHelper_category_accessibility">قوشۇمچە ئىقتىدار</string>
+    <string name="shortcut_helper_category_input">كىرگۈز</string>
     <string name="shortcut_helper_category_a11y">قوشۇمچە ئىقتىدار</string>
     <string name="shortcut_helper_reset_button_text">ئەسلىگە قايتۇر</string>
     <string name="shortcut_helper_done_button_text">تامام</string>

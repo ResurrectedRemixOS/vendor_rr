@@ -129,7 +129,7 @@
     <string name="popup_camera_calibrate_success">සාර්ථකව ක්‍රමාංකනය කරන ලදී. දැන් ඉදිරි කැමරාව විවෘත කළ හැක.</string>
     <string name="popup_led_title">කැමරා LED</string>
     <string name="popup_led_summary">ඉදිරි කැමරාව දිස්වන සහ ආපසු යන අතරතුර LED ආලෝකය සක්‍රිය කරන්න</string>
-    <string name="popup_sound_title">ශබ්ද එෆෙක්ට</string>
+    <string name="popup_sound_title">ශබ්ද ප්‍රයෝග</string>
     <string name="popup_sound_muqin">සයිලෝෆෝනය</string>
     <string name="popup_sound_yingyan">කොන්ඩෝර්</string>
     <string name="popup_sound_mofa">"මැජික්"</string>

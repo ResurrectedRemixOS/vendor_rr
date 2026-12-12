@@ -7,16 +7,9 @@
     <string name="title_restore_error_less_storage">Dim digon o le i storio</string>
     <string name="title_restore_error_offline">Rwyt all-lein</string>
     <string name="title_restore_error_generic">Aeth rhywbeth o\'i le</string>
-    <string name="message_external_source_blocked" product="tablet">Am resymau diogelwch, dyw dy lechen ddim yn cael gosod apiau anhysbys o\u2019r ffynhonell hon. Gallit newid hyn yn Gosodiadau.</string>
-    <string name="message_external_source_blocked" product="tv">Am resymau diogelwch, dyw dy deledu ddim yn cael gosod apiau anhysbys o\u2019r ffynhonell hon. Gallit newid hyn yn Gosodiadau.</string>
-    <string name="message_external_source_blocked" product="watch">Am resymau diogelwch, dyw dy oriawr ddim yn cael gosod apiau anhysbys o\u2019r ffynhonell hon. Gallit newid hyn yn Gosodiadau.</string>
     <string name="message_external_source_blocked" product="default">Am resymau diogelwch, dyw dy ffôn ddim yn cael gosod apiau anhysbys o\u2019r ffynhonell hon. Gallit newid hyn yn Gosodiadau.</string>
     <string name="message_anonymous_source_warning" product="default">
 Mae dy ffôn a dy ddata personol yn llai diogel rhag ymosodiad gan apiau anhysbys. Wrth osod yr ap hwn, rwyt yn cytuno dy fod yn gyfrifol am unrhyw niwed i dy ddyfais neu golled data gall ddigwydd o ganlyniad i\'w defnyddio.    </string>
-    <string name="message_anonymous_source_warning" product="tablet">
-Mae dy lechen a dy ddata personol yn llai diogel rhag ymosodiad gan apiau anhysbys. Wrth osod yr ap hwn, rwyt yn cytuno dy fod yn gyfrifol am unrhyw niwed i dy ddyfais neu golled data gall ddigwydd o ganlyniad i\'w defnyddio.    </string>
-    <string name="message_anonymous_source_warning" product="tv">
-Mae dy deledu a dy ddata personol yn llai diogel rhag ymosodiad gan apiau anhysbys. Wrth osod yr ap hwn, rwyt yn cytuno dy fod yn gyfrifol am unrhyw niwed i dy ddyfais neu golled data gall ddigwydd o ganlyniad i\'w defnyddio.    </string>
     <string name="message_restore_error_offline">I adfer yr ap hwn, gwiria dy gysylltiad â\u2019r rhyngrwyd a cheisio eto</string>
     <string name="message_restore_error_installer_disabled">I adfer yr ap hwn, galluoga <xliff:g id="installername" example="App Store">%1$s</xliff:g> yn Gosodiadau</string>
     <string name="message_restore_error_generic">Roedd problem wrth geisio adfer yr ap hwn</string>

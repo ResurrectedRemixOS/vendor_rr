@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">व्हिडिओ मोशन एन्हान्समेंट</string>
+    <string name="memc_summary">MEMC-आधारित व्हिडिओ फ्रेम इंटरपोलेशन तंत्रज्ञान ॲनिमेशन अधिक गुळगुळीत करते.</string>
+    <string name="memc_supported_apps">समर्थित ॲप्स</string>
+    <string name="memc_effect">ऑप्टिमायझेशन परिणाम</string>
+    <string name="memc_effect_60">60 fps पर्यंत वाढवा</string>
+    <string name="memc_effect_120">120 fps पर्यंत वाढवा</string>
+    <string name="memc_effect_120_summary">डिस्प्ले अधिक गुळगुळीत पण जास्त पॉवर वापर</string>
+    <string name="memc_apps_empty">ज्या ॲपमध्ये व्हिडिओ प्ले करताना व्हिडिओ मोशन एन्हान्समेंट चालू होईल, ते ॲप्स येथे दिसतील.</string>
+    <string name="memc_starting">मोशन ग्राफिक्स स्मूथिंग चालू करत आहे</string>
+    <string name="memc_starting_120">हायपर मोशन स्मूथिंग चालू करत आहे</string>
+    <string name="memc_footer">फुल स्क्रीन लँडस्केपमध्ये व्हिडिओ प्ले करताना काम करते. बॅटरी वापर वाढेल.</string>
+</resources>

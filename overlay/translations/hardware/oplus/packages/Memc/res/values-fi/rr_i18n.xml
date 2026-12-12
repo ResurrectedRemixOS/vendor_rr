@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Videoliikkeen parannus</string>
+    <string name="memc_summary">MEMC-pohjainen videokehysten interpolointi tekee animaatioista sujuvampia.</string>
+    <string name="memc_supported_apps">Tuetut sovellukset</string>
+    <string name="memc_effect">Optimointi vaikutus</string>
+    <string name="memc_effect_60">Tehosta 60 fps:ään</string>
+    <string name="memc_effect_120">Tehosta 120 fps:ään</string>
+    <string name="memc_effect_120_summary">Sujuvampi näyttö, mutta suurempi virrankulutus</string>
+    <string name="memc_apps_empty">Sovellukset näkyvät täällä, kun videoliikkeen parannus on päällä ja toistat niissä videota.</string>
+    <string name="memc_starting">Otetaan käyttöön liikkeen tasoitus</string>
+    <string name="memc_starting_120">Otetaan käyttöön Hyper-liikkeen tasoitus</string>
+    <string name="memc_footer">Toimii, kun toistat videoita koko näytön vaakatilassa. Akun käyttö lisääntyy.</string>
+</resources>

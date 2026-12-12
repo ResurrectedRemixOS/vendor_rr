@@ -94,7 +94,7 @@
     <string name="photo_capture_mode_maximize_quality">ਗੁਣਵੱਤਾ ਵੱਧ ਤੋਂ ਵੱਧ ਕਰੋ</string>
     <string name="photo_capture_mode_minimize_latency">ਦੇਰੀ ਘੱਟ ਕਰੋ</string>
     <string name="enable_zsl_title">ਉਪਲਬਧ ਹੋਣ ਤੇ ZSL ਚਾਲੂ ਕਰੋ</string>
-    <string name="enable_zsl_summary">ਜਦੋਂ ਕੈਮਰਾ ਸਮਰਥਨ ਕਰੇ ਤਾਂ Zero-Shutter Lag ਮੋਡ ਵਰਤੋ। ਇਸ ਮੋਡ ਵਿੱਚ ਫੋਟੋ ਪ੍ਰਭਾਵ ਬੰਦ ਹੋ ਜਾਂਦੇ ਹਨ। ਧਿਆਨ ਰਹੇ ਕਿ ਇਹ ਮੋਡ ਫਿਲਹਾਲ ਪ੍ਰਯੋਗਾਤਮਕ ਹੈ</string>
+    <string name="enable_zsl_summary">ਜਦੋਂ ਕੈਮਰਾ ਸਹਾਇਤਾ ਕਰਦਾ ਹੋਵੇ ਤਾਂ Zero-Shutter Lag ਮੋਡ ਵਰਤੋ। ਇਸ ਮੋਡ ਵਿੱਚ ਫੋਟੋ ਪ੍ਰਭਾਵ ਬੰਦ ਹੁੰਦੇ ਹਨ। ਧਿਆਨ ਰਹੇ ਕਿ ਇਹ ਮੋਡ ਫਿਲਹਾਲ ਪ੍ਰਯੋਗਾਤਮਕ ਹੈ</string>
     <string name="use_photo_jpeg_ultra_hdr_title">ਤਸਵੀਰਾਂ ਨੂੰ JPEG Ultra HDR ਵਜੋਂ ਸੰਭਾਲੋ</string>
     <string name="use_photo_jpeg_ultra_hdr_summary">HDR ਤਸਵੀਰਾਂ ਬਿਹਤਰ ਬਣਾਉਣ ਲਈ ਉਪਲਬਧ ਹੋਣ ਤੇ ਤਸਵੀਰਾਂ ਨੂੰ JPEG Ultra HDR ਵਜੋਂ ਸੰਭਾਲੋ</string>
     <string name="enable_raw_image_capture_title">RAW ਤਸਵੀਰ ਕੈਪਚਰ ਚਾਲੂ ਕਰੋ</string>
@@ -107,7 +107,7 @@
     <string name="video_stabilization_summary">ਉਪਲਬਧ ਹੋਣ ਤੇ ਰਿਕਾਰਡਿੰਗ ਦੌਰਾਨ ਕੈਮਰੇ ਦੀਆਂ ਹਿਲਜੁਲਾਂ ਘਟਾਉਣ ਲਈ ਵੀਡੀਓ ਸਥਿਰਤਾ ਚਾਲੂ ਕਰੋ</string>
     <string name="video_mirror_mode_title">ਵੀਡੀਓ ਮਿਰਰਿੰਗ ਚਾਲੂ ਕਰੋ</string>
     <string name="processing_title">ਪ੍ਰੋਸੈਸਿੰਗ</string>
-    <string name="processing_info">ਫੋਟੋ ਮੋਡ ਵਿੱਚ, ZSL ਮੋਡ ਵਰਤਣ ਸਮੇਂ ਸਿਰਫ਼ ਡਿਫਾਲਟ ਅਤੇ ਬੰਦ ਮੁੱਲ ਲਏ ਜਾਣਗੇ। ਵੀਡੀਓ ਮੋਡ ਵਿੱਚ ਸਿਰਫ਼ ਡਿਫਾਲਟ, ਬੰਦ ਅਤੇ ਤੇਜ਼ ਮੁੱਲ ਲਏ ਜਾਣਗੇ।</string>
+    <string name="processing_info">ਫੋਟੋ ਮੋਡ ਵਿੱਚ, ZSL ਮੋਡ ਵਰਤੇ ਜਾਣ \'ਤੇ ਸਿਰਫ਼ ਡਿਫ਼ਾਲਟ ਅਤੇ ਬੰਦ ਮੁੱਲ ਹੀ ਧਿਆਨ ਵਿੱਚ ਲਏ ਜਾਣਗੇ। ਵੀਡੀਓ ਮੋਡ ਲਈ, ਸਿਰਫ਼ ਡਿਫ਼ਾਲਟ, ਬੰਦ ਅਤੇ ਤੇਜ਼ ਮੁੱਲ ਹੀ ਧਿਆਨ ਵਿੱਚ ਲਏ ਜਾਣਗੇ</string>
     <string name="edge_mode_title">ਸ਼ਾਰਪਨਿੰਗ</string>
     <string name="edge_mode_summary">ਐਜ ਐਨਹਾਂਸਮੈਂਟ ਕੈਪਚਰ ਕੀਤੀ ਤਸਵੀਰ ਦੀ ਤਿੱਖਾਪਨ ਅਤੇ ਵੇਰਵੇ ਵਧਾਉਂਦਾ ਹੈ।</string>
     <string name="edge_mode_default">"ਪੂਰਵ-ਨਿਰਧਾਰਿਤ"</string>
@@ -179,5 +179,5 @@
     <string name="camera_mode_qr">ਸਕੈਨ</string>
     <string name="video_mirror_mode_off">"ਬੰਦ"</string>
     <string name="video_mirror_mode_on">"ਚਾਲੂ"</string>
-    <string name="video_mirror_mode_on_ffc_only">ਸਿਰਫ਼ ਫਰੰਟ ਫੇਸਿੰਗ ਕੈਮਰਾ</string>
+    <string name="video_mirror_mode_on_ffc_only">ਸਿਰਫ਼ ਫਰੰਟ ਕੈਮਰੇ ਲਈ</string>
 </resources>

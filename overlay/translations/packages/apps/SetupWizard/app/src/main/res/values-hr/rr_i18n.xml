@@ -26,8 +26,8 @@
     <string name="location_agps_access_title">Poboljšana lokacija</string>
     <string name="location_agps_access_summary">Kada je lokacija uključena, preuzmi podatke o pomoći satelita s interneta, što može znatno poboljšati brzinu pokretanja GPS-a.</string>
     <string name="services_pp_explanation">Ove usluge rade za tebe kako bi proširile mogućnosti uređaja. Podaci će se koristiti u skladu s pravilima o privatnosti usluge <xliff:g id="name" example="LineageOS">%1$s</xliff:g>.</string>
-    <string name="services_find_privacy_policy">Pravila o privatnosti možeš pročitati na drugom uređaju posjetom:</string>
-    <string name="services_metrics_label"><xliff:g id="name" example="Help improve LineageOS">%1$s</xliff:g> automatskim slanjem dijagnostičkih podataka i podataka o korištenju usluzi <xliff:g id="name" example="LineageOS">%2$s</xliff:g>. Ti se podaci ne mogu upotrijebiti za identifikaciju tebe, a pomažu timovima koji rade na vijeku trajanja baterije, performansama aplikacija i novim značajkama usluge <xliff:g id="name" example="LineageOS">%3$s</xliff:g>.</string>
+    <string name="services_find_privacy_policy">Politiku privatnosti možete pročitati na drugom uređaju posjetom:</string>
+    <string name="services_metrics_label"><xliff:g id="name" example="Help improve LineageOS">%1$s</xliff:g> automatski šalje dijagnostičke podatke i podatke o upotrebi na <xliff:g id="name" example="LineageOS">%2$s</xliff:g>. Ti podaci ne mogu se upotrijebiti za identifikaciju vas i pomažu timovima koji rade na vijeku trajanja baterije, performansama aplikacija i novim značajkama za <xliff:g id="name" example="LineageOS">%3$s</xliff:g>.</string>
     <string name="services_metrics_title">Doprinesi dijagnostičkim podacima</string>
     <string name="setup_navigation">Navigacija</string>
     <string name="navigation_summary">Odaberi željeni način navigacije</string>
@@ -42,6 +42,6 @@
     <string name="pure_black_theme">Koristi čistu crnu pozadinu</string>
     <string name="theme_preview">Pregled teme</string>
     <string name="swipe_up_to_go_home">"Prijeđite prstom prema gore da biste otvorili početni zaslon"</string>
-    <string name="tap_home_to_go_home">Dodirni središnju ikonu navigacije za povratak na početni zaslon</string>
-    <string name="press_center_to_go_home">Pritisni središnji gumb za povratak na početni zaslon</string>
+    <string name="tap_home_to_go_home">Dodirnite središnju ikonu navigacije za povratak na početni zaslon</string>
+    <string name="press_center_to_go_home">Pritisnite središnju tipku za povratak na početni zaslon</string>
 </resources>

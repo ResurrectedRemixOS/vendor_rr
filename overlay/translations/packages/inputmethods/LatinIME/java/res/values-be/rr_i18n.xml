@@ -8,6 +8,12 @@
     <string name="space_trackpad_summary">Правядзіце па прабеле, каб перамясціць курсор</string>
     <string name="backspace_trackpad">Сэнсарная панэль Backspace</string>
     <string name="backspace_trackpad_summary">Правядзіце па клавішы Backspace, каб выдаляць словы</string>
+    <string name="swipe_down_for_digits">Смахніце ўніз для лічбаў</string>
+    <string name="swipe_down_for_digits_summary">Смахніце ўніз па клавішы, каб ўвесці паказаную на ёй лічбу</string>
+    <string name="show_clipboard_suggestions">Прапановы буфера абмену</string>
+    <string name="show_clipboard_suggestions_summary">Прапаноўваць нядаўна скапіяваны тэкст і коды пацвярджэння</string>
+    <string name="clipboard_suggestion_description">Уставіць <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Уставіць скапіяваны тэкст</string>
     <string name="show_longpress_hints_summary">Паказвае падказкі пры доўгім націсканні на падтрымоўваных клавішах</string>
     <string name="show_emoji_key_summary">Заўсёды паказваць клавішу эмодзі. Калі гэта ўключана, клавіша пераключэння мовы не можа быць паказана.</string>
     <string name="enable_split_keyboard_summary">Толькі ў альбомнай арыентацыі</string>

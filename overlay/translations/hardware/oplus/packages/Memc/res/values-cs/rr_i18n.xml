@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Vylepšení pohybu videa</string>
+    <string name="memc_summary">Technologie interpolace snímků videa založená na MEMC dělá animace plynulejšími.</string>
+    <string name="memc_supported_apps">Podporované aplikace</string>
+    <string name="memc_effect">Efekt optimalizace</string>
+    <string name="memc_effect_60">Zvýšit na 60 fps</string>
+    <string name="memc_effect_120">Zvýšit na 120 fps</string>
+    <string name="memc_effect_120_summary">Plynulejší zobrazení, ale vyšší spotřeba energie</string>
+    <string name="memc_apps_empty">Aplikace se zde zobrazí poté, co se v nich při přehrávání videa zapne vylepšení pohybu videa.</string>
+    <string name="memc_starting">Zapínání vyhlazování grafiky pohybu</string>
+    <string name="memc_starting_120">Zapínání vyhlazování Hyper pohybu</string>
+    <string name="memc_footer">Funguje při přehrávání videí na celou obrazovku na šířku. Zvýší se spotřeba baterie.</string>
+</resources>

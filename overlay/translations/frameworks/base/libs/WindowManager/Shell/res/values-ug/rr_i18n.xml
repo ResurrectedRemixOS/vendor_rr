@@ -11,6 +11,7 @@
     <string name="back_button_text">قايت</string>
     <string name="more_button_text">تېخىمۇ كۆپ</string>
     <string name="screenshot_text">ئېكراندىن تۇتۇلغان سۈرەت</string>
+    <string name="desktop_mode_layout_menu_immersive_button_text">چۆمۈلۈش</string>
     <string name="open_by_default_dialog_dismiss_button_text">جەزملە</string>
     <string name="open_by_default_splash_dialog_checkbox_text">تاللىشىمنى ئەستە تۇت</string>
     <string name="pip_move">يۆتكە</string>

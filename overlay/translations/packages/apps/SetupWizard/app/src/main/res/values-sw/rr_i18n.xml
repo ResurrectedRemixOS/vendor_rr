@@ -21,7 +21,6 @@
     <string name="setup_euicc">Weka eSIM</string>
     <string name="setup_sim_missing">Kadi ya SIM haipatikani</string>
     <string name="esim_support_summary">Weka eSIM au ingiza kadi ya SIM. Ili kuingiza kadi ya SIM, soma maelekezo yaliyokuja na kifaa chako.</string>
-    <string name="sim_missing_summary" product="tablet">Kadi ya SIM haijagunduliwa kwenye kompyuta yako kibao. Ili kuingiza kadi ya SIM, soma maelekezo yaliyokuja na kifaa chako.</string>
     <string name="sim_missing_summary" product="default">Kadi ya SIM haijagunduliwa kwenye simu yako. Ili kuingiza kadi ya SIM, soma maelekezo yaliyokuja na kifaa chako.</string>
     <string name="sim_missing_skip_title">Ruka kuweka SIM?</string>
     <string name="sim_missing_skip_message">Ukiruka hatua hii, hutaunganishwa kwenye mtandao wa simu hadi uweke SIM kwenye Mipangilio.</string>

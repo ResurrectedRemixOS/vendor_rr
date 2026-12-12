@@ -79,7 +79,7 @@
     <string name="single_buttons_title">Адзіночныя кнопкі</string>
     <string name="camera_button_action_title">Дзеянне кнопкі камеры</string>
     <string name="focus_button_action_title">Дзеянне кнопкі фокусу</string>
-    <string name="mute_button_action_title">Дзеянне кнопкі гуказапісу</string>
+    <string name="mute_button_action_title">Дзеянне кнопкі гуказу</string>
     <string name="volume_buttons_title">Кнопкі гучнасці</string>
     <string name="volume_buttons_action_title">Дзеянне гучнасці кнопак</string>
     <string name="volume_buttons_invert_title">Інвертаваць кнопкі гучнасці</string>

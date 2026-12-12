@@ -30,22 +30,16 @@
     <string name="unlock_disable_frp_warning_content_password_fingerprint" product="default">"Mae cyfrinair yn gwarchod dy ffôn yn yr achos ei fod yn cael ei golli neu'i ddwyn.<xliff:g id="empty_line">\n\n</xliff:g>Mae hyn hefyd yn dileu\u2019r model ôl bys sydd ar dy ddyfais. Ni fydd yn bosib defnyddio dy ôl bys ar gyfer dilysiadau o fewn apiau."</string>
     <string name="unlock_disable_frp_warning_content_password_face" product="default">"Mae cyfrinair yn gwarchod dy ffôn yn yr achos ei fod yn cael ei golli neu'i ddwyn.<xliff:g id="empty_line">\n\n</xliff:g>Caiff fodel dy wyneb hefyd ei ddileu am byth yn ddiogel. Ni fydd yn bosib defnyddio dy wyneb ar gyfer dilysiadau o fewn apiau."</string>
     <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="default">"Mae cyfrinair yn gwarchod dy ffôn yn yr achos ei fod yn cael ei golli neu'i ddwyn.<xliff:g id="empty_line">\n\n</xliff:g>Mae hyn yn dileu\u2019r model ôl bys sydd ar dy ddyfais. Caiff fodel dy wyneb hefyd ei ddileu am byth yn ddiogel. Ni fydd yn bosib defnyddio dy wyneb ar gyfer dilysiadau o fewn apiau."</string>
-    <string name="security_settings_sfps_enroll_find_sensor_message" product="tablet">Mae\u2019r synhwyrydd ôl bys ar y botwm pŵer. Dyma\u2019r botwm fflat wrth y botwm sain ar ymyl y llechen.</string>
-    <string name="security_settings_sfps_enroll_find_sensor_message" product="device">Mae\u2019r synhwyrydd ôl bys ar y botwm pŵer. Dyma\u2019r botwm fflat wrth y botwm sain ar ymyl y ddyfais.</string>
     <string name="security_settings_sfps_enroll_find_sensor_message" product="default">Mae\u2019r synhwyrydd ôl bys ar y botwm pŵer. Dyma\u2019r botwm fflat wrth y botwm sain ar ymyl y ffôn.</string>
     <string name="suggested_lock_settings_title" product="default">Diogela dy ffôn</string>
     <string name="wifi_hidden_network_warning" product="default">Os nad yw dy lwybrydd yn darlledu ID rhwydwaith ond rwyt eisiau cysylltu â fo yn y dyfodol, gellir gosod y rhwydwaith fel un cudd.\n\nGall hyn greu risg diogelwch am fydd dy ffôn yn darlledu ei signal yn rheolaidd i geisio canfod y rhwydwaith.\n\nNi fydd gosod y rhwydwaith i fod yn gudd yn newid gosodiadau dy lwybrydd.</string>
     <string name="status_number" product="default">Rhif ffôn</string>
-    <string name="storage_wizard_init_v2_internal_action" product="tablet">Fformatio</string>
     <string name="storage_wizard_init_v2_internal_action" product="default">Fformatio</string>
-    <string name="storage_wizard_init_v2_internal_action" product="desktop">Fformatio</string>
-    <string name="main_clear_button_text" product="tablet">Dileu\u2019r holl ddata</string>
     <string name="main_clear_button_text" product="default">Dileu\u2019r holl ddata</string>
     <string name="top_intro_region_title" product="default">Mae\u2019r rhanbarth a ddewisir yn effeithio ar sut mae\u2019r ffôn yn dangos amser, dyddiadau, tymheredd, a mwy.</string>
     <string name="style_suggestion_title" product="default">Cyfaddasu dy ffôn</string>
     <string name="activity_not_found" product="default">Dyw\'r ap heb ei osod ar dy ffôn.</string>
-    <string name="notification_listener_security_warning_summary" product="default">
-        Bydd yr ap <xliff:g id="notification_listener_name">%1$s</xliff:g> yn gallu darllen pob hysbysiad, gan gynnwys gwybodaeth bersonol,
+    <string name="notification_listener_security_warning_summary" product="default">        Bydd yr ap <xliff:g id="notification_listener_name">%1$s</xliff:g> yn gallu darllen pob hysbysiad, gan gynnwys gwybodaeth bersonol,
         fel enwau dy gysylltiadau, lluniau, a thestun y negeseuon rwyt yn eu derbyn.
         Bydd yr ap hwn hefyd yn gallu hepian neu ddiystyru hysbysiadau neu weithredu ar fotymau hysbysiadau, gan gynnwys ateb galwadau.
         \n\nBydd hyn hefyd yn rhoi i\u2019r ap y gallu i droi Dim Tarfu ymlaen ac i ffwrdd ac i newid gosodiadau cysylltiedig.
@@ -59,10 +53,8 @@
     <string name="bluetooth_details_permissions_sync_title" product="default">Cydweddu caniatâd o\u2019r ffôn</string>
     <string name="dream_setup_description" product="default">Dewisa beth fydd di\u2019n ei weld ar dy sgrin pan fydd dy lechen wedi docio. Bydd dy ddyfais yn defnyddio mwy o bŵer pan ddefnyddir achubydd sgrin.</string>
     <string name="sound_settings" product="default">Sain a dirgrynu</string>
-    <string name="sound_settings" product="desktop">Sain</string>
     <string name="security_settings_face_enroll_consent_introduction_title" product="default">Caniatáu Datgloi ag Wyneb</string>
     <string name="security_settings_face_enroll_introduction_title" product="default">Datgloi gyda dy wyneb</string>
-    <string name="security_settings_face_enroll_introduction_title" product="desktop">Datgloi gyda dy wyneb</string>
     <string name="security_settings_face_preference_title" product="default">Datgloi ag Wyneb</string>
     <string name="security_settings_face_profile_preference_title" product="default">Datgloi ag Wyneb ar gyfer gwaith</string>
     <string name="security_settings_face_enroll_education_title" product="default">Sut i osod Datgloi ag Wyneb</string>

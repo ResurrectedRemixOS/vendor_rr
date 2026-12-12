@@ -158,6 +158,8 @@
     <string name="hardware_keys_action_last_app">ແອັບສຸດທ້າຍ</string>
     <string name="hardware_keys_action_split_screen">"ແບ່ງໜ້າຈໍ"</string>
     <string name="hardware_keys_action_kill_app">ປິດແອັບທີ່ເປີດຢູ່</string>
+    <string name="hardware_keys_action_partial_screenshot">ຮູບໜ້າຈໍບາງສ່ວນ</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">ສະຫຼັບໂໝດລຳໂພງ</string>
     <string name="camera_sleep_on_release_title">ເບິ່ງໜ້າຈໍແບບດ່ວນ</string>
     <string name="camera_sleep_on_release_summary">ການກົດເຄິ່ງໜຶ່ງຈະເຮັດໃຫ້ໜ້າຈໍເປີດຢູ່ພຽງແຕ່ຕອນກົດປຸ່ມຄ້າງໄວ້ເທົ່ານັ້ນ</string>
     <string name="camera_launch_title">ເປີດກ້ອງ</string>
@@ -384,8 +386,8 @@
     <string name="network_traffic_mode_down">ດາວໂຫຼດເທົ່ານັ້ນ</string>
     <string name="network_traffic_mode_all">ອັບໂຫຼດ ແລະ ດາວໂຫຼດ</string>
     <string name="network_traffic_position_title">ຕຳແໜ່ງ</string>
-    <string name="network_traffic_autohide">ຊ່ອນອັດຕະໂນມັດ</string>
-    <string name="network_traffic_autohide_summary">ຊ່ອນຕົວກວດເມື່ອບໍ່ມີການໃຊ້ງານ</string>
+    <string name="network_traffic_autohide">ເຊື່ອງເມື່ອບໍ່ໄດ້ໃຊ້ງານ</string>
+    <string name="network_traffic_autohide_summary">ຕ່ຳກວ່າຄວາມໄວທີ່ຕັ້ງໄວ້ບ່ອນນີ້</string>
     <string name="network_traffic_hide_arrows">ຊ່ອນລູກສອນ</string>
     <string name="network_traffic_hide_arrows_summary">ຊ່ອນລູກສອນທິດທາງອັບໂຫຼດ ແລະ ດາວໂຫຼດ</string>
     <string name="network_traffic_units_title">ຫົວໜ່ວຍວັດການໃຊ້ງານ</string>

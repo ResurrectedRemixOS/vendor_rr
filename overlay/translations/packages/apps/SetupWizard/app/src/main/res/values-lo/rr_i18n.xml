@@ -21,7 +21,6 @@
     <string name="setup_euicc">ຕັ້ງຄ່າ eSIM</string>
     <string name="setup_sim_missing">ບໍ່ພົບຊິມກາດ</string>
     <string name="esim_support_summary">ຕັ້ງຄ່າ eSIM ຫຼື ໃສ່ຊິມກາດ. ເພື່ອໃສ່ຊິມກາດ ໃຫ້ອ່ານຄຳແນະນຳທີ່ມາພ້ອມອຸປະກອນຂອງທ່ານ.</string>
-    <string name="sim_missing_summary" product="tablet">ບໍ່ພົບຊິມກາດໃນແທັບເລັດຂອງທ່ານ. ເພື່ອໃສ່ຊິມກາດ ໃຫ້ອ່ານຄຳແນະນຳທີ່ມາພ້ອມອຸປະກອນຂອງທ່ານ.</string>
     <string name="sim_missing_summary" product="default">ບໍ່ພົບຊິມກາດໃນໂທລະສັບຂອງທ່ານ. ເພື່ອໃສ່ຊິມກາດ ໃຫ້ອ່ານຄຳແນະນຳທີ່ມາພ້ອມອຸປະກອນຂອງທ່ານ.</string>
     <string name="sim_missing_skip_title">ຂ້າມການຕັ້ງຄ່າຊິມບໍ?</string>
     <string name="sim_missing_skip_message">ຫາກຂ້າມຂັ້ນຕອນນີ້ ທ່ານຈະບໍ່ເຊື່ອມຕໍ່ເຄືອຂ່າຍມືຖືຈົນກວ່າຈະຕັ້ງຄ່າຊິມໃນການຕັ້ງຄ່າ.</string>

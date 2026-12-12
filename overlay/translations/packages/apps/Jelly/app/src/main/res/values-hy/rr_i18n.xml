@@ -78,8 +78,8 @@
     <string name="history_snackbar_item_deleted_message">"Հետարկել"</string>
     <string name="favorite_title">"Ընտրանի"</string>
     <string name="favorite_added">"Ավելացված է ընտրյալներում"</string>
-    <string name="favorite_empty">Այստեղ ոչինչ չկա, ավելացրեք uniqué հղում՝ այն տեսնելու համար</string>
-    <string name="favorite_edit_dialog_title">Փոփոխել uniqué-ը</string>
+    <string name="favorite_empty">Այստեղ ոչինչ չկա, ավելացրեք ընտրյալ հղում՝ այն տեսնելու համար</string>
+    <string name="favorite_edit_dialog_title">Խմբագրել ընտրյալը</string>
     <string name="favorite_edit_title">"Վերնագիր"</string>
     <string name="favorite_edit_url">URL</string>
     <string name="favorite_edit_positive">"Փոփոխել"</string>

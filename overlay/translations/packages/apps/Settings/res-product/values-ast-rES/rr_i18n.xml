@@ -10,19 +10,13 @@
     <string name="biometric_settings_intro_with_activeunlock" product="default">Cuando configures «Desbloquéu facial» y «Desbloquéu cola buelga», el teléfonu va pidite la buelga cuando lleves una mázcara o teas nun llugar escuru.\n\n«Desbloquéu col reló» ye otra forma afayadiza de desbloquiar el teléfonu, por exemplu, cuando tienes los deos moyaos o nun se reconoz la to cara.</string>
     <string name="biometric_settings_intro_with_fingerprint" product="default">El desbloquéu col reló ye otra forma afayadiza de desbloquiar el teléfonu, por exemplu, cuando nun se reconoz la buelga.</string>
     <string name="biometric_settings_intro_with_face" product="default">El desbloquéu col reló ye otra forma afayadiza de desbloquiar el teléfonu, por exemplu, cuando nun se reconoz la cara.</string>
-    <string name="security_settings_sfps_enroll_find_sensor_message" product="tablet">El sensor de buelgues ta nel botón d\'apagáu. Ye\'l botón planu que ta asitiáu xunto al botón con relieve del volume nel berbesu de la tableta.</string>
-    <string name="security_settings_sfps_enroll_find_sensor_message" product="device">El sensor de buelgues ta nel botón d\'apagáu. Ye\'l botón planu que ta asitiáu xunto al botón con relieve del volume nel berbesu del preséu.</string>
     <string name="security_settings_sfps_enroll_find_sensor_message" product="default">El sensor de buelgues ta nel botón d\'apagáu. Ye\'l botón planu que ta asitiáu xunto al botón con relieve del volume nel berbesu del teléfonu.</string>
     <string name="status_number" product="default">Númberu telefónicu</string>
-    <string name="storage_wizard_init_v2_internal_action" product="tablet">Formatiar</string>
     <string name="storage_wizard_init_v2_internal_action" product="default">Formatiar</string>
-    <string name="storage_wizard_init_v2_internal_action" product="desktop">Formatiar</string>
-    <string name="main_clear_button_text" product="tablet">Desaniciu de tolos datos</string>
     <string name="main_clear_button_text" product="default">Desaniciu de tolos datos</string>
     <string name="activity_not_found" product="default">L\'aplicación nun ta instalada nel teléfonu.</string>
     <string name="disabled_feature_reason_slow_down_phone" product="default">Desactivóse esta función porque fai que\'l teléfonu vaiga lentu</string>
     <string name="sound_settings" product="default">Soníu y vibración</string>
-    <string name="sound_settings" product="desktop">Soníu</string>
     <string name="security_settings_face_preference_title" product="default">Desbloquéu facial</string>
     <string name="security_settings_face_enroll_education_title_accessibility" product="default">Configura\'l desbloquéu facial</string>
     <string name="security_settings_face_enroll_should_re_enroll_subtitle" product="default">Volvi configurar el desbloquéu facial</string>

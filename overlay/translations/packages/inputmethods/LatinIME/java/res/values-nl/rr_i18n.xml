@@ -4,6 +4,12 @@
     <string name="number_row_password_summary">Altijd een cijferrij tonen voor alle indelingen met vier rijen toetsen voor wachtwoordinvoer</string>
     <string name="backspace_trackpad">Backspace-toets als trackpad</string>
     <string name="backspace_trackpad_summary">Veeg op de backspace-toets om woorden te verwijderen</string>
+    <string name="swipe_down_for_digits">Veeg omlaag voor cijfers</string>
+    <string name="swipe_down_for_digits_summary">Veeg omlaag op een toets om het getal erop in te typen</string>
+    <string name="show_clipboard_suggestions">Klembordsuggesties</string>
+    <string name="show_clipboard_suggestions_summary">Recent gekopieerde tekst en verificatiecodes voorstellen</string>
+    <string name="clipboard_suggestion_description"><xliff:g id="text" example="482913">%s</xliff:g> plakken</string>
+    <string name="clipboard_suggestion_sensitive_description">Gekopieerde tekst plakken</string>
     <string name="enable_split_keyboard_summary">Alleen in liggende stand</string>
     <string name="split_keyboard_duplicate_keys">Middentoetsen dupliceren</string>
     <string name="split_keyboard_duplicate_keys_summary">Toetsen nabij het midden op beide helften tonen</string>

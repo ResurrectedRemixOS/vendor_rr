@@ -149,7 +149,7 @@
     <string name="shortcut_video">વિડિઓ લો</string>
     <string name="shortcut_qr">બારકોડ સ્કૅન કરો</string>
     <string name="location_permission_dialog_title">ફોટો અને વિડિઓના સ્થાન ઉમેરો</string>
-    <string name="location_permission_dialog_description">દરેક કૅપ્ચર સાથે લોકેશન મેટાડેટા શામેલ કરીને તમારી યાદોને નકશા પર બતાવો.</string>
+    <string name="location_permission_dialog_description">દરેક કૅપ્ચર સાથે લોકેશન મેટાડેટા ઉમેરીને તમારી યાદોનો નકશો બનાવો.</string>
     <string name="location_permission_dialog_later">"પછીથી"</string>
     <string name="location_permission_dialog_turn_on">"ચાલુ કરો"</string>
     <string name="error_max_cameras_in_use">ખુલ્લા કૅમેરાની મહત્તમ સંખ્યા પહોંચી ગઈ છે, ઉપકરણના કૅમેરા વાપરતી અન્ય ઍપ બંધ કરવાનો પ્રયાસ કરો.</string>
@@ -179,5 +179,5 @@
     <string name="camera_mode_qr">સ્કેન</string>
     <string name="video_mirror_mode_off">"બંધ છે"</string>
     <string name="video_mirror_mode_on">"ચાલુ છે"</string>
-    <string name="video_mirror_mode_on_ffc_only">ફક્ત આગળનો કૅમેરા</string>
+    <string name="video_mirror_mode_on_ffc_only">ફક્ત આગળના કૅમેરા</string>
 </resources>

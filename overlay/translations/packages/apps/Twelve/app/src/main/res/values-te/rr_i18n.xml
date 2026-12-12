@@ -125,7 +125,7 @@
     <string name="provider_type">ప్రొవైడర్ రకం</string>
     <string name="provider_type_error">ప్రొవైడర్ రకాన్ని ఎంచుకోండి</string>
     <string name="argument_validation_error_title">"ఎర్రర్"</string>
-    <string name="argument_validation_error_message">కింది ఆర్గ్యుమెంట్‌లను పార్స్ చేయడంలో లోపం:\n%1$s</string>
+    <string name="argument_validation_error_message">ఆర్గ్యుమెంట్లను పార్స్ చేయడంలో లోపం:\n%1$s</string>
     <string name="title_activity_settings">"సెట్టింగ్‌లు"</string>
     <string name="general_header">"సాధారణం"</string>
     <string name="experimental_header">"ప్రయోగాత్మకం"</string>

@@ -37,7 +37,7 @@
     <string name="display_location">Ցույց տալ գտնվելու վայրը</string>
     <string name="maximum_number_of_lines">Իրադարձության տողերի առավելագույն քանակ</string>
     <string name="default_start_last">Նախկինում օգտագործված դիտում</string>
-    <string name="week_start_locale_default">Տեղայնացման լռելյայն</string>
+    <string name="week_start_locale_default">Տեղային լռելյայն</string>
     <string name="preferences_days_per_week_title">Օրեր մեկ շաբաթում</string>
     <string name="preferences_days_per_week_dialog">Օրեր մեկ շաբաթում</string>
     <string name="preferences_default_event_duration_title">Իրադարձության լռելյայն տևողություն</string>
@@ -123,7 +123,7 @@
     <string name="offline_account_name">Անցանց օրացույց</string>
     <string name="after_start_of_event">իրադարձության սկսվելուց հետո</string>
     <string name="preferences_do_not_check_battery_optimization">Մի ստուգեք մարտկոցի օպտիմիզացումը</string>
-    <string name="preferences_do_not_check_battery_optimization_summary">Օգտագործեք on your own risk! Ծանուցումները այլևս չեն աշխատի, վիջեթը չի թարմացվի, իսկ ֆոնային ծառայությունները կփլուզվեն։ Սակայն ֆոնային ծառայությունը միացնելիս ձեզ այլևս չեն հարցնի։</string>
+    <string name="preferences_do_not_check_battery_optimization_summary">Օգտագործեք on your own risk։ Ծանուցումները այլևս չեն աշխատի, վիջեթը չի թարմացվի, իսկ ֆոնային ծառայությունները կփլուզվեն։ Սակայն ֆոնային ծառայությունը միացնելու մասին այլևս չեն հարցնի։</string>
     <string name="calendars">Օրացույցներ</string>
     <string name="discard_event_changes">Ցանկանու՞մ եք չեղարկել փոփոխությունները։</string>
     <string name="discard">"Հրաժարվել"</string>

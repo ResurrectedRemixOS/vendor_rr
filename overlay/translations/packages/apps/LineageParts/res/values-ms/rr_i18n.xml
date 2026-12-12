@@ -158,6 +158,8 @@
     <string name="hardware_keys_action_last_app">Apl terakhir</string>
     <string name="hardware_keys_action_split_screen">"Skrin pisah"</string>
     <string name="hardware_keys_action_kill_app">Tamatkan apl latar depan</string>
+    <string name="hardware_keys_action_partial_screenshot">Tangkapan skrin separa</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Tukar mod deringan secara bergilir</string>
     <string name="camera_sleep_on_release_title">Intai skrin</string>
     <string name="camera_sleep_on_release_summary">Tekan separuh akan mengekalkan skrin hidup hanya semasa butang ditekan</string>
     <string name="camera_launch_title">Lancarkan kamera</string>
@@ -384,8 +386,8 @@
     <string name="network_traffic_mode_down">Muat turun sahaja</string>
     <string name="network_traffic_mode_all">Muat naik dan muat turun</string>
     <string name="network_traffic_position_title">Kedudukan</string>
-    <string name="network_traffic_autohide">Sembunyi automatik</string>
-    <string name="network_traffic_autohide_summary">Sembunyikan pemantau trafik apabila tiada aktiviti</string>
+    <string name="network_traffic_autohide">Sembunyi apabila melahu</string>
+    <string name="network_traffic_autohide_summary">Di bawah kelajuan yang ditetapkan di sini</string>
     <string name="network_traffic_hide_arrows">Sembunyi anak panah</string>
     <string name="network_traffic_hide_arrows_summary">Sembunyikan anak panah arah muat naik dan muat turun</string>
     <string name="network_traffic_units_title">Unit ukuran trafik</string>

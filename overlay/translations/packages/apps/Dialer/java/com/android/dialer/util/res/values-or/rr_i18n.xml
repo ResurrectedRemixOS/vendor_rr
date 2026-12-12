@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="default_notification_description">"ଡିଫଲ୍ଟ ସାଉଣ୍ଡ (<xliff:g id="DEFAULT_SOUND_TITLE">%1$s</xliff:g>)"</string>
+    <string name="ringtone_silent">"କିଛି ନାହିଁ"</string>
+    <string name="ringtone_unknown">"ଅଜଣା ରିଙ୍ଗଟୋନ୍‌"</string>
+    <string name="activity_not_available">ଏହି ଡିଭାଇସରେ ଏଥି ପାଇଁ କୌଣସି ଆପ ନାହିଁ</string>
+    <string name="outgoing_wps_warning">WPS କଲ କରିବା ଦ୍ୱାରା ଆପଣଙ୍କର ବର୍ତ୍ତମାନର କଲ ସଂଯୋଗ ବିଚ୍ଛିନ୍ନ ହେବ।</string>
+    <string name="dialog_continue">"ଜାରି ରଖନ୍ତୁ"</string>
+    <string name="camera_privacy_text">କ୍ୟାମେରା ଅନୁମତି ସକ୍ଷମ ହୋଇଛି</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Bideo-mugimenduaren hobekuntza</string>
+    <string name="memc_summary">MEMC bidezko bideo-fotogramen tartekatze teknologiak animazioa leunago bihurtzen du.</string>
+    <string name="memc_supported_apps">Onartutako aplikazioak</string>
+    <string name="memc_effect">Hobekuntzaren efektua</string>
+    <string name="memc_effect_60">Igo 60 fps-ra</string>
+    <string name="memc_effect_120">Igo 120 fps-ra</string>
+    <string name="memc_effect_120_summary">Pantaila leunagoa, baina energia-kontsumo handiagoa</string>
+    <string name="memc_apps_empty">Bideo-mugimenduaren hobekuntza aktibatu ondoren, bideoak erreproduzitzen ari zarenean aplikazioak hemen agertuko dira.</string>
+    <string name="memc_starting">Mugimenduaren leuntasun grafikoa aktibatzen</string>
+    <string name="memc_starting_120">Mugimendu hiperleuntasuna aktibatzen</string>
+    <string name="memc_footer">Bideoak pantaila osoan paisaia-moduan erreproduzitzean funtzionatzen du. Bateria-kontsumoa handituko da.</string>
+</resources>

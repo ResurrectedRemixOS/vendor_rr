@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">ვიდეოს მოძრაობის გაუმჯობესება</string>
+    <string name="memc_summary">MEMC-ზე დაფუძნებული კადრების ინტერპოლაციის ტექნოლოგია ანიმაციას უფრო გლუვს ხდის.</string>
+    <string name="memc_supported_apps">მხარდაჭერილი აპები</string>
+    <string name="memc_effect">ოპტიმიზაციის ეფექტი</string>
+    <string name="memc_effect_60">გაზრდა 60 კადრ/წმ-მდე</string>
+    <string name="memc_effect_120">გაზრდა 120 კადრ/წმ-მდე</string>
+    <string name="memc_effect_120_summary">უფრო გლუვი ეკრანი, მაგრამ მეტი ენერგიის მოხმარება</string>
+    <string name="memc_apps_empty">აპები აქ გამოჩნდება, რომელშიც ვიდეოს დაკვრისას ვიდეოს მოძრაობის გაუმჯობესება ჩაირთვება.</string>
+    <string name="memc_starting">მოძრაობის გლუვი ანიმაციის ჩართვა</string>
+    <string name="memc_starting_120">Hyper მოძრაობის გლუვი ანიმაციის ჩართვა</string>
+    <string name="memc_footer">მუშაობს ვიდეოს სრულ ეკრანზე, ლანდშაფტურ რეჟიმში დაკვრისას. ბატარეის მოხმარება გაიზრდება.</string>
+</resources>

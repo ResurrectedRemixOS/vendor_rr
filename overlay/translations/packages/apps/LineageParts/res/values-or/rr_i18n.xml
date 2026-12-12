@@ -31,7 +31,7 @@
     <string name="privacy_settings_title">"ଗୋପନୀୟତା"</string>
     <string name="channel_light_settings_name">ଲାଇଟ ସେଟିଂସ ପୂର୍ବାବଲୋକନ</string>
     <string name="edit_light_settings">ଲାଇଟ ସେଟିଂସ ସମ୍ପାଦନ କରନ୍ତୁ</string>
-    <string name="pulse_speed_title">ପଲ୍ସ ଦୈର୍ଘ୍ୟ ଓ ଗତି</string>
+    <string name="pulse_speed_title">ପଲସ ଲମ୍ବ ଏବଂ ବେଗ</string>
     <string name="default_time">ସାଧାରଣ</string>
     <string name="custom_time">କଷ୍ଟମ</string>
     <string name="dialog_delete_title">"ଡିଲିଟ କରନ୍ତୁ"</string>
@@ -93,7 +93,7 @@
     <string name="led_notification_title">ଲାଇଟ ସେଟିଂସ</string>
     <string name="led_notification_text">ସେଟିଂସ ଦ୍ୱାରା LED ଲାଇଟ ସକ୍ରିୟ</string>
     <string name="notification_light_add_apps_empty_summary">ପ୍ରତି ଆପ ନିୟନ୍ତ୍ରଣ ଯୋଡ଼ିବାକୁ, \'%1$s\' ସକ୍ରିୟ କରି \'ଯୋଡନ୍ତୁ\' ଦବାନ୍ତୁ</string>
-    <string name="live_display_summary">ଦିନ ସମୟ ଓ ପରିବେଶ ଅନୁସାରେ ସ୍କ୍ରିନ ଅପ୍ଟିମାଇଜ କରନ୍ତୁ, ଯାହା ପଢିବାକୁ ସହଜ କରେ ଓ ଆଖିର ଚାପ କମାଏ</string>
+    <string name="live_display_summary">ସମୟ ଏବଂ ପରିବେଶ ଅନୁସାରେ ସ୍କ୍ରିନକୁ ଅନୁକୂଳ କରନ୍ତୁ, ଯାହା ପଢ଼ିବାରେ ସୁବିଧା ଦେବ ଏବଂ ଆଖିର ଚାପ କମାଇବ</string>
     <string name="live_display_mode">ଡିସପ୍ଲେ ମୋଡ</string>
     <string name="live_display_color_temperature_title">ରଙ୍ଗ ତାପମାତ୍ରା</string>
     <string name="live_display_color_temperature_summary">ଦିନ: <xliff:g id="day_temperature">%1$d</xliff:g>K ରାତି: <xliff:g id="night_temperature">%2$d</xliff:g>K</string>
@@ -102,9 +102,9 @@
     <string name="live_display_outdoor_mode_title">ସ୍ୱୟଂଚାଳିତ ବାହାର ମୋଡ</string>
     <string name="live_display_outdoor_mode_summary">ତେଜ ସୂର୍ଯ୍ୟ କିରଣରେ ଉଜ୍ଜ୍ୱଳତା ଓ ସାଚୁରେସନ ସ୍ୱୟଂଚାଳିତ ଭାବେ ବଢାନ୍ତୁ</string>
     <string name="live_display_anti_flicker_title">ଆଣ୍ଟି ଫ୍ଲିକର</string>
-    <string name="live_display_anti_flicker_summary">କମ ଆଲୋକରେ ବହୁତ ଫ୍ଲିକରିଂ ରୋକି ଆଖିର ଚାପ କମାଏ। ଏହା ରଙ୍ଗର ସଠିକତା କମାଇପାରେ ଓ କିଛି ବିଷୟବସ୍ତୁ ପ୍ରଦର୍ଶନକୁ ପ୍ରଭାବିତ କରିପାରେ।</string>
+    <string name="live_display_anti_flicker_summary">କମ ଆଲୋକରେ ଝିଲମିଲି କମାନ୍ତୁ ଏବଂ ଆଖିର ଚାପ ହ୍ରାସ କରନ୍ତୁ। ଏହା ରଙ୍ଗର ସଠିକତାକୁ ପ୍ରଭାବିତ କରିପାରେ ଏବଂ କିଛି ବିଷୟବସ୍ତୁ ପ୍ରଦର୍ଶନକୁ ବଦଳାଇପାରେ।</string>
     <string name="live_display_low_power_title">ଶକ୍ତି ବ୍ୟବହାର କମାନ୍ତୁ</string>
-    <string name="live_display_low_power_summary">ଗୁଣବତ୍ତା ନ ହରାଇ ସର୍ବନିମ୍ନ ଶକ୍ତି ବ୍ୟବହାର ପାଇଁ ଡିସପ୍ଲେ ସଜାନ୍ତୁ</string>
+    <string name="live_display_low_power_summary">ଗୁଣବତ୍ତା ନ ହରାଇ ସର୍ବନିମ୍ନ ଶକ୍ତି ବ୍ୟବହାର ପାଇଁ ଡିସପ୍ଲେ ସମାୟୋଜନ କରନ୍ତୁ</string>
     <string name="live_display_enhance_color_title">ରଙ୍ଗ ଉନ୍ନତ କରନ୍ତୁ</string>
     <string name="live_display_enhance_color_summary">ଚର୍ମ ରଙ୍ଗ, ଦୃଶ୍ୟ ଓ ଅନ୍ୟ ଛବିର ରଙ୍ଗ ଉଜ୍ଜ୍ୱଳ କରନ୍ତୁ</string>
     <string name="live_display_color_profile_preview">"ରଙ୍ଗ ପ୍ରିଭ୍ୟୁ"</string>
@@ -113,9 +113,9 @@
     <string name="live_display_color_profile_natural_title">"ପ୍ରାକୃତିକ"</string>
     <string name="live_display_color_profile_natural_summary">ବାସ୍ତବ ରଙ୍ଗ ଓ ଚର୍ମ ରଙ୍ଗ</string>
     <string name="live_display_color_profile_dynamic_title">"ଡାଇନାମିକ"</string>
-    <string name="live_display_color_profile_dynamic_summary">ଉନ୍ନତ ରଙ୍ଗ ଓ ଉଜ୍ଜ୍ୱଳ ଧଳା</string>
+    <string name="live_display_color_profile_dynamic_summary">ଉନ୍ନତ ରଙ୍ଗ ଏବଂ ଉଜ୍ଜ୍ୱଳ ଧଳା</string>
     <string name="live_display_color_profile_cinema_title">ସିନେମା</string>
-    <string name="live_display_color_profile_cinema_summary">ଭିଡିଓ ପାଇଁ ସମ୍ପୂର୍ଣ୍ଣ ରଙ୍ଗ ପ୍ରଜନନ</string>
+    <string name="live_display_color_profile_cinema_summary">ଭିଡିଓ ପାଇଁ ସଠିକ ରଙ୍ଗ ପୁନରୁତ୍ପାଦନ</string>
     <string name="live_display_color_profile_astronomy_title">ଜ୍ୟୋତିର୍ବିଜ୍ଞାନ</string>
     <string name="live_display_color_profile_astronomy_summary">ରାତିର ଦୃଷ୍ଟି ରକ୍ଷା ପାଇଁ ଗାଢ଼ ଲାଲ</string>
     <string name="live_display_color_profile_photography_title">ଫଟୋଗ୍ରାଫି</string>
@@ -123,7 +123,7 @@
     <string name="live_display_color_profile_basic_title">ମୌଳିକ</string>
     <string name="live_display_color_profile_basic_summary">କ୍ୟାଲିବ୍ରେଟ ନ କରା ଡିସପ୍ଲେ ବ୍ୟବହାର କରନ୍ତୁ</string>
     <string name="live_display_color_profile_adaptive_title">"ଆଡେପ୍ଟିଭ"</string>
-    <string name="live_display_color_profile_adaptive_summary">ପରିବେଶ ଅନୁସାରେ ରଙ୍ଗ ସଜାଡ଼ାଯାଏ</string>
+    <string name="live_display_color_profile_adaptive_summary">ପରିବେଶ ଅନୁସାରେ ରଙ୍ଗ ସମାୟୋଜିତ ହୁଏ</string>
     <string name="live_display_color_profile_reading_title">ପଢ଼ା</string>
     <string name="live_display_color_profile_reading_summary">ଆଖିର ଚାପ କମାଇବା ପାଇଁ ଗରମ ରଙ୍ଗ</string>
     <string name="live_display_color_profile_srgb_title">sRGB</string>
@@ -133,7 +133,7 @@
     <string name="live_display_reading_mode_title">ରିଡିଂ ମୋଡ</string>
     <string name="live_display_reading_mode_summary">ଦୀର୍ଘ ସମୟ ପଢ଼ା ପାଇଁ ଗ୍ରେସ୍କେଲ ମୋଡ</string>
     <string name="color_calibration_title">ରଙ୍ଗ କ୍ୟାଲିବ୍ରେସନ</string>
-    <string name="color_calibration_summary">ସ୍କ୍ରିନର ରଙ୍ଗ କ୍ୟାଲିବ୍ରେଟ କରନ୍ତୁ</string>
+    <string name="color_calibration_summary">ସ୍କ୍ରିନ ରଙ୍ଗ କ୍ୟାଲିବ୍ରେଟ କରନ୍ତୁ</string>
     <string name="color_red_title">"ଲାଲ"</string>
     <string name="color_green_title">"ସବୁଜ"</string>
     <string name="color_blue_title">"ନୀଳ"</string>
@@ -166,18 +166,20 @@
     <string name="hardware_keys_action_last_app">ଶେଷ ଆପ</string>
     <string name="hardware_keys_action_split_screen">"ସ୍ପ୍ଲିଟ ସ୍କ୍ରିନ"</string>
     <string name="hardware_keys_action_kill_app">ଅଗ୍ରଭୂମି ଆପ ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="hardware_keys_action_partial_screenshot">ଆଂଶିକ ସ୍କ୍ରିନସଟ</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">ରିଙ୍ଗର ମୋଡ ଚକ୍ର ବଦଳାନ୍ତୁ</string>
     <string name="camera_sleep_on_release_title">ସ୍କ୍ରିନ ପିକ</string>
     <string name="camera_sleep_on_release_summary">ବଟନ ଧରି ରଖିଲେ ହିଁ ସ୍କ୍ରିନ ଚାଲୁ ରହିବ, ଅଧା ଚାପରେ ମଧ୍ୟ</string>
     <string name="camera_launch_title">କ୍ୟାମେରା ଉନ୍ମୋଚନ୍ଚ କରନ୍ତୁ</string>
     <string name="camera_launch_summary">ଲଙ୍ଗ ପ୍ରେସ ଓ ଛାଡ଼ିଲେ କ୍ୟାମେରା ଖୋଲିବ</string>
     <string name="volbtn_music_controls_title">ପ୍ଲେବ୍ୟାକ ନିୟନ୍ତ୍ରଣ</string>
-    <string name="volbtn_music_controls_summary">ସ୍କ୍ରିନ ବନ୍ଦ ଥିବାବେଳେ ଭଲ୍ୟୁମ ବଟନ ଲମ୍ବା ଚାପିଲେ ଗୀତ ବଦଳାନ୍ତୁ</string>
+    <string name="volbtn_music_controls_summary">ସ୍କ୍ରିନ ବନ୍ଦ ଥିବାବେଳେ ଭଲ୍ୟୁମ କୀ ଲମ୍ବା ଦବାଇ ସଙ୍ଗୀତ ଟ୍ରାକ ବଦଳାନ୍ତୁ</string>
     <string name="volbtn_cursor_control_title">କୀବୋର୍ଡ କର୍ସର ନିୟନ୍ତ୍ରଣ</string>
     <string name="volbtn_cursor_control_off">"ଅକ୍ଷମ କରାଯାଇଛି"</string>
-    <string name="volbtn_cursor_control_on">ଭଲ୍ୟୁମ ଅପ/ଡାଉନ କର୍ସରକୁ ବାମ/ଡାହାଣକୁ ନେଇଯାଏ</string>
+    <string name="volbtn_cursor_control_on">ଭଲ୍ୟୁମ ଉପର/ତଳ କର୍ସରକୁ ବାମ/ଡାହାଣକୁ ନିଏ</string>
     <string name="volbtn_cursor_control_on_reverse">ଭଲ୍ୟୁମ ଅପ/ଡାଉନ କର୍ସରକୁ ଡାହାଣ/ବାମକୁ ନେଇଯାଏ</string>
     <string name="power_end_call_title">"କଲ ସମାପ୍ତ କରନ୍ତୁ"</string>
-    <string name="power_end_call_summary">ପାୱାର ବଟନ ଚାପି ଚାଲୁଥିବା କଲ ଶେଷ କରନ୍ତୁ</string>
+    <string name="power_end_call_summary">ପାୱାର ବଟନ ଦବାଇ ଚାଲୁଥିବା କଲ ସମାପ୍ତ କରନ୍ତୁ</string>
     <string name="swap_volume_buttons_title">ଦିଗ ବଦଳାନ୍ତୁ</string>
     <string name="swap_volume_buttons_summary">ସ୍କ୍ରିନ ଘୂରିଲେ ଭଲ୍ୟୁମ ବଟନ ବଦଳାନ୍ତୁ</string>
     <string name="volume_panel_position_title">ଭଲ୍ୟୁମ ପ୍ୟାନେଲର ସ୍ଥିତି</string>
@@ -185,9 +187,9 @@
     <string name="volume_panel_position_right">"ଡାହାଣ"</string>
     <string name="button_wake_title">ଜାଗ୍ରତ ଉପକରଣ |</string>
     <string name="volume_answer_call_title">କଲର ଉତ୍ତର ଦିଅନ୍ତୁ</string>
-    <string name="volume_answer_call_summary">ଭଲ୍ୟୁମ ବଟନ ଚାପି ଆସୁଥିବା କଲର ଉତ୍ତର ଦିଅନ୍ତୁ</string>
+    <string name="volume_answer_call_summary">ଭଲ୍ୟୁମ ବଟନ ଦବାଇ ଆସୁଥିବା କଲର ଉତ୍ତର ଦିଅନ୍ତୁ</string>
     <string name="home_answer_call_title">କଲର ଉତ୍ତର ଦିଅନ୍ତୁ</string>
-    <string name="home_answer_call_summary">ହୋମ ବଟନ ଚାପି ଆସୁଥିବା କଲର ଉତ୍ତର ଦିଅନ୍ତୁ</string>
+    <string name="home_answer_call_summary">ହୋମ ବଟନ ଦବାଇ ଆସୁଥିବା କଲର ଉତ୍ତର ଦିଅନ୍ତୁ</string>
     <string name="extras_title">ବୃହତ୍ତର</string>
     <string name="additional_buttons_title">ଅତିରିକ୍ତ ବଟନ</string>
     <string name="click_partial_screenshot_title">ଆଂଶିକ ସ୍କ୍ରିନସଟ ପାଇଁ କ୍ଲିକ କରନ୍ତୁ</string>
@@ -199,17 +201,17 @@
     <string name="button_backlight_seekbar_title">ବଟନ ଉଜ୍ଜ୍ୱଳତା</string>
     <string name="keyboard_backlight_seekbar_title">କୀବୋର୍ଡ ଉଜ୍ଜ୍ୱଳତା</string>
     <string name="backlight_timeout_title">ଆଲୋକ ସମୟସୀମା</string>
-    <string name="backlight_timeout_unlimited">ବନ୍ଦ ନକରନ୍ତୁ</string>
+    <string name="backlight_timeout_unlimited">ବନ୍ଦ କରନ୍ତୁ ନାହିଁ</string>
     <string name="backlight_summary_disabled">"ଅକ୍ଷମ କରାଯାଇଛି"</string>
     <string name="backlight_summary_enabled_with_timeout"><xliff:g id="timeout">%s</xliff:g> ପାଇଁ ସକ୍ରିୟ</string>
     <string name="backlight_summary_enabled">"ସକ୍ଷମ କରାଯାଇଛି"</string>
     <string name="disable_navkeys_title">ସ୍କ୍ରିନ ନାଭ ବାର ସକ୍ରିୟ କରନ୍ତୁ</string>
     <string name="disable_navkeys_summary">ସ୍କ୍ରିନ ନାଭିଗେସନ ବାର ସକ୍ରିୟ କରନ୍ତୁ ଏବଂ ହାର୍ଡୱେର ବଟନ ଅକ୍ଷମ କରନ୍ତୁ</string>
     <string name="swap_capacitive_keys_title">କ୍ୟାପେସିଟିଭ ବଟନ ବଦଳାନ୍ତୁ</string>
-    <string name="swap_capacitive_keys_summary">ବର୍ତ୍ତମାନର ଓ ବ୍ୟାକ ବଟନର କ୍ରମ ବଦଳାନ୍ତୁ</string>
+    <string name="swap_capacitive_keys_summary">ବର୍ତ୍ତମାନର ଏବଂ ବ୍ୟାକ ବଟନର କ୍ରମ ବଦଳାନ୍ତୁ</string>
     <string name="navigation_bar_category">"ନାଭିଗେସନ ବାର"</string>
     <string name="navigation_bar_enable_taskbar_title">ଟାସ୍କବାର ସକ୍ରିୟ କରନ୍ତୁ</string>
-    <string name="navigation_bar_left_summary">ଲ୍ୟାଣ୍ଡସ୍କେପ ମୋଡରେ ନାଭିଗେସନ ବାରକୁ ସ୍କ୍ରିନର ବାମ ପାର୍ଶ୍ୱରେ ରଖନ୍ତୁ</string>
+    <string name="navigation_bar_left_summary">ଲ୍ୟାଣ୍ଡସ୍କେପ ମୋଡରେ ସ୍କ୍ରିନର ବାମ ପାର୍ଶ୍ୱରେ ନାଭିଗେସନ ବାର ରଖନ୍ତୁ</string>
     <string name="navigation_bar_back_long_press_title">ବ୍ୟାକ ଲଙ୍ଗ ପ୍ରେସ କାର୍ଯ୍ୟ</string>
     <string name="navigation_bar_home_long_press_title">ହୋମ ଲଙ୍ଗ ପ୍ରେସ କାର୍ଯ୍ୟ</string>
     <string name="navigation_bar_home_double_tap_title">ହୋମ ଡବଲ ଟ୍ୟାପ କାର୍ଯ୍ୟ</string>
@@ -392,8 +394,8 @@
     <string name="network_traffic_mode_down">କେବଳ ଡାଉନଲୋଡ</string>
     <string name="network_traffic_mode_all">ଅପଲୋଡ ଓ ଡାଉନଲୋଡ</string>
     <string name="network_traffic_position_title">ସ୍ଥିତି</string>
-    <string name="network_traffic_autohide">ସ୍ୱୟଂ ଲୁଚାନ୍ତୁ</string>
-    <string name="network_traffic_autohide_summary">କୌଣସି କାର୍ଯ୍ୟକଳାପ ନ ଥିଲେ ଟ୍ରାଫିକ ମନିଟର ଲୁଚାନ୍ତୁ</string>
+    <string name="network_traffic_autohide">ନିଷ୍କ୍ରିୟ ଥିଲେ ଲୁଚାନ୍ତୁ</string>
+    <string name="network_traffic_autohide_summary">ଏଠାରେ ସେଟ ହୋଇଥିବା ଗତି ତଳେ</string>
     <string name="network_traffic_hide_arrows">ତୀର ଲୁଚାନ୍ତୁ</string>
     <string name="network_traffic_hide_arrows_summary">ଅପଲୋଡ ଓ ଡାଉନଲୋଡ ଦିଗ ତୀର ଲୁଚାନ୍ତୁ</string>
     <string name="network_traffic_units_title">ଟ୍ରାଫିକ ମାପ ୟୁନିଟ</string>

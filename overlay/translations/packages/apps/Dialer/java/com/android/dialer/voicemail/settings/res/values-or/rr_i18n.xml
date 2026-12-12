@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="voicemail_settings_title">"ଭଏସ୍‌ ମେଲ୍"</string>
+    <string name="voicemail_notifications_preference_title">"ବିଜ୍ଞପ୍ତି"</string>
+    <string name="voicemail_change_greeting_preference_title">ଭଏସମେଲ ଅଭିବାଦନ</string>
+    <string name="current_voicemail_greeting_record_instruction">ଏକ ଅଭିବାଦନ ରେକର୍ଡ କରନ୍ତୁ</string>
+    <string name="current_voicemail_greeting_recording_title">ମୋ ଭଏସମେଲ ଅଭିବାଦନ</string>
+    <string name="change_greeting_text">ଟ୍ୟାପ କରି ରେକର୍ଡ କରନ୍ତୁ</string>
+    <string name="save_button_text">"ସେଭ କରନ୍ତୁ"</string>
+    <string name="redo_button_text">"ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ"</string>
+    <string name="voicemail_advanced_settings_title">ଉନ୍ନତ ସେଟିଂସ</string>
+    <string name="voicemail_visual_voicemail_switch_title">ଭିଜୁଆଲ ଭଏସମେଲ</string>
+    <string name="voicemail_visual_voicemail_auto_archive_switch_title">ଅତିରିକ୍ତ ବ୍ୟାକଅପ ଏବଂ ଷ୍ଟୋରେଜ</string>
+    <string name="voicemail_set_pin_preference_title">"PIN ସେଟ୍ କରନ୍ତୁ"</string>
+    <string name="voicemail_change_pin_preference_title">"PIN ବଦଳାନ୍ତୁ"</string>
+    <string name="voicemail_change_pin_preference_summary_disable">PIN ବଦଳାଇବା ପାଇଁ ଭିଜୁଆଲ ଭଏସମେଲ ସକ୍ରିୟ କରିବା ଜରୁରୀ</string>
+    <string name="voicemail_change_pin_preference_summary_not_activated">ଭିଜୁଆଲ ଭଏସମେଲ ଏପର୍ଯ୍ୟନ୍ତ ସକ୍ରିୟ ହୋଇନାହିଁ, ଦୟାକରି ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ</string>
+    <string name="vm_change_pin_progress_message">"ଦୟାକରି ଅପେକ୍ଷା କରନ୍ତୁ…"</string>
+    <string name="vm_change_pin_error_too_short">"ନୂଆ PIN ଅତିଛୋଟ ଅଟେ।"</string>
+    <string name="vm_change_pin_error_too_long">"ନୂଆ PIN ଅତିଲମ୍ବା ଅଟେ।"</string>
+    <string name="vm_change_pin_error_too_weak">"ନୂଆ PIN ଅତି ଦୂର୍ବଳ ଅଟେ। ଗୋଟିଏ ସୁରକ୍ଷିତ ପାସ୍‌ୱର୍ଡରେ ନିରନ୍ତର କ୍ରମରେ କିମ୍ବା ଦୋହରାଯାଇଥିବା ସଂଖ୍ୟା କଦାପି ରହିବ ନାହିଁ।"</string>
+    <string name="vm_change_pin_error_mismatch">"ପୁରୁଣା PIN ଆଦୌ ମେଳ ହେଉନାହିଁ।"</string>
+    <string name="vm_change_pin_error_invalid">"ନୂଆ PINରେ ଅବୈଧ ଅକ୍ଷର ଅଛି।"</string>
+    <string name="vm_change_pin_error_system_error">"PINକୁ ବଦଳାଇବାରେ ଅକ୍ଷମ"</string>
+    <string name="change_pin_title">"ଭଏସମେଲ୍ PINକୁ ବଦଳାନ୍ତୁ"</string>
+    <string name="change_pin_continue_label">"ଜାରି ରଖନ୍ତୁ"</string>
+    <string name="change_pin_enter_old_pin_header">"ଆପଣଙ୍କର ପୁରୁଣା PINକୁ ନିଶ୍ଚିତ କରନ୍ତୁ"</string>
+    <string name="change_pin_enter_old_pin_hint">"ଜାରି ରଖିବା ପାଇଁ ଆପଣଙ୍କର ଭଏସମେଲ୍ PINକୁ ପ୍ରବେଶ କରନ୍ତୁ।"</string>
+    <string name="change_pin_enter_new_pin_header">"ଗୋଟିଏ ନୂଆ PIN ସେଟ୍ କରନ୍ତୁ"</string>
+    <string name="change_pin_enter_new_pin_hint">PIN ରେ <xliff:g example="4" id="min">%1$d</xliff:g>-<xliff:g example="7" id="max">%2$d</xliff:g> ଅଙ୍କ ଥିବା ଆବଶ୍ୟକ।</string>
+    <string name="change_pin_confirm_pin_header">"ଆପଣଙ୍କ PIN ନିଶ୍ଚିତ କରନ୍ତୁ"</string>
+    <string name="change_pin_confirm_pins_dont_match">"PIN ମେଳ ହେଉ ନାହିଁ"</string>
+    <string name="change_pin_succeeded">"ଭଏସମେଲ୍ PIN ଅପଡେଟ୍ ହୋ‌ଇଛି"</string>
+    <string name="change_pin_system_error">"PIN ସେଟ୍ କରିବାରେ ଅସମର୍ଥ"</string>
+    <string name="voicemail_activating_summary_info">ଭଏସମେଲ ସକ୍ରିୟ କରାଯାଉଛି</string>
+    <string name="confirm_disable_voicemail_dialog_title">ଭିଜୁଆଲ ଭଏସମେଲ ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="confirm_disable_voicemail_dialog_message">ଏହା ଏହି ଆପରେ ସଂରକ୍ଷିତ ସମସ୍ତ ଭଏସମେଲ ଏବଂ Google ଟ୍ରାନ୍ସକ୍ରିପ୍ଟ ଡିଲିଟ କରିଦେବ। ଆପଣଙ୍କ କ୍ୟାରିଅର ନିଜସ୍ବ କପି ରଖିପାରେ।</string>
+    <string name="confirm_disable_voicemail_accept_dialog_label">ବନ୍ଦ କରନ୍ତୁ</string>
+</resources>

@@ -126,7 +126,7 @@
     <string name="enable_offload">Dayakan pemunggahan</string>
     <string name="enable_offload_summary">Gunakan laluan audio pemunggahan untuk main balik audio. Melumpuhkannya mungkin meningkatkan penggunaan kuasa tetapi boleh berguna jika anda menghadapi masalah dengan main balik audio atau pemprosesan selepas</string>
     <string name="enable_float_output">Dayakan output titik apungan 32-bit</string>
-    <string name="enable_float_output_summary">Gunakan output titik apungan PCM 32-bit apabila kualiti audio boleh mendapat manfaat daripadanya. Kesan audio seperti kawalan kelajuan dan pic akan berhenti berfungsi dalam mod ini. Menukar pilihan ini memerlukan apl dimulakan semula</string>
+    <string name="enable_float_output_summary">Gunakan output titik apung PCM 32-bit apabila kualiti audio boleh mendapat manfaat daripadanya. Kesan audio seperti kawalan kelajuan dan nada akan berhenti berfungsi dalam mod ini. Menukar pilihan ini memerlukan aplikasi dimulakan semula</string>
     <string name="stop_playback_on_task_removed">Hentikan main balik apabila apl dialih keluar daripada terbaharu</string>
     <string name="stop_playback_on_task_removed_summary">Hentikan main balik apabila apl dikosongkan daripada terbaharu</string>
     <string name="skip_silence">Langkau senyap</string>

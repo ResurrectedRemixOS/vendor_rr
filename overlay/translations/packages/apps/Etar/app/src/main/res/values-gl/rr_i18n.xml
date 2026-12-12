@@ -4,7 +4,7 @@
     <string name="hint_url">\"URL\"</string>
     <string name="no_calendars_found">Antes de poder engadir un evento, tes que engadir polo menos un calendario ao dispositivo</string>
     <string name="add_calendar">Engadir calendario</string>
-    <string name="week_start_locale_default">Predeterminado do idioma</string>
+    <string name="week_start_locale_default">Configuración rexional predeterminada</string>
     <string name="preferences_staggered_display_title">Visualización escalonada</string>
     <string name="preferences_staggered_display_summary">Mostrar os eventos superpostos nunha disposición escalonada</string>
     <string name="cal_export_error">Erro ao exportar o evento</string>

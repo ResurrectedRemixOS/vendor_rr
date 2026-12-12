@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="app_name">Тохиргооны шидтэн</string>
+    <string name="app_name">Тохируулах заавар</string>
     <string name="cancel">"Цуцлах"</string>
     <string name="next">Дараах</string>
     <string name="finish">Дуусгах</string>
@@ -17,11 +17,10 @@
     <string name="device_information">"Төхөөрөмжийн мэдээлэл"</string>
     <string name="device_info_serial">"Серийн дугаар"</string>
     <string name="setup_locale">"Хэл"</string>
-    <string name="sim_locale_changed">%1$s SIM илрүүллээ</string>
+    <string name="sim_locale_changed">%1$s SIM илрүүлсэн</string>
     <string name="setup_euicc">eSIM тохируулах</string>
     <string name="setup_sim_missing">SIM карт олдсонгүй</string>
-    <string name="esim_support_summary">eSIM тохируулах эсвэл SIM карт суулгана уу. SIM карт суулгахын тулд төхөөрөмжийнхөө хамт ирсэн зааврыг уншина уу.</string>
-    <string name="sim_missing_summary" product="tablet">Таны таблетэд SIM карт илрээгүй байна. SIM карт суулгахын тулд төхөөрөмжийнхөө хамт ирсэн зааврыг уншина уу.</string>
+    <string name="esim_support_summary">eSIM тохируулах эсвэл SIM карт суулгана уу. SIM карт суулгахдаа төхөөрөмжтэй хамт ирсэн зааврыг уншина уу.</string>
     <string name="sim_missing_summary" product="default">Таны утсанд SIM карт илрээгүй байна. SIM карт суулгахын тулд төхөөрөмжийнхөө хамт ирсэн зааврыг уншина уу.</string>
     <string name="sim_missing_skip_title">SIM тохируулахыг алгасах уу?</string>
     <string name="sim_missing_skip_message">Энэ алхмыг алгасвал Тохиргоонд SIM тохируулах хүртэл мобайл сүлжээнд холбогдохгүй.</string>

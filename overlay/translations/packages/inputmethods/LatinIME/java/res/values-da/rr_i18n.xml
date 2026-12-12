@@ -4,6 +4,12 @@
     <string name="number_row_password_summary">Vis altid en talrække for alle layouts med 4 tastrækker til adgangskodeindtastning</string>
     <string name="backspace_trackpad">Styreflade på tilbageslettasten</string>
     <string name="backspace_trackpad_summary">Stryg på tilbageslettasten for at slette ord</string>
+    <string name="swipe_down_for_digits">Stryg ned for tal</string>
+    <string name="swipe_down_for_digits_summary">Stryg ned på en tast for at skrive tallet, der vises på den</string>
+    <string name="show_clipboard_suggestions">Forslag til udklipsholder</string>
+    <string name="show_clipboard_suggestions_summary">Foreslå nyligt kopieret tekst og bekræftelseskoder</string>
+    <string name="clipboard_suggestion_description">Indsæt <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Indsæt kopieret tekst</string>
     <string name="enable_split_keyboard_summary">Kun i landskab</string>
     <string name="split_keyboard_duplicate_keys">Dupliker midterste taster</string>
     <string name="split_keyboard_duplicate_keys_summary">Vis taster tæt på midten på begge halvdele</string>

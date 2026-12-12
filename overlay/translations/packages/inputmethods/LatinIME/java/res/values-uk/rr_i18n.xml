@@ -8,6 +8,12 @@
     <string name="space_trackpad_summary">Проводьте по пробілу, щоб перемістити курсор</string>
     <string name="backspace_trackpad">Трекпад на клавіші Backspace</string>
     <string name="backspace_trackpad_summary">Проводьте по клавіші Backspace, щоб видаляти слова</string>
+    <string name="swipe_down_for_digits">Проведіть вниз для цифр</string>
+    <string name="swipe_down_for_digits_summary">Проведіть вниз по клавіші, щоб ввести зображене на ній число</string>
+    <string name="show_clipboard_suggestions">Пропозиції буфера обміну</string>
+    <string name="show_clipboard_suggestions_summary">Пропонувати нещодавно скопійований текст і коди підтвердження</string>
+    <string name="clipboard_suggestion_description">Вставити <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Вставити скопійований текст</string>
     <string name="show_longpress_hints">Показувати підказки довгого натискання</string>
     <string name="show_longpress_hints_summary">Показує підказки довгого натискання для підтримуваних клавіш</string>
     <string name="show_emoji_key">Показувати клавішу емодзі</string>

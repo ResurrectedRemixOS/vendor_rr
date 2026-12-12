@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">ਵੀਡੀਓ ਮੋਸ਼ਨ ਸੁਧਾਰ</string>
+    <string name="memc_summary">MEMC ਅਧਾਰਤ ਵੀਡੀਓ ਫ਼ਰੇਮ ਇੰਟਰਪੋਲੇਸ਼ਨ ਤਕਨੀਕ ਐਨੀਮੇਸ਼ਨ ਨੂੰ ਹੋਰ ਸੁਚਾਰੂ ਬਣਾਉਂਦੀ ਹੈ।</string>
+    <string name="memc_supported_apps">ਸਮਰਥਿਤ ਐਪਾਂ</string>
+    <string name="memc_effect">ਅਸਰ ਦਾ ਢੰਗ</string>
+    <string name="memc_effect_60">60 fps ਤੱਕ ਵਧਾਓ</string>
+    <string name="memc_effect_120">120 fps ਤੱਕ ਵਧਾਓ</string>
+    <string name="memc_effect_120_summary">ਸੁਚਾਰੂ ਡਿਸਪਲੇ ਪਰ ਬਿਜਲੀ ਦੀ ਵਧੇਰੇ ਖਪਤ</string>
+    <string name="memc_apps_empty">ਜਦੋਂ ਕਿਸੇ ਐਪ ਵਿੱਚ ਵੀਡੀਓ ਚੱਲਦੇ ਸਮੇਂ ਵੀਡੀਓ ਮੋਸ਼ਨ ਸੁਧਾਰ ਚਾਲੂ ਹੋਵੇਗਾ, ਤਾਂ ਉਹ ਐਪਾਂ ਇੱਥੇ ਦਿਖਾਈ ਦੇਣਗੀਆਂ।</string>
+    <string name="memc_starting">ਮੋਸ਼ਨ ਗ੍ਰਾਫ਼ਿਕਸ ਸਮੂਥਿੰਗ ਚਾਲੂ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ</string>
+    <string name="memc_starting_120">ਹਾਈਪਰ ਮੋਸ਼ਨ ਸਮੂਥਿੰਗ ਚਾਲੂ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ</string>
+    <string name="memc_footer">ਪੂਰੀ ਸਕ੍ਰੀਨ ਲੈਂਡਸਕੇਪ ਵਿੱਚ ਵੀਡੀਓ ਚਲਾਉਣ ਸਮੇਂ ਕੰਮ ਕਰਦਾ ਹੈ। ਬੈਟਰੀ ਦੀ ਵਰਤੋਂ ਵਧੇਗੀ।</string>
+</resources>

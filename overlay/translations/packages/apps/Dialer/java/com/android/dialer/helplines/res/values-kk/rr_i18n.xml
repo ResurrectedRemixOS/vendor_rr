@@ -1,26 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="helplines_name">Анықтамалық желілер</string>
-    <string name="helplines_loading">"Жүктелуде…"</string>
-    <string name="helplines_empty">Анықтамалық желілер табылмады.\nSIM картасын салып, қайталап көріңіз</string>
-    <string name="helplines_help">"Анықтама"</string>
-    <string name="helplines_help_title">Бұларға қоңырау шалу қауіпсіз</string>
-    <string name="helplines_help_message">Бұл нөмірлердің ешқайсысы қоңырау тарихыңызда жоқ.\nКез келген элементті басып, қосымша ақпарат алыңыз</string>
-    <string name="helplines_help_more_message">Анықтамалық желілер тізімі үлескерлер арқылы қолмен жаңартылатын ақпаратпен толтырылады. Жетіспейтін немесе дұрыс емес ақпаратты тапсаңыз, <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g> арқылы бізбен хабарласыңыз</string>
-    <string name="helpline_button_more">"Жаю"</string>
-    <string name="unknown_helpline_name">Белгісіз ұйым</string>
-    <string name="helpline_name">"Атауы"</string>
-    <string name="helpline_org">"Ұйым"</string>
-    <string name="helpline_categories">"Санаттар"</string>
-    <string name="helpline_number">"Нөмір"</string>
-    <string name="helpline_website">"Веб-сайт"</string>
-    <string name="helpline_language_cree">Кри</string>
-    <string name="helpline_language_english">"Ағылшын"</string>
-    <string name="helpline_language_french">"Француз"</string>
-    <string name="helpline_language_german">"Неміс"</string>
-    <string name="helpline_language_inuktitut">Инуктитут</string>
-    <string name="helpline_language_ojibway">Оджибвэ</string>
-    <string name="helpline_language_turkish">"Түрік"</string>
     <string name="helpline_category_abuse">Зорлық-зомбылық</string>
     <string name="helpline_category_acohol">Алкоголь</string>
     <string name="helpline_category_addiction">Тәуелділік</string>
@@ -69,4 +48,25 @@
     <string name="helpline_category_war">Соғыс</string>
     <string name="helpline_category_women">Әйелдер</string>
     <string name="helpline_category_youth">Жастар</string>
+    <string name="helplines_name">Анықтамалық желілер</string>
+    <string name="helplines_loading">"Жүктелуде…"</string>
+    <string name="helplines_empty">Анықтамалық желілер табылмады.\nSIM картасын салып, қайталап көріңіз</string>
+    <string name="helplines_help">"Анықтама"</string>
+    <string name="helplines_help_title">Бұларға қоңырау шалу қауіпсіз</string>
+    <string name="helplines_help_message">Бұл нөмірлердің ешқайсысы қоңырау тарихыңызда жоқ.\nКез келген элементті басып, қосымша ақпарат алыңыз</string>
+    <string name="helplines_help_more_message">Анықтамалық желілер тізімі үлескерлер арқылы қолмен жаңартылатын ақпаратпен толтырылады. Жетіспейтін немесе дұрыс емес ақпаратты тапсаңыз, <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g> арқылы бізбен хабарласыңыз</string>
+    <string name="helpline_button_more">"Жаю"</string>
+    <string name="unknown_helpline_name">Белгісіз ұйым</string>
+    <string name="helpline_name">"Атауы"</string>
+    <string name="helpline_org">"Ұйым"</string>
+    <string name="helpline_categories">"Санаттар"</string>
+    <string name="helpline_number">"Нөмір"</string>
+    <string name="helpline_website">"Веб-сайт"</string>
+    <string name="helpline_language_cree">Кри</string>
+    <string name="helpline_language_english">"Ағылшын"</string>
+    <string name="helpline_language_french">"Француз"</string>
+    <string name="helpline_language_german">"Неміс"</string>
+    <string name="helpline_language_inuktitut">Инуктитут</string>
+    <string name="helpline_language_ojibway">Оджибвэ</string>
+    <string name="helpline_language_turkish">"Түрік"</string>
 </resources>

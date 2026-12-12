@@ -104,7 +104,7 @@
     <string name="photo_ffc_mirror_title">Zrcali prednju kameru</string>
     <string name="photo_ffc_mirror_summary">Sačuvaj fotografije s prednje kamere onako kako se vide u pregledu</string>
     <string name="video_stabilization_title">Omogući stabilizaciju videa</string>
-    <string name="video_stabilization_summary">Kada je dostupno, omogući stabilizaciju videa radi smanjenja vibracija kamere tokom snimanja</string>
+    <string name="video_stabilization_summary">Kada je dostupno, uključi stabilizaciju videa za smanjenje vibracija kamere tokom snimanja</string>
     <string name="video_mirror_mode_title">Omogući zrcaljenje videa</string>
     <string name="processing_title">Obrada</string>
     <string name="processing_info">U režimu fotografije, kada se koristi ZSL režim, uzimaju se u obzir samo zadane i isključene vrijednosti. Za režim videa uzimaju se u obzir samo zadana, isključena i brza vrijednost.</string>
@@ -149,7 +149,7 @@
     <string name="shortcut_video">Snimi video</string>
     <string name="shortcut_qr">Skeniraj barkod</string>
     <string name="location_permission_dialog_title">Dodaj lokacije fotografija i videa</string>
-    <string name="location_permission_dialog_description">Označi svoje uspomene uključivanjem podataka o lokaciji uz svaki snimak.</string>
+    <string name="location_permission_dialog_description">Mapiraj svoje uspomene dodavanjem podataka o lokaciji uz svaki snimak.</string>
     <string name="location_permission_dialog_later">"Kasnije"</string>
     <string name="location_permission_dialog_turn_on">"Uključi"</string>
     <string name="error_max_cameras_in_use">Dostignut je maksimalan broj otvorenih kamera. Pokušaj zatvoriti druge aplikacije koje koriste kamere uređaja.</string>

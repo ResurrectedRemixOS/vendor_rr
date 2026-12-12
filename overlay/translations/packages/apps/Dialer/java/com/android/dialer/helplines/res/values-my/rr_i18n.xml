@@ -1,26 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="helplines_name">အရေးပေါ်ဖုန်းနံပါတ်များ</string>
-    <string name="helplines_loading">"ဖွင့်နေသည်…"</string>
-    <string name="helplines_empty">ဟက်လိုင်းနံပါတ်များ မတွေ့ပါ။\nSIM ကတ်ထည့်ပြီး ထပ်စမ်းကြည့်ပါ</string>
-    <string name="helplines_help">"အကူအညီ"</string>
-    <string name="helplines_help_title">ဤနံပါတ်များသည် ဘေးကင်းစွာ ခေါ်ဆိုနိုင်ပါသည်</string>
-    <string name="helplines_help_message">ဤနံပါတ်များထဲမှ မည်သည့်တစ်ခုမှ သင်၏ ခေါ်ဆိုမှတ်တမ်းတွင် မရှိပါ။\nအချက်အလက်ပိုမိုသိရန် မည်သည့်အချက်ကိုမဆို နှိပ်နိုင်ပါသည်</string>
-    <string name="helplines_help_more_message">ဟက်လိုင်းစာရင်းရှိ အချက်အလက်များကို ပံ့ပိုးသူများက ကိုယ်တိုင်အပ်ဒိတ်လုပ်ထားခြင်း ဖြစ်ပါသည်။ အချက်အလက် မပြည့်စုံခြင်း သို့မဟုတ် မှားယွင်းနေခြင်း တွေ့ရှိပါက <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g> သို့ ဆက်သွယ်ပေးပါ</string>
-    <string name="helpline_button_more">"နောက်ထပ်"</string>
-    <string name="unknown_helpline_name">အမည်မသိ အဖွဲ့အစည်း</string>
-    <string name="helpline_name">"အမည်"</string>
-    <string name="helpline_org">"အဖွဲ့အစည်း"</string>
-    <string name="helpline_categories">"အမျိုးအစားများ"</string>
-    <string name="helpline_number">"နံပါတ်"</string>
-    <string name="helpline_website">"ဝဘ်ဆိုက်"</string>
-    <string name="helpline_language_cree">ခရီ</string>
-    <string name="helpline_language_english">"အင်္ဂလိပ်"</string>
-    <string name="helpline_language_french">"ပြင်သစ်"</string>
-    <string name="helpline_language_german">"ဂျာမန်"</string>
-    <string name="helpline_language_inuktitut">အင်ယူးကျီတွတ်</string>
-    <string name="helpline_language_ojibway">အိုဂျီဘွေ</string>
-    <string name="helpline_language_turkish">"တူရကီ"</string>
     <string name="helpline_category_abuse">အလွဲသုံးစားမှု</string>
     <string name="helpline_category_acohol">အရက်</string>
     <string name="helpline_category_addiction">မူးယစ်စွဲလမ်းမှု</string>
@@ -69,4 +48,25 @@
     <string name="helpline_category_war">စစ်ပွဲ</string>
     <string name="helpline_category_women">အမျိုးသမီးများ</string>
     <string name="helpline_category_youth">လူငယ်များ</string>
+    <string name="helplines_name">အရေးပေါ်ဖုန်းနံပါတ်များ</string>
+    <string name="helplines_loading">"ဖွင့်နေသည်…"</string>
+    <string name="helplines_empty">ဟက်လိုင်းနံပါတ်များ မတွေ့ပါ။\nSIM ကတ်ထည့်ပြီး ထပ်စမ်းကြည့်ပါ</string>
+    <string name="helplines_help">"အကူအညီ"</string>
+    <string name="helplines_help_title">ဤနံပါတ်များသည် ဘေးကင်းစွာ ခေါ်ဆိုနိုင်ပါသည်</string>
+    <string name="helplines_help_message">ဤနံပါတ်များထဲမှ မည်သည့်တစ်ခုမှ သင်၏ ခေါ်ဆိုမှတ်တမ်းတွင် မရှိပါ။\nအချက်အလက်ပိုမိုသိရန် မည်သည့်အချက်ကိုမဆို နှိပ်နိုင်ပါသည်</string>
+    <string name="helplines_help_more_message">ဟက်လိုင်းစာရင်းရှိ အချက်အလက်များကို ပံ့ပိုးသူများက ကိုယ်တိုင်အပ်ဒိတ်လုပ်ထားခြင်း ဖြစ်ပါသည်။ အချက်အလက် မပြည့်စုံခြင်း သို့မဟုတ် မှားယွင်းနေခြင်း တွေ့ရှိပါက <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g> သို့ ဆက်သွယ်ပေးပါ</string>
+    <string name="helpline_button_more">"နောက်ထပ်"</string>
+    <string name="unknown_helpline_name">အမည်မသိ အဖွဲ့အစည်း</string>
+    <string name="helpline_name">"အမည်"</string>
+    <string name="helpline_org">"အဖွဲ့အစည်း"</string>
+    <string name="helpline_categories">"အမျိုးအစားများ"</string>
+    <string name="helpline_number">"နံပါတ်"</string>
+    <string name="helpline_website">"ဝဘ်ဆိုက်"</string>
+    <string name="helpline_language_cree">ခရီ</string>
+    <string name="helpline_language_english">"အင်္ဂလိပ်"</string>
+    <string name="helpline_language_french">"ပြင်သစ်"</string>
+    <string name="helpline_language_german">"ဂျာမန်"</string>
+    <string name="helpline_language_inuktitut">အင်ယူးကျီတွတ်</string>
+    <string name="helpline_language_ojibway">အိုဂျီဘွေ</string>
+    <string name="helpline_language_turkish">"တူရကီ"</string>
 </resources>

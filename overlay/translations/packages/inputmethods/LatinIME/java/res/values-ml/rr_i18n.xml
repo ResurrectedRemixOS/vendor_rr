@@ -11,6 +11,12 @@
     <string name="space_trackpad_summary">കഴ്സർ നീക്കാൻ സ്പേസ് ബാറിൽ സ്വൈപ്പ് ചെയ്യുക</string>
     <string name="backspace_trackpad">ബാക്ക്‌സ്‌പേസ് കീ ട്രാക്ക്പാഡ്</string>
     <string name="backspace_trackpad_summary">വാക്കുകൾ ഇല്ലാതാക്കാൻ ബാക്ക്‌സ്‌പേസ് കീയിൽ സ്വൈപ്പ് ചെയ്യുക</string>
+    <string name="swipe_down_for_digits">നമ്പറുകൾക്കായി താഴേക്ക് സ്വൈപ്പ് ചെയ്യുക</string>
+    <string name="swipe_down_for_digits_summary">കീയിൽ താഴേക്ക് സ്വൈപ്പ് ചെയ്യുമ്പോൾ അതിൽ കാണിക്കുന്ന നമ്പർ ടൈപ്പ് ചെയ്യും</string>
+    <string name="show_clipboard_suggestions">ക്ലിപ്പ്ബോർഡ് നിർദ്ദേശങ്ങൾ</string>
+    <string name="show_clipboard_suggestions_summary">അടുത്തിടെ പകർത്തിയ ടെക്സ്റ്റും വെരിഫിക്കേഷൻ കോഡുകളും നിർദ്ദേശിക്കുക</string>
+    <string name="clipboard_suggestion_description"><xliff:g id="text" example="482913">%s</xliff:g> ഒട്ടിക്കുക</string>
+    <string name="clipboard_suggestion_sensitive_description">പകർത്തിയ ടെക്സ്റ്റ് ഒട്ടിക്കുക</string>
     <string name="show_longpress_hints">ദീർഘനേരം അമർത്തൽ സൂചനകൾ കാണിക്കുക</string>
     <string name="show_longpress_hints_summary">പിന്തുണയ്ക്കുന്ന കീകൾക്ക് ദീർഘനേരം അമർത്തൽ സൂചനകൾ കാണിക്കുന്നു</string>
     <string name="show_emoji_key">ഇമോജി കീ കാണിക്കുക</string>

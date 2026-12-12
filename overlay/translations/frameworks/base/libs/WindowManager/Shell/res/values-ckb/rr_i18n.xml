@@ -28,6 +28,7 @@
     <string name="manage_windows_text">بەڕێوەبردنی پەنجەرەکان</string>
     <string name="change_aspect_ratio_text">گۆڕینی ڕێژەی ڕوونما</string>
     <string name="desktop_mode_layout_menu_snap_text">گۆڕینی قەبارە</string>
+    <string name="desktop_mode_layout_menu_immersive_button_text">نوقمکەر</string>
     <string name="desktop_mode_layout_menu_immersive_restore_button_text">گەڕاندنەوە</string>
     <string name="desktop_mode_layout_menu_maximize_button_text">گەورەکردن بۆ تەواوی ڕوونما</string>
     <string name="desktop_mode_layout_menu_restore_button_text">گەڕاندنەوە</string>

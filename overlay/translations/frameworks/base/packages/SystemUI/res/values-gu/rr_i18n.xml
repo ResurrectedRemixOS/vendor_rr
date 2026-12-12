@@ -13,7 +13,7 @@
     <string name="global_action_restart_fastboot_progress">Fastbootd મોડમાં ફરી શરૂ થઈ રહ્યું છે…</string>
     <string name="global_action_current_user">હાલનો</string>
     <string name="global_action_users">"વપરાશકર્તાઓ"</string>
-    <string name="clock">"ઘડિયાળ"</string>
+    <string name="clock">ઘડિયાળ</string>
     <string name="accessibility_adaptive_brightness">"અડૅપ્ટિવ બ્રાઇટનેસ"</string>
     <string name="status_bar_icons_title">સ્ટેટસ બાર આઇકન</string>
     <string name="quick_settings_aod_label">AOD</string>

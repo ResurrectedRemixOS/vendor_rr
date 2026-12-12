@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="nearby_places">സമീപത്തുള്ള സ്ഥലങ്ങൾ</string>
     <string name="lookup_settings_label">ഫോൺ നമ്പർ തിരയൽ</string>
     <string name="enable_forward_lookup_title">മുന്നോട്ടുള്ള തിരയൽ</string>
     <string name="enable_forward_lookup_summary">ഡയലറിൽ തിരയുമ്പോൾ സമീപ സ്ഥലങ്ങൾ കാണിക്കുക</string>

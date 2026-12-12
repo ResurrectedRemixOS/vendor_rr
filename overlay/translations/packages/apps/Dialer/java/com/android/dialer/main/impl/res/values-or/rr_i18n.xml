@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="main_activity_label">"ଫୋନ"</string>
+    <string name="dialpad_activity_title">ଫୋନ କୀପ୍ୟାଡ</string>
+    <string name="voice_search_not_available">ଭଏସ ସର୍ଚ୍ଚ ଉପଲବ୍ଧ ନାହିଁ</string>
+    <string name="dialpad_button_content_description">କୀ ପ୍ୟାଡ</string>
+</resources>

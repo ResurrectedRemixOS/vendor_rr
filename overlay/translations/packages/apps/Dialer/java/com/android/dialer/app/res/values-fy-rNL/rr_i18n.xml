@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="applicationLabel">Telefoan</string>
+    <string name="notification_missedCallTitle">Miste oprop</string>
+    <string name="dialer_settings_label">Ynstellingen</string>
+    <string name="voicemailMultiSelectDeleteConfirm">Fuortsmite</string>
+    <string name="voicemailMultiSelectDeleteCancel">Annulearje</string>
+    <string name="call_log_header_today">Hjoed</string>
+    <string name="ringtone_title">Beltoan</string>
+</resources>

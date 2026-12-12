@@ -95,8 +95,8 @@
     <string name="fingerprint_pocketmode_summary">Barmoq izi sensori orqali uyg‘otishdan oldin yaqinlik sensorini tekshirish</string>
     <string name="fingerprint_sleep_title">Barmoq izi bilan uxlatish</string>
     <string name="fingerprint_sleep_summary">Ekranni o‘chirish uchun barmoq izi sensorini bosing</string>
-    <string name="high_touch_sensitivity_title">Yuqori sensorlik sezgirligi</string>
-    <string name="high_touch_sensitivity_summary">Qo‘lqop kiyilganda ham ishlashi uchun sensorli ekran sezgirligini oshirish</string>
+    <string name="high_touch_sensitivity_title">Yuqori sensor sezgirligi</string>
+    <string name="high_touch_sensitivity_summary">Qo‘lqop kiygan holda ishlatish uchun sensorli ekran sezgirligini oshirish</string>
     <string name="quick_charge_title">Tez zaryadlash</string>
     <string name="quick_charge_summary">Tez zaryadlashni almashtirish. Bu sozlamani o‘zgartirgandan keyin zaryadlovchini uzib, qayta ulang</string>
     <string name="camera_focus_fix_title">Kamera fokusini tuzatish</string>
@@ -129,7 +129,7 @@
     <string name="popup_camera_calibrate_success">Muvaffaqiyatli kalibrlandi. Endi old kamerani ochishingiz mumkin.</string>
     <string name="popup_led_title">Kamera LED</string>
     <string name="popup_led_summary">Old kamera chiqqanda va kirganda LED yoritgich yoniladi</string>
-    <string name="popup_sound_title">Ovoz effektlari</string>
+    <string name="popup_sound_title">Tovush effektlari</string>
     <string name="popup_sound_muqin">Ksilofon</string>
     <string name="popup_sound_yingyan">Kondor</string>
     <string name="popup_sound_mofa">"Sehr"</string>

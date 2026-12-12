@@ -3,5 +3,12 @@
     <string name="esim_settings_title">ការកំណត់ eSIM</string>
     <string name="esim_toggle_title">eSIM</string>
     <string name="esim_toggle_summary">ទាញយក និងធ្វើឱ្យប្រតិបត្តិការទូរស័ព្ទសកម្ម ដើម្បីប្រើប្រាស់ស៊ីមកាតនិម្មិត</string>
+    <string name="esim_toggle_enabling">កំពុងបើក eSIM…</string>
+    <string name="esim_toggle_disabling">កំពុងបិទ eSIM…</string>
+    <string name="esim_enable_warning_single">ការបើក eSIM នឹងបិទ ស៊ីម %1$d។ បន្តឬ?</string>
+    <string name="esim_enable_warning_multiple">ការបើក eSIM ទាំងនេះនឹងបិទស៊ីមរូបវន្តទាំងអស់។ បន្តឬ?</string>
+    <string name="esim_enable_warning_unknown">ការបើក eSIM អាចនឹងបិទស៊ីមរូបវន្ត។ បន្តឬ?</string>
+    <string name="esim_switch_failed">មិនអាចប្ដូរស៊ីមបានទេ។ សូមព្យាយាមម្ដងទៀត។</string>
     <string name="esim_toggle_dialog_cancel">"បោះបង់"</string>
+    <string name="esim_toggle_dialog_continue">"យល់ព្រម"</string>
 </resources>

@@ -12,6 +12,12 @@
     <string name="space_trackpad_summary">Leret pada bar ruang untuk mengalihkan kursor</string>
     <string name="backspace_trackpad">Trackpad kekunci padam</string>
     <string name="backspace_trackpad_summary">Leret pada kekunci padam untuk memadam perkataan</string>
+    <string name="swipe_down_for_digits">Leret ke bawah untuk nombor</string>
+    <string name="swipe_down_for_digits_summary">Leret ke bawah pada kekunci untuk menaip nombor yang ditunjukkan padanya</string>
+    <string name="show_clipboard_suggestions">Cadangan papan keratan</string>
+    <string name="show_clipboard_suggestions_summary">Cadangkan teks yang baru disalin dan kod pengesahan</string>
+    <string name="clipboard_suggestion_description">Tampal <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">Tampal teks yang disalin</string>
     <string name="show_longpress_hints">Tunjukkan petunjuk tekan lama kekunci</string>
     <string name="show_longpress_hints_summary">Menunjukkan petunjuk tekan lama untuk kekunci yang disokong</string>
     <string name="show_emoji_key">Tunjukkan kekunci emoji</string>

@@ -40,11 +40,13 @@
     <string name="install_carrier_app_notification_button">Кушымтаны йөкләү</string>
     <string name="deny">Кире кагу</string>
     <string name="accessibility_binding_label">Махсус мөмкинлекләр</string>
+    <string name="reset">Ташлау</string>
     <string name="add_account_button_label">Аккаунт өстәү</string>
     <string name="keyboardview_keycode_cancel">Баш тарту</string>
     <string name="shareactionprovider_share_with">Уртаклашу...</string>
     <string name="action_menu_overflow_description">Күбрәк көйләүләр</string>
     <string name="default_audio_route_name" product="default">Телефон</string>
+    <string name="default_audio_route_name_headphones">Колакчыннар</string>
     <string name="default_audio_route_category_name">Система</string>
     <string name="media_route_chooser_extended_settings">Көйләүләр</string>
     <string name="kg_invalid_sim_pin_hint">4-8 цифрдан торган PIN коды кертегез.</string>

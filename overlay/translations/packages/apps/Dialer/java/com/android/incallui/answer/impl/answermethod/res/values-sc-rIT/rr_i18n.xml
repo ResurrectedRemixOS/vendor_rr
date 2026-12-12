@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="a11y_call_incoming_decline_description">Refuda</string>
+    <string name="call_incoming_decline">Refuda</string>
+    <string name="a11y_call_incoming_answer_description">Risponde</string>
+    <string name="call_incoming_answer">Risponde</string>
+</resources>

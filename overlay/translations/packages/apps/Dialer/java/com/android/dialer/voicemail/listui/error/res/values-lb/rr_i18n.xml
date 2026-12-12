@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="voicemail_action_turn_archive_on">Uschalten</string>
+    <string name="vvm3_error_unknown_device_title">Sproochopnam</string>
+    <string name="verizon_terms_and_conditions_decline_dialog_downgrade">Desaktivéieren</string>
+    <string name="dialer_terms_and_conditions_decline_dialog_downgrade">Desaktivéieren</string>
+</resources>

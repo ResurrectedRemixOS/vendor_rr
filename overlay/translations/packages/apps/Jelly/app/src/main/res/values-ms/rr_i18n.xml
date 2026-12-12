@@ -11,7 +11,7 @@
     <string name="menu_go_forward">Pergi ke hadapan</string>
     <string name="menu_refresh">Muat semula halaman</string>
     <string name="menu_new_tab">Tab baharu</string>
-    <string name="menu_incognito">Tab Inkognito</string>
+    <string name="menu_incognito">Tab Incognito</string>
     <string name="menu_fav_add">"Tambah ke kegemaran"</string>
     <string name="menu_share">"Kongsi"</string>
     <string name="menu_favorites">"Kegemaran"</string>
@@ -49,7 +49,7 @@
     <string name="pref_start_page_dialog_reset">"Tetapkan semula"</string>
     <string name="pref_privacy_security">Privasi &amp; keselamatan</string>
     <string name="pref_looklock_title">LookLock</string>
-    <string name="pref_looklock_summary">Halang apl lain daripada membaca kandungan Pelayar</string>
+    <string name="pref_looklock_summary">Halang aplikasi lain daripada membaca kandungan Pelayar</string>
     <string name="pref_dynamic_popup_title">Pop timbul dinamik</string>
     <string name="pref_dynamic_popup_summary">Benarkan JavaScript membuka pop timbul tanpa interaksi pengguna</string>
     <string name="pref_js_title">JavaScript</string>
@@ -72,10 +72,10 @@
     <string name="pref_reach_mode_title">Mod capaian</string>
     <string name="pref_reach_mode_summary">Alihkan elemen antara muka untuk penggunaan satu tangan yang lebih mudah</string>
     <string name="history_title">"Sejarah"</string>
-    <string name="history_empty">Tiada apa-apa di sini, semak imbas internet untuk melihat sejarah anda di sini</string>
+    <string name="history_empty">Tiada apa-apa di sini, layari internet untuk melihat sejarah anda di sini</string>
     <string name="history_date_format">EEEE, dd MMMM yyyy, HH:mm</string>
     <string name="history_delete_title">"Kosongkan sejarah"</string>
-    <string name="history_delete_message">Anda akan memadam semua sejarah, tindakan ini tidak boleh dibatalkan. Adakah anda mahu meneruskan?</string>
+    <string name="history_delete_message">Anda akan memadam semua sejarah. Tindakan ini tidak boleh dibatalkan. Teruskan?</string>
     <string name="history_delete_positive">Kosongkan</string>
     <string name="history_deleting_message">Memadam sejarah…</string>
     <string name="history_snackbar_item_deleted">Entri dipadam</string>

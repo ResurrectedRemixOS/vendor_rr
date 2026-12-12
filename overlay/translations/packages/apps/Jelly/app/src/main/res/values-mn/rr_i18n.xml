@@ -26,7 +26,7 @@
     <string name="menu_desktop_mode">Ширээний хувилбар</string>
     <string name="menu_search">Хуудаснаас хайх</string>
     <string name="menu_print">"Хэвлэх"</string>
-    <string name="share_title">Илгээх:</string>
+    <string name="share_title">Илгээх</string>
     <string name="dismiss">"Хаах"</string>
     <string name="download_title">Файл татаж авах</string>
     <string name="download_message">%1$s-г татаж авах уу?</string>
@@ -51,7 +51,7 @@
     <string name="pref_js_title">JavaScript</string>
     <string name="pref_js_summary">JavaScript идэвхжүүлэх</string>
     <string name="pref_location_title">"Байршил"</string>
-    <string name="pref_location_summary">Вебсайтуудад таны байршлын мэдээлэлд хандахыг хүсэх боломжийг олгох</string>
+    <string name="pref_location_summary">Вэбсайтууд таны байршилд хандах хүсэлт гаргахыг зөвшөөрөх</string>
     <string name="pref_cookie_title">Күүкиз</string>
     <string name="pref_cookie_summary">Вебсайтуудад күүкиз хадгалах, ачаалахыг зөвшөөрөх</string>
     <string name="pref_screenshot_snap_title">Сайжруулсан хуваалцах</string>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="new_permission_no_search">ଆପଣଙ୍କ କଣ୍ଟାକ୍ଟ ଖୋଜିବାକୁ କଣ୍ଟାକ୍ଟ ଅନୁମତି ଚାଲୁ କରନ୍ତୁ।</string>
+    <string name="search_shortcut_make_voice_call"><xliff:g id="phone_number">%1$s</xliff:g> କୁ କଲ କରନ୍ତୁ</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="unknown">"অজ্ঞাত"</string>
+    <string name="payphone">"পে’ফ’ন"</string>
+    <string name="emergency_number">"জৰুৰীকালীন নম্বৰ"</string>
+    <string name="call">কল</string>
+    <string name="video_call_lte_to_wifi_handover_toast">Wi‑Fiৰ যোগে কল অব্যাহত ৰখা হৈছে…</string>
+    <string name="rtt_call_not_available_toast">এই কলৰ বাবে RTT উপলব্ধ নাই</string>
+</resources>

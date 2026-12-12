@@ -1,26 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="helplines_name">Imigwaqo yosizo</string>
-    <string name="helplines_loading">"Iyalayisha…"</string>
-    <string name="helplines_empty">Azikho izinombolo zosizo ezitholakele.\nFaka ikhadi le-SIM bese uzama futhi</string>
-    <string name="helplines_help">"Usizo"</string>
-    <string name="helplines_help_title">Lezi zephepha ukushayela</string>
-    <string name="helplines_help_message">Azikho lezi zinombolo ezivela emlandweni wakho wamakholi.\nUngachofoza noma yiluphi uhlobo ukuze uthole imininingwane engeziwe</string>
-    <string name="helplines_help_more_message">Uhlu lwezinombolo zosizo zigcwaliswe ngolwazi olubuyekezwa ngesandla ngabasizi. Uma uthola ulwazi olungekho noma olungalungile, ungathinta <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g></string>
-    <string name="helpline_button_more">"Okuningi"</string>
-    <string name="unknown_helpline_name">Inhlangano engaziwa</string>
-    <string name="helpline_name">"Igama"</string>
-    <string name="helpline_org">"Inhlangano"</string>
-    <string name="helpline_categories">"Izigaba"</string>
-    <string name="helpline_number">"Inombolo"</string>
-    <string name="helpline_website">"Iwebhusayithi"</string>
-    <string name="helpline_language_cree">Cree</string>
-    <string name="helpline_language_english">IsiNgisi</string>
-    <string name="helpline_language_french">Isifrentshi</string>
-    <string name="helpline_language_german">Isijalimani</string>
-    <string name="helpline_language_inuktitut">Inuktitut</string>
-    <string name="helpline_language_ojibway">Ojibway</string>
-    <string name="helpline_language_turkish">Isi-Turkish</string>
     <string name="helpline_category_abuse">Ukuhlukumezwa</string>
     <string name="helpline_category_acohol">Utshwala</string>
     <string name="helpline_category_addiction">Ukuncika</string>
@@ -69,4 +48,25 @@
     <string name="helpline_category_war">Impi</string>
     <string name="helpline_category_women">Abesifazane</string>
     <string name="helpline_category_youth">Intsha</string>
+    <string name="helplines_name">Imigwaqo yosizo</string>
+    <string name="helplines_loading">"Iyalayisha…"</string>
+    <string name="helplines_empty">Azikho izinombolo zosizo ezitholakele.\nFaka ikhadi le-SIM bese uzama futhi</string>
+    <string name="helplines_help">"Usizo"</string>
+    <string name="helplines_help_title">Lezi zephepha ukushayela</string>
+    <string name="helplines_help_message">Azikho lezi zinombolo ezivela emlandweni wakho wamakholi.\nUngachofoza noma yiluphi uhlobo ukuze uthole imininingwane engeziwe</string>
+    <string name="helplines_help_more_message">Uhlu lwezinombolo zosizo zigcwaliswe ngolwazi olubuyekezwa ngesandla ngabasizi. Uma uthola ulwazi olungekho noma olungalungile, ungathinta <xliff:g id="helplines_contact_url" example="www.lineageos.org">%1$s</xliff:g></string>
+    <string name="helpline_button_more">"Okuningi"</string>
+    <string name="unknown_helpline_name">Inhlangano engaziwa</string>
+    <string name="helpline_name">"Igama"</string>
+    <string name="helpline_org">"Inhlangano"</string>
+    <string name="helpline_categories">"Izigaba"</string>
+    <string name="helpline_number">"Inombolo"</string>
+    <string name="helpline_website">"Iwebhusayithi"</string>
+    <string name="helpline_language_cree">Cree</string>
+    <string name="helpline_language_english">IsiNgisi</string>
+    <string name="helpline_language_french">Isifrentshi</string>
+    <string name="helpline_language_german">Isijalimani</string>
+    <string name="helpline_language_inuktitut">Inuktitut</string>
+    <string name="helpline_language_ojibway">Ojibway</string>
+    <string name="helpline_language_turkish">Isi-Turkish</string>
 </resources>

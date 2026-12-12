@@ -114,18 +114,18 @@
     <string name="set_wallpaper_both">Негізгі және құлыптаулы экран</string>
     <string name="warning_bin_time_period">Файлдар 30 күннен кейін біржола жойылады.</string>
     <string name="motion_photo_show_video">Бейнені көрсету</string>
-    <string name="motion_photo_show_photo">Фотоны көрсету</string>
+    <string name="motion_photo_show_photo">Фотосуретті көрсету</string>
     <string name="title_activity_settings">"Параметрлер"</string>
     <string name="general_header">"Жалпы"</string>
     <string name="video_header">Бейне</string>
-    <string name="edge_tap_navigation_enable_title">Шеттерді түрту арқылы навигация</string>
-    <string name="edge_tap_navigation_enabled_description">Медиа арасында өту үшін экранның сол немесе оң шетін түртіңіз</string>
+    <string name="edge_tap_navigation_enable_title">Жиек түртуімен навигация</string>
+    <string name="edge_tap_navigation_enabled_description">Медиа арасында өту үшін экранның сол немесе оң жиегін түртіңіз</string>
     <string name="double_tap_to_seek_enabled_title">Екі рет түрту арқылы іздеуді қосу</string>
     <string name="double_tap_to_seek_enabled_description">Артқа немесе алға өткізу үшін бейненің сол немесе оң жағын екі рет түртіңіз</string>
     <string name="double_tap_to_seek_seconds_title">Екі рет түрту кезіндегі өткізу ұзақтығы</string>
-    <string name="double_tap_to_seek_seconds_description">Бейнені екі рет түрткенде өткізілетін секундтар</string>
-    <string name="hide_native_seek_buttons_title">Жүйелік іздеу түймелерін жасыру</string>
-    <string name="hide_native_seek_buttons_description">Бейне ойнатқыш басқару элементтерінен кері және алға түймелерін жасыру</string>
+    <string name="double_tap_to_seek_seconds_description">Бейнені екі рет түрткенде өткізіп жіберетін секундтар</string>
+    <string name="hide_native_seek_buttons_title">Қосымша іздеу түймелерін жасыру</string>
+    <string name="hide_native_seek_buttons_description">Бейнеойнатқыш басқару элементтерінен артқа және алға айналдыру түймелерін жасыру</string>
     <string name="remember_video_playback_position_enabled_title">Ойнату орнын есте сақтау</string>
     <string name="remember_video_playback_position_enabled_description">Бейнелерді соңғы тоқтатылған орыннан жалғастыру</string>
 </resources>

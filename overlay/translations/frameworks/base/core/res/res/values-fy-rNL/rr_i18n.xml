@@ -82,6 +82,7 @@
     <string name="keyboardview_keycode_done">Foltôge</string>
     <string name="extract_edit_menu_button">Bewurkje</string>
     <string name="default_audio_route_name" product="default">Telefoan</string>
+    <string name="default_audio_route_name_headphones">Koptelefoans</string>
     <string name="default_audio_route_category_name">Systeem</string>
     <string name="media_route_chooser_extended_settings">Ynstellingen</string>
     <string name="media_route_status_available">Beskikber</string>

@@ -64,11 +64,13 @@
     <string name="no">"否"</string>
     <string name="unknown">"不明"</string>
     <string name="subsonic_license">"授權"</string>
+    <string name="subsonic_license_valid">有效</string>
     <string name="jellyfin_server_name">"伺服器名稱"</string>
     <string name="jellyfin_version">"版本"</string>
     <string name="ampache_server">"伺服器"</string>
     <string name="ampache_version">"版本"</string>
     <string name="playlist_name">"名稱"</string>
+    <string name="lyrics">歌詞</string>
     <string name="favorites_playlist">我的最愛</string>
     <string name="add_to_favorites">新增至我的最愛</string>
     <string name="remove_from_favorites">從我的最愛中移除</string>

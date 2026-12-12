@@ -3,5 +3,12 @@
     <string name="esim_settings_title">Подешавања eSIM-а</string>
     <string name="esim_toggle_title">eSIM</string>
     <string name="esim_toggle_summary">Преузмите и активирајте профил оператера да бисте користили виртуелну SIM картицу</string>
+    <string name="esim_toggle_enabling">Укључивање eSIM-а…</string>
+    <string name="esim_toggle_disabling">Искључивање eSIM-а…</string>
+    <string name="esim_enable_warning_single">Укључивање eSIM-а ће искључити SIM %1$d. Наставити?</string>
+    <string name="esim_enable_warning_multiple">Укључивање ових eSIM-ова ће искључити све физичке SIM-ове. Наставити?</string>
+    <string name="esim_enable_warning_unknown">Укључивање eSIM-а може искључити физичке SIM-ове. Наставити?</string>
+    <string name="esim_switch_failed">Није могуће променити SIM-ове. Покушајте поново.</string>
     <string name="esim_toggle_dialog_cancel">"Откажи"</string>
+    <string name="esim_toggle_dialog_continue">"Важи"</string>
 </resources>

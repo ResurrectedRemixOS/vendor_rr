@@ -9,6 +9,12 @@
     <string name="space_trackpad_summary">اسحب على مفتاح المسافة لتحريك المؤشر</string>
     <string name="backspace_trackpad">لوحة تتبع مفتاح الحذف</string>
     <string name="backspace_trackpad_summary">اسحب على مفتاح الحذف لحذف الكلمات</string>
+    <string name="swipe_down_for_digits">اسحب لأسفل للأرقام</string>
+    <string name="swipe_down_for_digits_summary">اسحب لأسفل على أي مفتاح لكتابة الرقم الظاهر عليه</string>
+    <string name="show_clipboard_suggestions">اقتراحات الحافظة</string>
+    <string name="show_clipboard_suggestions_summary">اقتراح النص المنسوخ مؤخرًا ورموز التحقق</string>
+    <string name="clipboard_suggestion_description">لصق <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">لصق النص المنسوخ</string>
     <string name="show_longpress_hints">إظهار تلميحات الضغط المطوّل على المفاتيح</string>
     <string name="show_longpress_hints_summary">يعرض تلميحات الضغط المطوّل للمفاتيح المدعومة</string>
     <string name="show_emoji_key">إظهار مفتاح الرموز التعبيرية</string>

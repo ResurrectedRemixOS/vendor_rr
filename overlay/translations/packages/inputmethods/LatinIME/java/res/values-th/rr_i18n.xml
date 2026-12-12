@@ -10,6 +10,12 @@
     <string name="space_trackpad_summary">ปัดบนแถบเว้นวรรคเพื่อเลื่อนเคอร์เซอร์</string>
     <string name="backspace_trackpad">แทร็กแพดปุ่มลบ</string>
     <string name="backspace_trackpad_summary">ปัดบนปุ่มลบเพื่อลบคำ</string>
+    <string name="swipe_down_for_digits">ปัดลงเพื่อพิมพ์ตัวเลข</string>
+    <string name="swipe_down_for_digits_summary">ปัดลงบนปุ่มเพื่อพิมพ์ตัวเลขที่แสดงบนปุ่มนั้น</string>
+    <string name="show_clipboard_suggestions">คำแนะนำคลิปบอร์ด</string>
+    <string name="show_clipboard_suggestions_summary">แนะนำข้อความที่คัดลอกล่าสุดและรหัสยืนยัน</string>
+    <string name="clipboard_suggestion_description">วาง <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">วางข้อความที่คัดลอก</string>
     <string name="show_longpress_hints">แสดงคำใบ้เมื่อกดค้าง</string>
     <string name="show_longpress_hints_summary">แสดงคำใบ้เมื่อกดค้างสำหรับปุ่มที่รองรับ</string>
     <string name="show_emoji_key">แสดงปุ่มอิโมจิ</string>

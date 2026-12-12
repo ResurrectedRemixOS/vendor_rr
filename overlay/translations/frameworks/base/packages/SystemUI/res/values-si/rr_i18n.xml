@@ -7,7 +7,7 @@
     <string name="global_action_restart_download">"බාගන්න"</string>
     <string name="global_action_restart_fastboot">Fastbootd</string>
     <string name="global_action_restart_progress">"යළි ආරම්භ කරමින්..."</string>
-    <string name="global_action_restart_recovery_progress">ප්‍රකෘතිමත් ප්‍රකෘතියට නැවත ආරම්භ වෙමින්…</string>
+    <string name="global_action_restart_recovery_progress">ප්‍රකෘති ප්‍රතිසාධන මාදිලියට නැවත ආරම්භ කරමින්…</string>
     <string name="global_action_restart_bootloader_progress">bootloader ප්‍රකාරයට නැවත ආරම්භ වෙමින්…</string>
     <string name="global_action_restart_download_progress">බාගත ප්‍රකාරයට නැවත ආරම්භ වෙමින්…</string>
     <string name="global_action_restart_fastboot_progress">fastbootd ප්‍රකාරයට නැවත ආරම්භ වෙමින්…</string>

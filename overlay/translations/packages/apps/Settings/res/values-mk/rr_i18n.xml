@@ -68,23 +68,11 @@
     <string name="lockpattern_settings_enable_dots_title">Прикажи точки на шемата</string>
     <string name="max_refresh_rate_title">Максимална фреквенција на освежување</string>
     <string name="min_refresh_rate_title">Минимална фреквенција на освежување</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Пронајдете го сензорот за отпечатоци на предниот дел од вашиот таблет.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Пронајдете го сензорот за отпечатоци на предниот дел од вашиот уред.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">Пронајдете го сензорот за отпечатоци на предниот дел од вашиот телефон.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Пронајдете го сензорот за отпечатоци на задниот дел од вашиот таблет.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Пронајдете го сензорот за отпечатоци на задниот дел од вашиот уред.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Пронајдете го сензорот за отпечатоци на задниот дел од вашиот телефон.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Пронајдете го сензорот за отпечатоци на страната од вашиот таблет.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Пронајдете го сензорот за отпечатоци на страната од вашиот уред.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">Пронајдете го сензорот за отпечатоци на страната од вашиот телефон.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Допрете го сензорот на предниот дел од вашиот таблет.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Допрете го сензорот на предниот дел од вашиот уред.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Допрете го сензорот на предниот дел од вашиот телефон.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Допрете го сензорот на задниот дел од вашиот таблет.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Допрете го сензорот на задниот дел од вашиот уред.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Допрете го сензорот на задниот дел од вашиот телефон.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Допрете го сензорот на страната од вашиот таблет.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Допрете го сензорот на страната од вашиот уред.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Допрете го сензорот на страната од вашиот телефон.</string>
     <string name="show_navbar_hint_title">Совет за навигација</string>
     <string name="show_navbar_hint_summary">Прикажи лента со совет за навигација на дното од екранот</string>

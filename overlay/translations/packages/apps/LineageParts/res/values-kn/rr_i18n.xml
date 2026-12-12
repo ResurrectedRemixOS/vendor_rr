@@ -27,6 +27,8 @@
     <string name="live_display_color_profile_preview">"ಬಣ್ಣ ಪೂರ್ವವೀಕ್ಷಣೆ"</string>
     <string name="picture_adjustment_summary">ಹ್ಯೂ, ಸ್ಯಾಚುರೇಶನ್, ತೀವ್ರತೆ ಮತ್ತು ಕಾಂಟ್ರಾಸ್ಟ್ ಹೊಂದಿಸಿ</string>
     <string name="hardware_keys_action_kill_app">ಮುಂಭಾಗದ ಆ್ಯಪ್ ಅನ್ನು ನಿಲ್ಲಿಸಿ</string>
+    <string name="hardware_keys_action_partial_screenshot">ಭಾಗಶಃ ಸ್ಕ್ರೀನ್‌ಶಾಟ್</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">ರಿಂಗರ್ ಮೋಡ್ ಬದಲಿಸಿ</string>
     <string name="volume_panel_position_title">ವಾಲ್ಯೂಮ್ ಪ್ಯಾನೆಲ್ ಸ್ಥಾನ</string>
     <string name="click_partial_screenshot_title">ಭಾಗಶಃ ಸ್ಕ್ರೀನ್‌ಶಾಟ್‌ಗಾಗಿ ಕ್ಲಿಕ್ ಮಾಡಿ</string>
     <string name="click_partial_screenshot_summary">ಭಾಗಶಃ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ತೆಗೆಯಲು ವಾಲ್ಯೂಮ್ ಡೌನ್ ಮತ್ತು ಪವರ್ ಬಟನ್ ಅನ್ನು ಶಾರ್ಟ್ ಕ್ಲಿಕ್ ಮಾಡಿ</string>

@@ -15,16 +15,6 @@
         aontaichidh tu gu bheil thu fhèin an urra ri
         dochann sam bith air an fhòn agad no call dàta sam bith a dh’èireas o chleachdadh na h-aplacaid seo ma dh’fhaoidte.
     </string>
-    <string name="message_anonymous_source_warning" product="tablet">        Tha an tablaid ’s an dàta pearsanta agad nas so-leònta
-        a thaobh ionnsaighean o aplacaidean nach aithne dhuinn. Ma stàlaicheas tu an aplacaid seo,
-        aontaichidh tu gu bheil thu fhèin an urra ri
-        dochann sam bith air an tablaid agad no call dàta sam bith a dh’èireas o chleachdadh na h-aplacaid seo ma dh’fhaoidte.
-    </string>
-    <string name="message_anonymous_source_warning" product="tv">        Tha an TBh ’s an dàta pearsanta agad nas so-leònta
-        a thaobh ionnsaighean o aplacaidean nach aithne dhuinn. Ma stàlaicheas tu an aplacaid seo,
-        aontaichidh tu gu bheil thu fhèin an urra ri
-        dochann sam bith air an TBh agad no call dàta sam bith a dh’èireas o chleachdadh na h-aplacaid seo ma dh’fhaoidte.
-    </string>
     <string name="button_install">Stàlaich</string>
     <string name="button_update">Ùraich</string>
     <string name="button_done">Deiseil</string>

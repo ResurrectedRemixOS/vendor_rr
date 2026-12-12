@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="description_clear_search">ئىزدەشنى تازىلا</string>
+    <string name="action_menu_overflow_description">تېخىمۇ كۆپ تاللانما</string>
+    <string name="dialer_hint_find_contact">ئالاقەداش ئىزدە</string>
+    <string name="settings">تەڭشەكلەر</string>
+</resources>

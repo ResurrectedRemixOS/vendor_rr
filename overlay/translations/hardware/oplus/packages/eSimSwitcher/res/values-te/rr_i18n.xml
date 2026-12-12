@@ -3,5 +3,12 @@
     <string name="esim_settings_title">eSIM సెట్టింగ్‌లు</string>
     <string name="esim_toggle_title">eSIM</string>
     <string name="esim_toggle_summary">వర్చువల్ SIM కార్డ్‌ను ఉపయోగించడానికి ఆపరేటర్ ప్రొఫైల్‌ను డౌన్‌లోడ్ చేసి యాక్టివేట్ చేయండి</string>
+    <string name="esim_toggle_enabling">eSIM ఎనేబుల్ చేస్తోంది…</string>
+    <string name="esim_toggle_disabling">eSIM డిజేబుల్ చేస్తోంది…</string>
+    <string name="esim_enable_warning_single">eSIM ఎనేబుల్ చేస్తే SIM %1$d డిజేబుల్ అవుతుంది. కొనసాగించాలా?</string>
+    <string name="esim_enable_warning_multiple">ఈ eSIMలను ఎనేబుల్ చేస్తే అన్ని ఫిజికల్ SIMలు డిజేబుల్ అవుతాయి. కొనసాగించాలా?</string>
+    <string name="esim_enable_warning_unknown">eSIM ఎనేబుల్ చేస్తే ఫిజికల్ SIMలు డిజేబుల్ కావచ్చు. కొనసాగించాలా?</string>
+    <string name="esim_switch_failed">SIMలను మార్చలేకపోయాం. మళ్లీ ప్రయత్నించండి.</string>
     <string name="esim_toggle_dialog_cancel">"రద్దు చేయండి"</string>
+    <string name="esim_toggle_dialog_continue">"సరే"</string>
 </resources>

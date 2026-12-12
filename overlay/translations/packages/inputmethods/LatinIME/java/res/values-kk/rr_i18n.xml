@@ -12,6 +12,12 @@
     <string name="space_trackpad_summary">Курсорды жылжыту үшін бос орын батырмасын сырғытыңыз</string>
     <string name="backspace_trackpad">Backspace трекпады</string>
     <string name="backspace_trackpad_summary">Сөздерді жою үшін backspace батырмасын сырғытыңыз</string>
+    <string name="swipe_down_for_digits">Сандарға арналған төмен сырғыту</string>
+    <string name="swipe_down_for_digits_summary">Пернеде көрсетілген санды теру үшін пернені төмен сырғытыңыз</string>
+    <string name="show_clipboard_suggestions">Көшіру ұсыныстары</string>
+    <string name="show_clipboard_suggestions_summary">Жақында көшірілген мәтін мен растау кодтарын ұсыну</string>
+    <string name="clipboard_suggestion_description"><xliff:g id="text" example="482913">%s</xliff:g> қойу</string>
+    <string name="clipboard_suggestion_sensitive_description">Көшірілген мәтінді қою</string>
     <string name="show_longpress_hints">Ұзақ басу кеңестерін көрсету</string>
     <string name="show_longpress_hints_summary">Қолдау көрсетілетін пернелер үшін ұзақ басу кеңестерін көрсетеді</string>
     <string name="show_emoji_key">Эмодзи пернесін көрсету</string>

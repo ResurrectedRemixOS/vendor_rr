@@ -3,5 +3,12 @@
     <string name="esim_settings_title">Mipangilio ya eSIM</string>
     <string name="esim_toggle_title">eSIM</string>
     <string name="esim_toggle_summary">Pakua na uwashe wasifu wa mtoa huduma ili kutumia kadi ya SIM pepe</string>
+    <string name="esim_toggle_enabling">Inawasha eSIM…</string>
+    <string name="esim_toggle_disabling">Inazima eSIM…</string>
+    <string name="esim_enable_warning_single">Kuwasha eSIM kutazima SIM %1$d. Endelea?</string>
+    <string name="esim_enable_warning_multiple">Kuwasha eSIM hizi kutazima SIM zote za kawaida. Endelea?</string>
+    <string name="esim_enable_warning_unknown">Kuwasha eSIM kunaweza kuzima SIM za kawaida. Endelea?</string>
+    <string name="esim_switch_failed">Imeshindikana kubadilisha SIM. Jaribu tena.</string>
     <string name="esim_toggle_dialog_cancel">"Ghairi"</string>
+    <string name="esim_toggle_dialog_continue">"Sawa"</string>
 </resources>

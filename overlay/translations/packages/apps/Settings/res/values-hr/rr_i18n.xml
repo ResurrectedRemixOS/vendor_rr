@@ -53,23 +53,11 @@
     <string name="tethering_allow_vpn_upstreams_title">Koristi VPN za povezane uređaje</string>
     <string name="tethering_allow_vpn_upstreams_summary">Kad ovaj uređaj koristi VPN, svi uređaji povezani na hotspot koristit će isti VPN</string>
     <string name="max_refresh_rate_title">Najviša brzina osvježavanja</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Pronađi senzor otiska prsta na prednjoj strani tableta.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Pronađi senzor otiska prsta na prednjoj strani uređaja.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">Pronađi senzor otiska prsta na prednjoj strani telefona.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Pronađi senzor otiska prsta na stražnjoj strani tableta.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Pronađi senzor otiska prsta na stražnjoj strani uređaja.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Pronađi senzor otiska prsta na stražnjoj strani telefona.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Pronađi senzor otiska prsta na bočnoj strani tableta.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Pronađi senzor otiska prsta na bočnoj strani uređaja.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">Pronađi senzor otiska prsta na bočnoj strani telefona.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Dodirni senzor na prednjoj strani tableta.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Dodirni senzor na prednjoj strani uređaja.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Dodirni senzor na prednjoj strani telefona.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Dodirni senzor na stražnjoj strani tableta.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Dodirni senzor na stražnjoj strani uređaja.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Dodirni senzor na stražnjoj strani telefona.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Dodirni senzor na bočnoj strani tableta.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Dodirni senzor na bočnoj strani uređaja.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Dodirni senzor na bočnoj strani telefona.</string>
     <string name="show_navbar_hint_title">Savjet za navigaciju</string>
     <string name="show_navbar_hint_summary">Prikaži traku savjeta za navigaciju na dnu zaslona</string>

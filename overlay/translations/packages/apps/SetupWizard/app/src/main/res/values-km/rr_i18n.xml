@@ -10,7 +10,7 @@
     <string name="ok">"យល់ព្រម"</string>
     <string name="loading">"សូមរង់ចាំ​មួយភ្លែត…"</string>
     <string name="setup_welcome_message">សូមស្វាគមន៍មកកាន់ <xliff:g id="name" example="LineageOS">%1$s</xliff:g></string>
-    <string name="setup_managed_profile_welcome_message">កំណត់ប្រវត្តិការងាររបស់អ្នក</string>
+    <string name="setup_managed_profile_welcome_message">រៀបចំប្រវត្តិរូបការងាររបស់អ្នក</string>
     <string name="emergency_call">"ការហៅ​ទូរសព្ទសង្គ្រោះ​បន្ទាន់"</string>
     <string name="accessibility_settings">"កំណត់​ការ​ចូល​ដំណើរការ"</string>
     <string name="device_info">"ព័ត៌មានឧបករណ៍"</string>
@@ -21,7 +21,6 @@
     <string name="setup_euicc">កំណត់ eSIM</string>
     <string name="setup_sim_missing">គ្មានស៊ីមកាត</string>
     <string name="esim_support_summary">កំណត់ eSIM ឬដាក់ស៊ីមកាត។ ដើម្បីដាក់ស៊ីមកាត សូមអានការណែនាំដែលមកជាមួយឧបករណ៍របស់អ្នក។</string>
-    <string name="sim_missing_summary" product="tablet">មិនបានរកឃើញស៊ីមកាតនៅក្នុងថេប្លេតរបស់អ្នកទេ។ ដើម្បីដាក់ស៊ីមកាត សូមអានការណែនាំដែលមកជាមួយឧបករណ៍របស់អ្នក។</string>
     <string name="sim_missing_summary" product="default">មិនបានរកឃើញស៊ីមកាតនៅក្នុងទូរស័ព្ទរបស់អ្នកទេ។ ដើម្បីដាក់ស៊ីមកាត សូមអានការណែនាំដែលមកជាមួយឧបករណ៍របស់អ្នក។</string>
     <string name="sim_missing_skip_title">ចង់រំលងការកំណត់ស៊ីមឬ?</string>
     <string name="sim_missing_skip_message">ប្រសិនបើអ្នករំលងជំហាននេះ អ្នកនឹងមិនភ្ជាប់ទៅបណ្តាញចល័តរហូតដល់អ្នកកំណត់ស៊ីមនៅក្នុងការកំណត់ទេ។</string>
@@ -56,7 +55,7 @@
     <string name="services_help_improve_cm">ជួយកែលម្អ <xliff:g id="name" example="LineageOS">%s</xliff:g></string>
     <string name="services_metrics_label"><xliff:g id="name" example="Help improve LineageOS">%1$s</xliff:g> ដោយស្វ័យប្រវត្តិផ្ញើទិន្នន័យវិនិច្ឆ័យ និងការប្រើប្រាស់ទៅ <xliff:g id="name" example="LineageOS">%2$s</xliff:g>។ ព័ត៌មាននេះមិនអាចប្រើដើម្បីកំណត់អត្តសញ្ញាណអ្នកបានទេ ហើយជួយដល់ក្រុមដែលកំពុងធ្វើការលើរឿងដូចជាថាមពលថ្ម ដំណើរការកម្មវិធី និងមុខងារ <xliff:g id="name" example="LineageOS">%3$s</xliff:g> ថ្មី។</string>
     <string name="services_metrics_title">ចូលរួមចំណែកទិន្នន័យវិនិច្ឆ័យ</string>
-    <string name="services_os_nav_keys_label"><b>ប្រើប៊ូតុងរុករកនៅលើអេក្រង់</b> ជំនួសឱ្យប៊ូតុងផ្នែកភ្លើង។</string>
+    <string name="services_os_nav_keys_label"><b>ប្រើប៊ូតុងរុករកលើអេក្រង់</b> ជំនួសប៊ូតុងរឹង។</string>
     <string name="setup_navigation">ការរុករក</string>
     <string name="navigation_summary">ជ្រើសរើសវិធីរុករកដែលចង់បាន</string>
     <string name="gesture_navigation">"ការរុករក​ដោយប្រើចលនា"</string>

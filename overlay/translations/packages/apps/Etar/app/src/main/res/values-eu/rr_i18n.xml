@@ -7,7 +7,7 @@
     <string name="no_calendars_found">Gertaera bat gehitu aurretik, gutxienez egutegi bat gehitu behar duzu gailuan</string>
     <string name="add_calendar">Gehitu egutegia</string>
     <string name="duplicate_label">Bikoiztu</string>
-    <string name="week_start_locale_default">Lokalaren balio lehenetsia</string>
+    <string name="week_start_locale_default">Eskualdeko ezarpenek lehenetsia</string>
     <string name="preferences_staggered_display_title">Eskalonatutako bistaratzea</string>
     <string name="preferences_staggered_display_summary">Gertaera gainjarriak eskalonatutako diseinuan bistaratu</string>
     <string name="cal_export_error">Gertaera esportatzeak huts egin du</string>

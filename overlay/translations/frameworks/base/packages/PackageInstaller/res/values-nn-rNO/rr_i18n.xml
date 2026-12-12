@@ -6,13 +6,8 @@
     <string name="title_restore_error_less_storage">Lite lagringsplass</string>
     <string name="title_restore_error_offline">Du er fråkopla</string>
     <string name="title_restore_error_generic">Noko gjekk gale</string>
-    <string name="message_external_source_blocked" product="tablet">Av omsyn til tryggleiken din har ikkje nettbrettet løyve til å installera ukjende appar frå denne kjelda no. Du kan endra dette i innstillingane.</string>
-    <string name="message_external_source_blocked" product="tv">Av omsyn til tryggleiken din har ikkje TV-en løyve til å installera ukjende appar frå denne kjelda no. Du kan endra dette i innstillingane.</string>
-    <string name="message_external_source_blocked" product="watch">Av omsyn til tryggleiken din har ikkje klokka løyve til å installera ukjende appar frå denne kjelda no. Du kan endra dette i innstillingane.</string>
     <string name="message_external_source_blocked" product="default">Av omsyn til tryggleiken din har ikkje telefonen løyve til å installera ukjende appar frå denne kjelda no. Du kan endra dette i innstillingane.</string>
     <string name="message_anonymous_source_warning" product="default">Telefonen og dei personlege dataa dine er meir utsette for åtak frå ukjende appar. Ved å installera denne appen godtek du at du sjølv har ansvaret for eventuelle skadar på telefonen eller tap av data som fylgje av bruken.</string>
-    <string name="message_anonymous_source_warning" product="tablet">Nettbrettet og dei personlege dataa dine er meir utsette for åtak frå ukjende appar. Ved å installera denne appen godtek du at du sjølv har ansvaret for eventuelle skadar på nettbrettet eller tap av data som fylgje av bruken.</string>
-    <string name="message_anonymous_source_warning" product="tv">TV-en og dei personlege dataa dine er meir utsette for åtak frå ukjende appar. Ved å installera denne appen godtek du at du sjølv har ansvaret for eventuelle skadar på TV-en eller tap av data som fylgje av bruken.</string>
     <string name="message_restore_error_offline">For å gjenoppretta denne appen må du sjekka internett-tilkoplinga og prøva på nytt</string>
     <string name="message_restore_error_installer_disabled">For å gjenoppretta denne appen må du aktivera <xliff:g id="installername" example="App Store">%1$s</xliff:g> i innstillingane</string>
     <string name="message_restore_error_generic">Det skjedde ein feil ved gjenoppretting av denne appen</string>

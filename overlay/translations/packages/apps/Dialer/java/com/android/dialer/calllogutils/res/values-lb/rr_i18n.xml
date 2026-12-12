@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="type_incoming">Erakommenden Uruff</string>
+    <string name="type_missed">Verpassten Uruff</string>
+    <string name="type_voicemail">Sproochopnam</string>
+    <string name="voicemail_string">Sproochopnam</string>
+    <string name="new_call_log_unknown">Onbekannt</string>
+    <string name="new_call_log_secondary_blocked">Blockéiert</string>
+</resources>

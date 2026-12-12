@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Ukuthuthukiswa kokunyakaza kwevidiyo</string>
+    <string name="memc_summary">Ubuchwepheshe bokungeniswa kwemifanekiso ye-MEMC bwenza ukunyakaza kube bushelelezi kakhulu.</string>
+    <string name="memc_supported_apps">Ama-app asekelwayo</string>
+    <string name="memc_effect">Umphumela wokuthuthukisa</string>
+    <string name="memc_effect_60">Khulisa kube ngama-fps angu-60</string>
+    <string name="memc_effect_120">Khulisa kube ngama-fps angu-120</string>
+    <string name="memc_effect_120_summary">Isikrini esibushelelezi kodwa ukusebenza ngamandla okuningi</string>
+    <string name="memc_apps_empty">Ama-app azovela lapha uma ukuthuthukiswa kokunyakaza kwevidiyo kuvulwa ngesikhathi udlala ividiyo kuwo.</string>
+    <string name="memc_starting">Ivula ukuthambisa kwemibukiso yokunyakaza</string>
+    <string name="memc_starting_120">Ivula ukubushelelezisa kokunyakaza okuphezulu</string>
+    <string name="memc_footer">Isebenza uma udlala amavidiyo esikrinini esigcwele ngokuma ngokuvundlile. Ukusetshenziswa kwebhethri kuzokhuphuka.</string>
+</resources>

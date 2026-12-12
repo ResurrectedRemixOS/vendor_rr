@@ -12,6 +12,12 @@
     <string name="space_trackpad_summary">ປັດເທິງຊ່ອງຈ່ອງເພື່ອເລື່ອນເຄີເຊີ</string>
     <string name="backspace_trackpad">ແຖບສໍາຜັດປຸ່ມລຶບ</string>
     <string name="backspace_trackpad_summary">ປັດເທິງປຸ່ມລຶບເພື່ອລຶບຄຳ</string>
+    <string name="swipe_down_for_digits">ປັດລົງເພື່ອໃສ່ຕົວເລກ</string>
+    <string name="swipe_down_for_digits_summary">ປັດລົງໃສ່ປຸ່ມເພື່ອພິມຕົວເລກທີ່ສະແດງຢູ່ເທິງປຸ່ມນັ້ນ</string>
+    <string name="show_clipboard_suggestions">ຄຳແນະນຳຄລິບບອດ</string>
+    <string name="show_clipboard_suggestions_summary">ແນະນຳຂໍ້ຄວາມ ແລະ ລະຫັດຢືນຢັນທີ່ຄັດລອກຫຼ້າສຸດ</string>
+    <string name="clipboard_suggestion_description">ວາງ <xliff:g id="text" example="482913">%s</xliff:g></string>
+    <string name="clipboard_suggestion_sensitive_description">ວາງຂໍ້ຄວາມທີ່ຄັດລອກ</string>
     <string name="show_longpress_hints">ສະແດງຄຳແນະນຳກົດຄ້າງ</string>
     <string name="show_longpress_hints_summary">ສະແດງຄຳແນະນຳກົດຄ້າງສຳລັບປຸ່ມທີ່ຮອງຮັບ</string>
     <string name="show_emoji_key">ສະແດງປຸ່ມອີໂມຈິ</string>

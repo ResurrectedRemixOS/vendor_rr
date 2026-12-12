@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Video hərəkət təkmilləşdirməsi</string>
+    <string name="memc_summary">MEMC əsaslı kadr interpolyasiyası texnologiyası animasiyanı daha axıcı edir.</string>
+    <string name="memc_supported_apps">Dəstəklənən tətbiqlər</string>
+    <string name="memc_effect">Optimallaşdırma effekti</string>
+    <string name="memc_effect_60">60 kadr/san-a artırın</string>
+    <string name="memc_effect_120">120 kadr/san-a artırın</string>
+    <string name="memc_effect_120_summary">Daha hamar ekran, lakin daha çox enerji istehlakı</string>
+    <string name="memc_apps_empty">Videoya baxarkən bu tətbiqlərdə video hərəkət təkmilləşdirməsi açıldıqdan sonra tətbiqlər burada görünür.</string>
+    <string name="memc_starting">Hərəkət qrafikasının hamarlaşdırılması açılır</string>
+    <string name="memc_starting_120">Hiper hərəkət hamarlaşdırılması açılır</string>
+    <string name="memc_footer">Tam ekran üfüqi videolar oynayarkən işləyir. Batareya istifadəsi artacaq.</string>
+</resources>

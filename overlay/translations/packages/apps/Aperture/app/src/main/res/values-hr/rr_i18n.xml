@@ -19,7 +19,7 @@
     <string name="video_framerate_value"><xliff:g example="60" id="fps">%d</xliff:g> FPS</string>
     <string name="effect_none">"NIŠTA"</string>
     <string name="effect_night">"NOĆ"</string>
-    <string name="effect_face_retouch">RETUŠ LICA</string>
+    <string name="effect_face_retouch">RETUŠIRANJE LICA</string>
     <string name="effect_auto">"AUTOMATSKI"</string>
     <string name="grid_off">MREŽA ISKLJ.</string>
     <string name="grid_on_3">MREŽA 3x3</string>
@@ -46,7 +46,7 @@
     <string name="qr_fido_content_description">Obradi ovaj FIDO QR kôd</string>
     <string name="qr_geo_title">Otvori ovu lokaciju</string>
     <string name="qr_geo_content_description">Otvori ovu lokaciju</string>
-    <string name="qr_isbn_title">Pretraži ovaj ISBN</string>
+    <string name="qr_isbn_title">Potraži ovaj ISBN</string>
     <string name="qr_isbn_content_description">Pretraži ovaj ISBN na isbnsearch.org</string>
     <string name="qr_product_title">Pretraži proizvod</string>
     <string name="qr_product_content_description">Pretraži ovaj barkod ID proizvoda</string>
@@ -76,7 +76,7 @@
     <string name="shutter_sound_title">Zvuk okidača</string>
     <string name="shutter_sound_summary">Reproduciraj zvuk pri snimanju</string>
     <string name="leveler_title">Libela</string>
-    <string name="leveler_summary">Indikator koji prikazuje orijentaciju uređaja</string>
+    <string name="leveler_summary">Pokazatelj koji prikazuje orijentaciju uređaja</string>
     <string name="gestures_title">Geste</string>
     <string name="single_buttons_title">Pojedinačni gumbi</string>
     <string name="camera_button_action_title">Radnja gumba kamere</string>
@@ -84,7 +84,7 @@
     <string name="mute_button_action_title">Radnja gumba za isključivanje zvuka</string>
     <string name="volume_buttons_title">Tipke za glasnoću</string>
     <string name="volume_buttons_action_title">Radnja gumba za glasnoću</string>
-    <string name="volume_buttons_invert_title">Obrni tipke za glasnoću</string>
+    <string name="volume_buttons_invert_title">Zamijeni tipke glasnoće</string>
     <string name="volume_buttons_invert_summary">Obrni ponašanje tipki za glasnoću gore i dolje</string>
     <string name="zoom_buttons_title">Gumbi za zumiranje</string>
     <string name="zoom_buttons_action_title">Radnja gumba za zumiranje</string>
@@ -98,16 +98,16 @@
     <string name="use_photo_jpeg_ultra_hdr_title">Spremaj slike kao JPEG Ultra HDR</string>
     <string name="use_photo_jpeg_ultra_hdr_summary">Spremaj slike kao JPEG Ultra HDR kada je dostupno za bolje HDR slike</string>
     <string name="enable_raw_image_capture_title">Omogući snimanje slike u RAW formatu</string>
-    <string name="enable_raw_image_capture_summary">Omogući snimanje slike u RAW formatu. Fotografije se ne mogu spremati kao JPEG Ultra HDR kada je snimanje u RAW formatu omogućeno</string>
-    <string name="disable_jpeg_with_raw_title">Onemogući JPEG uz RAW</string>
-    <string name="disable_jpeg_with_raw_summary">Onemogući JPEG kada je snimanje slike u RAW formatu omogućeno</string>
+    <string name="enable_raw_image_capture_summary">Omogućuje snimanje u RAW formatu. Fotografije se ne mogu spremati kao JPEG Ultra HDR kada je snimanje RAW-a uključeno</string>
+    <string name="disable_jpeg_with_raw_title">Isključi JPEG uz RAW</string>
+    <string name="disable_jpeg_with_raw_summary">Isključi JPEG kada je snimanje RAW slike uključeno</string>
     <string name="photo_ffc_mirror_title">Zrcali prednju kameru</string>
     <string name="photo_ffc_mirror_summary">Spremaj fotografije s prednje kamere onako kako se pojavljuju u pregledu</string>
     <string name="video_stabilization_title">Omogući stabilizaciju videa</string>
     <string name="video_stabilization_summary">Kada je dostupno, omogući stabilizaciju videa kako bi se smanjile vibracije kamere tijekom snimanja</string>
     <string name="video_mirror_mode_title">Omogući zrcaljenje videa</string>
     <string name="processing_title">Obrada</string>
-    <string name="processing_info">U načinu fotografije, kada se koristi ZSL način, uzimaju se u obzir samo zadane i isključene vrijednosti. Za način videa uzimaju se u obzir samo zadana, isključena i brza vrijednost.</string>
+    <string name="processing_info">U načinu fotografije, kada se koristi ZSL način, uzimaju se u obzir samo zadane i isključene vrijednosti. Za način videa uzimaju se u obzir samo zadane, isključene i brze vrijednosti.</string>
     <string name="edge_mode_title">Oštrina</string>
     <string name="edge_mode_summary">Poboljšanje rubova poboljšava oštrinu i detalje na snimljenoj slici.</string>
     <string name="edge_mode_default">"Zadano"</string>
@@ -128,7 +128,7 @@
     <string name="shading_mode_fast">"Brzo"</string>
     <string name="shading_mode_high_quality">Visoka kvaliteta</string>
     <string name="color_correction_aberration_mode_title">Korekcija kromatske aberacije</string>
-    <string name="color_correction_aberration_mode_summary">Kromatska (boja) aberacija nastaje jer se različite valne duljine svjetlosti nakon izlaska iz leće ne mogu fokusirati u istoj točki.</string>
+    <string name="color_correction_aberration_mode_summary">Kromatska (bojna) aberacija nastaje jer se različite valne duljine svjetlosti nakon izlaska iz leće ne mogu fokusirati u istoj točki.</string>
     <string name="color_correction_aberration_mode_default">"Zadano"</string>
     <string name="color_correction_aberration_mode_off">"Isključeno"</string>
     <string name="color_correction_aberration_mode_fast">"Brzo"</string>
@@ -140,7 +140,7 @@
     <string name="distortion_correction_mode_fast">"Brzo"</string>
     <string name="distortion_correction_mode_high_quality">Visoka kvaliteta</string>
     <string name="hot_pixel_mode_title">Korekcija vrućih piksela</string>
-    <string name="hot_pixel_mode_summary">Korekcija vrućih piksela interpolira ili na drugi način uklanja piksele koji ne mjere točno upadno svjetlo (tj. piksele koji su zapeli na proizvoljnoj vrijednosti ili su previše osjetljivi).</string>
+    <string name="hot_pixel_mode_summary">Korekcija vrućih piksela interpolira ili na drugi način uklanja piksele koji ne mjere točno upadnu svjetlost (npr. pikseli zaglavljeni na proizvoljnoj vrijednosti ili preosjetljivi pikseli).</string>
     <string name="hot_pixel_mode_default">"Zadano"</string>
     <string name="hot_pixel_mode_off">"Isključeno"</string>
     <string name="hot_pixel_mode_fast">"Brzo"</string>
@@ -149,7 +149,7 @@
     <string name="shortcut_video">Snimi video</string>
     <string name="shortcut_qr">Skeniraj barkod</string>
     <string name="location_permission_dialog_title">Dodaj lokacije fotografija i videa</string>
-    <string name="location_permission_dialog_description">Označi svoje uspomene dodavanjem podataka o lokaciji uz svaku snimku.</string>
+    <string name="location_permission_dialog_description">Mapirajte svoje uspomene uključivanjem podataka o lokaciji uz svaki snimak.</string>
     <string name="location_permission_dialog_later">"Kasnije"</string>
     <string name="location_permission_dialog_turn_on">"Uključi"</string>
     <string name="error_max_cameras_in_use">Dosegnut je maksimalan broj otvorenih kamera. Pokušajte zatvoriti druge aplikacije koje koriste kamere uređaja.</string>
@@ -171,9 +171,9 @@
     <string name="thermal_status_moderate">Umjereno termičko ograničavanje, pazite da uređaj nije izložen izravnom suncu.</string>
     <string name="thermal_status_severe">Jako termičko ograničavanje, preporučuje se da uređaj malo ohladite.</string>
     <string name="thermal_status_critical">Kritično termičko ograničavanje, aplikacija bi uskoro mogla biti zatvorena.</string>
-    <string name="thermal_status_emergency">Hitno termičko ograničavanje, aplikacija će se odmah zatvoriti.</string>
+    <string name="thermal_status_emergency">Hitno termičko ograničavanje, aplikacija će se sada zatvoriti.</string>
     <string name="thermal_status_shutdown">Termičko ograničavanje pri gašenju, uređaj će se isključiti.</string>
-    <string name="force_torch_help">U načinu fotografije možete dugo pritisnuti gumb za bljesak kako biste prešli u način svjetiljke.</string>
+    <string name="force_torch_help">U načinu fotografije možete dugo pritisnuti gumb za bljesak da biste prešli u način baklje.</string>
     <string name="camera_mode_photo">"Fotografija"</string>
     <string name="camera_mode_video">Video</string>
     <string name="camera_mode_qr">Skeniraj</string>

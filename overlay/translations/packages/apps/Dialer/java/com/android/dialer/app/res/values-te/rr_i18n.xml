@@ -7,7 +7,7 @@
     <string name="incall_vibrate_hangup_title">కాల్ కట్ చేసినప్పుడు వైబ్రేట్ చేయండి</string>
     <string name="incall_vibrate_45_title">ప్రతి నిమిషానికి వైబ్రేట్ చేయండి</string>
     <string name="incall_vibrate_45_summary">బయటికి వెళ్ళే కాల్స్ సమయంలో ప్రతి నిమిషంలో 45వ సెకనుకు వైబ్రేట్ అవుతుంది</string>
-    <string name="incall_dnd_dialog_message">డిస్టర్బ్ చేయవద్దును ప్రారంభించడానికి, డిస్టర్బ్ చేయవద్దు స్థితిని నియంత్రించే అనుమతిని ఫోన్ యాప్‌కు ఇవ్వాలి.\nదయచేసి దానిని అనుమతించండి.</string>
+    <string name="incall_dnd_dialog_message">డిస్టర్బ్ చేయవద్దు ప్రారంభించడానికి, ఫోన్ యాప్‌కు డిస్టర్బ్ చేయవద్దు స్థితిని నియంత్రించే అనుమతి ఇవ్వాలి.\nదయచేసి దానిని అనుమతించండి.</string>
     <string name="allow">"అనుమతించండి"</string>
     <string name="deny">"తిరస్కరించండి"</string>
     <string name="call_recording_category_title">కాల్ రికార్డింగ్</string>

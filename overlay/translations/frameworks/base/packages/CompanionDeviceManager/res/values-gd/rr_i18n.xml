@@ -15,5 +15,4 @@
     <string name="permission_notifications">Brathan</string>
     <string name="permission_microphone_summary">Clàraich fuaim</string>
     <string name="device_type" product="default">fòn</string>
-    <string name="device_type" product="device">uidheam</string>
 </resources>

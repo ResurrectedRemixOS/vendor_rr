@@ -17,10 +17,12 @@
     <string name="volume_panel_spatial_audio_off">Pareum</string>
     <string name="status_bar_airplane">Modeu pasawat</string>
     <string name="keyboard_shortcut_group_applications_contacts">Kontak</string>
+    <string name="keyboard_shortcut_group_applications_music">Musik</string>
     <string name="keyboard_shortcut_group_applications_calendar">Kalénder</string>
     <string name="switch_bar_off">Pareum</string>
     <string name="qs_edit_settings">Sétingan</string>
     <string name="shutdown_progress">Maéhan\u2026</string>
+    <string name="lockscreen_none">Euweuh</string>
     <string name="controls_media_settings_button">Sétingan</string>
     <string name="priority_mode_dream_overlay_content_description">Ulah ngaganggu</string>
     <string name="qs_edit_mode_category_unknown">Teu dipikanyaho</string>

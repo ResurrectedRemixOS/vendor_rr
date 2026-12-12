@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="block_number_confirmation_title"><xliff:g example="(555) 555-5555" id="number">%1$s</xliff:g> ବ୍ଲକ କରିବେ?</string>
+    <string name="block_number_confirmation_message_new_filtering">ଏହି ନମ୍ବରରୁ ଆଉ କଲ ବା ଟେକ୍ସଟ ମିଳିବ ନାହିଁ।</string>
+    <string name="block_number_ok">ବ୍ଲକ କରନ୍ତୁ</string>
+    <string name="unblock_number_ok">ଅନବ୍ଲକ କରନ୍ତୁ</string>
+    <string name="block_report_number_alert_title"><xliff:g id="number">%1$s</xliff:g> ବ୍ଲକ କରିବେ?</string>
+    <string name="block_report_number_alert_details">ଏହି ନମ୍ବରରୁ ଆଉ କଲ ମିଳିବ ନାହିଁ।</string>
+    <string name="unblock_number_alert_details">ଏହି ନମ୍ବର ଅନବ୍ଲକ ହେବ ଏବଂ ସ୍ପାମ ନୁହେଁ ବୋଲି ରିପୋର୍ଟ ହେବ। ଭବିଷ୍ୟତର କଲଗୁଡ଼ିକ ସ୍ପାମ ଭାବେ ଚିହ୍ନଟ ହେବ ନାହିଁ।</string>
+    <string name="unblock_report_number_alert_title"><xliff:g id="number">%1$s</xliff:g> ଅନବ୍ଲକ କରିବେ?</string>
+    <string name="report_not_spam_alert_button">"ରିପୋର୍ଟ କରନ୍ତୁ"</string>
+    <string name="report_not_spam_alert_title">ଏକ ଭୁଲ ରିପୋର୍ଟ କରିବେ?</string>
+    <string name="report_not_spam_alert_details"><xliff:g id="number">%1$s</xliff:g> ଙ୍କ ଆଗାମୀ କଲଗୁଡ଼ିକ ଆଉ ସ୍ପାମ ଭାବେ ଚିହ୍ନଟ ହେବ ନାହିଁ।</string>
+    <string name="checkbox_report_as_spam_action">ସ୍ପାମ ଭାବେ କଲ ରିପୋର୍ଟ କରନ୍ତୁ</string>
+    <string name="block_number_failed_toast">ଏହି ନମ୍ବରକୁ ବ୍ଲକ କରିବାରେ ସମସ୍ୟା</string>
+    <string name="unblock_number_failed_toast">ଏହି ନମ୍ବରକୁ ଅନବ୍ଲକ କରିବାରେ ସମସ୍ୟା</string>
+</resources>

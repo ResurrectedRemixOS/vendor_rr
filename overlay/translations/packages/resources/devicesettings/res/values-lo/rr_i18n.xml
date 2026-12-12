@@ -129,7 +129,7 @@
     <string name="popup_camera_calibrate_success">ປັບທຽບສຳເລັດແລ້ວ. ຕອນນີ້ທ່ານສາມາດເປີດກ້ອງໜ້າໄດ້.</string>
     <string name="popup_led_title">ໄຟ LED ກ້ອງ</string>
     <string name="popup_led_summary">ເປີດໄຟ LED ໃນຂະນະທີ່ກ້ອງໜ້າປາກົດ ແລະຫົດເຂົ້າ</string>
-    <string name="popup_sound_title">ເອຟເຟັກສຽງ</string>
+    <string name="popup_sound_title">ເອັບເຟັກສຽງ</string>
     <string name="popup_sound_muqin">ໄຊໂລໂຟນ</string>
     <string name="popup_sound_yingyan">ແຮ້ງ</string>
     <string name="popup_sound_mofa">"ເວດມົນ"</string>

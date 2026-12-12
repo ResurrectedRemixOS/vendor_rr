@@ -21,7 +21,6 @@
     <string name="setup_euicc">eSIM ni sozlang</string>
     <string name="setup_sim_missing">SIM karta topilmadi</string>
     <string name="esim_support_summary">eSIM ni sozlang yoki SIM karta joylashtiring. SIM kartani joylashtirish uchun qurilmangiz bilan birga berilgan yo‘riqnomani o‘qing.</string>
-    <string name="sim_missing_summary" product="tablet">Planshetingizda SIM karta aniqlanmadi. SIM kartani joylashtirish uchun qurilmangiz bilan birga berilgan yo‘riqnomani o‘qing.</string>
     <string name="sim_missing_summary" product="default">Telefoningizda SIM karta aniqlanmadi. SIM kartani joylashtirish uchun qurilmangiz bilan birga berilgan yo‘riqnomani o‘qing.</string>
     <string name="sim_missing_skip_title">SIM ni sozlashni o‘tkazib yuborasizmi?</string>
     <string name="sim_missing_skip_message">Bu bosqichni o‘tkazib yuborsangiz, Sozlamalarda SIM ni sozlamaguncha mobil tarmoqqa ulanmaysiz.</string>

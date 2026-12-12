@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Video harakat yaxshilanishi</string>
+    <string name="memc_summary">MEMC asosidagi video kadrlarni interpolatsiya texnologiyasi animatsiyani silliqroq qiladi.</string>
+    <string name="memc_supported_apps">Qo‘llab-quvvatlanadigan ilovalar</string>
+    <string name="memc_effect">Optimallashtirish samarasi</string>
+    <string name="memc_effect_60">60 kadr/s gacha oshirish</string>
+    <string name="memc_effect_120">120 kadr/s gacha oshirish</string>
+    <string name="memc_effect_120_summary">Ekran silliqroq, lekin quvvat sarfi ko‘proq</string>
+    <string name="memc_apps_empty">Videoni ilovada ijro etayotganda video harakat yaxshilanishi yoqilgandan so‘ng, ilovalar shu yerda chiqadi.</string>
+    <string name="memc_starting">Harakat grafikasini silliqlash yoqilmoqda</string>
+    <string name="memc_starting_120">Hyper motion smoothing yoqilmoqda</string>
+    <string name="memc_footer">Videolarni to‘liq ekranda gorizontal rejimda ijro etganda ishlaydi. Batareya sarfi oshadi.</string>
+</resources>

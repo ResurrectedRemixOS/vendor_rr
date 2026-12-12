@@ -36,6 +36,6 @@
     <string name="screensaver_preview_summary">Одмах покреће чуварa екрана</string>
     <string name="screensaver_change_settings">"Подешавања"</string>
     <string name="screensaver_change_settings_summary">Отвара подешавања чувара екрана у апликацији Сат</string>
-    <string name="screensaver_daydream_settings">Изаберите/омогућите чувар екрана</string>
+    <string name="screensaver_daydream_settings">Изаберите/укључите чувар екрана</string>
     <string name="screensaver_daydream_settings_summary">Отвара главна подешавања чувара екрана</string>
 </resources>

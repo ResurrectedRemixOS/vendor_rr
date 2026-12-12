@@ -61,28 +61,16 @@
     <string name="lock_settings_picker_pattern_size_message">पैटर्न का आकार चुनें</string>
     <string name="max_refresh_rate_title">अधिकतम रिफ़्रेश रेट</string>
     <string name="min_refresh_rate_title">न्यूनतम रिफ़्रेश रेट</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">अपने टैबलेट के सामने फ़िंगरप्रिंट सेंसर ढूंढें।</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">अपने डिवाइस के सामने फ़िंगरप्रिंट सेंसर ढूंढें।</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">अपने फ़ोन के सामने फ़िंगरप्रिंट सेंसर ढूंढें।</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">अपने टैबलेट के पीछे फ़िंगरप्रिंट सेंसर ढूंढें।</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">अपने डिवाइस के पीछे फ़िंगरप्रिंट सेंसर ढूंढें।</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">अपने फ़ोन के पीछे फ़िंगरप्रिंट सेंसर ढूंढें।</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">अपने टैबलेट के किनारे पर फ़िंगरप्रिंट सेंसर ढूंढें।</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">अपने डिवाइस के किनारे पर फ़िंगरप्रिंट सेंसर ढूंढें।</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">अपने फ़ोन के किनारे पर फ़िंगरप्रिंट सेंसर ढूंढें।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">अपने टैबलेट के सामने वाले सेंसर को छुएं।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">अपने डिवाइस के सामने वाले सेंसर को छुएं।</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">अपने फ़ोन के सामने वाले सेंसर को छुएं।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">अपने टैबलेट के पीछे वाले सेंसर को छुएं।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">अपने डिवाइस के पीछे वाले सेंसर को छुएं।</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">अपने फ़ोन के पीछे वाले सेंसर को छुएं।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">अपने टैबलेट के किनारे वाले सेंसर को छुएं।</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">अपने डिवाइस के किनारे वाले सेंसर को छुएं।</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">अपने फ़ोन के किनारे वाले सेंसर को छुएं।</string>
     <string name="show_navbar_hint_title">नेविगेशन संकेत</string>
     <string name="show_navbar_hint_summary">स्क्रीन के नीचे नेविगेशन संकेत बार दिखाएं</string>
-    <string name="auto_brightness_one_shot_title">एक बार का ऑटो-ब्राइटनेस</string>
-    <string name="auto_brightness_one_shot_summary">ब्राइटनेस समायोजन केवल स्क्रीन चालू होने के समय होगा</string>
+    <string name="auto_brightness_one_shot_title">एक शॉट ऑटो-ब्राइटनेस</string>
+    <string name="auto_brightness_one_shot_summary">चमक समायोजन केवल स्क्रीन चालू होने पर ही होगा</string>
     <string name="data_usage_app_restrict_all">नेटवर्क एक्सेस की अनुमति दें</string>
     <string name="data_usage_app_restrict_all_summary">नेटवर्क उपयोग चालू करें</string>
     <string name="data_usage_app_restrict_mobile">"मोबाइल डेटा"</string>

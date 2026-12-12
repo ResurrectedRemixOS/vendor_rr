@@ -37,16 +37,11 @@
     <string name="unlock_disable_frp_warning_content_password_fingerprint" product="default">"Eit passord vernar telefonen din om du mistar han eller han vert stolen.<xliff:g id="empty_line">\n\n</xliff:g>Dette slettar òg fingeravtrykksmodellen på eininga. Du kan ikkje lenger bruka fingeravtrykk for å stadfesta kven du er i appar."</string>
     <string name="unlock_disable_frp_warning_content_password_face" product="default">"Eit passord vernar telefonen din om du mistar han eller han vert stolen.<xliff:g id="empty_line">\n\n</xliff:g>Andletsmodellen din vert òg sletta for godt på ein trygg måte. Du kan ikkje lenger bruka andletet for å stadfesta kven du er i appar.\""</string>
     <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="default">"Eit passord vernar telefonen din om du mistar han eller han vert stolen.<xliff:g id="empty_line">\n\n</xliff:g>Dette slettar fingeravtrykksmodellen på eininga. Andletsmodellen din vert òg sletta for godt på ein trygg måte. Du kan ikkje lenger bruka andletet eller fingeravtrykk for å stadfesta kven du er i appar.\""</string>
-    <string name="security_settings_sfps_enroll_find_sensor_message" product="tablet">Fingeravtrykkssensoren sit på av/på-knappen. Det er den flate knappen ved sida av den opphøgde volumknappen på kanten av nettbrettet.</string>
-    <string name="security_settings_sfps_enroll_find_sensor_message" product="device">Fingeravtrykkssensoren sit på av/på-knappen. Det er den flate knappen ved sida av den opphøgde volumknappen på kanten av eininga.</string>
     <string name="security_settings_sfps_enroll_find_sensor_message" product="default">Fingeravtrykkssensoren sit på av/på-knappen. Det er den flate knappen ved sida av den opphøgde volumknappen på kanten av telefonen.</string>
     <string name="suggested_lock_settings_title" product="default">Sikra telefonen din</string>
     <string name="wifi_hidden_network_warning" product="default">Dersom ruter-namnet ikkje vert sendt ut, men du vil kopla til seinare, kan du setja nettverket som gøymt.\n\nDette kan vera ein tryggleiksrisiko fordi telefonen din då sender ut signal for å finna nettverket heile tida.\n\nÅ setja nettverket som gøymt endrar ikkje ruter-innstillingane.</string>
     <string name="status_number" product="default">Telefonnummer</string>
-    <string name="storage_wizard_init_v2_internal_action" product="tablet">Formater</string>
     <string name="storage_wizard_init_v2_internal_action" product="default">Formater</string>
-    <string name="storage_wizard_init_v2_internal_action" product="desktop">Formater</string>
-    <string name="main_clear_button_text" product="tablet">Sletta alt innhald</string>
     <string name="main_clear_button_text" product="default">Sletta alt innhald</string>
     <string name="top_intro_region_title" product="default">Regionen du vel, påverkar korleis telefonen viser tid, dato, temperatur med meir</string>
     <string name="private_space_fingerprint_enroll_introduction_footer_message" product="default">Den private sona di kan verta låst opp utan at det er meininga, til dømes om nokon held telefonen din inntil fingeren din.</string>
@@ -67,18 +62,15 @@
     <string name="disabled_feature_reason_slow_down_phone" product="default">Denne funksjonen er slått av for di han gjer telefonen tregare</string>
     <string name="mobile_data_settings_summary_auto_switch" product="default">Telefonen byter automatisk til denne mobiloperatøren når han er innan rekkevidd</string>
     <string name="thread_network_settings_footer_title" product="default">Thread hjelper til med å kopla saman smarthuseiningane dine, noko som gjer dei meir effektive.\n\nNår dette er slått på, kan denne eininga kopla seg til eit Thread-nettverk, slik at du kan styra Matter-støtta einingar frå denne telefonen.</string>
-    <string name="bluetooth_connect_access_dialog_content" product="default">
-        <xliff:g id="device_name" example="My device">%1$s</xliff:g> vil kopla seg til denne telefonen.\n\nDu har ikkje vore kopla til <xliff:g id="device_name" example="My device">%2$s</xliff:g> før.</string>
+    <string name="bluetooth_connect_access_dialog_content" product="default">        <xliff:g id="device_name" example="My device">%1$s</xliff:g> vil kopla seg til denne telefonen.\n\nDu har ikkje vore kopla til <xliff:g id="device_name" example="My device">%2$s</xliff:g> før.</string>
     <string name="bluetooth_details_permissions_sync_title" product="default">Synkroniser løyve frå telefonen</string>
     <string name="bluetooth_details_permissions_sync_summary" product="default">Gje klokka dei same appløyva som du har tillate på denne telefonen</string>
     <string name="audio_sharing_comfirm_dialog_content" product="default">For å starta lyddeling må du fyrst kopla eit par LE Audio-hovudtelefonar til telefonen</string>
     <string name="supervision_web_content_filters_top_intro" product="default">Hjelp til med å filtrera bort upassande innhald i enkelte appar og nettlesarar på denne telefonen. Upassande innhald kan framleis visast i andre appar, einingar eller nettlesarar.</string>
     <string name="dream_setup_description" product="default">Vel kva du vil sjå på skjermen når nettbrettet står i dokka. Eininga kan bruka meir straum når ein skjermsparar er i bruk.</string>
     <string name="sound_settings" product="default">Lyd og vibrering</string>
-    <string name="sound_settings" product="desktop">Lyd</string>
     <string name="security_settings_face_enroll_consent_introduction_title" product="default">Tillat andletslås</string>
     <string name="security_settings_face_enroll_introduction_title" product="default">Lås opp med andletet</string>
-    <string name="security_settings_face_enroll_introduction_title" product="desktop">Lås opp med andletet</string>
     <string name="security_settings_face_preference_title" product="default">Andletslås</string>
     <string name="security_settings_face_profile_preference_title" product="default">Andletslås for arbeid</string>
     <string name="security_settings_face_enroll_education_title" product="default">Slik set du opp andletslås</string>

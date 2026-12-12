@@ -80,9 +80,9 @@
         <item quantity="one">%d ఎంచుకోబడింది</item>
         <item quantity="other">%d ఎంచుకోబడ్డాయి</item>
     </plurals>
-    <string name="pick_a_photo">ఫోటోను ఎంచుకో</string>
-    <string name="pick_a_video">వీడియోను ఎంచుకో</string>
-    <string name="pick_a_media">మీడియాను ఎంచుకో</string>
+    <string name="pick_a_photo">ఫోటోను ఎంచుకోండి</string>
+    <string name="pick_a_video">వీడియోను ఎంచుకోండి</string>
+    <string name="pick_a_media">మీడియాను ఎంచుకోండి</string>
     <string name="picker_done">"పూర్తయింది"</string>
     <string name="set_wallpaper_label">"వాల్‌పేపర్"</string>
     <string name="set_wallpaper">"వాల్‌పేపర్‌ను సెట్ చేయండి"</string>

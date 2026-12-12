@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="verizon_terms_and_conditions_decline_dialog_downgrade">Malŝalti</string>
+    <string name="dialer_terms_and_conditions_decline_dialog_downgrade">Malŝalti</string>
+</resources>

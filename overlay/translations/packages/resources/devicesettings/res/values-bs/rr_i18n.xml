@@ -105,7 +105,7 @@
     <string name="stylus_removed_category_title">Olovka uklonjena</string>
     <string name="stylus_inserted_category_title">Olovka umetnuta</string>
     <string name="stylus_screen_on_when_removed_title">"Uključivanje ekrana"</string>
-    <string name="stylus_screen_on_when_removed_summary">Uključi ekran kada se olovka ukloni</string>
+    <string name="stylus_screen_on_when_removed_summary">Uključi ekran pri uklanjanju olovke</string>
     <string name="stylus_screen_off_when_inserted_title">"Isključi ekran"</string>
     <string name="stylus_screen_off_when_inserted_summary">Isključi ekran kada se olovka umetne</string>
     <string name="stylus_vibrate_title">"Vibracija"</string>

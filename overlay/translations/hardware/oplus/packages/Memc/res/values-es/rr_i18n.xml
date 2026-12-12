@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="memc_title">Mejora de movimiento de vídeo</string>
+    <string name="memc_summary">La interpolación de fotogramas de vídeo basada en MEMC hace que las animaciones sean más fluidas.</string>
+    <string name="memc_supported_apps">Aplicaciones compatibles</string>
+    <string name="memc_effect">Efecto de optimización</string>
+    <string name="memc_effect_60">Aumentar a 60 fps</string>
+    <string name="memc_effect_120">Aumentar a 120 fps</string>
+    <string name="memc_effect_120_summary">Pantalla más fluida, pero mayor consumo de energía</string>
+    <string name="memc_apps_empty">Las aplicaciones aparecen aquí después de activar la mejora de movimiento de vídeo mientras reproducen un vídeo.</string>
+    <string name="memc_starting">Activando el suavizado de gráficos en movimiento</string>
+    <string name="memc_starting_120">Activando el suavizado de movimiento hiper</string>
+    <string name="memc_footer">Funciona al reproducir vídeos en pantalla completa en horizontal. Aumentará el uso de la batería.</string>
+</resources>

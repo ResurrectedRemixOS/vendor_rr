@@ -16,7 +16,7 @@
     <string name="touchscreen_m_gesture_summary">Նկարեք «M» տառը՝ հաղորդագրությունների հավելվածը բացելու համար</string>
     <string name="touchscreen_s_gesture_title">"Հաղորդակցում"</string>
     <string name="touchscreen_s_gesture_summary">Նկարեք «S» տառը՝ հաղորդագրությունների հավելվածը բացելու համար</string>
-    <string name="touchscreen_v_gesture_title">Հեռախոսահամար</string>
+    <string name="touchscreen_v_gesture_title">Հեռախոս</string>
     <string name="touchscreen_v_gesture_summary">Նկարեք «V» տառը՝ հեռախոսահամարի հավելվածը բացելու համար</string>
     <string name="touchscreen_w_gesture_title">"Դիտարկիչ"</string>
     <string name="touchscreen_w_gesture_summary">Նկարեք «W» տառը՝ դիտարկիչը բացելու համար</string>

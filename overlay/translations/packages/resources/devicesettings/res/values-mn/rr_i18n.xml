@@ -5,7 +5,7 @@
     <string name="touchscreen_gesture_extras">Нэмэлт</string>
     <string name="touchscreen_gesture_haptic_feedback">Хариу чичиргээ</string>
     <string name="touchscreen_gesture_haptic_feedback_summary">Дэлгэцийн зангаа илэрвэл чичрэх</string>
-    <string name="touchscreen_gesture_settings_title">Дэлгэцийн зангаанууд</string>
+    <string name="touchscreen_gesture_settings_title">Тач дэлгэцийн зангаа</string>
     <string name="touchscreen_gesture_settings_summary">Шуурхай үйлдлүүдийг хийхэд дэлгэцийн янз бүрийн зангааг ашиглах</string>
     <string name="gesture_display_title">Дэлгэц унтраалттай үеийн зангаа</string>
     <string name="touchscreen_c_gesture_title">"Камер"</string>
@@ -129,7 +129,7 @@
     <string name="popup_camera_calibrate_success">Амжилттай тохирууллаа. Одоо урд камерыг нээж болно.</string>
     <string name="popup_led_title">Камерын LED</string>
     <string name="popup_led_summary">Урд камер гарч, буцах үед LED гэрлийг асаах</string>
-    <string name="popup_sound_title">Дуу хангах эффект</string>
+    <string name="popup_sound_title">Дууны эффект</string>
     <string name="popup_sound_muqin">Ксилофон</string>
     <string name="popup_sound_yingyan">Condor</string>
     <string name="popup_sound_mofa">"Илбэ"</string>

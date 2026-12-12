@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="post_call_send_message">Imbia messàgiu</string>
+    <string name="post_call_message_sent">Messàgiu imbiadu</string>
+    <string name="view">Visualiza</string>
+</resources>

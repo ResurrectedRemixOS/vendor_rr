@@ -10,6 +10,12 @@
     <string name="space_trackpad_summary">কার্সর সরাতে স্পেস বারে সোয়াইপ করুন</string>
     <string name="backspace_trackpad">ব্যাকস্পেস কী ট্র্যাকপ্যাড</string>
     <string name="backspace_trackpad_summary">শব্দ মুছতে ব্যাকস্পেস কীতে সোয়াইপ করুন</string>
+    <string name="swipe_down_for_digits">সংখ্যার জন্য নিচে সোয়াইপ করুন</string>
+    <string name="swipe_down_for_digits_summary">কীতে নিচে সোয়াইপ করে তার উপরের সংখ্যাটি টাইপ করুন</string>
+    <string name="show_clipboard_suggestions">ক্লিপবোর্ড পরামর্শ</string>
+    <string name="show_clipboard_suggestions_summary">সম্প্রতি কপি করা টেক্সট ও যাচাইকরণ কোড সাজেস্ট করুন</string>
+    <string name="clipboard_suggestion_description"><xliff:g id="text" example="482913">%s</xliff:g> পেস্ট করুন</string>
+    <string name="clipboard_suggestion_sensitive_description">কপি করা টেক্সট পেস্ট করুন</string>
     <string name="show_longpress_hints">দীর্ঘ চাপের ইঙ্গিত দেখান</string>
     <string name="show_longpress_hints_summary">সমর্থিত কীগুলোর জন্য দীর্ঘ চাপের ইঙ্গিত দেখায়</string>
     <string name="show_emoji_key">ইমোজি কী দেখান</string>

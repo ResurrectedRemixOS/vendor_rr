@@ -4,6 +4,7 @@
     <string name="stylus_screen_off_when_inserted_title">Skerm útskeakelje</string>
     <string name="stylus_vibrate_title">Trille</string>
     <string name="popup_camera_tip">Warskôging</string>
+    <string name="popup_sound_title">Lûdseffekten</string>
     <string name="alert_slider_mode_none">Gjin</string>
     <string name="alert_slider_mode_silent">Stil</string>
 </resources>

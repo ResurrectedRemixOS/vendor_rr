@@ -7,8 +7,8 @@
     <string name="device_info_serial">"Serienummer"</string>
     <string name="setup_euicc">eSIM instellen</string>
     <string name="esim_support_summary">Stel een eSIM in of plaats een simkaart. Lees voor het plaatsen van een simkaart de instructies die bij je apparaat zijn geleverd.</string>
-    <string name="sim_missing_skip_title">Simkaart instellen overslaan?</string>
-    <string name="sim_missing_skip_message">Als je deze stap overslaat, maak je geen verbinding met een mobiel netwerk totdat je in Instellingen een simkaart instelt.</string>
+    <string name="sim_missing_skip_title">Simkaart overslaan?</string>
+    <string name="sim_missing_skip_message">Als je deze stap overslaat, ben je niet verbonden met een mobiel netwerk totdat je een simkaart instelt in Instellingen.</string>
     <string name="setup_datetime_section_date">"Datum"</string>
     <string name="setup_datetime_section_time">"Tijd"</string>
     <string name="setup_date_format">"Formatteren"</string>
@@ -20,7 +20,7 @@
     <string name="location_summary">Kies hoe je apparaat zijn locatie beheert</string>
     <string name="location_access_title">"Locatie gebruiken"</string>
     <string name="location_agps_access_title">Verbeterde locatie</string>
-    <string name="services_find_privacy_policy">Je kunt het privacybeleid op een ander apparaat lezen door te bezoeken:</string>
+    <string name="services_find_privacy_policy">Je kunt het privacybeleid op een ander apparaat lezen door te gaan naar:</string>
     <string name="services_metrics_title">Diagnostische gegevens delen</string>
     <string name="gesture_navigation_short">Gebaar</string>
     <string name="pure_black_theme">Pure zwarte achtergrond gebruiken</string>

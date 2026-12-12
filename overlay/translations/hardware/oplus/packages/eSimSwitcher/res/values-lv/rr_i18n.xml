@@ -3,5 +3,12 @@
     <string name="esim_settings_title">eSIM iestatījumi</string>
     <string name="esim_toggle_title">"eSIM karte"</string>
     <string name="esim_toggle_summary">Lejupielādējiet un aktivizējiet operatora profilu, lai izmantotu virtuālo SIM karti</string>
+    <string name="esim_toggle_enabling">Notiek eSIM ieslēgšana…</string>
+    <string name="esim_toggle_disabling">Notiek eSIM izslēgšana…</string>
+    <string name="esim_enable_warning_single">eSIM ieslēgšana atspējos SIM %1$d. Turpināt?</string>
+    <string name="esim_enable_warning_multiple">Šo eSIM ieslēgšana atspējos visas fiziskās SIM kartes. Turpināt?</string>
+    <string name="esim_enable_warning_unknown">eSIM ieslēgšana var atspējot fiziskās SIM kartes. Turpināt?</string>
+    <string name="esim_switch_failed">Nevarēja pārslēgt SIM kartes. Mēģiniet vēlreiz.</string>
     <string name="esim_toggle_dialog_cancel">"Atcelt"</string>
+    <string name="esim_toggle_dialog_continue">"Labi"</string>
 </resources>

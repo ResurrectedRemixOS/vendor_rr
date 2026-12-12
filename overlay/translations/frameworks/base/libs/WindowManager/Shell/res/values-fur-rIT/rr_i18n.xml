@@ -25,6 +25,7 @@
     <string name="new_window_text">Gnûf barcon</string>
     <string name="manage_windows_text">Gjestìs barcons</string>
     <string name="desktop_mode_layout_menu_snap_text">Ridimensione</string>
+    <string name="desktop_mode_layout_menu_immersive_button_text">Imersîf</string>
     <string name="desktop_mode_layout_menu_immersive_restore_button_text">Ripristine</string>
     <string name="desktop_mode_layout_menu_maximize_button_text">Slargje</string>
     <string name="desktop_mode_layout_menu_restore_button_text">Ripristine</string>

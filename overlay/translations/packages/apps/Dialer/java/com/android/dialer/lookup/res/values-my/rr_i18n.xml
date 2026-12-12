@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="nearby_places">အနီးတဝိုက်ရှိ နေရာများ</string>
     <string name="lookup_settings_label">ဖုန်းနံပါတ် ရှာဖွေခြင်း</string>
     <string name="enable_forward_lookup_title">ရှေ့သို့ ရှာဖွေခြင်း</string>
     <string name="enable_forward_lookup_summary">ဖုန်းခေါ်ရာတွင် ရှာဖွေသောအခါ အနီးရှိနေရာများကို ပြရန်</string>

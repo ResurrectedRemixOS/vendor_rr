@@ -3,5 +3,12 @@
     <string name="esim_settings_title">Налаштування eSIM</string>
     <string name="esim_toggle_title">"eSIM-карта"</string>
     <string name="esim_toggle_summary">Завантажте й активуйте профіль оператора, щоб користуватися віртуальною SIM-карткою</string>
+    <string name="esim_toggle_enabling">Увімкнення eSIM…</string>
+    <string name="esim_toggle_disabling">Вимкнення eSIM…</string>
+    <string name="esim_enable_warning_single">Увімкнення eSIM вимкне SIM %1$d. Продовжити?</string>
+    <string name="esim_enable_warning_multiple">Увімкнення цих eSIM вимкне всі фізичні SIM-карти. Продовжити?</string>
+    <string name="esim_enable_warning_unknown">Увімкнення eSIM може вимкнути фізичні SIM-карти. Продовжити?</string>
+    <string name="esim_switch_failed">Не вдалося перемкнути SIM-карти. Спробуйте ще раз.</string>
     <string name="esim_toggle_dialog_cancel">"Скасувати"</string>
+    <string name="esim_toggle_dialog_continue">OK</string>
 </resources>

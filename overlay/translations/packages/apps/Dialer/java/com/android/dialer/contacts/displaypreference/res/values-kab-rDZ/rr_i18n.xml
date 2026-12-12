@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="display_options_sort_list_by">Smizzwer s</string>
+    <string name="display_options_sort_by_given_name">Isem</string>
+    <string name="display_options_sort_by_family_name">Isem n tmagit</string>
+</resources>

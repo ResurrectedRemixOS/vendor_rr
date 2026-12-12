@@ -50,23 +50,11 @@
     <string name="lock_settings_picker_pattern_size_message">Vali mustri suurus</string>
     <string name="lockpattern_settings_enable_error_path_title">Kuva mustri viga</string>
     <string name="max_refresh_rate_title">Maksimaalne värskendussagedus</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Leia sõrmejäljeanduri asukoht tahvelarvuti esiküljel.</string>
-    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Leia sõrmejäljeanduri asukoht seadme esiküljel.</string>
     <string name="fingerprint_enroll_find_sensor_message_front" product="default">Leia sõrmejäljeanduri asukoht telefoni esiküljel.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Leia sõrmejäljeanduri asukoht tahvelarvuti tagaküljel.</string>
-    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Leia sõrmejäljeanduri asukoht seadme tagaküljel.</string>
     <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Leia sõrmejäljeanduri asukoht telefoni tagaküljel.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Leia sõrmejäljeanduri asukoht tahvelarvuti küljel.</string>
-    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Leia sõrmejäljeanduri asukoht seadme küljel.</string>
     <string name="fingerprint_enroll_find_sensor_message_side" product="default">Leia sõrmejäljeanduri asukoht telefoni küljel.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Puuduta tahvelarvuti esiküljel olevat andurit.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Puuduta seadme esiküljel olevat andurit.</string>
     <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Puuduta telefoni esiküljel olevat andurit.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Puuduta tahvelarvuti tagaküljel olevat andurit.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Puuduta seadme tagaküljel olevat andurit.</string>
     <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Puuduta telefoni tagaküljel olevat andurit.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Puuduta tahvelarvuti küljel olevat andurit.</string>
-    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Puuduta seadme küljel olevat andurit.</string>
     <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Puuduta telefoni küljel olevat andurit.</string>
     <string name="auto_brightness_one_shot_title">Ühekordne automaatne heledus</string>
     <string name="auto_brightness_one_shot_summary">Heledust reguleeritakse vaid hetkel, mil ekraan sisse lülitatakse</string>

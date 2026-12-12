@@ -3,5 +3,12 @@
     <string name="esim_settings_title">eSIM ayarları</string>
     <string name="esim_toggle_title">eSIM</string>
     <string name="esim_toggle_summary">Sanal bir SIM kartı kullanmak için bir operatör profili indirin ve etkinleştirin</string>
+    <string name="esim_toggle_enabling">eSIM etkinleştiriliyor…</string>
+    <string name="esim_toggle_disabling">eSIM devre dışı bırakılıyor…</string>
+    <string name="esim_enable_warning_single">eSIM etkinleştirildiğinde SIM %1$d devre dışı bırakılır. Devam edilsin mi?</string>
+    <string name="esim_enable_warning_multiple">Bu eSIM\'ler etkinleştirildiğinde tüm fiziksel SIM\'ler devre dışı bırakılacak. Devam edilsin mi?</string>
+    <string name="esim_enable_warning_unknown">eSIM etkinleştirildiğinde fiziksel SIM\'ler devre dışı kalabilir. Devam edilsin mi?</string>
+    <string name="esim_switch_failed">SIM\'ler değiştirilemedi. Tekrar deneyin.</string>
     <string name="esim_toggle_dialog_cancel">"İptal"</string>
+    <string name="esim_toggle_dialog_continue">"Tamam"</string>
 </resources>

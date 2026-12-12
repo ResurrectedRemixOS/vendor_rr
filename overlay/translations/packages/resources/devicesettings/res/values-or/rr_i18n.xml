@@ -19,7 +19,7 @@
     <string name="ambient_display_gestures_summary">ସ୍କ୍ରିନ୍ ଜଗାଇବା ପାଇଁ ଅତିରିକ୍ତ ଅଙ୍ଗଭଙ୍ଗୀ</string>
     <string name="ambient_display_summary">ଆପଣ ସୂଚନାବଳି ପ୍ରାପ୍ତ କରିବା ସମୟରେ ସ୍କ୍ରିନ୍‍କୁ ଉଠାନ୍ତୁ</string>
     <string name="ambient_display_summary_on">ବିଜ୍ଞପ୍ତି ପାଇଲେ ସ୍କ୍ରିନ୍ ଜାଗ୍ରତ ହେବ</string>
-    <string name="ambient_display_summary_off">ବିଜ୍ଞପ୍ତି ପାଇଲେ ସ୍କ୍ରିନ୍ ଜାଗ୍ରତ ହେବ ନାହିଁ</string>
+    <string name="ambient_display_summary_off">ଆପଣଙ୍କୁ ବିଜ୍ଞପ୍ତି ମିଳିଲେ ସ୍କ୍ରିନ ଜାଗ୍ରତ ହେବ ନାହିଁ</string>
     <string name="ambient_display_always_on_title">"ସର୍ବଦା ଚାଲୁ"</string>
     <string name="ambient_display_always_on_summary">ସମୟ, ବିଜ୍ଞପ୍ତି ଆଇକନ୍ ଏବଂ ଅନ୍ୟ ସୂଚନା ଦେଖାନ୍ତୁ। ବ୍ୟାଟେରୀ ବ୍ୟବହାର ଅଧିକ ହେବ</string>
     <string name="tilt_sensor_title">ଟିଲ୍ଟ ସେନସର</string>
@@ -48,7 +48,7 @@
     <string name="none">"କିଛି ନାହିଁ"</string>
     <string name="button_panel_title">ଅତିରିକ୍ତ ବଟନ</string>
     <string name="button_swap_title">ବଟନ୍ ବଦଳାନ୍ତୁ</string>
-    <string name="button_swap_summary">ବର୍ତ୍ତମାନର ଓ ବ୍ୟାକ ବଟନର କ୍ରମ ବଦଳାନ୍ତୁ</string>
+    <string name="button_swap_summary">ବର୍ତ୍ତମାନର ଏବଂ ବ୍ୟାକ ବଟନର କ୍ରମ ବଦଳାନ୍ତୁ</string>
     <string name="fingerprint_title">"ଟିପଚିହ୍ନ"</string>
     <string name="fingerprint_as_home_title">ଫିଙ୍ଗରପ୍ରିଣ୍ଟକୁ ହୋମ୍ ଭାବେ ବ୍ୟବହାର କରନ୍ତୁ</string>
     <string name="fingerprint_as_home_summary">ଫିଙ୍ଗରପ୍ରିଣ୍ଟ ସେନସରକୁ ହୋମ୍ ବଟନ୍ ଭାବେ ବ୍ୟବହାର କରନ୍ତୁ</string>

@@ -22,6 +22,8 @@
     <string name="notification_light_add_apps_empty_summary">หากต้องการเพิ่มการควบคุมรายแอป ให้เปิดใช้ \'%1$s\' แล้วกด \'เพิ่ม\'</string>
     <string name="live_display_anti_flicker_summary">ช่วยลดการกะพริบและความเมื่อยล้าของดวงตาในสภาพแสงน้อย อาจทำให้ความแม่นยำของสีลดลงและส่งผลต่อการแสดงผลของบางรายการ</string>
     <string name="live_display_color_profile_preview">"พรีวิวสี"</string>
+    <string name="hardware_keys_action_partial_screenshot">ภาพหน้าจอบางส่วน</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">สลับโหมดเสียงริง</string>
     <string name="volume_panel_position_title">ตำแหน่งแผงระดับเสียง</string>
     <string name="click_partial_screenshot_title">แตะเพื่อจับภาพหน้าจอบางส่วน</string>
     <string name="click_partial_screenshot_summary">กดปุ่มลดเสียงและปุ่มเปิด/ปิดค้างสั้นๆ เพื่อจับภาพหน้าจอบางส่วน</string>

@@ -12,6 +12,12 @@
     <string name="space_trackpad_summary">कर्सर सार्न स्पेस बारमा स्वाइप गर्नुहोस्</string>
     <string name="backspace_trackpad">ब्याकस्पेस कुञ्जी ट्र्याकप्याड</string>
     <string name="backspace_trackpad_summary">शब्द मेटाउन ब्याकस्पेस कुञ्जीमा स्वाइप गर्नुहोस्</string>
+    <string name="swipe_down_for_digits">नम्बरका लागि तल स्वाइप गर्नुहोस्</string>
+    <string name="swipe_down_for_digits_summary">टाइप गर्न कुनै कुञ्जीमा तल स्वाइप गर्दा त्यसमा देखिने नम्बर टाइप हुन्छ</string>
+    <string name="show_clipboard_suggestions">क्लिपबोर्ड सुझावहरू</string>
+    <string name="show_clipboard_suggestions_summary">हालै कपी गरिएका पाठ र प्रमाणीकरण कोडहरू सुझाउनुहोस्</string>
+    <string name="clipboard_suggestion_description"><xliff:g id="text" example="482913">%s</xliff:g> पेस्ट गर्नुहोस्</string>
+    <string name="clipboard_suggestion_sensitive_description">कपी गरिएको पाठ पेस्ट गर्नुहोस्</string>
     <string name="show_longpress_hints">लामो थिचेर हिन्ट देखाउनुहोस्</string>
     <string name="show_longpress_hints_summary">समर्थित कुञ्जीहरूका लागि लामो थिचाइका हिन्टहरू देखाउँछ</string>
     <string name="show_emoji_key">इमोजी कुञ्जी देखाउनुहोस्</string>

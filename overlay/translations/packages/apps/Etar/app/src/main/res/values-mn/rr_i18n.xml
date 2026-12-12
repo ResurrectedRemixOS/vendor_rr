@@ -19,8 +19,8 @@
     <string name="agenda_today">Өнөөдөр, <xliff:g id="date">%1$s</xliff:g></string>
     <string name="agenda_yesterday">Өчигдөр, <xliff:g id="date">%1$s</xliff:g></string>
     <string name="agenda_tomorrow">Маргааш, <xliff:g id="date">%1$s</xliff:g></string>
-    <string name="duplicate_label">Хуулбар үүсгэх</string>
-    <string name="preferences_month_view_portrait">Сарын харагдацын загвар (босоо)</string>
+    <string name="duplicate_label">Хуулбарлах</string>
+    <string name="preferences_month_view_portrait">Сарын харагдацын байрлал (босоо)</string>
     <string name="preferences_month_view_landscape">Сарын харагдацын загвар (хэвтээ)</string>
     <string name="preferences_theme">"Загвар"</string>
     <string name="preferences_system_theme">"Системийн өгөгдмөл"</string>
@@ -37,11 +37,11 @@
     <string name="display_location">Байршлыг харуулах</string>
     <string name="maximum_number_of_lines">Арга хэмжээн дэх мөрийн хамгийн их тоо</string>
     <string name="default_start_last">Өмнө ашигласан харагдац</string>
-    <string name="week_start_locale_default">Бүс нутгийн анхдагч</string>
+    <string name="week_start_locale_default">Тухайн газрын үндсэн</string>
     <string name="preferences_days_per_week_title">Долоо хоногт өдрийн тоо</string>
     <string name="preferences_days_per_week_dialog">Долоо хоногт өдрийн тоо</string>
-    <string name="preferences_default_event_duration_title">Арга хэмжээний анхдагч үргэлжлэх хугацаа</string>
-    <string name="preferences_alerts_custom_snooze_delay_title">Сануулгыг хойшлуулах хугацаа асуух</string>
+    <string name="preferences_default_event_duration_title">Үйл явдлын анхдагч үргэлжлэх хугацаа</string>
+    <string name="preferences_alerts_custom_snooze_delay_title">Сануулгыг дахин хойшлуулах хугацааг асуух</string>
     <string name="preferences_alerts_custom_snooze_delay_summary_on">Сануулгыг хойшлуулах бүрт хойшлуулах хугацааг асуух</string>
     <string name="preferences_alerts_custom_snooze_delay_summary_off">Үргэлж анхдагч хойшлуулах хугацааг ашиглах</string>
     <string name="snooze_delay_dialog_title">Хойшлуулах хугацаа тохируулах</string>
@@ -49,14 +49,14 @@
     <string name="preferences_default_snooze_delay_dialog">Анхдагч хойшлуулах хугацаа</string>
     <string name="preferences_staggered_display_title">Ээлжилсэн харагдац</string>
     <string name="preferences_staggered_display_summary">Давхцсан үйл явдлуудыг шатлан харуулах</string>
-    <string name="app_copyright">© 2015-<xliff:g>%1$s</xliff:g> The Etar Project. Хэсэгчлэн © 2005-<xliff:g>%1$s</xliff:g> The Android Open Source Project.</string>
+    <string name="app_copyright">© 2015-<xliff:g>%1$s</xliff:g> The Etar Project. Хэсгүүд © 2005-<xliff:g>%1$s</xliff:g> The Android Open Source Project.</string>
     <string name="authors">Зохиогчид</string>
-    <string name="changelog">Өөрчлөлтийн жагсаалт</string>
+    <string name="changelog">Өөрчлөлтийн бүртгэл</string>
     <string name="license">"Лиценз"</string>
     <string name="preferences_issues">Алдаа мэдээлэх</string>
     <string name="source_code">Эх сурвалж</string>
-    <string name="user_rejected_calendar_write_permission">Etar-д календарын уншах, бичих зөвшөөрөл хэрэгтэй. Дахин оролдоно уу.</string>
-    <string name="calendar_permission_not_granted">Шаардлагатай зөвшөөрлийг татгалзсан байна. Үйл явдал засахын тулд Тохиргооны аппаас идэвхжүүлнэ үү</string>
+    <string name="user_rejected_calendar_write_permission">Etar зөв ажиллахын тулд календарын унших, бичих зөвшөөрөл шаардлагатай. Дахин оролдоно уу.</string>
+    <string name="calendar_permission_not_granted">Шаардлагатай зөвшөөрлийг татгалзсан байна, үйл явдлыг засахын тулд Тохиргооноос идэвхжүүлнэ үү</string>
     <string name="visibility_default">"Өгөгдмөл"</string>
     <string name="visibility_confidential">Нууцлагдсан</string>
     <string name="visibility_private">"Хаалттай"</string>
@@ -81,9 +81,9 @@
     <string name="cal_export_succ_msg">Үйл явдлыг амжилттай экспортлолоо</string>
     <string name="cal_import_menu_title">Үйл явдал импортлох</string>
     <string name="cal_nothing_to_import">"Импортлох зүйл байхгүй"</string>
-    <string name="cal_import_error_msg">Календарт импортлоход алдаа гарлаа</string>
-    <string name="cal_import_error_time_zone_msg">Цагийн бүсийг ойлгох боломжгүй: %s</string>
-    <string name="cal_import_error_date_msg">Огнооны утгыг ойлгох боломжгүй: %s</string>
+    <string name="cal_import_error_msg">Календарт импортлох амжилтгүй боллоо</string>
+    <string name="cal_import_error_time_zone_msg">Өгөгдсөн цагийн бүсийг таньж чадсангүй: %s</string>
+    <string name="cal_import_error_date_msg">Өгөгдсөн огноог таньж чадсангүй: %s</string>
     <string name="cal_pick_ics">Импортлох файлаа сонгоно уу</string>
     <string name="show_time_no">Цагийг харуулахгүй</string>
     <string name="show_time_start">Зөвхөн эхлэх цаг</string>
@@ -94,7 +94,7 @@
     <string name="preferences_calendar_account_local">Офлайн календарь</string>
     <string name="preferences_calendar_configure_account">%1$s-д календарийг тохируулах</string>
     <string name="preferences_calendar_number_of_events">%1$d үйл явдал</string>
-    <string name="preferences_calendar_delete">Календарийг устгах</string>
+    <string name="preferences_calendar_delete">Календарь устгах</string>
     <string name="preferences_calendar_display_name">"Нэр солих"</string>
     <string name="preferences_calendar_info_category">Календарийн мэдээлэл</string>
     <string name="preferences_calendar_color">"Өнгө"</string>
@@ -105,21 +105,21 @@
     <string name="preferences_calendar_color_warning_message">Өнгийг өөрчилсөн бол календарийг дахин синхрончлоход буцаагдаж магадгүй.\n\nDAVx⁵-д үүнээс сэргийлэхийн тулд \'Календарийн өнгийг удирдах\'-ыг идэвхгүй болгож болно.</string>
     <string name="preferences_calendar_color_warning_button">Ойлголоо</string>
     <string name="preferences_calendar_delete_message">Та энэ календарийг устгахдаа итгэлтэй байна уу?</string>
-    <string name="preferences_calendar_delete_delete">Календарийг устгах</string>
+    <string name="preferences_calendar_delete_delete">Календарь устгах</string>
     <string name="preferences_calendar_delete_cancel">"Цуцлах"</string>
     <string name="preferences_list_calendar_summary_sync_off">Синхрончлоогүй</string>
-    <string name="preferences_list_calendar_summary_invisible">Үйл явдлууд харуулагдахгүй байна</string>
+    <string name="preferences_list_calendar_summary_invisible">Үйл явдлууд харагдахгүй байна</string>
     <string name="preferences_list_general">"Ерөнхий тохиргоо"</string>
     <string name="preferences_list_add_remote">CalDAV календарь нэмэх</string>
     <string name="preferences_list_add_remote_etesync">EteSync календарь нэмэх</string>
     <string name="preferences_list_add_offline">Офлайн календарь нэмэх</string>
     <string name="preferences_list_add_offline_title">Офлайн календарь нэмэх</string>
     <string name="preferences_list_add_offline_error_empty">Календарийн нэрээ оруулна уу!</string>
-    <string name="preferences_list_add_offline_message">Офлайн календарьууд үүлэн үйлчилгээтэй синхрончлогдохгүй бөгөөд зөвхөн таны утсанд л ажиллана.</string>
+    <string name="preferences_list_add_offline_message">Офлайн календарууд үүлэн үйлчилгээтэй синк хийгддэггүй бөгөөд зөвхөн таны утсан дээр байна.</string>
     <string name="preferences_list_add_offline_button">Календарь нэмэх</string>
     <string name="preferences_list_add_offline_name">"Нэр"</string>
     <string name="preferences_list_add_offline_cancel">"Цуцлах"</string>
-    <string name="preferences_menu_about">Etar-ын тухай</string>
+    <string name="preferences_menu_about">Etar-ийн тухай</string>
     <string name="offline_account_name">Офлайн календарь</string>
     <string name="after_start_of_event">үйл явдал эхэлсний дараа</string>
     <string name="preferences_do_not_check_battery_optimization">Батарейны оновчлолыг шалгахгүй</string>
