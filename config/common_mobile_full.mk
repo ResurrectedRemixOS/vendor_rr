@@ -59,7 +59,9 @@ PRODUCT_PACKAGES += \
 $(call inherit-product, vendor/extras/themes/themes.mk)
 
 PRODUCT_PACKAGES += \
-    OmniJaws
+    OmniJaws \
+    AxSandbox \
+    AppLocker
 
 # Floating windows and sidebar, started from the launcher and recents
 PRODUCT_PACKAGES += \
