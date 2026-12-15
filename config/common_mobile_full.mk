@@ -16,8 +16,10 @@ PRODUCT_PACKAGES += \
     ViviMusic
 
 ifneq ($(PRODUCT_NO_CAMERA),true)
+ifneq ($(TARGET_EXCLUDES_APERTURE),true)
 PRODUCT_PACKAGES += \
     Aperture
+endif
 endif
 
 ifneq ($(TARGET_EXCLUDES_AUDIOFX),true)
