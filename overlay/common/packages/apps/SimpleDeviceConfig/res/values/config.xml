@@ -68,9 +68,9 @@
         <item>device_personalization_services/NowPlaying__ambient_music_apk_music_detector_min_score=0.45</item>
         <item>device_personalization_services/NowPlaying__ambient_music_download_album_art_via_astrea=true</item>
         <item>device_personalization_services/NowPlaying__ambient_music_enable_resource_download_logging=false</item>
-        <item>device_personalization_services/NowPlaying__ambient_music_enhanced_metadata_shards_manifest=4082:https://storage.googleapis.com/music-iq-db/updatable_db_v4/20260929-000124/manifest.json</item>
+        <item>device_personalization_services/NowPlaying__ambient_music_enhanced_metadata_shards_manifest=4089:https://storage.googleapis.com/music-iq-db/updatable_db_v4/20261208-000037/manifest.json</item>
         <item>device_personalization_services/NowPlaying__ambient_music_get_model_state_cooldown_seconds_cloud_search=9</item>
-        <item>device_personalization_services/NowPlaying__ambient_music_index_manifest_17_09_02=3185:https://storage.googleapis.com/music-iq-db/updatable_db_v3/20260927-030057/manifest.json</item>
+        <item>device_personalization_services/NowPlaying__ambient_music_index_manifest_17_09_02=3192:https://storage.googleapis.com/music-iq-db/updatable_db_v3/20261206-030048/manifest.json</item>
         <item>device_personalization_services/NowPlaying__ambient_music_matcher_match_threshold_17_09_02=1.0E-6</item>
         <item>device_personalization_services/NowPlaying__ambient_music_on_demand_enabled=true</item>
         <item>device_personalization_services/NowPlaying__ambient_music_on_demand_music_confidence=0.48</item>
